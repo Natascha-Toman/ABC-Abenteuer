@@ -651,5 +651,14 @@ body.lens:not(.eye-paused) #talk.show .topbar { gap: calc(3.2 * var(--w)); }
 body.lens:not(.eye-paused) #talk.show .topbar .title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; font-size: calc(4.6 * var(--u)); }
 
 /* Silben klatschen mit Lupe: oben ist ein Knopf mehr – Knöpfe enger, damit alles Platz hat */
-body.lens:not(.eye-paused) #game.active .topbar:has(#btnSylHelp:not([style*="none"])) { gap: calc(1.6 * var(--w)); }
-body.lens:not(.eye-paused) #game.active .topbar:has(#btnSylHelp:not([style*="none"])) .progress .pill { font-size: calc(4 * var(--u)); }
+/* Lupe vergrößert die Knöpfe um 40 % (20 % je Seite) – der Abstand muss mindestens so groß sein, sonst überlappen sie.
+   Silben klatschen hat einen Knopf mehr: genug Abstand, dafür die Sterne-Leiste kleiner */
+body.lens:not(.eye-paused) #game.active .topbar:has(#btnSylHelp:not([style*="none"])) { gap: calc(3 * var(--w)); }
+body.lens:not(.eye-paused) #game.active .topbar:has(#btnSylHelp:not([style*="none"])) .progress .pill { font-size: calc(3.4 * var(--u)); height: calc(6.5 * var(--u)); }
+/* Mitteil-Tafel mit Lupe: der breitere ABC/QWERTZ-Knopf braucht etwas mehr Platz zu den Nachbarn */
+body.lens:not(.eye-paused) #talk.show .topbar .kbswitch { margin: 0 calc(1.4 * var(--w)); }
+body.lens:not(.eye-paused) #talk.show .topbar #talkKbBtn { margin-right: calc(.6 * var(--w)); }
+/* 🔍 im Textfeld der Tastatur: wird beim Anschauen größer – immer, auch ohne Lupe (Textfeld lässt ihn dafür überstehen) */
+.kbtext { overflow: visible; position: relative; }
+.kbtext .kbzoom { transition: transform .18s ease; transform-origin: 100% 50%; position: relative; }
+.kbtext .kbzoom.looking { transform: scale(1.45); z-index: 30; }

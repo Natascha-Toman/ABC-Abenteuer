@@ -13,8 +13,10 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   in Stufe 1 wird nur der erste angeschaute Ballon vorgelesen; bei einem falschen Ballon ohne den Zusatz
   „Manchmal wird dieser Buchstabe …“.
 - Silben-Puzzle: die Lösung steht nur in Stufe 1 bei der ersten Aufgabe blass in den Lücken.
-- Silben klatschen: Antworten werden beim Anschauen nicht vorgelesen; kein Wort kommt in einer Runde doppelt;
-  mit Lupe haben die Knöpfe oben genug Platz.
+- Silben klatschen: Antworten werden beim Anschauen nicht vorgelesen; kein Wort kommt in einer Runde doppelt.
+- Lupe: die vergrößerten Knöpfe oben überlappen nirgends mehr (auch bei Silben klatschen und in der
+  Mitteil-Tafel mit Tastatur) – auf großen und kleinen Bildschirmen.
+- Tastatur der Mitteil-Tafel: der 🔍-Knopf im Textfeld wird beim Anschauen immer größer, auch ohne Lupe.
 - Wörter schreiben: Buchstaben werden beim Anschauen nicht vorgelesen; nach einem Fehler noch kein Hinweis,
   nach zwei Fehlern erscheint der Buchstabe blass in der Lücke, nach drei Fehlern nennt Emil ihn.
 - Aussprache von „Kamel“ und „Roller“ in allen Sätzen (z. B. „Wo steht Kamel?“, „Das ist der Roller!“).
