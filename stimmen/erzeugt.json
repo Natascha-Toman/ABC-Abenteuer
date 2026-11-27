@@ -5070,27 +5070,27 @@
 "modell": "eleven_v4"
 },
 "satz/e419094ad7": {
-"text": "das Kamel",
+"text": "das <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>",
 "text_orig": "das Kamel",
 "modell": "eleven_v4"
 },
 "satz/b332d39e3c": {
-"text": "Womit fängt das Kamel an?",
+"text": "Womit fängt das <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme> an?",
 "text_orig": "Womit fängt das Kamel an?",
 "modell": "eleven_v4"
 },
 "satz/17b6ef750b": {
-"text": "Das Kamel fängt mit dem Buchstaben",
+"text": "Das <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme> fängt mit dem Buchstaben",
 "text_orig": "Das Kamel fängt mit dem Buchstaben",
 "modell": "eleven_v4"
 },
 "satz/09d8897490": {
-"text": "wie Kamel.",
+"text": "wie <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>.",
 "text_orig": "wie Kamel.",
 "modell": "eleven_v4"
 },
 "satz/079f0e86fe": {
-"text": "Da steht Kamel.",
+"text": "Da steht <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>.",
 "text_orig": "Da steht Kamel.",
 "modell": "eleven_v4"
 },
@@ -6265,27 +6265,27 @@
 "modell": "eleven_v4"
 },
 "satz/b614cd3a79": {
-"text": "der Roller",
+"text": "der <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>",
 "text_orig": "der Roller",
 "modell": "eleven_v4"
 },
 "satz/ebd61a0448": {
-"text": "Womit fängt der Roller an?",
+"text": "Womit fängt der <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> an?",
 "text_orig": "Womit fängt der Roller an?",
 "modell": "eleven_v4"
 },
 "satz/5c74c2daf3": {
-"text": "Der Roller fängt mit dem Buchstaben",
+"text": "Der <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> fängt mit dem Buchstaben",
 "text_orig": "Der Roller fängt mit dem Buchstaben",
 "modell": "eleven_v4"
 },
 "satz/480bb521a6": {
-"text": "wie Roller.",
+"text": "wie <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>.",
 "text_orig": "wie Roller.",
 "modell": "eleven_v4"
 },
 "satz/b24563b41c": {
-"text": "Da steht Roller.",
+"text": "Da steht <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>.",
 "text_orig": "Da steht Roller.",
 "modell": "eleven_v4"
 },
@@ -11925,27 +11925,27 @@
 "modell": "eleven_v4"
 },
 "satz/6f14f0a7fc": {
-"text": "Wo steht Kamel?",
+"text": "Wo steht <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>?",
 "text_orig": "Wo steht Kamel?",
 "modell": "eleven_v4"
 },
 "satz/bb993220a8": {
-"text": "Wie viele Silben hat das Kamel?",
+"text": "Wie viele Silben hat das <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>?",
 "text_orig": "Wie viele Silben hat das Kamel?",
 "modell": "eleven_v4"
 },
 "satz/5e00aa6a8d": {
-"text": "Das Kamel hat zwei Silben.",
+"text": "Das <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme> hat zwei Silben.",
 "text_orig": "Das Kamel hat zwei Silben.",
 "modell": "eleven_v4"
 },
 "satz/d81cfb2c1f": {
-"text": "Das ist das Kamel!",
+"text": "Das ist das <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>!",
 "text_orig": "Das ist das Kamel!",
 "modell": "eleven_v4"
 },
 "satz/9ea50768f4": {
-"text": "Lege das Wort Kamel.",
+"text": "Lege das Wort <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>.",
 "text_orig": "Lege das Wort Kamel.",
 "modell": "eleven_v4"
 },
@@ -13125,27 +13125,27 @@
 "modell": "eleven_v4"
 },
 "satz/9053a6d5b4": {
-"text": "Wo steht Roller?",
+"text": "Wo steht <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>?",
 "text_orig": "Wo steht Roller?",
 "modell": "eleven_v4"
 },
 "satz/88652286b9": {
-"text": "Wie viele Silben hat der Roller?",
+"text": "Wie viele Silben hat der <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>?",
 "text_orig": "Wie viele Silben hat der Roller?",
 "modell": "eleven_v4"
 },
 "satz/86c977ce09": {
-"text": "Der Roller hat zwei Silben.",
+"text": "Der <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> hat zwei Silben.",
 "text_orig": "Der Roller hat zwei Silben.",
 "modell": "eleven_v4"
 },
 "satz/c269ff6512": {
-"text": "Das ist der Roller!",
+"text": "Das ist der <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>!",
 "text_orig": "Das ist der Roller!",
 "modell": "eleven_v4"
 },
 "satz/09a3c06709": {
-"text": "Lege das Wort Roller.",
+"text": "Lege das Wort <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>.",
 "text_orig": "Lege das Wort Roller.",
 "modell": "eleven_v4"
 },
@@ -20240,32 +20240,32 @@
 "modell": "eleven_v4"
 },
 "satz/f804e00700": {
-"text": "Schreib das Wort Kamel.",
+"text": "Schreib das Wort <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>.",
 "text_orig": "Schreib das Wort Kamel.",
 "modell": "eleven_v4"
 },
 "satz/97aa9ba9e8": {
-"text": "Du hast Kamel geschrieben!",
+"text": "Du hast <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme> geschrieben!",
 "text_orig": "Du hast Kamel geschrieben!",
 "modell": "eleven_v4"
 },
 "satz/20411b4c11": {
-"text": "Womit hört das Kamel auf?",
+"text": "Womit hört das <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme> auf?",
 "text_orig": "Womit hört das Kamel auf?",
 "modell": "eleven_v4"
 },
 "satz/bd083aa92a": {
-"text": "Das Kamel hört mit dem Buchstaben",
+"text": "Das <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme> hört mit dem Buchstaben",
 "text_orig": "Das Kamel hört mit dem Buchstaben",
 "modell": "eleven_v4"
 },
 "satz/a7c6cfb11e": {
-"text": "Kamel fängt mit",
+"text": "<phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme> fängt mit",
 "text_orig": "Kamel fängt mit",
 "modell": "eleven_v4"
 },
 "satz/d53e9a90e7": {
-"text": "Kamel hat 2 Silben.",
+"text": "<phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme> hat 2 Silben.",
 "text_orig": "Kamel hat 2 Silben.",
 "modell": "eleven_v4"
 },
@@ -21680,32 +21680,32 @@
 "modell": "eleven_v4"
 },
 "satz/f58dcdb782": {
-"text": "Schreib das Wort Roller.",
+"text": "Schreib das Wort <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>.",
 "text_orig": "Schreib das Wort Roller.",
 "modell": "eleven_v4"
 },
 "satz/266f7bcb3d": {
-"text": "Du hast Roller geschrieben!",
+"text": "Du hast <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> geschrieben!",
 "text_orig": "Du hast Roller geschrieben!",
 "modell": "eleven_v4"
 },
 "satz/1c06170b1a": {
-"text": "Womit hört der Roller auf?",
+"text": "Womit hört der <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> auf?",
 "text_orig": "Womit hört der Roller auf?",
 "modell": "eleven_v4"
 },
 "satz/c8556b3147": {
-"text": "Der Roller hört mit dem Buchstaben",
+"text": "Der <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> hört mit dem Buchstaben",
 "text_orig": "Der Roller hört mit dem Buchstaben",
 "modell": "eleven_v4"
 },
 "satz/83db4bff2a": {
-"text": "Roller fängt mit",
+"text": "<phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> fängt mit",
 "text_orig": "Roller fängt mit",
 "modell": "eleven_v4"
 },
 "satz/6e97a042ac": {
-"text": "Roller hat 2 Silben.",
+"text": "<phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> hat 2 Silben.",
 "text_orig": "Roller hat 2 Silben.",
 "modell": "eleven_v4"
 },
@@ -24240,7 +24240,7 @@
 "modell": "eleven_v4"
 },
 "satz/ce5369d41a": {
-"text": "Das Bild ist das Kamel.",
+"text": "Das Bild ist das <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>.",
 "text_orig": "Das Bild ist das Kamel.",
 "modell": "eleven_v4"
 },
@@ -24480,7 +24480,7 @@
 "modell": "eleven_v4"
 },
 "satz/fecf353c2a": {
-"text": "Das Bild ist der Roller.",
+"text": "Das Bild ist der <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>.",
 "text_orig": "Das Bild ist der Roller.",
 "modell": "eleven_v4"
 },

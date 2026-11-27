@@ -97,14 +97,16 @@ fit();
 //  Speicher & Einstellungen
 // ---------------------------------------------------------------------
 // Programmversion – bei größeren Änderungen erhöhen (erscheint auf dem Startbildschirm, in den Einstellungen und in der Anleitung)
-const APP_VERSION = "4.4", APP_DATE = "24.11.2026";
+const APP_VERSION = "4.5", APP_DATE = "27.11.2026";
+// Farben für die Blick-/Verweil-Markierung: gut sichtbar, aber nicht grell (Werte als R, G, B)
+const LOOK_COLORS = { blau: "77, 150, 255", tuerkis: "38, 166, 154", gruen: "67, 160, 71", orange: "245, 140, 40", lila: "142, 108, 200", rosa: "224, 104, 150" };
 const SETTINGS_VERSION = 8;
 const DEFAULTS = {
   v: SETTINGS_VERSION,
   dwell: false,   // Auswahl nur per Klick – das Verweilen übernimmt die Tobii-Software (Linksklick)
   dwellMs: 1200, dwellBigMs: 1800, dot: false, hideCursor: false, mouseGuard: true,
   voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false,
-  round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, allLevels: false,
+  round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", allLevels: false,
   manualNext: false, balloonSpeed: 1, autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
   volume: 100, unlockRounds: 3,
   letters: DEFAULT_LETTERS.slice(), talk: DEFAULT_TALK, talkKb: "abc", talkKbOpen: false, kbSpeak: "both", letterVoice: "laut",
@@ -217,7 +219,7 @@ function sanitizeSettings(o) {
   num("rate", 0.5, 1.3); num("volume", 10, 100, true); num("unlockRounds", 1, 5, true);
   oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
-  oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]);
+  oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]);
   ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen"]
     .forEach(k => { o[k] = typeof o[k] === "boolean" ? o[k] : DEFAULTS[k]; });
   o.voice = typeof o.voice === "string" ? o.voice.slice(0, 200) : "";
@@ -401,7 +403,7 @@ const LV = {
   memory:  [null, { pairs: 3, kind: "letter" }, { pairs: 4, kind: "letter" }, { pairs: 6, kind: "word" }],
   // Silben-Puzzle: Stufe 1 zwei Silben mit Vorlage, Stufe 2 bis 3 Silben + 1 falscher Stein,
   // Stufe 3 drei bis vier Silben + 2 ähnliche falsche Steine, ohne Vorlage
-  puzzle:  [null, { minSyl: 2, maxSyl: 2, extra: 0, ghost: "always" },
+  puzzle:  [null, { minSyl: 2, maxSyl: 2, extra: 0, ghost: "first" },
                   { minSyl: 2, maxSyl: 3, extra: 1, ghost: "hint" },
                   { minSyl: 3, maxSyl: 4, extra: 2, ghost: "never", similar: true }],
   balloon: [null, { speed: 0.8 }, { speed: 1.0 }, { speed: 1.4, similar: true }],
@@ -967,7 +969,10 @@ function setTarget(el, now) {
   el.classList.add("looking");
   if (S.hoverSay && el.dataset.say && !el.dataset.nosay && !el.closest("#game .topbar")) {
     Gaze.hoverTimer = setTimeout(() => {
-      if (Gaze.target === el && Speech.kind !== "talk" && !(dwellOn() && mouseActive(performance.now()))) say(el.dataset.say, "hover", 1, { noName: !!el.dataset.noname });
+      if (Gaze.target === el && Speech.kind !== "talk" && !(dwellOn() && mouseActive(performance.now()))) {
+        if (el.classList.contains("balloon")) { if (G.balloonRead) return; G.balloonRead = true; }   // Ballon-Jagd: nur der erste Ballon wird vorgelesen
+        say(el.dataset.say, "hover", 1, { noName: !!el.dataset.noname });
+      }
     }, 300);
   }
 }
@@ -989,6 +994,7 @@ function speechHold(el) {
   if (S.speechPause === false || S.muted || Speech.kind !== "talk") return false;
   if (!$("#game").classList.contains("active") || $("#reward.show") || $("#quitAsk.show")) return false;
   if (el && (el.classList.contains("pausebtn") || el.closest("#talk"))) return false;
+  if (el && el.classList.contains("balloon") && !el.classList.contains("notyet")) return false;   // ganz sichtbare Ballons dürfen platzen
   return !$("#talk").classList.contains("show");
 }
 function gazeLoop(now) {
@@ -1092,7 +1098,7 @@ document.addEventListener("keydown", e => {
       e.preventDefault();
       const pn = $("#settings .panel"), step = /Page/.test(e.key) ? pn.clientHeight * 0.85 : 60;
       if (e.key === "Home") pn.scrollTop = 0; else if (e.key === "End") pn.scrollTop = pn.scrollHeight;
-      else pn.scrollBy({ top: /Up/.test(e.key) ? -step : step, behavior: "smooth" });
+      else pn.scrollTop += /Up/.test(e.key) ? -step : step;      // ohne weiches Scrollen – das flackerte bei gedrückter Taste
     }
     return;
   }
@@ -1245,6 +1251,7 @@ async function startGame(id, level = 1) {
   setProgress(0, S.round);
   for (let i = 0; i < S.round; i++) {
     await waitTalkClosed(t);
+    G.taskNo = i;                                        // Nummer der Aufgabe in der Runde (0 = erste)
     await TASKS[id](t, used);
     if (t !== G.token) return;
     setProgress(i + 1, S.round);
@@ -1485,8 +1492,9 @@ async function taskSyll(t, used) {
   let base = WORDS.filter(w => nSyl(w) <= c.maxSyl && set.has(first(w)));
   if (base.length < 6) base = WORDS.filter(w => nSyl(w) <= c.maxSyl);
   const want = 1 + rnd(c.maxSyl);            // zufällige Silbenzahl für Abwechslung
-  const withN = base.filter(w => nSyl(w) === want);
-  const w = pickFresh(withN.length >= 2 ? withN : base, used);
+  const frei = base.filter(x => !used.has(x.w));            // in dieser Runde noch nicht dagewesen
+  const withN = frei.filter(w => nSyl(w) === want);
+  const w = pickFresh(withN.length ? withN : (frei.length ? frei : base), used);
   const parts = w.s.split("-");
   const n = parts.length;
   const maxOpt = Math.max(c.maxSyl, 3);
@@ -1498,6 +1506,7 @@ async function taskSyll(t, used) {
         <div class="bigpic" style="font-size:${u(22)}">${w.e}</div>
         <div class="bigword" style="font-size:${u(8)}" id="sylw">${esc(fw(w.w))}</div></div>`,
     bubble: S.sylHelp ? "Wie viele Silben hörst du? Klatsch mit!" : "Wie viele Silben hat das Wort?",
+    nosay: true,                                         // Antworten beim Anschauen nicht vorlesen
     options: nums.map(k => ({ html: `<div class="claps">${"👏".repeat(k)}</div><div style="font-size:${u(9)}">${k}</div>`, cls: "small", say: NUMS[k], correct: k === n })),
     speak: async () => {
       await say(`Wie viele Silben hat ${art(w)}?`);
@@ -1744,7 +1753,8 @@ function taskPuzzle(t, used) {
       + `<div class="pzslots" id="pzslots"></div><div class="tiles pztiles n${stones.length}" id="pztiles"></div>`;
     let pos = 0, errs = 0, busy = false, firstTry = true;
     const colorOf = i => PIECE_COLORS[i % PIECE_COLORS.length];
-    const showGhost = i => c.ghost === "always" || (c.ghost === "hint" && i === pos && errs >= 1);
+    // Vorlage: "first" = nur bei der ersten Aufgabe der Runde (erster Stern), danach nicht mehr
+    const showGhost = i => c.ghost === "always" || (c.ghost === "first" && G.taskNo === 0) || (c.ghost === "hint" && i === pos && errs >= 1);
     function drawSlots() {
       $("#pzslots").innerHTML = parts.map((p, i) => i < pos
         ? `<div class="pzslot filled" style="z-index:${20 - i}"><div class="piece" style="--pc:${colorOf(i)};${pieceFont(p, 8)}">${esc(p)}</div></div>`
@@ -1823,7 +1833,8 @@ function taskWrite(t, used) {
       `<div class="tiles" id="tiles"></div>`;
     let pos = 0, errs = 0, busy = false, firstTry = true;
     const slots = $("#slots");
-    const showTpl = i => c.template === "always" || (c.template === "hint" && i === pos && errs >= 1);
+    // Vorschau (blasser Buchstabe in der Lücke) erst nach zwei Fehlern
+    const showTpl = i => c.template === "always" || (c.template === "hint" && i === pos && errs >= 2);
     function drawSlots() {
       slots.innerHTML = target.map((ch, i) =>
         `<div class="slot ${i < pos ? "filled" : ""} ${i === pos ? "next" : ""}">${i < pos ? esc(ch) : (showTpl(i) ? esc(ch) : "")}</div>`).join("");
@@ -1833,7 +1844,7 @@ function taskWrite(t, used) {
       const d = document.createElement("div");
       d.className = "gaze opt";
       d.textContent = ch;
-      d.dataset.say = LN(ch); d.dataset.noname = "1";   // nur Laut ODER Name – je nach Einstellung
+      d.dataset.nosay = "1";                              // Buchstaben beim Anschauen nicht vorlesen
       d._ch = ch;
       $("#tiles").appendChild(d);
       return d;
@@ -1867,7 +1878,7 @@ function taskWrite(t, used) {
         setTimeout(() => d.classList.remove("wrong"), 500);
         drawSlots();
         const need = target[pos];
-        if (errs >= 2) {
+        if (errs >= 3) {                                   // erst beim dritten Fehler den Buchstaben nennen
           tileEls.find(e => e._ch === need).classList.add("hint");
           (async () => { await say("Wir brauchen jetzt den Buchstaben"); if (t === G.token && !busy) say(LN(need), "talk", 1, { noName: true }); })();
         } else say(`Hör genau: ${w.w}. Was kommt jetzt?`, "talk", .85);
@@ -1999,6 +2010,7 @@ function runMemory(t) {
 const BALLOON_COLORS = ["#ef6f6c", "#4d96ff", "#3cb371", "#ff9f43", "#9b72cf", "#ff7eb6", "#20b2aa"];
 function runBalloon(t) {
   const c = G.cfg;
+  G.balloonRead = false;
   const L = nextLetter(new Set());
   const w = pick(anlautWords(L));
   const goal = S.round;
@@ -2045,6 +2057,7 @@ function runBalloon(t) {
   }
   function hit(b) {
     if (!b.alive || done || t !== G.token) return;
+    stopSpeech();                                   // Emil wird beim Platzen unterbrochen
     if (b.ch === L) {
       b.alive = false;
       b.el.classList.add("popped");
@@ -2062,7 +2075,7 @@ function runBalloon(t) {
       SFX.wrong();
       b.el.classList.add("wrong");
       setTimeout(() => b.el.classList.remove("wrong"), 500);
-      say(`Das ist der Buchstabe ${LN(b.ch)}. Wir suchen den Buchstaben ${LN(L)}.`);
+      say(`Das ist der Buchstabe ${LN(b.ch)}. Wir suchen den Buchstaben ${LN(L)}.`, "talk", 1, { noName: true });
     }
   }
   function frame(now) {
@@ -2573,6 +2586,7 @@ function saveS() { save("settings", S); applyS(); }
 function applyS() {
   document.body.classList.toggle("hide-cursor", !!S.hideCursor);
   document.body.classList.toggle("dark", !!S.dark);          // dunkler Hintergrund (dunkelblau)
+  document.documentElement.style.setProperty("--look", LOOK_COLORS[S.lookColor] || LOOK_COLORS.blau);   // Farbe der Blick-Markierung
   document.body.classList.toggle("no-dwell", !dwellOn());
   $("#gazeDot").style.display = S.dot ? "block" : "none";
   if (!dwellOn() && Gaze.target) Gaze.target.style.setProperty("--dwell", 0);
@@ -2867,7 +2881,7 @@ function bindSettings() {
   rt.oninput = () => { S.rate = +rt.value; vr.textContent = S.rate.toFixed(2); saveS(); };
 
   sel("#setRound", "round", true); sel("#setCase", "letterCase", false); sel("#setBalloonSpeed", "balloonSpeed", true);
-  sel("#setTalkKb", "talkKb", false); sel("#setKbSpeak", "kbSpeak", false); sel("#setLetterVoice", "letterVoice", false);
+  sel("#setTalkKb", "talkKb", false); sel("#setKbSpeak", "kbSpeak", false); sel("#setLetterVoice", "letterVoice", false); sel("#setLookColor", "lookColor", false);
   $("#btnLearnReset").onclick = () => { if (confirm("Alle gelernten Wörter der Mitteil-Tafel vergessen?")) { Learn.w = {}; Learn.b = {}; save("talklearn", Learn); toast("Gelernte Wörter gelöscht"); } };
   const mn = $("#setManualNext");
   mn.value = S.manualNext ? "1" : "0";

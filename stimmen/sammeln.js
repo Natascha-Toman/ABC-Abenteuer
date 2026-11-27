@@ -36,6 +36,9 @@
   // „Orange“ als Obst (nicht die Farbe) – nur in den Sätzen zum Wort Orange
   const FRUIT_ORANGE = '<phoneme alphabet="ipa" ph="oˈʁɑ̃ːʒə">Orange</phoneme>';
   const wordPh = t => t.replace(/\b(Rose)\b/g, w => `<phoneme alphabet="ipa" ph="${WORD_IPA[w]}">${w}</phoneme>`);
+  // nur in Sätzen (Wörter und Silben haben schon ausgewählte Aufnahmen): Kamel und Roller klangen falsch (27.11.2026)
+  const SATZ_IPA = { Kamel: "kaˈmeːl", Roller: "ˈʁɔlɐ" };
+  const satzPh = t => wordPh(t).replace(/\b(Kamel|Roller)\b/g, w => `<phoneme alphabet="ipa" ph="${SATZ_IPA[w]}">${w}</phoneme>`);
 
   const out = { laut: {}, name: {}, wort: {}, silben: {}, satz: [] };
   const seen = new Set();
@@ -44,7 +47,7 @@
   // wie im Programm: Texte werden an Satzzeichen zerlegt, jedes Stück ist eine eigene Tondatei
   const add = (gruppe, t, obst = false) => (String(t).match(/[^.!?:]+[.!?:]*/g) || []).forEach(x => {
     x = x.trim(); const k = key(x); if (!k || seen.has(k)) return; seen.add(k);
-    let say = wordPh(x);
+    let say = satzPh(x);
     if (obst) say = say.replace(/\bOrange\b/g, FRUIT_ORANGE);   // "say" = so gesprochen (mit Lautschrift), "text" = Schlüssel im Programm
     out.satz.push(say === x ? { gruppe, text: x } : { gruppe, text: x, say });
   });

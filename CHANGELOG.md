@@ -3,6 +3,27 @@
 Alle wichtigen Änderungen, die neueste Version steht oben.
 
 
+## 4.5 – 27.11.2026
+
+**Neu**
+- Einstellung „Farbe der Blick-Markierung“ (Augensteuerung und Verweilen): Blau, Türkis, Grün, Orange, Lila oder Rosa.
+
+**Verbessert**
+- Ballon-Jagd: ganz sichtbare Ballons dürfen auch platzen, während Emil noch spricht (er wird dann unterbrochen);
+  in Stufe 1 wird nur der erste angeschaute Ballon vorgelesen; bei einem falschen Ballon ohne den Zusatz
+  „Manchmal wird dieser Buchstabe …“.
+- Silben-Puzzle: die Lösung steht nur in Stufe 1 bei der ersten Aufgabe blass in den Lücken.
+- Silben klatschen: Antworten werden beim Anschauen nicht vorgelesen; kein Wort kommt in einer Runde doppelt;
+  mit Lupe haben die Knöpfe oben genug Platz.
+- Wörter schreiben: Buchstaben werden beim Anschauen nicht vorgelesen; nach einem Fehler noch kein Hinweis,
+  nach zwei Fehlern erscheint der Buchstabe blass in der Lücke, nach drei Fehlern nennt Emil ihn.
+- Aussprache von „Kamel“ und „Roller“ in allen Sätzen (z. B. „Wo steht Kamel?“, „Das ist der Roller!“).
+- Mitteil-Tafel mit Lupe: der gesagte Satz oben bleibt in einer Zeile lesbar.
+
+**Behoben**
+- Großes Textfenster der Mitteil-Tafel: mit Windows-Stimmen wird das gesprochene Wort wieder markiert.
+- Einstellungen: Blättern mit den Pfeiltasten flackert nicht mehr.
+
 ## 4.4 – 24.11.2026
 
 **Verbessert**

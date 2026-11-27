@@ -19,6 +19,7 @@
   --purple: #9b72cf;
   --pink: #ff7eb6;
   --dwell: 0;
+  --look: 77, 150, 255;   /* Farbe der Blick-/Verweil-Markierung (Einstellung) */
   --radius: calc(3 * var(--u));
   --font: "Andika", "Segoe UI", Verdana, sans-serif;
 }
@@ -62,11 +63,11 @@ img.emo { width: 1.1em; height: 1.1em; vertical-align: -0.18em; display: inline-
 }
 .gaze::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: rgba(77, 150, 255, .28);
+  background: rgba(var(--look), .28);
   clip-path: circle(calc(var(--dwell) * 75%) at 50% 50%);
 }
 /* Hervorhebung ohne Größenänderung (verhindert Flackern am Rand) */
-.gaze.looking { border-color: var(--blue); box-shadow: 0 0 0 calc(0.8 * var(--u)) rgba(77,150,255,.35), 0 calc(0.8 * var(--u)) 0 rgba(0,0,0,.12); }
+.gaze.looking { border-color: rgb(var(--look)); box-shadow: 0 0 0 calc(0.8 * var(--u)) rgba(var(--look),.35), 0 calc(0.8 * var(--u)) 0 rgba(0,0,0,.12); }
 .gaze.disabled { opacity: .25; pointer-events: none; filter: grayscale(1); }
 .gaze.correct { background: #d9f7e4 !important; border-color: var(--green) !important; animation: jump .6s; }
 .gaze.wrong { animation: shake .5s; background: #ffe3e2 !important; }
@@ -499,7 +500,7 @@ body.lens #menu.active .grid { opacity: .55; transition: opacity .2s; }   /* nur
 .pztiles.n5 .gaze.stone { width: calc(29 * var(--u)); }
 .pztiles.n6 .gaze.stone { width: calc(25.5 * var(--u)); }
 .pztiles.n6 .gaze.stone .piece, .pztiles.n5 .gaze.stone .piece { font-size: calc(8 * var(--u)); }
-.gaze.stone.looking .piece { box-shadow: 0 0 0 calc(.8 * var(--u)) var(--blue); }
+.gaze.stone.looking .piece { box-shadow: 0 0 0 calc(.8 * var(--u)) rgb(var(--look)); }
 .gaze.stone.hint .piece { box-shadow: 0 0 0 calc(1 * var(--u)) var(--yellow); }
 .gaze.stone.wrong .piece { filter: grayscale(.6); }
 .gaze.stone.placed { opacity: .3; }
@@ -648,3 +649,7 @@ body.dark #startProfiles .who { color: #f3f5ff; }
    die vergrößerten Knöpfe rücken enger zusammen, damit mehr Platz für den Satz bleibt */
 body.lens:not(.eye-paused) #talk.show .topbar { gap: calc(3.2 * var(--w)); }
 body.lens:not(.eye-paused) #talk.show .topbar .title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; font-size: calc(4.6 * var(--u)); }
+
+/* Silben klatschen mit Lupe: oben ist ein Knopf mehr – Knöpfe enger, damit alles Platz hat */
+body.lens:not(.eye-paused) #game.active .topbar:has(#btnSylHelp:not([style*="none"])) { gap: calc(1.6 * var(--w)); }
+body.lens:not(.eye-paused) #game.active .topbar:has(#btnSylHelp:not([style*="none"])) .progress .pill { font-size: calc(4 * var(--u)); }
