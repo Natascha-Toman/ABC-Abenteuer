@@ -662,3 +662,62 @@ body.lens:not(.eye-paused) #talk.show .topbar #talkKbBtn { margin-right: calc(.6
 .kbtext { overflow: visible; position: relative; }
 .kbtext .kbzoom { transition: transform .18s ease; transform-origin: 100% 50%; position: relative; }
 .kbtext .kbzoom.looking { transform: scale(1.45); z-index: 30; }
+
+/* ===================== Lese-Profi (zweiter Modus) ===================== */
+/* Startseite: zwei große Kacheln zur Wahl */
+#startModes { display: flex; gap: calc(4 * var(--w)); }
+.modetile { width: calc(62 * var(--u)); height: calc(38 * var(--u)); gap: calc(1 * var(--u)); font-weight: 700; white-space: nowrap; }
+.modetile .mico { font-size: calc(14 * var(--u)); line-height: 1; }
+.modetile .mname { font-size: calc(6 * var(--u)); }
+.modetile .minfo { font-size: calc(2.8 * var(--u)); color: var(--soft); font-weight: 400; }
+.modetile.abc { background: #fff3c4; }
+.modetile.profi { background: #dff3e3; }
+/* Geschichte, Lücke, Zeilen */
+.pstory { background: #fff; border-radius: var(--radius); padding: calc(2 * var(--u)) calc(3 * var(--w)); font-size: calc(5.6 * var(--u)); font-weight: 700; line-height: 1.45; max-width: calc(62 * var(--w)); }
+.pgap { display: inline-block; min-width: calc(8 * var(--w)); border-bottom: calc(.8 * var(--u)) solid var(--orange); color: var(--orange); text-align: center; }
+.pgap.ok { color: var(--green); border-color: var(--green); }
+.prow { display: flex; align-items: center; gap: calc(3 * var(--w)); }
+.pcol { display: flex; flex-direction: column; align-items: center; gap: calc(1.5 * var(--u)); }
+.pmz { display: flex; align-items: center; gap: calc(2 * var(--w)); font-size: calc(11 * var(--u)); line-height: 1; }
+.pmz .pfeil { font-size: calc(6 * var(--u)); color: var(--soft); }
+.pmz .viele { letter-spacing: calc(-.5 * var(--w)); }
+/* Satz bauen: Lücken und Wortsteine */
+.pslots { display: flex; gap: calc(1.2 * var(--w)); justify-content: center; flex-wrap: wrap; flex-shrink: 0; margin-bottom: calc(2 * var(--u)); }
+.pslot { min-width: calc(14 * var(--w)); height: calc(11 * var(--u)); border-bottom: calc(.8 * var(--u)) solid #c9c3b0; font-size: calc(6 * var(--u)); font-weight: 700;
+  display: flex; align-items: center; justify-content: center; padding: 0 calc(1 * var(--w)); }
+.pslot.next { border-color: var(--orange); }
+.pslot.filled { border-color: var(--green); }
+.ptiles, .pchips { display: flex; gap: calc(2 * var(--w)); justify-content: center; flex-wrap: wrap; width: 100%; flex-shrink: 0; }
+.pword, .pchip { flex: 0 0 auto; min-width: calc(16 * var(--w)); height: calc(16 * var(--u)); padding: 0 calc(2 * var(--w)); font-size: calc(6 * var(--u)); }
+.pword.used { visibility: hidden; }
+.pchips { margin-bottom: calc(6 * var(--u)); }
+.pchip.fix { display: flex; align-items: center; justify-content: center; font-weight: 700; background: transparent; }
+.pchip.ok { color: var(--green); }
+.gaze.pchip.ok { background: #d9f7e4; border-color: var(--green); }
+/* Diktat: Schreibfeld und Tastatur */
+.pfield { min-width: calc(50 * var(--w)); height: calc(11 * var(--u)); background: #fff; border-radius: calc(2.5 * var(--u)); border: calc(.5 * var(--u)) solid #cfe0f5;
+  font-size: calc(7 * var(--u)); font-weight: 700; display: flex; align-items: center; padding: 0 calc(2 * var(--w)); flex-shrink: 0; white-space: pre; }
+.pfield .caret { display: inline-block; width: calc(.4 * var(--w)); height: calc(7 * var(--u)); background: var(--blue); margin-left: calc(.3 * var(--w)); animation: kbcaret 1s steps(1) infinite; }
+.pfield.ok { border-color: var(--green); background: #e8f8ee; }
+.pfield.wrong { border-color: var(--red); }
+.ploes { height: calc(6 * var(--u)); font-size: calc(5 * var(--u)); font-weight: 700; color: #9aa0b8; letter-spacing: calc(.2 * var(--w)); flex-shrink: 0; }
+.pkb { display: flex; flex-direction: column; gap: calc(1 * var(--u)); width: 100%; flex-shrink: 0; }
+.pkrow { display: flex; gap: calc(.8 * var(--w)); justify-content: center; }
+.pkey { flex: 0 0 calc(7.6 * var(--w)); height: calc(10.5 * var(--u)); font-size: calc(6 * var(--u)); font-weight: 700; border-radius: calc(2 * var(--u)); }
+.pkey.vowel { background: #fff1d6; }
+.pkey.fn { flex: 0 0 calc(14 * var(--w)); font-size: calc(4.5 * var(--u)); background: #e3f1ff; }
+.pkey.fn.wide { flex-basis: calc(30 * var(--w)); }
+.pkey.fn.ok { background: #d9f7e4; flex-basis: calc(20 * var(--w)); }
+/* Wortarten */
+.pwa { gap: calc(.5 * var(--u)); font-size: calc(5 * var(--u)); }
+.pwa .pico { font-size: calc(9 * var(--u)); line-height: 1; }
+.pwa .pinfo { font-size: calc(2.4 * var(--u)); color: var(--soft); font-weight: 400; }
+/* dunkler Hintergrund */
+body.dark .pslot { border-color: #8e98b8; color: #fff; }
+body.dark .pslot.next { border-color: var(--orange); }
+body.dark .pslot.filled { border-color: var(--green); }
+body.dark .pchip.fix { color: #f3f5ff; }
+body.dark .ploes { color: #aeb6d4; }
+body.dark .pmz .pfeil { color: #c2cae3; }
+.prow .bigword { white-space: nowrap; font-size: calc(11 * var(--u)); }
+.pkey.fn { flex-direction: row; gap: calc(.6 * var(--w)); white-space: nowrap; }

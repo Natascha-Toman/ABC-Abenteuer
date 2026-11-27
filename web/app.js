@@ -106,7 +106,7 @@ const DEFAULTS = {
   dwell: false,   // Auswahl nur per Klick – das Verweilen übernimmt die Tobii-Software (Linksklick)
   dwellMs: 1200, dwellBigMs: 1800, dot: false, hideCursor: false, mouseGuard: true,
   voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false,
-  round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", allLevels: false,
+  round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", mode: "abc", allLevels: false,
   manualNext: false, balloonSpeed: 1, autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
   volume: 100, unlockRounds: 3,
   letters: DEFAULT_LETTERS.slice(), talk: DEFAULT_TALK, talkKb: "abc", talkKbOpen: false, kbSpeak: "both", letterVoice: "laut",
@@ -219,7 +219,7 @@ function sanitizeSettings(o) {
   num("rate", 0.5, 1.3); num("volume", 10, 100, true); num("unlockRounds", 1, 5, true);
   oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
-  oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]);
+  oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi"]);
   ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen"]
     .forEach(k => { o[k] = typeof o[k] === "boolean" ? o[k] : DEFAULTS[k]; });
   o.voice = typeof o.voice === "string" ? o.voice.slice(0, 200) : "";
@@ -412,6 +412,7 @@ const LV = {
                   { n: 3, colors: 10, readAloud: false, modes: ["paint", "pick", "word"] },
                   { n: 4, colors: 10, readAloud: false, similar: true, modes: ["mix", "mix", "paint", "word", "pick"] }],
 };
+Object.assign(LV, typeof PROFI_LV === "object" ? PROFI_LV : {});      // Lese-Profi (profi.js)
 const LEVEL_TEXT = ["", "leicht", "mittel", "schwer"];
 function maxLevel(id) { return S.allLevels ? 3 : ((levels[id] && levels[id].max) || 1); }
 const stars = n => "⭐".repeat(n);
@@ -1178,11 +1179,14 @@ const GAMES = [
   { id: "color",   ico: "🎨", name: "Farben malen" },
   { id: "album",   ico: "🏆", name: "Meine Sticker" },
 ];
-const gameName = id => (GAMES.find(g => g.id === id) || {}).name || "";
+// Zwei Modi: ABC-Abenteuer (GAMES) und Lese-Profi (PROFI_GAMES aus profi.js) – gleicher Aufbau, andere Spiele
+const MODES = { abc: "ABC-Abenteuer", profi: "Lese-Profi" };
+const currentGames = () => S.mode === "profi" && typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : GAMES;
+const gameName = id => (GAMES.concat(typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : []).find(g => g.id === id) || {}).name || "";
 function buildMenu() {
   const grid = $("#menuGrid");
   grid.innerHTML = "";
-  GAMES.forEach(g => {
+  currentGames().forEach(g => {
     const d = document.createElement("div");
     d.className = "gaze tile";
     d.dataset.say = g.name;
@@ -1196,6 +1200,7 @@ function buildMenu() {
 //  Spielablauf
 // ---------------------------------------------------------------------
 const TASKS = { anlaut: taskAnlaut, hear: taskHear, read: taskRead, write: taskWrite, syll: taskSyll, color: taskColor, puzzle: taskPuzzle, sent: taskSent };
+Object.assign(TASKS, typeof PROFI_TASKS === "object" ? PROFI_TASKS : {});
 
 function openGame(id) {
   if (LV[id] && maxLevel(id) > 1) showLevelSelect(id);
@@ -2695,7 +2700,7 @@ function switchProfile(id, autostart = true) {
     try { if (autostart) sessionStorage.setItem("abc_autostart", "1"); } catch (e) { }
     stopSpeech();
     location.reload();
-  } else if (autostart) startApp();
+  } else if (autostart) showModeChoice(true);
 }
 function renderProfiles() {
   const box = $("#profileList");
@@ -2810,7 +2815,7 @@ function renderStartProfiles() {
   const box = $("#startProfiles");
   const on = PROFILES.on && PROFILES.list.length > 0;
   box.style.display = on ? "" : "none";
-  $("#btnStart").style.display = on ? "none" : "";
+  $("#startModes").style.display = on ? "none" : "";
   if (!on) return;
   box.innerHTML = `<div class="who">Wer spielt?</div><div class="ptiles"></div>`;
   // bis 5 Kinder: große Kacheln in einer Reihe; ab 6: zwei Reihen à 6, kleinere Kacheln, Eule ausgeblendet
@@ -2826,7 +2831,8 @@ function renderStartProfiles() {
 }
 function buildMenuTitle() {
   const t = $("#menu .topbar .title");
-  if (t) t.textContent = PROFILES.on && profileName() ? `Was möchtest du spielen, ${profileName()}? 🦉` : "Was möchtest du spielen? 🦉";
+  const frage = S.mode === "profi" ? "Was möchtest du üben" : "Was möchtest du spielen";
+  if (t) t.textContent = PROFILES.on && profileName() ? `${frage}, ${profileName()}? 🦉` : `${frage}? 🦉`;
 }
 
 function renderStats() {
@@ -3011,14 +3017,34 @@ async function startApp() {
   audio();
   show("menu");
   // immer dieselbe Begrüßung (ohne Namen – so gibt es sie als fertige Tondatei)
-  await say("Hallo! Ich bin Emil, die Eule. Lass uns zusammen lesen und schreiben lernen! Such dir ein Spiel aus.");
+  await say(S.mode === "profi" ? "Hallo! Ich bin Emil, die Eule. Willkommen beim Lese-Profi! Such dir eine Übung aus."
+    : "Hallo! Ich bin Emil, die Eule. Lass uns zusammen lesen und schreiben lernen! Such dir ein Spiel aus.");
+}
+// Modus wählen (Startseite) oder wechseln (Einstellungen): Menü, Titel und Begrüßung passen sich an
+function setMode(m, start = true) {
+  S.mode = m === "profi" ? "profi" : "abc"; saveS();
+  buildMenu(); buildMenuTitle(); updateModeSetting();
+  if (start) startApp();
+}
+function updateModeSetting() {
+  const a = $("#modeNow"), b = $("#btnModeSwitch");
+  if (a) a.textContent = MODES[S.mode];
+  if (b) b.textContent = S.mode === "profi" ? "🔤 Zum ABC-Abenteuer wechseln" : "📚 Zum Lese-Profi wechseln";
+}
+// Startseite: zwei große Kacheln (ABC-Abenteuer / Lese-Profi); mit Profilen erst „Wer spielt?“, dann die Kacheln
+function showModeChoice(on) {
+  $("#startModes").style.display = on ? "" : "none";
+  if (on) { $("#startProfiles").style.display = "none"; }
 }
 function init() {
   showVersion();
   buildMenu();
   bindSettings();
   applyS();
-  onSelect($("#btnStart"), startApp);
+  onSelect($("#btnModeAbc"), () => setMode("abc"));
+  onSelect($("#btnModeProfi"), () => setMode("profi"));
+  $("#btnModeSwitch").onclick = () => { setMode(S.mode === "profi" ? "abc" : "profi", false); toast("Jetzt: " + MODES[S.mode]); };
+  updateModeSetting();
   onSelect($("#stkUp"), () => albumScroll(-1));
   onSelect($("#stkDown"), () => albumScroll(1));
   $("#stickers").addEventListener("scroll", () => { clearTimeout(G.albT); G.albT = setTimeout(updateAlbumScroll, 120); }, { passive: true });
@@ -3028,8 +3054,9 @@ function init() {
   $("#btnDeleteAll").onclick = deleteAllData;
   $("#btnBackup").onclick = saveBackup;
   $("#btnRestore").onclick = loadBackup;
-  try { if (sessionStorage.getItem("abc_autostart")) { sessionStorage.removeItem("abc_autostart"); setTimeout(startApp, 300); } } catch (e) { }
-  onSelect($("#btnMenuSay"), () => say("Was möchtest du spielen? Such dir ein Bild aus."));
+  // nach der Profilwahl (Neuladen): gleich die Wahl ABC-Abenteuer / Lese-Profi zeigen
+  try { if (sessionStorage.getItem("abc_autostart")) { sessionStorage.removeItem("abc_autostart"); showModeChoice(true); } } catch (e) { }
+  onSelect($("#btnMenuSay"), () => say(S.mode === "profi" ? "Was möchtest du üben? Such dir ein Bild aus." : "Was möchtest du spielen? Such dir ein Bild aus."));
   // Beenden: Tür zweimal auswählen (oder mit der Maus doppelklicken) -> Ja/Nein-Abfrage
   let quitArmed = -1e9;
   const quitAsk = () => {

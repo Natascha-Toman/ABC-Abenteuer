@@ -17,7 +17,11 @@
 <section id="start" class="screen active">
   <div class="mascot-big">🦉</div>
   <h1><span>A</span><span>B</span><span>C</span>-Abenteuer</h1>
-  <div id="btnStart" class="gaze">Los geht's!</div>
+  <!-- Wahl des Modus: ABC-Abenteuer (erste Schritte) oder Lese-Profi (komplexere Lese- und Schreibübungen) -->
+  <div id="startModes">
+    <div class="gaze modetile abc" id="btnModeAbc" data-say="ABC-Abenteuer"><div class="mico"><svg viewBox="0 0 100 100" width="1em" height="1em"><text x="50" y="68" font-size="44" font-weight="700" text-anchor="middle" font-family="Andika, sans-serif"><tspan fill="#ef6f6c">A</tspan><tspan fill="#4d96ff">B</tspan><tspan fill="#3cb371">C</tspan></text></svg></div><div class="mname">ABC-Abenteuer</div><div class="minfo">Buchstaben, Silben, erste Wörter</div></div>
+    <div class="gaze modetile profi" id="btnModeProfi" data-say="Lese-Profi"><div class="mico">📚</div><div class="mname">Lese-Profi</div><div class="minfo">Sätze lesen und schreiben</div></div>
+  </div>
   <div id="startProfiles" style="display:none"></div>
   <div class="version" id="startVersion"></div>
 </section>
@@ -190,6 +194,10 @@
     <div class="note" id="storageWarn" style="display:none;color:#b3261e;font-weight:700"></div>
     <div class="note">Diese Seite ist für Lehrkräfte / Eltern gedacht und wird mit Maus oder Touch bedient. Alles wird automatisch auf diesem Gerät gespeichert.</div>
 
+    <h3>🎓 Spielbereich</h3>
+    <label><span>Gerade aktiv: <b id="modeNow"></b></span><button id="btnModeSwitch" type="button"></button></label>
+    <div class="note"><b>ABC-Abenteuer</b>: Buchstaben, Laute, Silben und erste Wörter. <b>Lese-Profi</b>: komplexere Lese- und Schreibübungen für etwas ältere Kinder (Sätze verstehen, Lückensätze, Diktat, Rechtschreibung, Wortarten). Gewählt wird auch auf der Startseite. Mitteil-Tafel, Einstellungen und Sticker gelten für beide.</div>
+
     <h3>👤 Profile (optional)</h3>
     <label><span>Profile für mehrere Kinder verwenden</span><input type="checkbox" id="setProfilesOn"></label>
     <div id="profileArea">
@@ -294,6 +302,8 @@
 
 <script src="emoji/emoji.js"></script>
 <script src="data.js"></script>
+<script src="profi-daten.js"></script>
+<script src="profi.js"></script>
 <script src="audio/audio.js"></script>
 <script src="app.js"></script>
 </body>

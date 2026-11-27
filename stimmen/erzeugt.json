@@ -24718,5 +24718,1795 @@
 "text": "Das Joghurt hört mit dem Buchstaben",
 "text_orig": "Das Joghurt hört mit dem Buchstaben",
 "modell": "eleven_v4"
+},
+"wort/laufen": {
+"text": "Laufen.",
+"text_orig": "Laufen.",
+"modell": "eleven_v4"
+},
+"wort/springen": {
+"text": "Springen.",
+"text_orig": "Springen.",
+"modell": "eleven_v4"
+},
+"wort/lesen": {
+"text": "Lesen.",
+"text_orig": "Lesen.",
+"modell": "eleven_v4"
+},
+"wort/schreiben": {
+"text": "Schreiben.",
+"text_orig": "Schreiben.",
+"modell": "eleven_v4"
+},
+"wort/malen": {
+"text": "Malen.",
+"text_orig": "Malen.",
+"modell": "eleven_v4"
+},
+"wort/singen": {
+"text": "Singen.",
+"text_orig": "Singen.",
+"modell": "eleven_v4"
+},
+"wort/tanzen": {
+"text": "Tanzen.",
+"text_orig": "Tanzen.",
+"modell": "eleven_v4"
+},
+"wort/schwimmen": {
+"text": "Schwimmen.",
+"text_orig": "Schwimmen.",
+"modell": "eleven_v4"
+},
+"wort/schlafen": {
+"text": "Schlafen.",
+"text_orig": "Schlafen.",
+"modell": "eleven_v4"
+},
+"wort/essen": {
+"text": "Essen.",
+"text_orig": "Essen.",
+"modell": "eleven_v4"
+},
+"wort/trinken": {
+"text": "Trinken.",
+"text_orig": "Trinken.",
+"modell": "eleven_v4"
+},
+"wort/spielen": {
+"text": "Spielen.",
+"text_orig": "Spielen.",
+"modell": "eleven_v4"
+},
+"wort/lachen": {
+"text": "Lachen.",
+"text_orig": "Lachen.",
+"modell": "eleven_v4"
+},
+"wort/weinen": {
+"text": "Weinen.",
+"text_orig": "Weinen.",
+"modell": "eleven_v4"
+},
+"wort/rennen": {
+"text": "Rennen.",
+"text_orig": "Rennen.",
+"modell": "eleven_v4"
+},
+"wort/kochen": {
+"text": "Kochen.",
+"text_orig": "Kochen.",
+"modell": "eleven_v4"
+},
+"wort/backen": {
+"text": "Backen.",
+"text_orig": "Backen.",
+"modell": "eleven_v4"
+},
+"wort/bauen": {
+"text": "Bauen.",
+"text_orig": "Bauen.",
+"modell": "eleven_v4"
+},
+"wort/fahren": {
+"text": "Fahren.",
+"text_orig": "Fahren.",
+"modell": "eleven_v4"
+},
+"wort/fliegen": {
+"text": "Fliegen.",
+"text_orig": "Fliegen.",
+"modell": "eleven_v4"
+},
+"wort/klettern": {
+"text": "Klettern.",
+"text_orig": "Klettern.",
+"modell": "eleven_v4"
+},
+"wort/rechnen": {
+"text": "Rechnen.",
+"text_orig": "Rechnen.",
+"modell": "eleven_v4"
+},
+"wort/turnen": {
+"text": "Turnen.",
+"text_orig": "Turnen.",
+"modell": "eleven_v4"
+},
+"wort/huepfen": {
+"text": "Hüpfen.",
+"text_orig": "Hüpfen.",
+"modell": "eleven_v4"
+},
+"wort/werfen": {
+"text": "Werfen.",
+"text_orig": "Werfen.",
+"modell": "eleven_v4"
+},
+"wort/fangen": {
+"text": "Fangen.",
+"text_orig": "Fangen.",
+"modell": "eleven_v4"
+},
+"wort/waschen": {
+"text": "Waschen.",
+"text_orig": "Waschen.",
+"modell": "eleven_v4"
+},
+"wort/putzen": {
+"text": "Putzen.",
+"text_orig": "Putzen.",
+"modell": "eleven_v4"
+},
+"wort/rufen": {
+"text": "Rufen.",
+"text_orig": "Rufen.",
+"modell": "eleven_v4"
+},
+"wort/hoeren": {
+"text": "Hören.",
+"text_orig": "Hören.",
+"modell": "eleven_v4"
+},
+"wort/sehen": {
+"text": "Sehen.",
+"text_orig": "Sehen.",
+"modell": "eleven_v4"
+},
+"wort/riechen": {
+"text": "Riechen.",
+"text_orig": "Riechen.",
+"modell": "eleven_v4"
+},
+"wort/helfen": {
+"text": "Helfen.",
+"text_orig": "Helfen.",
+"modell": "eleven_v4"
+},
+"wort/sitzen": {
+"text": "Sitzen.",
+"text_orig": "Sitzen.",
+"modell": "eleven_v4"
+},
+"wort/stehen": {
+"text": "Stehen.",
+"text_orig": "Stehen.",
+"modell": "eleven_v4"
+},
+"wort/liegen": {
+"text": "Liegen.",
+"text_orig": "Liegen.",
+"modell": "eleven_v4"
+},
+"wort/kaufen": {
+"text": "Kaufen.",
+"text_orig": "Kaufen.",
+"modell": "eleven_v4"
+},
+"wort/packen": {
+"text": "Packen.",
+"text_orig": "Packen.",
+"modell": "eleven_v4"
+},
+"wort/lernen": {
+"text": "Lernen.",
+"text_orig": "Lernen.",
+"modell": "eleven_v4"
+},
+"wort/traeumen": {
+"text": "Träumen.",
+"text_orig": "Träumen.",
+"modell": "eleven_v4"
+},
+"wort/gross": {
+"text": "Groß.",
+"text_orig": "Groß.",
+"modell": "eleven_v4"
+},
+"wort/klein": {
+"text": "Klein.",
+"text_orig": "Klein.",
+"modell": "eleven_v4"
+},
+"wort/schnell": {
+"text": "Schnell.",
+"text_orig": "Schnell.",
+"modell": "eleven_v4"
+},
+"wort/langsam": {
+"text": "Langsam.",
+"text_orig": "Langsam.",
+"modell": "eleven_v4"
+},
+"wort/laut": {
+"text": "Laut.",
+"text_orig": "Laut.",
+"modell": "eleven_v4"
+},
+"wort/leise": {
+"text": "Leise.",
+"text_orig": "Leise.",
+"modell": "eleven_v4"
+},
+"wort/warm": {
+"text": "Warm.",
+"text_orig": "Warm.",
+"modell": "eleven_v4"
+},
+"wort/kalt": {
+"text": "Kalt.",
+"text_orig": "Kalt.",
+"modell": "eleven_v4"
+},
+"wort/heiss": {
+"text": "Heiß.",
+"text_orig": "Heiß.",
+"modell": "eleven_v4"
+},
+"wort/nass": {
+"text": "Nass.",
+"text_orig": "Nass.",
+"modell": "eleven_v4"
+},
+"wort/trocken": {
+"text": "Trocken.",
+"text_orig": "Trocken.",
+"modell": "eleven_v4"
+},
+"wort/dick": {
+"text": "Dick.",
+"text_orig": "Dick.",
+"modell": "eleven_v4"
+},
+"wort/duenn": {
+"text": "Dünn.",
+"text_orig": "Dünn.",
+"modell": "eleven_v4"
+},
+"wort/lang": {
+"text": "Lang.",
+"text_orig": "Lang.",
+"modell": "eleven_v4"
+},
+"wort/kurz": {
+"text": "Kurz.",
+"text_orig": "Kurz.",
+"modell": "eleven_v4"
+},
+"wort/hell": {
+"text": "Hell.",
+"text_orig": "Hell.",
+"modell": "eleven_v4"
+},
+"wort/dunkel": {
+"text": "Dunkel.",
+"text_orig": "Dunkel.",
+"modell": "eleven_v4"
+},
+"wort/weich": {
+"text": "Weich.",
+"text_orig": "Weich.",
+"modell": "eleven_v4"
+},
+"wort/hart": {
+"text": "Hart.",
+"text_orig": "Hart.",
+"modell": "eleven_v4"
+},
+"wort/suess": {
+"text": "Süß.",
+"text_orig": "Süß.",
+"modell": "eleven_v4"
+},
+"wort/sauer": {
+"text": "Sauer.",
+"text_orig": "Sauer.",
+"modell": "eleven_v4"
+},
+"wort/alt": {
+"text": "Alt.",
+"text_orig": "Alt.",
+"modell": "eleven_v4"
+},
+"wort/neu": {
+"text": "Neu.",
+"text_orig": "Neu.",
+"modell": "eleven_v4"
+},
+"wort/jung": {
+"text": "Jung.",
+"text_orig": "Jung.",
+"modell": "eleven_v4"
+},
+"wort/muede": {
+"text": "Müde.",
+"text_orig": "Müde.",
+"modell": "eleven_v4"
+},
+"wort/lustig": {
+"text": "Lustig.",
+"text_orig": "Lustig.",
+"modell": "eleven_v4"
+},
+"wort/traurig": {
+"text": "Traurig.",
+"text_orig": "Traurig.",
+"modell": "eleven_v4"
+},
+"wort/froehlich": {
+"text": "Fröhlich.",
+"text_orig": "Fröhlich.",
+"modell": "eleven_v4"
+},
+"wort/schoen": {
+"text": "Schön.",
+"text_orig": "Schön.",
+"modell": "eleven_v4"
+},
+"wort/leicht": {
+"text": "Leicht.",
+"text_orig": "Leicht.",
+"modell": "eleven_v4"
+},
+"wort/schwer": {
+"text": "Schwer.",
+"text_orig": "Schwer.",
+"modell": "eleven_v4"
+},
+"wort/rund": {
+"text": "Rund.",
+"text_orig": "Rund.",
+"modell": "eleven_v4"
+},
+"wort/spitz": {
+"text": "Spitz.",
+"text_orig": "Spitz.",
+"modell": "eleven_v4"
+},
+"wort/sauber": {
+"text": "Sauber.",
+"text_orig": "Sauber.",
+"modell": "eleven_v4"
+},
+"wort/frisch": {
+"text": "Frisch.",
+"text_orig": "Frisch.",
+"modell": "eleven_v4"
+},
+"wort/stark": {
+"text": "Stark.",
+"text_orig": "Stark.",
+"modell": "eleven_v4"
+},
+"satz/5f0088870d": {
+"text": "Willkommen beim Lese-Profi!",
+"text_orig": "Willkommen beim Lese-Profi!",
+"modell": "eleven_v4"
+},
+"satz/4940d774c5": {
+"text": "Such dir eine Übung aus.",
+"text_orig": "Such dir eine Übung aus.",
+"modell": "eleven_v4"
+},
+"satz/d2b3299f50": {
+"text": "Was möchtest du üben?",
+"text_orig": "Was möchtest du üben?",
+"modell": "eleven_v4"
+},
+"satz/273c46b92a": {
+"text": "ABC-Abenteuer",
+"text_orig": "ABC-Abenteuer",
+"modell": "eleven_v4"
+},
+"satz/05e5ac85b1": {
+"text": "Lese-Profi",
+"text_orig": "Lese-Profi",
+"modell": "eleven_v4"
+},
+"satz/41e628dffb": {
+"text": "Lesen und verstehen",
+"text_orig": "Lesen und verstehen",
+"modell": "eleven_v4"
+},
+"satz/9b81b7a35b": {
+"text": "Lückensatz",
+"text_orig": "Lückensatz",
+"modell": "eleven_v4"
+},
+"satz/2457487622": {
+"text": "Satz bauen",
+"text_orig": "Satz bauen",
+"modell": "eleven_v4"
+},
+"satz/6b9368b955": {
+"text": "Diktat",
+"text_orig": "Diktat",
+"modell": "eleven_v4"
+},
+"satz/ae1e410b2a": {
+"text": "Schwierige Laute",
+"text_orig": "Schwierige Laute",
+"modell": "eleven_v4"
+},
+"satz/1fb750f683": {
+"text": "Richtig geschrieben?",
+"text_orig": "Richtig geschrieben?",
+"modell": "eleven_v4"
+},
+"satz/8a33b19405": {
+"text": "Groß oder klein",
+"text_orig": "Groß oder klein",
+"modell": "eleven_v4"
+},
+"satz/1265f218ef": {
+"text": "der, die, das",
+"text_orig": "der, die, das",
+"modell": "eleven_v4"
+},
+"satz/3ae683ac81": {
+"text": "Einzahl – Mehrzahl",
+"text_orig": "Einzahl – Mehrzahl",
+"modell": "eleven_v4"
+},
+"satz/99abdc30bd": {
+"text": "Wortarten",
+"text_orig": "Wortarten",
+"modell": "eleven_v4"
+},
+"satz/d6eacaeb89": {
+"text": "Lies die Geschichte.",
+"text_orig": "Lies die Geschichte.",
+"modell": "eleven_v4"
+},
+"satz/7f629de8e8": {
+"text": "Welches Wort passt in die Lücke?",
+"text_orig": "Welches Wort passt in die Lücke?",
+"modell": "eleven_v4"
+},
+"satz/6cd187246a": {
+"text": "Das passt nicht.",
+"text_orig": "Das passt nicht.",
+"modell": "eleven_v4"
+},
+"satz/d72f007497": {
+"text": "Lege den Satz!",
+"text_orig": "Lege den Satz!",
+"modell": "eleven_v4"
+},
+"satz/750008abd1": {
+"text": "Welches Wort kommt jetzt?",
+"text_orig": "Welches Wort kommt jetzt?",
+"modell": "eleven_v4"
+},
+"satz/c455c50009": {
+"text": "Schau, dieses Wort kommt jetzt.",
+"text_orig": "Schau, dieses Wort kommt jetzt.",
+"modell": "eleven_v4"
+},
+"satz/7c5230420d": {
+"text": "Schreib, was ich sage.",
+"text_orig": "Schreib, was ich sage.",
+"modell": "eleven_v4"
+},
+"satz/ebdc9116e4": {
+"text": "Das stimmt noch nicht ganz.",
+"text_orig": "Das stimmt noch nicht ganz.",
+"modell": "eleven_v4"
+},
+"satz/505eb289ca": {
+"text": "Hör noch einmal.",
+"text_orig": "Hör noch einmal.",
+"modell": "eleven_v4"
+},
+"satz/82208fe5cd": {
+"text": "Schau, so schreibt man das.",
+"text_orig": "Schau, so schreibt man das.",
+"modell": "eleven_v4"
+},
+"satz/dc4490fa1a": {
+"text": "Schreib es noch einmal.",
+"text_orig": "Schreib es noch einmal.",
+"modell": "eleven_v4"
+},
+"satz/7d76cb918b": {
+"text": "So schreibt man das:",
+"text_orig": "So schreibt man das:",
+"modell": "eleven_v4"
+},
+"satz/0623e31be5": {
+"text": "Welche Buchstaben fehlen?",
+"text_orig": "Welche Buchstaben fehlen?",
+"modell": "eleven_v4"
+},
+"satz/1633183b91": {
+"text": "Welches Wort ist richtig geschrieben?",
+"text_orig": "Welches Wort ist richtig geschrieben?",
+"modell": "eleven_v4"
+},
+"satz/b651f94c97": {
+"text": "Schau noch einmal genau.",
+"text_orig": "Schau noch einmal genau.",
+"modell": "eleven_v4"
+},
+"satz/fbc54dd619": {
+"text": "Welche Wörter schreibt man groß?",
+"text_orig": "Welche Wörter schreibt man groß?",
+"modell": "eleven_v4"
+},
+"satz/f04510820b": {
+"text": "Welches Wort schreibt man groß?",
+"text_orig": "Welches Wort schreibt man groß?",
+"modell": "eleven_v4"
+},
+"satz/d0249b705e": {
+"text": "Dieses Wort schreibt man klein.",
+"text_orig": "Dieses Wort schreibt man klein.",
+"modell": "eleven_v4"
+},
+"satz/f963e2d518": {
+"text": "Welcher Artikel passt?",
+"text_orig": "Welcher Artikel passt?",
+"modell": "eleven_v4"
+},
+"satz/d53992c0fd": {
+"text": "Das ist nicht die Mehrzahl.",
+"text_orig": "Das ist nicht die Mehrzahl.",
+"modell": "eleven_v4"
+},
+"satz/6178222b71": {
+"text": "Probier es noch einmal.",
+"text_orig": "Probier es noch einmal.",
+"modell": "eleven_v4"
+},
+"satz/6ad507c48a": {
+"text": "Ist das ein Namenwort oder ein Tunwort?",
+"text_orig": "Ist das ein Namenwort oder ein Tunwort?",
+"modell": "eleven_v4"
+},
+"satz/f07908bbc5": {
+"text": "Ist das ein Namenwort, ein Tunwort oder ein Wiewort?",
+"text_orig": "Ist das ein Namenwort, ein Tunwort oder ein Wiewort?",
+"modell": "eleven_v4"
+},
+"satz/34ff942dfa": {
+"text": "Namenwort",
+"text_orig": "Namenwort",
+"modell": "eleven_v4"
+},
+"satz/d4dfe221b8": {
+"text": "Tunwort",
+"text_orig": "Tunwort",
+"modell": "eleven_v4"
+},
+"satz/413720d49a": {
+"text": "Wiewort",
+"text_orig": "Wiewort",
+"modell": "eleven_v4"
+},
+"satz/a3705e5bbc": {
+"text": "Das ist ein Namenwort.",
+"text_orig": "Das ist ein Namenwort.",
+"modell": "eleven_v4"
+},
+"satz/41d25ca8a9": {
+"text": "Das ist ein Tunwort.",
+"text_orig": "Das ist ein Tunwort.",
+"modell": "eleven_v4"
+},
+"satz/e4bb98ef8c": {
+"text": "Das ist ein Wiewort.",
+"text_orig": "Das ist ein Wiewort.",
+"modell": "eleven_v4"
+},
+"satz/84251d03a0": {
+"text": "Das stimmt nicht.",
+"text_orig": "Das stimmt nicht.",
+"modell": "eleven_v4"
+},
+"satz/0994f5e401": {
+"text": "Überleg noch einmal.",
+"text_orig": "Überleg noch einmal.",
+"modell": "eleven_v4"
+},
+"satz/8170b187e3": {
+"text": "Was hat die Maus?",
+"text_orig": "Was hat die Maus?",
+"modell": "eleven_v4"
+},
+"satz/d098dda227": {
+"text": "Was hat die Katze?",
+"text_orig": "Was hat die Katze?",
+"modell": "eleven_v4"
+},
+"satz/39f64d9466": {
+"text": "Was hat der Hund?",
+"text_orig": "Was hat der Hund?",
+"modell": "eleven_v4"
+},
+"satz/1b201ef8c7": {
+"text": "Was hat der Hase?",
+"text_orig": "Was hat der Hase?",
+"modell": "eleven_v4"
+},
+"satz/3df0092d1b": {
+"text": "Was hat der Affe?",
+"text_orig": "Was hat der Affe?",
+"modell": "eleven_v4"
+},
+"satz/12e2f1e056": {
+"text": "Was hat der Bär?",
+"text_orig": "Was hat der Bär?",
+"modell": "eleven_v4"
+},
+"satz/23ba519c55": {
+"text": "Was hat die Kuh?",
+"text_orig": "Was hat die Kuh?",
+"modell": "eleven_v4"
+},
+"satz/b1c705f795": {
+"text": "Was hat der Löwe?",
+"text_orig": "Was hat der Löwe?",
+"modell": "eleven_v4"
+},
+"satz/12bde0d1a5": {
+"text": "Was hat der Igel?",
+"text_orig": "Was hat der Igel?",
+"modell": "eleven_v4"
+},
+"satz/79a5bf222b": {
+"text": "Was hat der Fuchs?",
+"text_orig": "Was hat der Fuchs?",
+"modell": "eleven_v4"
+},
+"satz/3b1ccc5ece": {
+"text": "Was hat die Ente?",
+"text_orig": "Was hat die Ente?",
+"modell": "eleven_v4"
+},
+"satz/e3e3939eef": {
+"text": "Was hat der Frosch?",
+"text_orig": "Was hat der Frosch?",
+"modell": "eleven_v4"
+},
+"satz/90c44aaf44": {
+"text": "Wer hat den Käse?",
+"text_orig": "Wer hat den Käse?",
+"modell": "eleven_v4"
+},
+"satz/9518c48bbc": {
+"text": "Wer hat die Banane?",
+"text_orig": "Wer hat die Banane?",
+"modell": "eleven_v4"
+},
+"satz/9e46bd29ba": {
+"text": "Wer hat den Apfel?",
+"text_orig": "Wer hat den Apfel?",
+"modell": "eleven_v4"
+},
+"satz/052bde7937": {
+"text": "Wer hat das Ei?",
+"text_orig": "Wer hat das Ei?",
+"modell": "eleven_v4"
+},
+"satz/73e7a0820e": {
+"text": "Wer hat das Eis?",
+"text_orig": "Wer hat das Eis?",
+"modell": "eleven_v4"
+},
+"satz/b725a010fb": {
+"text": "Wer hat das Brot?",
+"text_orig": "Wer hat das Brot?",
+"modell": "eleven_v4"
+},
+"satz/2152985113": {
+"text": "Wer hat das Buch?",
+"text_orig": "Wer hat das Buch?",
+"modell": "eleven_v4"
+},
+"satz/20ba0da11c": {
+"text": "Wer hat den Hut?",
+"text_orig": "Wer hat den Hut?",
+"modell": "eleven_v4"
+},
+"satz/e277b99be8": {
+"text": "Wer hat den Ring?",
+"text_orig": "Wer hat den Ring?",
+"modell": "eleven_v4"
+},
+"satz/d2a7bccca4": {
+"text": "Wer hat die Brille?",
+"text_orig": "Wer hat die Brille?",
+"modell": "eleven_v4"
+},
+"satz/3421820c18": {
+"text": "Wer hat den Keks?",
+"text_orig": "Wer hat den Keks?",
+"modell": "eleven_v4"
+},
+"satz/16b94756a0": {
+"text": "Wer hat den Lolli?",
+"text_orig": "Wer hat den Lolli?",
+"modell": "eleven_v4"
+},
+"satz/3a38a5945e": {
+"text": "Wer hat das Geschenk?",
+"text_orig": "Wer hat das Geschenk?",
+"modell": "eleven_v4"
+},
+"satz/b442a5f76f": {
+"text": "Wer hat die Kerze?",
+"text_orig": "Wer hat die Kerze?",
+"modell": "eleven_v4"
+},
+"satz/a8f88a127f": {
+"text": "Der Hund bellt.",
+"text_orig": "Der Hund bellt.",
+"modell": "eleven_v4"
+},
+"satz/5c3eb9eb36": {
+"text": "Die Katze schläft.",
+"text_orig": "Die Katze schläft.",
+"modell": "eleven_v4"
+},
+"satz/dc940e03b5": {
+"text": "Der Vogel singt.",
+"text_orig": "Der Vogel singt.",
+"modell": "eleven_v4"
+},
+"satz/1f6ef9c37a": {
+"text": "Die Sonne scheint.",
+"text_orig": "Die Sonne scheint.",
+"modell": "eleven_v4"
+},
+"satz/364cc113bd": {
+"text": "Das Baby weint.",
+"text_orig": "Das Baby weint.",
+"modell": "eleven_v4"
+},
+"satz/0aaeecdc59": {
+"text": "Der Fisch schwimmt.",
+"text_orig": "Der Fisch schwimmt.",
+"modell": "eleven_v4"
+},
+"satz/833c58d066": {
+"text": "Die Kuh muht.",
+"text_orig": "Die Kuh muht.",
+"modell": "eleven_v4"
+},
+"satz/10275471a2": {
+"text": "Der Zug fährt.",
+"text_orig": "Der Zug fährt.",
+"modell": "eleven_v4"
+},
+"satz/a335fe82dd": {
+"text": "Das Feuer brennt.",
+"text_orig": "Das Feuer brennt.",
+"modell": "eleven_v4"
+},
+"satz/eea1e8fd35": {
+"text": "Die Uhr tickt.",
+"text_orig": "Die Uhr tickt.",
+"modell": "eleven_v4"
+},
+"satz/4965889a16": {
+"text": "Der Ball rollt.",
+"text_orig": "Der Ball rollt.",
+"modell": "eleven_v4"
+},
+"satz/5ea0d75938": {
+"text": "Die Blume blüht.",
+"text_orig": "Die Blume blüht.",
+"modell": "eleven_v4"
+},
+"satz/1ccc48721e": {
+"text": "Die Maus isst Käse.",
+"text_orig": "Die Maus isst Käse.",
+"modell": "eleven_v4"
+},
+"satz/ec4806b09d": {
+"text": "Der Hase hüpft schnell.",
+"text_orig": "Der Hase hüpft schnell.",
+"modell": "eleven_v4"
+},
+"satz/e7be7a73da": {
+"text": "Ich trinke kalte Milch.",
+"text_orig": "Ich trinke kalte Milch.",
+"modell": "eleven_v4"
+},
+"satz/e4cee960d5": {
+"text": "Wir spielen im Garten.",
+"text_orig": "Wir spielen im Garten.",
+"modell": "eleven_v4"
+},
+"satz/c81675df88": {
+"text": "Der Opa liest ein Buch.",
+"text_orig": "Der Opa liest ein Buch.",
+"modell": "eleven_v4"
+},
+"satz/e8d1ea0f5e": {
+"text": "Die Ente schwimmt im Teich.",
+"text_orig": "Die Ente schwimmt im Teich.",
+"modell": "eleven_v4"
+},
+"satz/ba573e7e84": {
+"text": "Der Bäcker backt Brot.",
+"text_orig": "Der Bäcker backt Brot.",
+"modell": "eleven_v4"
+},
+"satz/5736cca56b": {
+"text": "Die Banane ist gelb.",
+"text_orig": "Die Banane ist gelb.",
+"modell": "eleven_v4"
+},
+"satz/134e148648": {
+"text": "Der Elefant ist groß.",
+"text_orig": "Der Elefant ist groß.",
+"modell": "eleven_v4"
+},
+"satz/c3ce4776f8": {
+"text": "Die Maus ist klein.",
+"text_orig": "Die Maus ist klein.",
+"modell": "eleven_v4"
+},
+"satz/075ef230c3": {
+"text": "Im Winter fällt Schnee.",
+"text_orig": "Im Winter fällt Schnee.",
+"modell": "eleven_v4"
+},
+"satz/6a828081ce": {
+"text": "Ich putze meine Zähne.",
+"text_orig": "Ich putze meine Zähne.",
+"modell": "eleven_v4"
+},
+"satz/ef1860980c": {
+"text": "Der Hund holt den Ball.",
+"text_orig": "Der Hund holt den Ball.",
+"modell": "eleven_v4"
+},
+"satz/2f8fe65df0": {
+"text": "Die Kinder bauen eine Sandburg.",
+"text_orig": "Die Kinder bauen eine Sandburg.",
+"modell": "eleven_v4"
+},
+"satz/6ae9484aa6": {
+"text": "Am Morgen geht die Sonne auf.",
+"text_orig": "Am Morgen geht die Sonne auf.",
+"modell": "eleven_v4"
+},
+"satz/70b9f9e04c": {
+"text": "Der Igel hat viele Stacheln.",
+"text_orig": "Der Igel hat viele Stacheln.",
+"modell": "eleven_v4"
+},
+"satz/bac5a320b3": {
+"text": "Mit der Schere schneide ich Papier.",
+"text_orig": "Mit der Schere schneide ich Papier.",
+"modell": "eleven_v4"
+},
+"satz/889a5589fb": {
+"text": "Ich schreibe einen Brief an Oma.",
+"text_orig": "Ich schreibe einen Brief an Oma.",
+"modell": "eleven_v4"
+},
+"satz/b8496823cd": {
+"text": "Der Pilot fliegt das Flugzeug.",
+"text_orig": "Der Pilot fliegt das Flugzeug.",
+"modell": "eleven_v4"
+},
+"satz/c074bb63da": {
+"text": "Die Kuh gibt uns Milch.",
+"text_orig": "Die Kuh gibt uns Milch.",
+"modell": "eleven_v4"
+},
+"satz/5dcd8180b1": {
+"text": "Das Huhn legt ein Ei.",
+"text_orig": "Das Huhn legt ein Ei.",
+"modell": "eleven_v4"
+},
+"satz/56dbef4216": {
+"text": "Der Frosch springt in den Teich.",
+"text_orig": "Der Frosch springt in den Teich.",
+"modell": "eleven_v4"
+},
+"satz/2538f07dd2": {
+"text": "Im Herbst fallen die Blätter.",
+"text_orig": "Im Herbst fallen die Blätter.",
+"modell": "eleven_v4"
+},
+"satz/4395d8a183": {
+"text": "Wir essen Suppe mit dem Löffel.",
+"text_orig": "Wir essen Suppe mit dem Löffel.",
+"modell": "eleven_v4"
+},
+"satz/e10aa4428f": {
+"text": "Der Bauer fährt mit dem Traktor.",
+"text_orig": "Der Bauer fährt mit dem Traktor.",
+"modell": "eleven_v4"
+},
+"satz/7ecf77757c": {
+"text": "Die Biene sammelt Honig.",
+"text_orig": "Die Biene sammelt Honig.",
+"modell": "eleven_v4"
+},
+"satz/7cd6030613": {
+"text": "Nachts leuchten die Sterne am Himmel.",
+"text_orig": "Nachts leuchten die Sterne am Himmel.",
+"modell": "eleven_v4"
+},
+"satz/7d5501dfc7": {
+"text": "Die Feuerwehr löscht das Feuer.",
+"text_orig": "Die Feuerwehr löscht das Feuer.",
+"modell": "eleven_v4"
+},
+"satz/c5d5f65642": {
+"text": "Ich wasche meine Hände mit Seife.",
+"text_orig": "Ich wasche meine Hände mit Seife.",
+"modell": "eleven_v4"
+},
+"satz/208afb5d90": {
+"text": "Der Zahnarzt schaut in den Mund.",
+"text_orig": "Der Zahnarzt schaut in den Mund.",
+"modell": "eleven_v4"
+},
+"satz/1bd5132553": {
+"text": "Im Sommer ist es heiß.",
+"text_orig": "Im Sommer ist es heiß.",
+"modell": "eleven_v4"
+},
+"satz/fb30bebc3d": {
+"text": "Die Giraffe hat einen langen Hals.",
+"text_orig": "Die Giraffe hat einen langen Hals.",
+"modell": "eleven_v4"
+},
+"satz/9adfbb72da": {
+"text": "Ein Affe, viele …?",
+"text_orig": "Ein Affe, viele …?",
+"modell": "eleven_v4"
+},
+"satz/611be9c000": {
+"text": "Viele Affen.",
+"text_orig": "Viele Affen.",
+"modell": "eleven_v4"
+},
+"satz/673ca51b2c": {
+"text": "Ein Apfel, viele …?",
+"text_orig": "Ein Apfel, viele …?",
+"modell": "eleven_v4"
+},
+"satz/82d8abc49e": {
+"text": "Viele Äpfel.",
+"text_orig": "Viele Äpfel.",
+"modell": "eleven_v4"
+},
+"satz/988ccf0877": {
+"text": "Eine Ameise, viele …?",
+"text_orig": "Eine Ameise, viele …?",
+"modell": "eleven_v4"
+},
+"satz/d932f37e50": {
+"text": "Viele Ameisen.",
+"text_orig": "Viele Ameisen.",
+"modell": "eleven_v4"
+},
+"satz/c5be8d3f39": {
+"text": "Eine Ampel, viele …?",
+"text_orig": "Eine Ampel, viele …?",
+"modell": "eleven_v4"
+},
+"satz/29711b8861": {
+"text": "Viele Ampeln.",
+"text_orig": "Viele Ampeln.",
+"modell": "eleven_v4"
+},
+"satz/7e02ac7a62": {
+"text": "Ein Anker, viele …?",
+"text_orig": "Ein Anker, viele …?",
+"modell": "eleven_v4"
+},
+"satz/faaf9c29fa": {
+"text": "Viele Anker.",
+"text_orig": "Viele Anker.",
+"modell": "eleven_v4"
+},
+"satz/6cec296303": {
+"text": "Ein Auto, viele …?",
+"text_orig": "Ein Auto, viele …?",
+"modell": "eleven_v4"
+},
+"satz/c2fc30b77d": {
+"text": "Viele Autos.",
+"text_orig": "Viele Autos.",
+"modell": "eleven_v4"
+},
+"satz/f9c75b5028": {
+"text": "Ein Auge, viele …?",
+"text_orig": "Ein Auge, viele …?",
+"modell": "eleven_v4"
+},
+"satz/05c7155267": {
+"text": "Viele Augen.",
+"text_orig": "Viele Augen.",
+"modell": "eleven_v4"
+},
+"satz/4989269f0d": {
+"text": "Eine Banane, viele …?",
+"text_orig": "Eine Banane, viele …?",
+"modell": "eleven_v4"
+},
+"satz/3c2638a471": {
+"text": "Viele Bananen.",
+"text_orig": "Viele Bananen.",
+"modell": "eleven_v4"
+},
+"satz/68fa7753f9": {
+"text": "Ein Baum, viele …?",
+"text_orig": "Ein Baum, viele …?",
+"modell": "eleven_v4"
+},
+"satz/bc78c0d341": {
+"text": "Viele Bäume.",
+"text_orig": "Viele Bäume.",
+"modell": "eleven_v4"
+},
+"satz/7e9011ed8c": {
+"text": "Ein Bär, viele …?",
+"text_orig": "Ein Bär, viele …?",
+"modell": "eleven_v4"
+},
+"satz/147d2ab0ab": {
+"text": "Viele Bären.",
+"text_orig": "Viele Bären.",
+"modell": "eleven_v4"
+},
+"satz/f6a9016968": {
+"text": "Eine Biene, viele …?",
+"text_orig": "Eine Biene, viele …?",
+"modell": "eleven_v4"
+},
+"satz/3ed759e13a": {
+"text": "Viele Bienen.",
+"text_orig": "Viele Bienen.",
+"modell": "eleven_v4"
+},
+"satz/9ed6c4b166": {
+"text": "Ein Buch, viele …?",
+"text_orig": "Ein Buch, viele …?",
+"modell": "eleven_v4"
+},
+"satz/a1cb123c4d": {
+"text": "Viele Bücher.",
+"text_orig": "Viele Bücher.",
+"modell": "eleven_v4"
+},
+"satz/4efc52ad25": {
+"text": "Eine Blume, viele …?",
+"text_orig": "Eine Blume, viele …?",
+"modell": "eleven_v4"
+},
+"satz/3e82b84b63": {
+"text": "Viele Blumen.",
+"text_orig": "Viele Blumen.",
+"modell": "eleven_v4"
+},
+"satz/e0112468da": {
+"text": "Ein Brot, viele …?",
+"text_orig": "Ein Brot, viele …?",
+"modell": "eleven_v4"
+},
+"satz/082deec920": {
+"text": "Viele Brote.",
+"text_orig": "Viele Brote.",
+"modell": "eleven_v4"
+},
+"satz/a9dadbf596": {
+"text": "Ein Bus, viele …?",
+"text_orig": "Ein Bus, viele …?",
+"modell": "eleven_v4"
+},
+"satz/dc42660cec": {
+"text": "Viele Busse.",
+"text_orig": "Viele Busse.",
+"modell": "eleven_v4"
+},
+"satz/eee7866cac": {
+"text": "Ein Bett, viele …?",
+"text_orig": "Ein Bett, viele …?",
+"modell": "eleven_v4"
+},
+"satz/99c064596d": {
+"text": "Viele Betten.",
+"text_orig": "Viele Betten.",
+"modell": "eleven_v4"
+},
+"satz/4ef939a7fb": {
+"text": "Ein Bein, viele …?",
+"text_orig": "Ein Bein, viele …?",
+"modell": "eleven_v4"
+},
+"satz/ef61265a73": {
+"text": "Viele Beine.",
+"text_orig": "Viele Beine.",
+"modell": "eleven_v4"
+},
+"satz/511e2a1b9e": {
+"text": "Eine Brille, viele …?",
+"text_orig": "Eine Brille, viele …?",
+"modell": "eleven_v4"
+},
+"satz/aed3efa426": {
+"text": "Viele Brillen.",
+"text_orig": "Viele Brillen.",
+"modell": "eleven_v4"
+},
+"satz/c418112cdc": {
+"text": "Ein Brief, viele …?",
+"text_orig": "Ein Brief, viele …?",
+"modell": "eleven_v4"
+},
+"satz/5a489720c6": {
+"text": "Viele Briefe.",
+"text_orig": "Viele Briefe.",
+"modell": "eleven_v4"
+},
+"satz/89d1aafef0": {
+"text": "Ein Dino, viele …?",
+"text_orig": "Ein Dino, viele …?",
+"modell": "eleven_v4"
+},
+"satz/ca023296b4": {
+"text": "Viele Dinos.",
+"text_orig": "Viele Dinos.",
+"modell": "eleven_v4"
+},
+"satz/664912e5ae": {
+"text": "Ein Delfin, viele …?",
+"text_orig": "Ein Delfin, viele …?",
+"modell": "eleven_v4"
+},
+"satz/e0ecc7632d": {
+"text": "Viele Delfine.",
+"text_orig": "Viele Delfine.",
+"modell": "eleven_v4"
+},
+"satz/4825e4052c": {
+"text": "Eine Dose, viele …?",
+"text_orig": "Eine Dose, viele …?",
+"modell": "eleven_v4"
+},
+"satz/385af72df3": {
+"text": "Viele Dosen.",
+"text_orig": "Viele Dosen.",
+"modell": "eleven_v4"
+},
+"satz/f4c610968f": {
+"text": "Eine Ente, viele …?",
+"text_orig": "Eine Ente, viele …?",
+"modell": "eleven_v4"
+},
+"satz/7311736b05": {
+"text": "Viele Enten.",
+"text_orig": "Viele Enten.",
+"modell": "eleven_v4"
+},
+"satz/1664e8abc1": {
+"text": "Ein Elefant, viele …?",
+"text_orig": "Ein Elefant, viele …?",
+"modell": "eleven_v4"
+},
+"satz/b87b6d5296": {
+"text": "Viele Elefanten.",
+"text_orig": "Viele Elefanten.",
+"modell": "eleven_v4"
+},
+"satz/7f7ee90805": {
+"text": "Eine Erdbeere, viele …?",
+"text_orig": "Eine Erdbeere, viele …?",
+"modell": "eleven_v4"
+},
+"satz/f8ca071b44": {
+"text": "Viele Erdbeeren.",
+"text_orig": "Viele Erdbeeren.",
+"modell": "eleven_v4"
+},
+"satz/b5529759ab": {
+"text": "Ein Esel, viele …?",
+"text_orig": "Ein Esel, viele …?",
+"modell": "eleven_v4"
+},
+"satz/d16f92ff86": {
+"text": "Viele Esel.",
+"text_orig": "Viele Esel.",
+"modell": "eleven_v4"
+},
+"satz/4e164c6ff3": {
+"text": "Ein Ei, viele …?",
+"text_orig": "Ein Ei, viele …?",
+"modell": "eleven_v4"
+},
+"satz/7041379898": {
+"text": "Viele Eier.",
+"text_orig": "Viele Eier.",
+"modell": "eleven_v4"
+},
+"satz/570aaf758b": {
+"text": "Ein Fisch, viele …?",
+"text_orig": "Ein Fisch, viele …?",
+"modell": "eleven_v4"
+},
+"satz/eae4c8ff6a": {
+"text": "Viele Fische.",
+"text_orig": "Viele Fische.",
+"modell": "eleven_v4"
+},
+"satz/e86f1a9e83": {
+"text": "Ein Frosch, viele …?",
+"text_orig": "Ein Frosch, viele …?",
+"modell": "eleven_v4"
+},
+"satz/6727897d12": {
+"text": "Viele Frösche.",
+"text_orig": "Viele Frösche.",
+"modell": "eleven_v4"
+},
+"satz/1107c35df8": {
+"text": "Ein Fuchs, viele …?",
+"text_orig": "Ein Fuchs, viele …?",
+"modell": "eleven_v4"
+},
+"satz/0177e657bc": {
+"text": "Viele Füchse.",
+"text_orig": "Viele Füchse.",
+"modell": "eleven_v4"
+},
+"satz/a233f44460": {
+"text": "Eine Fee, viele …?",
+"text_orig": "Eine Fee, viele …?",
+"modell": "eleven_v4"
+},
+"satz/cf9c2619ea": {
+"text": "Viele Feen.",
+"text_orig": "Viele Feen.",
+"modell": "eleven_v4"
+},
+"satz/78636a2b85": {
+"text": "Ein Flugzeug, viele …?",
+"text_orig": "Ein Flugzeug, viele …?",
+"modell": "eleven_v4"
+},
+"satz/978eedde68": {
+"text": "Viele Flugzeuge.",
+"text_orig": "Viele Flugzeuge.",
+"modell": "eleven_v4"
+},
+"satz/4f834b627d": {
+"text": "Ein Fahrrad, viele …?",
+"text_orig": "Ein Fahrrad, viele …?",
+"modell": "eleven_v4"
+},
+"satz/7b76ac18db": {
+"text": "Viele Fahrräder.",
+"text_orig": "Viele Fahrräder.",
+"modell": "eleven_v4"
+},
+"satz/87db365657": {
+"text": "Eine Flasche, viele …?",
+"text_orig": "Eine Flasche, viele …?",
+"modell": "eleven_v4"
+},
+"satz/46006851cd": {
+"text": "Viele Flaschen.",
+"text_orig": "Viele Flaschen.",
+"modell": "eleven_v4"
+},
+"satz/b914c33fb7": {
+"text": "Eine Gurke, viele …?",
+"text_orig": "Eine Gurke, viele …?",
+"modell": "eleven_v4"
+},
+"satz/9f58316825": {
+"text": "Viele Gurken.",
+"text_orig": "Viele Gurken.",
+"modell": "eleven_v4"
+},
+"satz/7430d46175": {
+"text": "Ein Geschenk, viele …?",
+"text_orig": "Ein Geschenk, viele …?",
+"modell": "eleven_v4"
+},
+"satz/02816df405": {
+"text": "Viele Geschenke.",
+"text_orig": "Viele Geschenke.",
+"modell": "eleven_v4"
+},
+"satz/f02263f440": {
+"text": "Eine Gabel, viele …?",
+"text_orig": "Eine Gabel, viele …?",
+"modell": "eleven_v4"
+},
+"satz/ea88fe802f": {
+"text": "Viele Gabeln.",
+"text_orig": "Viele Gabeln.",
+"modell": "eleven_v4"
+},
+"satz/dd94de7db7": {
+"text": "Ein Glas, viele …?",
+"text_orig": "Ein Glas, viele …?",
+"modell": "eleven_v4"
+},
+"satz/79f64e3447": {
+"text": "Viele Gläser.",
+"text_orig": "Viele Gläser.",
+"modell": "eleven_v4"
+},
+"satz/ee1916a91f": {
+"text": "Ein Hund, viele …?",
+"text_orig": "Ein Hund, viele …?",
+"modell": "eleven_v4"
+},
+"satz/074d7316d2": {
+"text": "Viele Hunde.",
+"text_orig": "Viele Hunde.",
+"modell": "eleven_v4"
+},
+"satz/b30c7c5a09": {
+"text": "Ein Haus, viele …?",
+"text_orig": "Ein Haus, viele …?",
+"modell": "eleven_v4"
+},
+"satz/f64049ca0d": {
+"text": "Viele Häuser.",
+"text_orig": "Viele Häuser.",
+"modell": "eleven_v4"
+},
+"satz/da60105af2": {
+"text": "Ein Hase, viele …?",
+"text_orig": "Ein Hase, viele …?",
+"modell": "eleven_v4"
+},
+"satz/8c337957eb": {
+"text": "Viele Hasen.",
+"text_orig": "Viele Hasen.",
+"modell": "eleven_v4"
+},
+"satz/22cd0e59a5": {
+"text": "Ein Herz, viele …?",
+"text_orig": "Ein Herz, viele …?",
+"modell": "eleven_v4"
+},
+"satz/602c5c6f30": {
+"text": "Viele Herzen.",
+"text_orig": "Viele Herzen.",
+"modell": "eleven_v4"
+},
+"satz/78eb3f224c": {
+"text": "Ein Hut, viele …?",
+"text_orig": "Ein Hut, viele …?",
+"modell": "eleven_v4"
+},
+"satz/ae74bd85d0": {
+"text": "Viele Hüte.",
+"text_orig": "Viele Hüte.",
+"modell": "eleven_v4"
+},
+"satz/43254fc04f": {
+"text": "Eine Hand, viele …?",
+"text_orig": "Eine Hand, viele …?",
+"modell": "eleven_v4"
+},
+"satz/3fd95d5877": {
+"text": "Viele Hände.",
+"text_orig": "Viele Hände.",
+"modell": "eleven_v4"
+},
+"satz/68672f0234": {
+"text": "Ein Igel, viele …?",
+"text_orig": "Ein Igel, viele …?",
+"modell": "eleven_v4"
+},
+"satz/61d12cee56": {
+"text": "Viele Igel.",
+"text_orig": "Viele Igel.",
+"modell": "eleven_v4"
+},
+"satz/e392f7e770": {
+"text": "Eine Insel, viele …?",
+"text_orig": "Eine Insel, viele …?",
+"modell": "eleven_v4"
+},
+"satz/f194eb523f": {
+"text": "Viele Inseln.",
+"text_orig": "Viele Inseln.",
+"modell": "eleven_v4"
+},
+"satz/43eca9d68e": {
+"text": "Eine Jacke, viele …?",
+"text_orig": "Eine Jacke, viele …?",
+"modell": "eleven_v4"
+},
+"satz/5bb6b1bc58": {
+"text": "Viele Jacken.",
+"text_orig": "Viele Jacken.",
+"modell": "eleven_v4"
+},
+"satz/2011e44242": {
+"text": "Eine Katze, viele …?",
+"text_orig": "Eine Katze, viele …?",
+"modell": "eleven_v4"
+},
+"satz/06825ed707": {
+"text": "Viele Katzen.",
+"text_orig": "Viele Katzen.",
+"modell": "eleven_v4"
+},
+"satz/87a0638b22": {
+"text": "Eine Kuh, viele …?",
+"text_orig": "Eine Kuh, viele …?",
+"modell": "eleven_v4"
+},
+"satz/b97053f83d": {
+"text": "Viele Kühe.",
+"text_orig": "Viele Kühe.",
+"modell": "eleven_v4"
+},
+"satz/15ba4b1be7": {
+"text": "Eine Krone, viele …?",
+"text_orig": "Eine Krone, viele …?",
+"modell": "eleven_v4"
+},
+"satz/8b71ffb410": {
+"text": "Viele Kronen.",
+"text_orig": "Viele Kronen.",
+"modell": "eleven_v4"
+},
+"satz/f7289d7c13": {
+"text": "Ein Keks, viele …?",
+"text_orig": "Ein Keks, viele …?",
+"modell": "eleven_v4"
+},
+"satz/1b04a75e5d": {
+"text": "Viele Kekse.",
+"text_orig": "Viele Kekse.",
+"modell": "eleven_v4"
+},
+"satz/66a3a965ab": {
+"text": "Eine Kerze, viele …?",
+"text_orig": "Eine Kerze, viele …?",
+"modell": "eleven_v4"
+},
+"satz/e197a82dad": {
+"text": "Viele Kerzen.",
+"text_orig": "Viele Kerzen.",
+"modell": "eleven_v4"
+},
+"satz/89f306a4f8": {
+"text": "Eine Kirsche, viele …?",
+"text_orig": "Eine Kirsche, viele …?",
+"modell": "eleven_v4"
+},
+"satz/fd71cb039b": {
+"text": "Viele Kirschen.",
+"text_orig": "Viele Kirschen.",
+"modell": "eleven_v4"
+},
+"satz/a29f078042": {
+"text": "Ein Löwe, viele …?",
+"text_orig": "Ein Löwe, viele …?",
+"modell": "eleven_v4"
+},
+"satz/7483f5fa80": {
+"text": "Viele Löwen.",
+"text_orig": "Viele Löwen.",
+"modell": "eleven_v4"
+},
+"satz/bbdcad1b57": {
+"text": "Ein Löffel, viele …?",
+"text_orig": "Ein Löffel, viele …?",
+"modell": "eleven_v4"
+},
+"satz/1720d9f278": {
+"text": "Viele Löffel.",
+"text_orig": "Viele Löffel.",
+"modell": "eleven_v4"
+},
+"satz/ad863dc5a6": {
+"text": "Eine Lampe, viele …?",
+"text_orig": "Eine Lampe, viele …?",
+"modell": "eleven_v4"
+},
+"satz/05d9514676": {
+"text": "Viele Lampen.",
+"text_orig": "Viele Lampen.",
+"modell": "eleven_v4"
+},
+"satz/4a64ededc9": {
+"text": "Eine Maus, viele …?",
+"text_orig": "Eine Maus, viele …?",
+"modell": "eleven_v4"
+},
+"satz/849cb396e5": {
+"text": "Viele Mäuse.",
+"text_orig": "Viele Mäuse.",
+"modell": "eleven_v4"
+},
+"satz/09d4e7a7cf": {
+"text": "Ein Mond, viele …?",
+"text_orig": "Ein Mond, viele …?",
+"modell": "eleven_v4"
+},
+"satz/f46d81e26b": {
+"text": "Viele Monde.",
+"text_orig": "Viele Monde.",
+"modell": "eleven_v4"
+},
+"satz/5d31decef7": {
+"text": "Eine Melone, viele …?",
+"text_orig": "Eine Melone, viele …?",
+"modell": "eleven_v4"
+},
+"satz/90a5084926": {
+"text": "Viele Melonen.",
+"text_orig": "Viele Melonen.",
+"modell": "eleven_v4"
+},
+"satz/a19d1ba1fd": {
+"text": "Eine Nase, viele …?",
+"text_orig": "Eine Nase, viele …?",
+"modell": "eleven_v4"
+},
+"satz/0bbe83519f": {
+"text": "Viele Nasen.",
+"text_orig": "Viele Nasen.",
+"modell": "eleven_v4"
+},
+"satz/34efe02ac9": {
+"text": "Ein Nest, viele …?",
+"text_orig": "Ein Nest, viele …?",
+"modell": "eleven_v4"
+},
+"satz/aa7724bd9a": {
+"text": "Viele Nester.",
+"text_orig": "Viele Nester.",
+"modell": "eleven_v4"
+},
+"satz/906bfcd57d": {
+"text": "Eine Nuss, viele …?",
+"text_orig": "Eine Nuss, viele …?",
+"modell": "eleven_v4"
+},
+"satz/9c432c68be": {
+"text": "Viele Nüsse.",
+"text_orig": "Viele Nüsse.",
+"modell": "eleven_v4"
+},
+"satz/faee7c4df5": {
+"text": "Ein Ohr, viele …?",
+"text_orig": "Ein Ohr, viele …?",
+"modell": "eleven_v4"
+},
+"satz/1d6ee1edcb": {
+"text": "Viele Ohren.",
+"text_orig": "Viele Ohren.",
+"modell": "eleven_v4"
+},
+"satz/c9e8b1111a": {
+"text": "Ein Pilz, viele …?",
+"text_orig": "Ein Pilz, viele …?",
+"modell": "eleven_v4"
+},
+"satz/41e72ef728": {
+"text": "Viele Pilze.",
+"text_orig": "Viele Pilze.",
+"modell": "eleven_v4"
+},
+"satz/674ee4f938": {
+"text": "Ein Pinguin, viele …?",
+"text_orig": "Ein Pinguin, viele …?",
+"modell": "eleven_v4"
+},
+"satz/4394e7ee69": {
+"text": "Viele Pinguine.",
+"text_orig": "Viele Pinguine.",
+"modell": "eleven_v4"
+},
+"satz/2c3d7dbdb8": {
+"text": "Ein Pferd, viele …?",
+"text_orig": "Ein Pferd, viele …?",
+"modell": "eleven_v4"
+},
+"satz/0026f95d00": {
+"text": "Viele Pferde.",
+"text_orig": "Viele Pferde.",
+"modell": "eleven_v4"
+},
+"satz/e542c33de9": {
+"text": "Eine <phoneme alphabet=\"ipa\" ph=\"ˈʁoːzə\">Rose</phoneme>, viele …?",
+"text_orig": "Eine Rose, viele …?",
+"modell": "eleven_v4"
+},
+"satz/42bb4b919d": {
+"text": "Viele Rosen.",
+"text_orig": "Viele Rosen.",
+"modell": "eleven_v4"
+},
+"satz/023a59ddf4": {
+"text": "Eine Rakete, viele …?",
+"text_orig": "Eine Rakete, viele …?",
+"modell": "eleven_v4"
+},
+"satz/d657259923": {
+"text": "Viele Raketen.",
+"text_orig": "Viele Raketen.",
+"modell": "eleven_v4"
+},
+"satz/a6fe46e94c": {
+"text": "Ein Ring, viele …?",
+"text_orig": "Ein Ring, viele …?",
+"modell": "eleven_v4"
+},
+"satz/c27ca21091": {
+"text": "Viele Ringe.",
+"text_orig": "Viele Ringe.",
+"modell": "eleven_v4"
+},
+"satz/be464cb4cb": {
+"text": "Eine Sonne, viele …?",
+"text_orig": "Eine Sonne, viele …?",
+"modell": "eleven_v4"
+},
+"satz/7b0e59eeed": {
+"text": "Viele Sonnen.",
+"text_orig": "Viele Sonnen.",
+"modell": "eleven_v4"
+},
+"satz/9d974a0bbb": {
+"text": "Eine Socke, viele …?",
+"text_orig": "Eine Socke, viele …?",
+"modell": "eleven_v4"
+},
+"satz/aed686efb3": {
+"text": "Viele Socken.",
+"text_orig": "Viele Socken.",
+"modell": "eleven_v4"
+},
+"satz/22c2b52257": {
+"text": "Eine Tomate, viele …?",
+"text_orig": "Eine Tomate, viele …?",
+"modell": "eleven_v4"
+},
+"satz/5762e83e7c": {
+"text": "Viele Tomaten.",
+"text_orig": "Viele Tomaten.",
+"modell": "eleven_v4"
+},
+"satz/a2dda91e3d": {
+"text": "Ein Tiger, viele …?",
+"text_orig": "Ein Tiger, viele …?",
+"modell": "eleven_v4"
+},
+"satz/c7cc828222": {
+"text": "Viele Tiger.",
+"text_orig": "Viele Tiger.",
+"modell": "eleven_v4"
+},
+"satz/36dfa943e1": {
+"text": "Eine Tür, viele …?",
+"text_orig": "Eine Tür, viele …?",
+"modell": "eleven_v4"
+},
+"satz/10d7efb17c": {
+"text": "Viele Türen.",
+"text_orig": "Viele Türen.",
+"modell": "eleven_v4"
+},
+"satz/92a12703db": {
+"text": "Eine Uhr, viele …?",
+"text_orig": "Eine Uhr, viele …?",
+"modell": "eleven_v4"
+},
+"satz/9314597161": {
+"text": "Viele Uhren.",
+"text_orig": "Viele Uhren.",
+"modell": "eleven_v4"
+},
+"satz/36fcb46d19": {
+"text": "Ein Vogel, viele …?",
+"text_orig": "Ein Vogel, viele …?",
+"modell": "eleven_v4"
+},
+"satz/db1d64def6": {
+"text": "Viele Vögel.",
+"text_orig": "Viele Vögel.",
+"modell": "eleven_v4"
+},
+"satz/581fb44ec8": {
+"text": "Eine Wolke, viele …?",
+"text_orig": "Eine Wolke, viele …?",
+"modell": "eleven_v4"
+},
+"satz/5d0d7874b7": {
+"text": "Viele Wolken.",
+"text_orig": "Viele Wolken.",
+"modell": "eleven_v4"
+},
+"satz/d88b9e84d2": {
+"text": "Ein Wolf, viele …?",
+"text_orig": "Ein Wolf, viele …?",
+"modell": "eleven_v4"
+},
+"satz/9f8e484ff0": {
+"text": "Viele Wölfe.",
+"text_orig": "Viele Wölfe.",
+"modell": "eleven_v4"
+},
+"satz/ced1d16cbb": {
+"text": "Ein Zug, viele …?",
+"text_orig": "Ein Zug, viele …?",
+"modell": "eleven_v4"
+},
+"satz/056f44261d": {
+"text": "Viele Züge.",
+"text_orig": "Viele Züge.",
+"modell": "eleven_v4"
+},
+"satz/ed90231be9": {
+"text": "Eine Zitrone, viele …?",
+"text_orig": "Eine Zitrone, viele …?",
+"modell": "eleven_v4"
+},
+"satz/015e9bbe9a": {
+"text": "Viele Zitronen.",
+"text_orig": "Viele Zitronen.",
+"modell": "eleven_v4"
+},
+"satz/1f51463114": {
+"text": "Ein Zelt, viele …?",
+"text_orig": "Ein Zelt, viele …?",
+"modell": "eleven_v4"
+},
+"satz/8afd6cd0b7": {
+"text": "Viele Zelte.",
+"text_orig": "Viele Zelte.",
+"modell": "eleven_v4"
+},
+"satz/8f3cdfe72e": {
+"text": "Ein Zahn, viele …?",
+"text_orig": "Ein Zahn, viele …?",
+"modell": "eleven_v4"
+},
+"satz/06d650e710": {
+"text": "Viele Zähne.",
+"text_orig": "Viele Zähne.",
+"modell": "eleven_v4"
+},
+"satz/d98c4dae49": {
+"text": "Eine Ziege, viele …?",
+"text_orig": "Eine Ziege, viele …?",
+"modell": "eleven_v4"
+},
+"satz/3d94c847ed": {
+"text": "Viele Ziegen.",
+"text_orig": "Viele Ziegen.",
+"modell": "eleven_v4"
 }
 }

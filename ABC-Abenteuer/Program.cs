@@ -717,7 +717,7 @@ namespace AbcAbenteuer
                 log.AppendLine(selector + " -> " + await web.CoreWebView2.ExecuteScriptAsync("document.querySelector('.screen.active').id + ' / ' + (G.game||'-')")
                     + "   ausgewählt nach ms: " + await web.CoreWebView2.ExecuteScriptAsync("(window.FIRELOG||[]).filter(f=>f.t>" + t0 + ").map(f=>Math.round(f.t-" + t0 + ")+' ('+f.what+')').join(', ')"));
             }
-            await LookAt("#btnStart, #startProfiles .ptile", 3000);
+            await LookAt("#btnModeAbc, #startProfiles .ptile", 3000);
             await Task.Delay(1500);
             await LookAt("#menuGrid .tile:nth-child(3)", 3000);
             await Task.Delay(500);

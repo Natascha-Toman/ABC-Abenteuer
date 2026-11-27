@@ -159,5 +159,30 @@
     add(5, n === 1 ? `${w.w} hat eine Silbe.` : `${w.w} hat ${n} Silben.`);
   });
 
+  // ---- Lese-Profi (zweiter Modus, web/profi.js + profi-daten.js) ----
+  if (typeof PROFI_SAETZE !== "undefined") {
+    [
+      "Hallo! Ich bin Emil, die Eule. Willkommen beim Lese-Profi! Such dir eine Übung aus.",
+      "Was möchtest du üben?", "Was möchtest du üben? Such dir ein Bild aus.", "ABC-Abenteuer", "Lese-Profi",
+      "Lesen und verstehen", "Lückensatz", "Satz bauen", "Diktat", "Schwierige Laute", "Richtig geschrieben?",
+      "Groß oder klein", "der, die, das", "Einzahl – Mehrzahl", "Wortarten",
+      "Lies die Geschichte.", "Welches Wort passt in die Lücke?", "Das passt nicht.", "Lege den Satz!", "Lege den Satz.",
+      "Welches Wort kommt jetzt?", "Schau, dieses Wort kommt jetzt.", "Schreib, was ich sage.", "Das stimmt noch nicht ganz.",
+      "Hör noch einmal.", "Schau, so schreibt man das.", "Schreib es noch einmal.", "So schreibt man das:",
+      "Welche Buchstaben fehlen?", "Welches Wort ist richtig geschrieben?", "Schau noch einmal genau.",
+      "Welche Wörter schreibt man groß?", "Welches Wort schreibt man groß?", "Dieses Wort schreibt man klein.",
+      "Welcher Artikel passt?", "Das ist nicht die Mehrzahl.", "Probier es noch einmal.",
+      "Ist das ein Namenwort oder ein Tunwort?", "Ist das ein Namenwort, ein Tunwort oder ein Wiewort?",
+      "Namenwort", "Tunwort", "Wiewort", "Das ist ein Namenwort.", "Das ist ein Tunwort.", "Das ist ein Wiewort.",
+      "Das stimmt nicht.", "Überleg noch einmal.",
+    ].forEach(t => add(1, t));
+    SENT_ANIMALS.forEach(a => add(3, `Was hat ${a.g} ${a.w}?`));
+    SENT_THINGS.forEach(d => add(3, `Wer hat ${ACC[d.g]} ${d.w}?`));
+    PROFI_SAETZE.forEach(s => add(3, s.t));
+    const EIN = { der: "Ein", die: "Eine", das: "Ein" };
+    WORDS.forEach(w => { const mz = PROFI_MEHRZAHL[w.w]; if (!mz) return; add(4, `${EIN[w.g]} ${w.w}, viele …?`); add(4, `Viele ${mz}.`); });
+    PROFI_VERBEN.concat(PROFI_ADJEKTIVE).forEach(x => { if (!out.wort[slug(x)]) out.wort[slug(x)] = cap(x) + "."; });
+  }
+
   document.getElementById("out").textContent = "SAMMLUNG:" + JSON.stringify(out);
 })();

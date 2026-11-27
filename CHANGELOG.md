@@ -6,6 +6,11 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 4.5 – 27.11.2026
 
 **Neu**
+- **Lese-Profi** – ein zweiter Bereich für komplexere Lese- und Schreibübungen, mit gleichem Aufbau (Stufen,
+  Sterne, Sticker, Mitteil-Tafel, Lupe, Augensteuerung) und 10 Übungen: Lesen und verstehen, Lückensatz,
+  Satz bauen, Diktat (mit Tastatur), Schwierige Laute, Richtig geschrieben?, Groß oder klein, der/die/das,
+  Einzahl – Mehrzahl, Wortarten. Gewählt wird auf der Startseite (zwei Kacheln statt „Los geht's!“),
+  gewechselt auch in den Einstellungen unter „🎓 Spielbereich“. Alle Ansagen als Tondateien.
 - Einstellung „Farbe der Blick-Markierung“ (Augensteuerung und Verweilen): Blau, Türkis, Grün, Orange, Lila oder Rosa.
 
 **Verbessert**
