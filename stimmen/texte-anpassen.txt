@@ -48,3 +48,6 @@ satz/c46642c4c5 = Du hast <phoneme alphabet="ipa" ph="ˈfeː">Fee</phoneme> gesc
 satz/dc69f006d9 = der <phoneme alphabet="ipa" ph="ˈeːzəl">Esel</phoneme>
 satz/1477085060 = Lege das Wort Wal.
 satz/ea23b948dd = Lege das Wort Fee.
+# 28.11.2026: Roller und Quark klangen falsch (Lese-Profi)
+wort/roller = <phoneme alphabet="ipa" ph="ˈʁɔlɐ">Roller</phoneme>.
+wort/quark = <phoneme alphabet="ipa" ph="kvaʁk">Quark</phoneme>.

@@ -541,26 +541,26 @@ const PROFI_ADJEKTIVE = ["groß", "klein", "rot", "blau", "grün", "gelb", "schn
 // Namenwörter für Gefühle, Gedanken und Begriffe (zusätzlich zu den Wörtern mit Bild)
 const PROFI_NOMEN_BEGRIFFE = ["Freude", "Angst", "Liebe", "Mut", "Glück", "Idee", "Hunger", "Durst", "Wut", "Traum", "Spaß", "Zeit"];
 const PROFI_WORTARTEN = [
-  { id: "nomen", name: "Namenwort", fach: "Nomen", info: "Menschen, Tiere, Dinge, Gefühle und Gedanken", ico: "🏷️" },
+  { id: "nomen", name: "Namenwort", fach: "Nomen", info: "Menschen, Tiere, Dinge – mit Artikel: der, die, das", ico: "🏷️" },
   { id: "verb", name: "Tunwort", fach: "Verb", info: "was jemand tut, was geschieht oder ist", ico: "🏃" },
   { id: "adj", name: "Wiewort", fach: "Adjektiv", info: "wie jemand oder etwas ist", ico: "🎨" },
 ];
 // Stufe 3: ein Wort im Satz bestimmen – auch Namenwörter aus Tun- und Wiewörtern (das Laufen, das Grün), Gefühle, sein/werden
 const PROFI_WORTART_SAETZE = [
-  { t: "Das Laufen macht mir großen Spaß.", w: "Laufen", a: "nomen" },
+  { t: "Das Laufen macht mir großen Spaß.", w: "Laufen", a: "nomen", vor: "das" },
   { t: "Der schnelle Hase hüpft über die Wiese.", w: "schnelle", a: "adj" },
   { t: "Wir singen im Chor ein fröhliches Lied.", w: "singen", a: "verb" },
   { t: "Meine Freundin malt ein buntes Bild.", w: "buntes", a: "adj" },
   { t: "Im Winter frieren die Seen zu.", w: "Winter", a: "nomen" },
   { t: "Das Baby lacht laut.", w: "lacht", a: "verb" },
-  { t: "Beim Lesen vergesse ich die Zeit.", w: "Lesen", a: "nomen" },
+  { t: "Beim Lesen vergesse ich die Zeit.", w: "Lesen", a: "nomen", vor: "beim" },
   { t: "Der Tee ist noch sehr heiß.", w: "heiß", a: "adj" },
   { t: "Die Kinder rennen zum Spielplatz.", w: "rennen", a: "verb" },
-  { t: "Das Grün der Wiese leuchtet.", w: "Grün", a: "nomen" },
+  { t: "Das Grün der Wiese leuchtet.", w: "Grün", a: "nomen", vor: "das" },
   { t: "Unser Lehrer erklärt die Aufgabe.", w: "erklärt", a: "verb" },
   { t: "Die Suppe schmeckt salzig.", w: "salzig", a: "adj" },
   { t: "Der kleine Igel schläft im Laub.", w: "kleine", a: "adj" },
-  { t: "Ihr Lachen steckt alle an.", w: "Lachen", a: "nomen" },
+  { t: "Das Lachen der Kinder steckt alle an.", w: "Lachen", a: "nomen", vor: "das" },
   { t: "Die Straße ist nass vom Regen.", w: "nass", a: "adj" },
   { t: "Die Freude über das Geschenk war riesig.", w: "Freude", a: "nomen" },
   { t: "Ich habe Angst vor dem Gewitter.", w: "Angst", a: "nomen" },
@@ -570,7 +570,7 @@ const PROFI_WORTART_SAETZE = [
   { t: "Ihre Liebe zu Tieren ist groß.", w: "Liebe", a: "nomen" },
   { t: "Die Katze trinkt warme Milch.", w: "warme", a: "adj" },
   { t: "Mein Opa schläft im Sessel.", w: "schläft", a: "verb" },
-  { t: "Das Singen macht mir Freude.", w: "Singen", a: "nomen" },
+  { t: "Das Singen macht mir Freude.", w: "Singen", a: "nomen", vor: "das" },
   { t: "Der Ritter zeigt großen Mut.", w: "Mut", a: "nomen" },
   { t: "Die Kinder sind fröhlich.", w: "fröhlich", a: "adj" },
   { t: "Wir bleiben heute zu Hause.", w: "bleiben", a: "verb" },
@@ -585,7 +585,7 @@ const PROFI_WORTART_SAETZE = [
 //  Wörter, die groß geschrieben im Satz stehen (nicht am Satzanfang), sind Nomen.
 // ---------------------------------------------------------------------
 const PROFI_WA_INFO = {
-  N:   { name: "Nomen", de: "Namenwort", ein: "ein", erkl: "Ein Nomen ist ein Name für einen Menschen, ein Tier, ein Ding oder ein Gefühl. Man schreibt es groß." },
+  N:   { name: "Nomen", de: "Namenwort", ein: "ein", erkl: "Ein Nomen ist ein Name für einen Menschen, ein Tier oder ein Ding. Davor passt ein Artikel: der, die oder das. Man schreibt es groß." },
   V:   { name: "Verb", de: "Tunwort", ein: "ein", erkl: "Ein Verb sagt, was jemand tut oder was geschieht." },
   A:   { name: "Adjektiv", de: "Wiewort", ein: "ein", erkl: "Ein Adjektiv sagt, wie jemand oder etwas ist." },
   ART: { name: "Artikel", de: "Begleiter", ein: "ein", erkl: "Ein Artikel begleitet ein Nomen, zum Beispiel der, die, das oder ein." },
@@ -628,28 +628,28 @@ const PROFI_WA_LEX = (() => {
 // ---------------------------------------------------------------------
 const PROFI_LAUTE = [
   { id: "sch", re: "sch", f: ["sh", "ch", "s"], stufe: 1, tipp: "Den Laut sch schreibt man mit drei Buchstaben: s, c und h." },
-  { id: "ie", re: "ie", f: ["i", "ei", "ih"], stufe: 1, tipp: "Ein langes i schreibt man meistens ie." },
-  { id: "ei", re: "ei", f: ["ai", "ie", "eu"], stufe: 1, tipp: "Den Laut ei schreibt man fast immer ei." },
-  { id: "doppel", re: "(nn|mm|ll|pp|tt|ff|rr)", stufe: 1, tipp: "Nach einem kurzen Selbstlaut folgen oft zwei gleiche Mitlaute." },
+  { id: "ie", re: "ie", f: ["i", "ei", "ih"], stufe: 1, tipp: "Ein langes i schreibt man meistens mit zwei Buchstaben: i und e." },
+  { id: "ei", re: "ei", f: ["ai", "ie", "eu"], stufe: 1, tipp: "Den Laut ei schreibt man fast immer mit e und i." },
+  { id: "doppel", re: "(nn|mm|ll|pp|tt|ff|rr)", stufe: 1, tipp: "Nach einem kurzen Selbstlaut schreibt man oft zwei gleiche Mitlaute." },
   { id: "auslaut-d", re: "d$", f: ["t", "tt"], stufe: 1, verl: true, tipp: "Am Wortende klingt d wie t. Sprich ein längeres Wort aus derselben Familie, dann hörst du es." },
-  { id: "ch", re: "(?<!s)ch", f: ["sch", "h", "k"], stufe: 2, tipp: "Hör genau: ch klingt anders als sch." },
-  { id: "ck", re: "ck", f: ["k", "kk", "g"], stufe: 2, tipp: "Nach einem kurzen Selbstlaut schreibt man ck." },
-  { id: "tz", re: "tz", f: ["z", "zz", "ts"], stufe: 2, tipp: "Nach einem kurzen Selbstlaut schreibt man tz." },
+  { id: "ch", re: "(?<!s)ch", f: ["sch", "h", "k"], stufe: 2, tipp: "Hör genau: Das klingt wie bei ich oder Buch, nicht wie bei Schule. Man schreibt nur c und h." },
+  { id: "ck", re: "ck", f: ["k", "kk", "g"], stufe: 2, tipp: "Nach einem kurzen Selbstlaut schreibt man c und k." },
+  { id: "tz", re: "tz", f: ["z", "zz", "ts"], stufe: 2, tipp: "Nach einem kurzen Selbstlaut schreibt man t und z." },
   { id: "pf", re: "pf", f: ["f", "p", "ph"], stufe: 2, tipp: "Sprich genau: Man hört zuerst p und dann f." },
-  { id: "eu", re: "eu", f: ["äu", "oi", "ei"], stufe: 2, tipp: "Gibt es ein verwandtes Wort mit au? Dann schreibt man äu. Sonst schreibt man eu." },
+  { id: "eu", re: "eu", f: ["äu", "oi", "ei"], stufe: 2, tipp: "Gibt es ein verwandtes Wort mit a und u? Dann schreibt man ä und u. Sonst schreibt man e und u." },
   { id: "dehnung", re: "([aeiouäöü])h(?=[lmnr])", stufe: 2, tipp: "Der Selbstlaut ist lang. Vor l, m, n und r steht oft ein h." },
   { id: "auslaut-g", re: "g$", f: ["k", "ck"], stufe: 2, verl: true, tipp: "Am Wortende klingt g wie k. Sprich ein längeres Wort aus derselben Familie, dann hörst du es." },
   { id: "auslaut-b", re: "b$", f: ["p", "pp"], stufe: 2, verl: true, tipp: "Am Wortende klingt b wie p. Sprich ein längeres Wort aus derselben Familie, dann hörst du es." },
   { id: "i", re: "(?<![aeu])i(?![ech])", f: ["ie", "ih"], stufe: 2, tipp: "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel Tiger und Igel. Das muss man sich merken." },
-  { id: "ß", re: "ß", f: ["ss", "s"], stufe: 3, tipp: "Nach einem langen Selbstlaut oder nach ei, au und eu schreibt man ß." },
-  { id: "ss", re: "ss", f: ["ß", "s"], stufe: 3, tipp: "Nach einem kurzen Selbstlaut schreibt man ss." },
+  { id: "ß", re: "ß", f: ["ss", "s"], stufe: 3, tipp: "Nach einem langen Selbstlaut oder nach ei, au und eu schreibt man ein scharfes s." },
+  { id: "ss", re: "ss", f: ["ß", "s"], stufe: 3, tipp: "Nach einem kurzen Selbstlaut schreibt man Doppel-s." },
   { id: "s", re: "(?<=[aeiouäöü])s(?=[aeiou])", f: ["ss", "ß"], stufe: 3, tipp: "Ein weiches, summendes s zwischen zwei Selbstlauten schreibt man mit einem s." },
-  { id: "qu", re: "qu", f: ["kw", "q", "k"], stufe: 3, tipp: "Den Laut kw schreibt man qu." },
-  { id: "äu", re: "äu", f: ["eu", "oi", "au"], stufe: 3, tipp: "Gibt es ein verwandtes Wort mit au? Dann schreibt man äu: Haus, Häuser." },
+  { id: "qu", re: "qu", f: ["kw", "q", "k"], stufe: 3, tipp: "Den Laut kw schreibt man mit q und u." },
+  { id: "äu", re: "äu", f: ["eu", "oi", "au"], stufe: 3, tipp: "Gibt es ein verwandtes Wort mit a und u? Dann schreibt man ä und u: Haus, Häuser." },
   { id: "ä", re: "ä(?!u)", f: ["e"], stufe: 3, tipp: "Gibt es ein verwandtes Wort mit a? Dann schreibt man ä: Apfel, Äpfel." },
   { id: "v", re: "^v", f: ["f", "w"], stufe: 3, tipp: "Wörter wie Vogel, Vater und viel schreibt man mit v. Das muss man sich merken." },
-  { id: "sp", re: "^sp", f: ["schp"], stufe: 3, tipp: "Am Wortanfang schreibt man sp, auch wenn man schp hört." },
-  { id: "st", re: "^st", f: ["scht"], stufe: 3, tipp: "Am Wortanfang schreibt man st, auch wenn man scht hört." },
+  { id: "sp", re: "^sp", f: ["schp"], stufe: 3, tipp: "Am Wortanfang schreibt man s und p, auch wenn man schp hört." },
+  { id: "st", re: "^st", f: ["scht"], stufe: 3, tipp: "Am Wortanfang schreibt man s und t, auch wenn man scht hört." },
 ];
 
 // ---------------------------------------------------------------------
@@ -698,4 +698,4 @@ const PROFI_STICKER = [
   { e: "🐭", w: "Maus", g: "die", r: ["Ich bin klein und grau.", "Ich habe einen langen, dünnen Schwanz.", "Ich mag Käse und sage piep."] },
 ];
 // So viele Sticker braucht man für die Stufen des Sticker-Rätsels
-const PROFI_STICKER_STUFE = [0, 1, 10, 20];
+const PROFI_STICKER_STUFE = [0, 5, 15, 30];

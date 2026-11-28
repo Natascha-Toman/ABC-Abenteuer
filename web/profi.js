@@ -49,7 +49,8 @@ const P_MSG = {
   passtNicht: "Das passt nicht.",
   hoerNoch: "Hör noch einmal:",
   verstehen: { intro: "Lies die Geschichte und beantworte die Frage.", w1: "Lies noch einmal genau.", w2: "Schau dir den markierten Satz noch einmal an." },
-  satzbau: { lege: "Lege den Satz.", bilde: "Bilde aus den Wörtern einen richtigen Satz.", zeig: "Schau, dieses Wort passt jetzt." },
+  satzbau: { lege: "Lege den Satz.", bilde: "Bilde aus den Wörtern einen richtigen Satz.", bilde3: "Bilde aus den Wörtern einen richtigen Satz. Ein Wort gehört nicht dazu.",
+    zeig: "Schau, dieses Wort passt jetzt." },
   diktat: {
     wort: "Schreib das Wort, das ich sage.", satz: "Schreib den Satz, den ich sage.", leer: "Schreib zuerst etwas.",
     nochmal: "Hör noch einmal.", zeigen: "Schau, so schreibt man das. Verbessere deine Antwort.", loesung: "So schreibt man das:",
@@ -62,24 +63,25 @@ const P_MSG = {
     punkt: "Fast! Am Ende des Satzes steht ein Punkt.", frage: "Fast! Am Ende einer Frage steht ein Fragezeichen.",
     zeichen: "Fast! Achte auf die Satzzeichen.", keinZeichen: "Fast! Ein einzelnes Wort braucht kein Satzzeichen.",
     luecken: "Fast! Denk an die Lücken zwischen den Wörtern.", wortFehlt: "Da fehlt ein Wort.", wortZuviel: "Da ist ein Wort zu viel.",
-    sz: "Nach einem langen Selbstlaut schreibt man ß, zum Beispiel Straße.",
-    ss: "Nach einem kurzen Selbstlaut schreibt man ss, zum Beispiel Wasser.",
-    ie: "Ein langes i schreibt man meistens ie, zum Beispiel Biene.",
+    sz: "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel Straße.",
+    ss: "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel Wasser.",
+    ssAlt: "Nach einem kurzen Selbstlaut schreibt man Doppel-s. Früher hat man hier ein scharfes s geschrieben, heute schreibt man Doppel-s.",
+    ie: "Ein langes i schreibt man meistens mit i und e, zum Beispiel Biene.",
     i: "Hier schreibt man nur ein einfaches i.",
-    ck: "Nach einem kurzen Selbstlaut schreibt man ck, zum Beispiel Brücke.",
-    k: "Hier schreibt man nur k, nicht ck.",
-    tz: "Nach einem kurzen Selbstlaut schreibt man tz, zum Beispiel Katze.",
-    z: "Hier schreibt man nur z, nicht tz.",
-    aeu: "Hier schreibt man äu, weil es ein verwandtes Wort mit au gibt, zum Beispiel Bäume und Baum.",
-    eu: "Hier schreibt man eu, weil es kein verwandtes Wort mit au gibt.",
+    ck: "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel Brücke.",
+    k: "Hier schreibt man nur k, ohne c.",
+    tz: "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel Katze.",
+    z: "Hier schreibt man nur z, ohne t.",
+    aeu: "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel Bäume und Baum.",
+    eu: "Hier schreibt man e und u, weil es kein verwandtes Wort mit a und u gibt.",
     ae: "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel Äpfel und Apfel.",
     e: "Hier schreibt man e, nicht ä.",
-    ei: "Den Laut ei schreibt man fast immer ei.",
-    pf: "Hier hört man zuerst p und dann f. Man schreibt pf.",
+    ei: "Den Laut ei schreibt man fast immer mit e und i.",
+    pf: "Hier hört man zuerst p und dann f. Man schreibt beide Buchstaben.",
     sch: "Den Laut sch schreibt man mit s, c und h.",
     v: "Dieses Wort schreibt man mit v. Das muss man sich merken.",
-    qu: "Den Laut kw schreibt man qu.",
-    lich: "Die Endung lich schreibt man mit ch, zum Beispiel fröhlich.", ig: "Die Endung ig schreibt man mit g, zum Beispiel lustig.",
+    qu: "Den Laut kw schreibt man mit q und u.",
+    lich: "Am Ende schreibt man l, i, c, h, zum Beispiel fröhlich.", ig: "Am Ende schreibt man i und g, zum Beispiel lustig.",
     punkte: "Achte auf die Pünktchen: ä, ö und ü.",
     doppel: "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel schwimmen.",
     nichtDoppel: "Hier schreibt man den Mitlaut nur einmal. Der Selbstlaut davor ist lang.",
@@ -88,13 +90,15 @@ const P_MSG = {
     d: "Am Wortende klingt d wie t. Sprich ein längeres Wort aus derselben Familie, dann hörst du es.",
     g: "Am Wortende klingt g wie k. Sprich ein längeres Wort aus derselben Familie, dann hörst du es.",
     b: "Am Wortende klingt b wie p. Sprich ein längeres Wort aus derselben Familie, dann hörst du es.",
-    sp: "Am Wortanfang schreibt man sp, auch wenn man schp hört.",
-    st: "Am Wortanfang schreibt man st, auch wenn man scht hört.",
+    sp: "Am Wortanfang schreibt man s und p, auch wenn man schp hört.",
+    st: "Am Wortanfang schreibt man s und t, auch wenn man scht hört.",
     fehlt: "In einem Wort fehlt ein Buchstabe.", zuviel: "In einem Wort ist ein Buchstabe zu viel.",
     vertauscht: "In einem Wort sind zwei Buchstaben vertauscht.", falsch: "In einem Wort stimmt etwas nicht. Vergleiche Buchstabe für Buchstabe.",
   },
   mehrzahl: { sprich: "Sprich die Mehrzahl:", deutlich: "Jetzt hörst du es deutlich.", unklar: "Am Wortende hört man nicht genau, welcher Buchstabe es ist." },
   richtig: { gk: "Die Buchstaben stimmen, aber achte auf die Groß- und Kleinschreibung. Nomen schreibt man groß." },
+  // alte Rechtschreibung: Fluß, Schloß, muß waren früher richtig
+  alt: "Früher hat man dieses Wort mit scharfem s geschrieben. Heute schreibt man nach einem kurzen Selbstlaut Doppel-s.",
   // Groß oder klein: warum man ein Wort klein schreibt
   klein: {
     V: "Dieses Wort ist ein Verb. Verben schreibt man klein.",
@@ -112,13 +116,17 @@ const P_MSG = {
     tipp: "Vor ein Nomen passt der, die oder das.", tipp3: "Denk an die Satzanfänge und an die Nomen. Vor ein Nomen passt der, die oder das.",
     zeig: "Schau, dieses Wort schreibt man groß.",
   },
-  wortart: { tipp: "Tipp: Vor ein Nomen passt der, die oder das. Ein Verb sagt, was man tut. Ein Adjektiv sagt, wie etwas ist." },
+  wortart: { tipp: "Tipp: Vor ein Nomen passt der, die oder das. Ein Verb sagt, was man tut. Ein Adjektiv sagt, wie etwas ist.",
+    davor: "Tipp: Schau, welches Wort davor steht. Steht ein Artikel davor, ist es ein Nomen." },
   raetsel: {
     frage: "Lies das Rätsel. Wer bin ich?", wer: "Wer bin ich?", w1: "Das bin ich nicht. Lies noch einmal.",
     w2: "Lies alle drei Hinweise noch einmal genau.",
-    keine: "Du hast noch keine Sticker. Spiel zuerst eine andere Übung, dann bekommst du Sticker für deine Rätsel.",
-    ab10: "Diese Stufe gibt es ab 10 Stickern. Sammle weiter!", ab20: "Diese Stufe gibt es ab 20 Stickern. Sammle weiter!",
+    ab5: "Das Sticker-Rätsel gibt es ab 5 Stickern. Spiel die anderen Übungen, dann bekommst du Sticker.",
+    ab15: "Diese Stufe gibt es ab 15 Stickern. Sammle weiter!", ab30: "Diese Stufe gibt es ab 30 Stickern. Sammle weiter!",
+    fertig: "Super gemacht! Du hast alle Rätsel gelöst!", fertigText: "Alle Rätsel gelöst!",
   },
+  // Antwort bestätigen (Augensteuerung)
+  ok: { zuerst: "Schau zuerst auf eine Antwort. Dann schau auf OK.", an: "Du bestätigst deine Antwort jetzt mit OK.", aus: "Deine Antwort wird jetzt sofort geprüft." },
 };
 
 // ---------------------------------------------------------------------
@@ -140,6 +148,15 @@ function pTag(toks, i, anfang = i === 0) {
   if (!anfang && /^[A-ZÄÖÜ]/.test(k)) return "N";
   if (PROFI_WA_LEX[lk]) return PROFI_WA_LEX[lk];
   return anfang ? "N" : null;                                          // Namen am Satzanfang
+}
+// Lange Sätze: Lücken und Wortsteine so weit verkleinern, dass alles sichtbar bleibt (kein Wort unter dem Rand)
+function pPassend(stage) {
+  const run = () => {
+    if (!stage.isConnected) return;
+    let z = 1; stage.style.setProperty("--pz", 1);
+    while (z > 0.55 && stage.scrollHeight > stage.clientHeight + 2) { z -= 0.05; stage.style.setProperty("--pz", z.toFixed(2)); }
+  };
+  run(); requestAnimationFrame(run);
 }
 // „Gesucht ist ein Nomen. Ein Nomen ist …“
 function pWaSatz(tag) {
@@ -221,7 +238,7 @@ function taskSatzbau(t, used) {
     };
     const steine = safeOrder(vTok[0].map(anzeige).concat(s.x ? [s.x] : []), x => x);
     const stage = $("#stage");
-    const frage = c.vorlesen ? "Lege den Satz!" : "Bilde aus den Wörtern einen richtigen Satz!";
+    const frage = c.vorlesen ? "Lege den Satz!" : s.x ? "Bilde aus den Wörtern einen richtigen Satz! Ein Wort gehört nicht dazu." : "Bilde aus den Wörtern einen richtigen Satz!";
     stage.innerHTML = promptHTML("", frage) + `<div class="pslots${vTok[0].length > 6 ? " eng" : ""}" id="pslots"></div><div class="ptiles" id="ptiles"></div>`;
     const gelegt = [];                                   // Schlüssel (klein) der gelegten Wörter
     let fehler = 0, busy = false;
@@ -238,6 +255,7 @@ function taskSatzbau(t, used) {
         if (i < gelegt.length) { let x = gelegt[i].shown; if (i === 0) x = capFirst(x); if (i === n - 1) x += ende; return `<div class="pslot filled">${esc(pCase(x))}</div>`; }
         return i === gelegt.length ? `<div class="pslot next">${art ? `<span class="pwahint">${esc(pWaName(art))}</span>` : ""}</div>` : `<div class="pslot"></div>`;
       }).join("");
+      pPassend(stage);
     };
     zeichne();
     const els = steine.map(w => {
@@ -247,9 +265,10 @@ function taskSatzbau(t, used) {
       $("#ptiles").appendChild(d);
       return d;
     });
+    confirmSetup(); pPassend(stage);
     fitText(stage);
-    G.repeat = async () => { await say(c.vorlesen ? P_MSG.satzbau.lege : P_MSG.satzbau.bilde); if (c.vorlesen && t === G.token) say(s.t); };
-    els.forEach(d => onSelect(d, async () => {
+    G.repeat = async () => { await say(c.vorlesen ? P_MSG.satzbau.lege : s.x ? P_MSG.satzbau.bilde3 : P_MSG.satzbau.bilde); if (c.vorlesen && t === G.token) say(s.t); };
+    els.forEach(d => onChoose(d, async () => {
       if (busy || t !== G.token || d.classList.contains("used")) return;
       const k = d._w.toLowerCase();
       const ok = passt(gelegt.map(x => x.k).concat(k));
@@ -301,7 +320,10 @@ function pWortFehler(ist, soll, anfang) {
     if (ist[0] !== soll[0]) return /^[A-ZÄÖÜ]/.test(soll) ? (anfang ? M.anfangGross : M.nomenGross) : M.klein;
     return M.gk;
   }
-  for (const [von, zu, m] of P_DREGELN) if (pEinmal(b, von, zu).includes(a)) return M[m];
+  for (const [von, zu, m] of P_DREGELN) if (pEinmal(b, von, zu).includes(a)) {
+    if (von === "ss" && zu === "ß" && /ß(?=$|[^aeiouäöü])/.test(a)) return M.ssAlt;     // Fluß, muß: alte Rechtschreibung
+    return M[m];
+  }
   for (let i = 0; i < b.length; i++) {
     const ch = b[i];
     if (P_KONS.includes(ch) && b[i + 1] === ch && b.slice(0, i) + b.slice(i + 1) === a) return M.doppel;
@@ -356,7 +378,7 @@ function taskDiktat(t, used) {
     let getippt = "", fehler = 0, busy = false, gross = false, mark = -1;
     const stage = $("#stage");
     // Emil, Schreibfeld und Umschalter ABC/QWERTZ in einer Zeile – nichts überlappt; die Tastatur ist in allen Stufen gleich groß
-    stage.innerHTML = promptHTML(`<div class="pfield" id="pfield"></div><div class="gaze pkbswitch" id="pkbswitch" data-nosay="1"></div>`, "") +
+    stage.innerHTML = promptHTML(`<div class="pfield" id="pfield"></div><div class="gaze pkbswitch" id="pwortweg" data-nosay="1">⌫ Wort</div><div class="gaze pkbswitch" id="pkbswitch" data-nosay="1"></div>`, "") +
       `<div class="pinfo2"><span class="ploes" id="ploes"></span><span class="pwahint" id="pwahint"></span></div><div class="pkb" id="pkb"></div>`;
     const feld = () => {
       const f = $("#pfield"); if (!f) return;
@@ -406,7 +428,6 @@ function taskDiktat(t, used) {
       unten.appendChild(umsch);
       unten.appendChild(taste(`<span class="spacebar"></span>`, "fn wide", () => tippe(() => { if (getippt && !getippt.endsWith(" ")) getippt += " "; })));
       unten.appendChild(taste("⌫", "fn", () => tippe(() => { getippt = getippt.slice(0, -1); })));
-      unten.appendChild(taste("⌫ Wort", "fn", () => tippe(() => { getippt = getippt.replace(/\s+$/, "").replace(/\S+$/, ""); })));
       unten.appendChild(taste("🔊", "fn", () => sag()));
       unten.appendChild(taste("✔️ Fertig", "fn ok", pruefen));
       kb.appendChild(unten);
@@ -414,6 +435,7 @@ function taskDiktat(t, used) {
       $("#pkbswitch").textContent = S.talkKb === "qwertz" ? "ABC" : "QWERTZ";
       fitText && fitText(stage);
     };
+    onSelect($("#pwortweg"), () => { if (busy || t !== G.token) return; tippe(() => { getippt = getippt.replace(/\s+$/, "").replace(/\S+$/, ""); }); });
     onSelect($("#pkbswitch"), () => { if (busy || t !== G.token) return; S.talkKb = S.talkKb === "qwertz" ? "abc" : "qwertz"; saveS(); baueTastatur(); });
     baueTastatur(); feld();
     G.repeat = async () => { await say(istSatz ? P_MSG.diktat.satz : P_MSG.diktat.wort); if (t === G.token) sag(); };
@@ -504,10 +526,11 @@ function taskLaute(t, used) {
   return choiceTask(t, {
     content: `<div class="prow">${c.pool === "bild" ? pPic(w.e) : ""}<div class="bigword">${esc(pCase(vor))}<span class="pgap" id="pgap">&nbsp;?&nbsp;</span>${esc(pCase(nach))}</div></div>`,
     bubble: "Welche Buchstaben fehlen?", letter: null, nosay: true, hintAt: 3,
-    options: opts.map(x => ({ html: esc(zeig(x)), cls: "word", correct: x === k.richtig })),
+    options: opts.map(x => ({ html: esc(zeig(x)), val: x, cls: "word", correct: x === k.richtig })),
     speak: () => c.pool === "bild" ? say("Welche Buchstaben fehlen?") : say(`Welche Buchstaben fehlen? ${w.w}.`),
     onWrong: (o, n) => {
-      const m = n >= 2 ? tipp : P_MSG.passtNicht;
+      const alt = k.richtig === "ss" && o.val === "ß" && !/^[aeiouäöü]/i.test(nach);   // Fluß: früher richtig
+      const m = alt ? P_MSG.alt : n >= 2 ? tipp : P_MSG.passtNicht;
       return c.pool === "bild" ? m : `${m} ${P_MSG.hoerNoch} ${w.w}.`;      // ohne Bild: das Wort noch einmal hören
     },
     onRight: async () => { const p = $("#pgap"); if (p) { p.textContent = zeig(k.richtig); p.classList.add("ok"); } await say(`${pick(PRAISE)} ${w.w}.`); },
@@ -568,6 +591,7 @@ function taskRichtig(t, used) {
     options: opts.map(x => ({ html: esc(zeig(x)), val: x, cls: "word" + (x.length > 7 ? " long" : ""), correct: x === w.w })),
     speak: () => c.sagen ? say(`Welches Wort ist richtig geschrieben? ${w.w}.`) : say("Welches Wort ist richtig geschrieben?"),
     onWrong: (o, n) => o.val && o.val.toLowerCase() === w.w.toLowerCase() ? P_MSG.richtig.gk     // nur Groß/klein falsch
+      : o.val && o.val === w.w.replace(/ss(?=$|[^aeiouäöü])/, "ß") ? P_MSG.alt                     // Fluß: früher richtig
       : n >= 2 ? "Vergleiche die Wörter Buchstabe für Buchstabe." : "Schau noch einmal genau.",
     onRight: () => say(`${pick(PRAISE)} ${w.w}.`),
   });
@@ -596,7 +620,7 @@ function taskGross(t, used) {
       d.dataset.nosay = "1"; d._i = i;
       d.textContent = fest(i) ? x : x.toLowerCase();
       $("#pchips").appendChild(d);
-      if (!fest(i)) onSelect(d, async () => {
+      if (!fest(i)) onChoose(d, async () => {
         if (busy || t !== G.token || d.classList.contains("ok")) return;
         if (gross.has(i)) {
           d.classList.add("ok"); d.classList.remove("hint"); d.textContent = x; gefunden++;
@@ -619,6 +643,7 @@ function taskGross(t, used) {
       });
       return d;
     });
+    confirmSetup(); pPassend(stage);
     G.repeat = () => say(frage);
     G.repeat();
   });
@@ -701,15 +726,18 @@ function taskMehrzahl(t, used) {
 //  10) Wortarten – Stufe 1: einzelnes Wort, Stufe 2: in GROSSBUCHSTABEN (die Großschreibung verrät nichts),
 //      Stufe 3: ein Wort im Satz bestimmen (auch das Laufen, das Grün). Antworten mit deutschem und Fachbegriff.
 // ---------------------------------------------------------------------
+// Stufe 3: Warum ist das ein Nomen? – weil ein Artikel davor steht (das Laufen, beim Lesen = bei dem Lesen)
+const pWaWarum = s => !s.vor ? "" : s.vor === "beim" ? `${s.w} ist hier ein Nomen. Beim heißt bei dem, und dem ist ein Artikel.`
+  : `${s.w} ist hier ein Nomen, weil der Artikel ${s.vor} davor steht.`;
 function taskWortart(t, used) {
   const c = G.cfg;
-  let wort, artId, inhalt, frage;
+  let wort, artId, inhalt, frage, warum = "";
   if (c.satz) {
     const s = pickFresh(pMitW(PROFI_WORTART_SAETZE), used);
-    wort = s.w; artId = s.a;
+    wort = s.w; artId = s.a; warum = pWaWarum(s);
     let gesetzt = false;
-    inhalt = `<div class="sentence">${s.t.split(" ").map(tok => { const k = tok.replace(/[.,!?]/g, "");
-      if (!gesetzt && k === s.w) { gesetzt = true; return `<span class="pmark">${esc(k)}</span>${esc(tok.slice(k.length))}`; } return esc(tok); }).join(" ")}</div>`;
+    inhalt = `<div class="pcol"><div class="sentence">${s.t.split(" ").map(tok => { const k = tok.replace(/[.,!?]/g, "");
+      if (!gesetzt && k === s.w) { gesetzt = true; return `<span class="pmark">${esc(k)}</span>${esc(tok.slice(k.length))}`; } return esc(tok); }).join(" ")}</div></div>`;
     frage = "Welche Wortart hat das markierte Wort?";
   } else {
     artId = pick(["nomen", "verb", "adj"]);
@@ -726,8 +754,9 @@ function taskWortart(t, used) {
     options: PROFI_WORTARTEN.map(a => ({ html: `<div class="pico">${a.ico}</div><div>${a.name}</div><div class="pfach">${a.fach}</div><div class="pinfo">${a.info}</div>`,
       say: `${a.name}, ${a.fach}`, cls: "pwa", correct: a === art_ })),
     speak: () => say(frage),
-    onWrong: (o, n) => n >= 2 ? P_MSG.wortart.tipp : "Das stimmt nicht. Überleg noch einmal.",
-    onRight: () => say(`${pick(PRAISE)} Das ist ein ${art_.name}, also ein ${art_.fach}.`),
+    onWrong: (o, n) => n >= 2 ? (warum ? P_MSG.wortart.davor : P_MSG.wortart.tipp) : "Das stimmt nicht. Überleg noch einmal.",
+    onRight: async () => { if (warum) { const m = $("#stage .prompt .pcol"); if (m) m.insertAdjacentHTML("beforeend", `<div class="pwarum">${esc(warum)}</div>`); }
+      await say(`${pick(PRAISE)} Das ist ein ${art_.name}, also ein ${art_.fach}. ${warum}`); },
   });
 }
 
@@ -735,7 +764,8 @@ function taskWortart(t, used) {
 //  11) Sticker-Rätsel – die eigene Sticker-Sammlung des Lese-Profis wird zum Spiel:
 //      Emil zeigt ein Rätsel (drei Hinweise), das Kind findet den passenden Sticker.
 //      Gefragt wird nach Stickern, die man schon gesammelt hat – je mehr Sticker, desto mehr Rätsel und Stufen
-//      (Stufe 2 ab 10, Stufe 3 ab 20 Stickern). Stufe 1: Emil liest vor, Bilder. Stufe 2: selbst lesen. Stufe 3: Wörter statt Bilder.
+//      (Stufe 1 ab 5, Stufe 2 ab 15, Stufe 3 ab 30 Stickern). Stufe 1: Emil liest vor, Bilder. Stufe 2: selbst lesen. Stufe 3: Wörter statt Bilder.
+//      Im Rätsel selbst gibt es keine Sticker.
 // ---------------------------------------------------------------------
 const pMeineSticker = () => [...new Set(typeof stickersProfi !== "undefined" ? stickersProfi : [])]
   .map(e => PROFI_STICKER.find(s => s.e === e)).filter(Boolean);
@@ -750,7 +780,7 @@ function taskRaetsel(t, used) {
     content: `<div class="pcol"><div class="pstory praetsel">${s.r.map(x => `<div>${esc(pCase(x))}</div>`).join("")}</div><div class="pfrage">${esc(pCase("Wer bin ich?"))}</div></div>`,
     bubble: "Wer bin ich?", letter: null, nosay: true, hintAt: 3,
     options: opts.map(x => c.woerter ? { html: esc(pCase(`${x.g} ${x.w}`)), cls: "word ptext", correct: x === s }
-      : { html: x.e, cls: "pic", correct: x === s }),
+      : { html: x.e, cls: "pic prpic", correct: x === s }),
     speak: () => c.lesen ? say(`${s.r.join(" ")} ${P_MSG.raetsel.wer}`) : say(P_MSG.raetsel.frage),
     onWrong: (o, n) => n >= 2 ? P_MSG.raetsel.w2 : P_MSG.raetsel.w1,
     onRight: () => say(`${pick(PRAISE)} Ich bin ${s.g} ${s.w}.`),

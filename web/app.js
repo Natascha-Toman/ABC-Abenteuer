@@ -108,7 +108,7 @@ const DEFAULTS = {
   voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false,
   round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", mode: "abc", diktatMax: 0, allLevels: false,
   manualNext: false, balloonSpeed: 1, autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
-  volume: 100, unlockRounds: 3,
+  volume: 100, unlockRounds: 3, confirm: true,
   letters: DEFAULT_LETTERS.slice(), talk: DEFAULT_TALK, talkKb: "abc", talkKbOpen: false, kbSpeak: "both", letterVoice: "laut",
 };
 // Gerätweite Werte (Profil-Liste, aktuelles Profil)
@@ -162,6 +162,16 @@ function cleanProfiles(p) {
   if (!out.list.length) out.list.push({ id: "default", name: "Kind 1", emoji: "🦊" });
   return out;
 }
+// Lese-Profi: Lernstand je Übung – { spielId: { r: Runden, f: Fehler gesamt, a: Aufgaben gesamt, z: [Fehler je Aufgabe der letzten 5 Runden] } }
+function cleanStatsProfi(x) {
+  const out = {};
+  if (isObj(x)) Object.keys(x).forEach(k => {
+    const v = x[k];
+    if (/^p_[a-z]+$/.test(k) && isObj(v)) out[k] = { r: Math.max(0, Math.floor(+v.r) || 0), f: Math.max(0, Math.floor(+v.f) || 0), a: Math.max(0, Math.floor(+v.a) || 0),
+      z: Array.isArray(v.z) ? v.z.map(n => Math.max(0, +n || 0)).slice(-5) : [] };
+  });
+  return out;
+}
 function cleanStats(x) {
   const out = {};
   if (isObj(x)) Object.keys(x).forEach(k => {
@@ -207,6 +217,7 @@ if ((SAVED.v || 1) < 8 && S.letterCase === "upper") S.letterCase = "mixed";
 sanitizeSettings(S);
 if ((SAVED.v || 1) < SETTINGS_VERSION) { S.v = SETTINGS_VERSION; save("settings", S); }
 let stats = cleanStats(load("stats", {}));
+let statsProfi = cleanStatsProfi(load("statsProfi", {}));   // Lese-Profi: Lernstand je Übung
 let stickers = cleanStickers(load("stickers", []));
 let stickersProfi = cleanStickers(load("stickersProfi", []));   // eigene Sammlung des Lese-Profis (Sticker-Rätsel)
 let levels = cleanLevels(load("levels", {}));     // { spielId: { max: 1..3, good: 0..10 } }
@@ -221,7 +232,7 @@ function sanitizeSettings(o) {
   oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
   oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi"]);
-  ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen"]
+  ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm"]
     .forEach(k => { o[k] = typeof o[k] === "boolean" ? o[k] : DEFAULTS[k]; });
   o.voice = typeof o.voice === "string" ? o.voice.slice(0, 200) : "";
   const L = Array.isArray(o.letters) ? [...new Set(o.letters.filter(x => typeof x === "string" && ALPHABET.includes(x)))] : [];
@@ -1153,7 +1164,8 @@ function hideOverlays() {
   $("#reward").classList.remove("show");
   $("#explore").classList.remove("show");
   if (svOpen()) closeSticker();
-  document.querySelectorAll(".nextbtn").forEach(b => b.remove());
+  document.querySelectorAll(".nextbtn, #okbtn").forEach(b => b.remove());
+  G.chosen = null;
 }
 function goMenu(speak = true) {
   G.token++; G.game = null; G.repeat = null;
@@ -1225,19 +1237,20 @@ function showLevelSelect(id) {
     const d = document.createElement("div");
     d.className = "gaze" + (l > max ? " locked" : "");
     const rae = id === "p_raetsel", ab = rae ? PROFI_STICKER_STUFE[l] : 0;
-    d.innerHTML = `<div class="st">${stars(l)}${l > max ? "<br>🔒" : ""}</div><div>Stufe ${l}</div><div style="font-size:${u(3)}">${rae && l > 1 ? `ab ${ab} Stickern` : LEVEL_TEXT[l]}</div>`;
+    d.innerHTML = `<div class="st">${stars(l)}${l > max ? "<br>🔒" : ""}</div><div>Stufe ${l}</div><div style="font-size:${u(3)}">${rae ? `ab ${ab} Stickern` : LEVEL_TEXT[l]}</div>`;
     d.dataset.say = l > max ? `Stufe ${l} ist noch gesperrt` : `Stufe ${l}, ${LEVEL_TEXT[l]}`;
     onSelect(d, () => l > max
-      ? say(rae ? (l === 1 ? P_MSG.raetsel.keine : l === 2 ? P_MSG.raetsel.ab10 : P_MSG.raetsel.ab20) : "Diese Stufe ist noch gesperrt. Schaffe erst die Stufe davor.")
+      ? say(rae ? P_MSG.raetsel["ab" + ab] : "Diese Stufe ist noch gesperrt. Schaffe erst die Stufe davor.")
       : startGame(id, l));
     $("#lv").appendChild(d);
   });
-  G.repeat = () => say("Welche Stufe möchtest du spielen?");
+  G.repeat = () => say(id === "p_raetsel" && !max ? P_MSG.raetsel["ab" + PROFI_STICKER_STUFE[1]] : "Welche Stufe möchtest du spielen?");
   G.repeat();
 }
 
 // Silben klatschen: kleiner Knopf oben – Silben vorsagen und vorklatschen an/aus (wie die Einstellung)
 function updateSylHelpBtn() {
+  updateConfirmBtn();
   const b = $("#btnSylHelp");
   b.style.display = G.game === "syll" ? "" : "none";
   b.classList.toggle("off", !S.sylHelp);
@@ -1285,6 +1298,7 @@ function nextButton(t, lastOne) {
   return new Promise(resolve => {
     const box = $("#stage .options") || $("#stage .tiles");
     if (!box) { resolve(); return; }
+    const ok = $("#okbtn"); if (ok) ok.remove();         // derselbe Platz wie der Weiter-Knopf
     // falsche Antworten ausblenden – die richtige bleibt (in der Mitte) stehen
     [...box.children].forEach(ch => { if (!ch.classList.contains("correct")) ch.remove(); });
     const b = document.createElement("div");
@@ -1319,6 +1333,59 @@ function promptHTML(content, bubble) {
 }
 
 // Allgemeine Auswahl-Aufgabe: eine richtige Antwort unter mehreren
+// ---------------------------------------------------------------------
+//  Lese-Profi: Antwort bestätigen. Das Kind wählt eine Antwort aus (sie wird markiert) und bestätigt sie mit ✔️ OK –
+//  so kann es mit der Augensteuerung in Ruhe alle Antworten anschauen, ohne dass sofort gewertet wird.
+//  Einstellung S.confirm (Standard an), im Spiel umschaltbar mit dem ☑️-Knopf oben.
+// ---------------------------------------------------------------------
+const confirmAktiv = () => !!S.confirm && String(G.game).startsWith("p_") && G.game !== "p_diktat";
+function okKnopf() {
+  let b = $("#okbtn");
+  if (!b) {
+    b = document.createElement("div");
+    b.id = "okbtn"; b.className = "gaze okbtn"; b.dataset.nosay = "1";
+    b.innerHTML = `<span class="ico">✔️</span><span>OK</span>`;
+    onSelect(b, () => {
+      const c = G.chosen;
+      if (!c || !c.el.isConnected) { say(P_MSG.ok.zuerst); return; }
+      G.chosen = null; c.el.classList.remove("chosen"); b.classList.remove("bereit");
+      c.fn();
+    });
+  }
+  return b;
+}
+// nach dem Aufbau jeder Aufgabe: Platz für den OK-Knopf rechts unten, noch nichts ausgewählt
+function confirmSetup() {
+  G.chosen = null;
+  const on = confirmAktiv(), st = $("#stage"), b = okKnopf();
+  st.classList.toggle("mitok", on);
+  b.classList.remove("bereit");
+  if (on) { if (!b.isConnected) $("#game").appendChild(b); } else b.remove();
+}
+// wie onSelect, aber im Lese-Profi (wenn eingeschaltet) erst auswählen, dann mit OK bestätigen
+function onChoose(el, fn) {
+  onSelect(el, () => {
+    if (!confirmAktiv()) return fn();
+    if (["used", "ok", "done", "correct"].some(c => el.classList.contains(c))) return;
+    document.querySelectorAll("#stage .chosen").forEach(e => e.classList.remove("chosen"));
+    el.classList.add("chosen");
+    G.chosen = { el, fn };
+    okKnopf().classList.add("bereit");
+  });
+}
+function updateConfirmBtn() {
+  const b = $("#btnConfirm"); if (!b) return;
+  b.style.display = String(G.game).startsWith("p_") && G.game !== "p_diktat" ? "" : "none";
+  b.classList.toggle("off", !S.confirm);
+  const cb = $("#setConfirm"); if (cb) cb.checked = !!S.confirm;
+}
+function toggleConfirm() {
+  S.confirm = !S.confirm; saveS(); updateConfirmBtn();
+  if ($("#stage .options, #stage .ptiles, #stage .pchips")) confirmSetup();      // eine schon markierte Antwort wird nicht gewertet
+  document.querySelectorAll("#stage .chosen").forEach(e => e.classList.remove("chosen"));
+  say(S.confirm ? P_MSG.ok.an : P_MSG.ok.aus, "info", 1, { force: true });
+}
+
 function choiceTask(t, cfg) {
   return new Promise(resolve => {
     const stage = $("#stage");
@@ -1335,7 +1402,7 @@ function choiceTask(t, cfg) {
       return d;
     });
     G.repeat = cfg.speak;
-    els.forEach(d => onSelect(d, async () => {
+    els.forEach(d => onChoose(d, async () => {
       if (busy || t !== G.token) return;
       busy = true;
       const o = d._opt;
@@ -1364,6 +1431,7 @@ function choiceTask(t, cfg) {
         if (typeof fb === "function") fb(); else say(fb);
       }
     }));
+    confirmSetup();
     fitText($("#stage"));
     cfg.speak();
   });
@@ -2134,8 +2202,16 @@ async function finishRound(t) {
     }
     save("levels", levels);
   }
+  if (id.startsWith("p_") && id !== "p_raetsel") {       // Lese-Profi: Lernstand je Übung (Fehler pro Aufgabe)
+    const st = statsProfi[id] || (statsProfi[id] = { r: 0, f: 0, a: 0, z: [] });
+    st.r++; st.f += G.errors; st.a += S.round; st.z = st.z.concat(+(G.errors / S.round).toFixed(2)).slice(-5);
+    save("statsProfi", statsProfi);
+  }
+  $("#okbtn") && $("#okbtn").remove();
   let s;
-  if (S.mode === "profi") {                              // Lese-Profi: eigene Sammlung, neue Sticker bevorzugt
+  if (id === "p_raetsel") {                              // Sticker-Rätsel: keine zusätzlichen Sticker (sonst sammelt man sie hier)
+    s = "🏆";
+  } else if (S.mode === "profi") {                       // Lese-Profi: eigene Sammlung, neue Sticker bevorzugt
     const neu = PROFI_STICKER.filter(x => !stickersProfi.includes(x.e));
     s = (neu.length && Math.random() < 0.7 ? pick(neu) : pick(PROFI_STICKER)).e;
     stickersProfi.push(s);
@@ -2146,7 +2222,7 @@ async function finishRound(t) {
     save("stickers", stickers);
   }
   $("#rewardSticker").textContent = s;
-  $("#rewardMsg").textContent = unlocked
+  $("#rewardMsg").textContent = id === "p_raetsel" ? P_MSG.raetsel.fertigText : unlocked
     ? `Neue Stufe freigeschaltet! ${stars(lvl + 1)}`
     : "Super gemacht! Ein neuer Sticker für dich!";
   const canNext = LV[id] && lvl < maxLevel(id);
@@ -2157,7 +2233,7 @@ async function finishRound(t) {
   confetti();
   await sleep(900);
   if (t !== G.token) return;
-  say(unlocked
+  say(id === "p_raetsel" ? P_MSG.raetsel.fertig : unlocked
     ? "Wow! Du hast einen Sticker bekommen und eine neue Stufe freigeschaltet!"
     : "Super gemacht! Du hast einen neuen Sticker bekommen! Möchtest du nochmal spielen?");
 }
@@ -2753,7 +2829,7 @@ function renderProfiles() {
   });
 }
 // alle gespeicherten Daten eines Profils entfernen ("default" nutzt die Speicherplätze ohne Vorsilbe)
-const PROFILE_KEYS = ["settings", "stats", "stickers", "stickersProfi", "levels", "recent", "talklearn"];
+const PROFILE_KEYS = ["settings", "stats", "statsProfi", "stickers", "stickersProfi", "levels", "recent", "talklearn"];
 function removeProfileData(id) {
   PROFILE_KEYS.forEach(k => { try { localStorage.removeItem("abc_" + (id === "default" ? k : "p_" + id + "_" + k)); } catch (e) { storageProblem(e, k); } });
 }
@@ -2852,7 +2928,26 @@ function buildMenuTitle() {
   if (t) t.textContent = PROFILES.on && profileName() ? `${frage}, ${profileName()}? 🦉` : `${frage}? 🦉`;
 }
 
+// Lese-Profi: bei welchen Übungen gibt es noch Lernbedarf? (Fehler pro Aufgabe in den letzten 5 Runden)
+function renderStatsProfi() {
+  const urteil = st => {
+    if (!st || !st.z.length) return { t: "noch nicht geübt", c: "#eef0f6", n: -1 };
+    const m = st.z.reduce((a, b) => a + b, 0) / st.z.length;
+    return m <= 0.2 ? { t: "sicher ✔", c: "#d9f7e4", n: m } : m <= 0.6 ? { t: "fast sicher – weiter üben", c: "#fff1c9", n: m } : { t: "Lernbedarf", c: "#ffe3e2", n: m };
+  };
+  const spiele = PROFI_GAMES.filter(g => g.id !== "p_raetsel");
+  const rows = spiele.map(g => {
+    const st = statsProfi[g.id], u = urteil(st);
+    return `<tr><td>${g.ico} ${esc(g.name)}</td><td>${st ? st.r : 0}</td><td>${stars(maxLevel(g.id))}</td><td>${u.n < 0 ? "–" : u.n.toFixed(1).replace(".", ",")}</td><td class="quote" style="background:${u.c}">${u.t}</td></tr>`;
+  }).join("");
+  const bedarf = spiele.filter(g => urteil(statsProfi[g.id]).t === "Lernbedarf").map(g => g.name);
+  $("#stats").innerHTML = `<div class="note"><b>${bedarf.length ? "Lernbedarf bei: " + esc(bedarf.join(", ")) : Object.keys(statsProfi).length ? "Zurzeit bei keiner Übung besonderer Lernbedarf." : "Noch keine Daten."}</b></div>
+    <table><tr><th>Übung</th><th>Runden</th><th>freigeschaltet</th><th>Fehler pro Aufgabe (letzte 5 Runden)</th><th>Einschätzung</th></tr>${rows}</table>
+    <div class="note">Bis 0,2 Fehler pro Aufgabe gilt eine Übung als sicher, ab 0,7 besteht Lernbedarf. Gesammelte Sticker im Lese-Profi: ${stickersProfi.length}</div>`;
+  $("#levelInfo").innerHTML = "";
+}
 function renderStats() {
+  if (S.mode === "profi" && typeof PROFI_GAMES !== "undefined") return renderStatsProfi();
   const rows = Object.keys(stats).sort().map(L => {
     const s = stats[L], tot = s.r + s.w, pct = tot ? Math.round(100 * s.r / tot) : 0;
     const col = pct >= 80 ? "#d9f7e4" : pct >= 50 ? "#fff1c9" : "#ffe3e2";
@@ -2883,7 +2978,7 @@ function bindSettings() {
       : performance.now() - Native.lastEye < 500 ? "aktiv – Augen erkannt ✔" : "aktiv – gerade keine Augen erkannt")
       + ` (Klicks gesperrt: ${Native.blocked || 0}, durchgelassen: ${Native.allowed || 0})`;
   }, 500);
-  chk("#setHoverSay", "hoverSay"); chk("#setSfx", "sfx"); chk("#setSylColor", "sylColor"); chk("#setSylHelp", "sylHelp"); chk("#setDark", "dark"); chk("#setMuted", "muted");
+  chk("#setConfirm", "confirm", updateConfirmBtn); chk("#setHoverSay", "hoverSay"); chk("#setSfx", "sfx"); chk("#setSylColor", "sylColor"); chk("#setSylHelp", "sylHelp"); chk("#setDark", "dark"); chk("#setMuted", "muted");
   chk("#setAllLevels", "allLevels", renderStats);
 
   const vo = $("#setVolume"), vv = $("#valVolume");
@@ -2983,7 +3078,8 @@ function bindSettings() {
   $("#btnTalkReset").onclick = () => { ta.value = DEFAULT_TALK; S.talk = DEFAULT_TALK; saveS(); };
 
   $("#btnResetLevels").onclick = () => { if (confirm("Alle Stufen wieder sperren?")) { levels = {}; save("levels", levels); renderStats(); } };
-  $("#btnResetStats").onclick = () => { if (confirm("Lernstand wirklich löschen?")) { stats = {}; save("stats", stats); renderStats(); } };
+  $("#btnResetStats").onclick = () => { if (confirm(S.mode === "profi" ? "Lernstand des Lese-Profis wirklich löschen?" : "Lernstand wirklich löschen?")) {
+    if (S.mode === "profi") { statsProfi = {}; save("statsProfi", statsProfi); } else { stats = {}; save("stats", stats); } renderStats(); } };
   $("#btnResetStickers").onclick = () => { if (confirm("Alle Sticker löschen (ABC-Abenteuer und Lese-Profi)?")) { stickers = []; stickersProfi = []; save("stickers", stickers); save("stickersProfi", stickersProfi); renderStats(); } };
   $("#btnSettings").onclick = () => {
     renderStats(); fillVoiceSelect();
@@ -3044,6 +3140,9 @@ function setMode(m, start = true) {
   if (start) startApp();
 }
 function updateModeSetting() {
+  document.body.classList.toggle("modus-profi", S.mode === "profi");
+  const h = $("#modeHint"); if (h) h.textContent = MODES[S.mode];
+  if ($("#stats")) renderStats();
   const a = $("#modeNow"), b = $("#btnModeSwitch");
   if (a) a.textContent = MODES[S.mode];
   if (b) b.textContent = S.mode === "profi" ? "🔤 Zum ABC-Abenteuer wechseln" : "📚 Zum Lese-Profi wechseln";
@@ -3116,6 +3215,7 @@ function init() {
   onSelect($("#btnAlbumSay"), () => { if (svOpen()) openSticker(SV.e); else albumSay(); });
   onSelect($("#btnRepeat"), () => { if (G.repeat) G.repeat(); });
   onSelect($("#btnSylHelp"), toggleSylHelp);
+  onSelect($("#btnConfirm"), toggleConfirm);
   onSelect($("#rewAgain"), () => startGame(G.game, G.level));
   onSelect($("#rewNext"), () => startGame(G.game, Math.min(3, G.level + 1)));
   onSelect($("#rewMenu"), () => goMenu());

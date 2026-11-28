@@ -860,8 +860,8 @@
 "modell": "eleven_v4"
 },
 "wort/roller": {
-"text": "Roller.",
-"text_orig": "Roller.",
+"text": "<phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>.",
 "modell": "eleven_v4"
 },
 "wort/roboter": {
@@ -27424,16 +27424,6 @@
 "text_orig": "Buchstaben-Detektiv",
 "modell": "eleven_v4"
 },
-"satz/a366df8d84": {
-"text": "Verlängere das Wort:",
-"text_orig": "Verlängere das Wort:",
-"modell": "eleven_v4"
-},
-"satz/f2a6fc7515": {
-"text": "Jetzt hörst du es besser.",
-"text_orig": "Jetzt hörst du es besser.",
-"modell": "eleven_v4"
-},
 "satz/050b59cf93": {
 "text": "Wie heißt die Einzahl?",
 "text_orig": "Wie heißt die Einzahl?",
@@ -27474,36 +27464,6 @@
 "text_orig": "s, c und h.",
 "modell": "eleven_v4"
 },
-"satz/283bfa8f73": {
-"text": "Ein langes i schreibt man meistens ie.",
-"text_orig": "Ein langes i schreibt man meistens ie.",
-"modell": "eleven_v4"
-},
-"satz/fc7fc97cca": {
-"text": "Den Laut ei schreibt man fast immer ei.",
-"text_orig": "Den Laut ei schreibt man fast immer ei.",
-"modell": "eleven_v4"
-},
-"satz/4bb022cc60": {
-"text": "Nach einem kurzen Selbstlaut folgen oft zwei gleiche Mitlaute.",
-"text_orig": "Nach einem kurzen Selbstlaut folgen oft zwei gleiche Mitlaute.",
-"modell": "eleven_v4"
-},
-"satz/e59219208d": {
-"text": "ch klingt anders als sch.",
-"text_orig": "ch klingt anders als sch.",
-"modell": "eleven_v4"
-},
-"satz/873f80e4ef": {
-"text": "Nach einem kurzen Selbstlaut schreibt man ck.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man ck.",
-"modell": "eleven_v4"
-},
-"satz/9289ab9d3d": {
-"text": "Nach einem kurzen Selbstlaut schreibt man tz.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man tz.",
-"modell": "eleven_v4"
-},
 "satz/12cf5f62bd": {
 "text": "Sprich genau:",
 "text_orig": "Sprich genau:",
@@ -27512,21 +27472,6 @@
 "satz/7fe4360c4e": {
 "text": "Man hört zuerst p und dann f.",
 "text_orig": "Man hört zuerst p und dann f.",
-"modell": "eleven_v4"
-},
-"satz/608fcd3ab5": {
-"text": "Gibt es ein verwandtes Wort mit au?",
-"text_orig": "Gibt es ein verwandtes Wort mit au?",
-"modell": "eleven_v4"
-},
-"satz/ea0ed9c502": {
-"text": "Dann schreibt man äu.",
-"text_orig": "Dann schreibt man äu.",
-"modell": "eleven_v4"
-},
-"satz/3b13a4c7ef": {
-"text": "Sonst schreibt man eu.",
-"text_orig": "Sonst schreibt man eu.",
 "modell": "eleven_v4"
 },
 "satz/d742cd7cc6": {
@@ -27549,24 +27494,9 @@
 "text_orig": "Das muss man sich merken.",
 "modell": "eleven_v4"
 },
-"satz/f498e02000": {
-"text": "Nach einem langen Selbstlaut oder nach ei, au und eu schreibt man ß.",
-"text_orig": "Nach einem langen Selbstlaut oder nach ei, au und eu schreibt man ß.",
-"modell": "eleven_v4"
-},
-"satz/18fca1f031": {
-"text": "Nach einem kurzen Selbstlaut schreibt man ss.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man ss.",
-"modell": "eleven_v4"
-},
 "satz/148266a547": {
 "text": "Ein weiches, summendes s zwischen zwei Selbstlauten schreibt man mit einem s.",
 "text_orig": "Ein weiches, summendes s zwischen zwei Selbstlauten schreibt man mit einem s.",
-"modell": "eleven_v4"
-},
-"satz/9fff1960f9": {
-"text": "Den Laut kw schreibt man qu.",
-"text_orig": "Den Laut kw schreibt man qu.",
 "modell": "eleven_v4"
 },
 "satz/9db4cc5ef3": {
@@ -27587,16 +27517,6 @@
 "satz/7cfd2df6bc": {
 "text": "Wörter wie Vogel, Vater und viel schreibt man mit v.",
 "text_orig": "Wörter wie Vogel, Vater und viel schreibt man mit v.",
-"modell": "eleven_v4"
-},
-"satz/95a5dcec7b": {
-"text": "Am Wortanfang schreibt man sp, auch wenn man schp hört.",
-"text_orig": "Am Wortanfang schreibt man sp, auch wenn man schp hört.",
-"modell": "eleven_v4"
-},
-"satz/a7f7ccd43e": {
-"text": "Am Wortanfang schreibt man st, auch wenn man scht hört.",
-"text_orig": "Am Wortanfang schreibt man st, auch wenn man scht hört.",
 "modell": "eleven_v4"
 },
 "satz/0f563b49fd": {
@@ -28670,8 +28590,8 @@
 "modell": "eleven_v4"
 },
 "wort/quark": {
-"text": "Quark.",
-"text_orig": "Quark.",
+"text": "<phoneme alphabet=\"ipa\" ph=\"kvaʁk\">Quark</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"kvaʁk\">Quark</phoneme>.",
 "modell": "eleven_v4"
 },
 "wort/fuss": {
@@ -28889,54 +28809,9 @@
 "text_orig": "Da ist ein Wort zu viel.",
 "modell": "eleven_v4"
 },
-"satz/7598ef05b3": {
-"text": "Nach einem langen Selbstlaut schreibt man ß, zum Beispiel Straße.",
-"text_orig": "Nach einem langen Selbstlaut schreibt man ß, zum Beispiel Straße.",
-"modell": "eleven_v4"
-},
-"satz/ddc2e7280a": {
-"text": "Nach einem kurzen Selbstlaut schreibt man ss, zum Beispiel Wasser.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man ss, zum Beispiel Wasser.",
-"modell": "eleven_v4"
-},
-"satz/303d486d8a": {
-"text": "Ein langes i schreibt man meistens ie, zum Beispiel Biene.",
-"text_orig": "Ein langes i schreibt man meistens ie, zum Beispiel Biene.",
-"modell": "eleven_v4"
-},
 "satz/ebfc5bb626": {
 "text": "Hier schreibt man nur ein einfaches i.",
 "text_orig": "Hier schreibt man nur ein einfaches i.",
-"modell": "eleven_v4"
-},
-"satz/0182322f77": {
-"text": "Nach einem kurzen Selbstlaut schreibt man ck, zum Beispiel Brücke.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man ck, zum Beispiel Brücke.",
-"modell": "eleven_v4"
-},
-"satz/996ed9dfcb": {
-"text": "Hier schreibt man nur k, nicht ck.",
-"text_orig": "Hier schreibt man nur k, nicht ck.",
-"modell": "eleven_v4"
-},
-"satz/922e81a4c2": {
-"text": "Nach einem kurzen Selbstlaut schreibt man tz, zum Beispiel Katze.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man tz, zum Beispiel Katze.",
-"modell": "eleven_v4"
-},
-"satz/b9a512d7ec": {
-"text": "Hier schreibt man nur z, nicht tz.",
-"text_orig": "Hier schreibt man nur z, nicht tz.",
-"modell": "eleven_v4"
-},
-"satz/8c9f2553dc": {
-"text": "Hier schreibt man äu, weil es ein verwandtes Wort mit au gibt, zum Beispiel Bäume und Baum.",
-"text_orig": "Hier schreibt man äu, weil es ein verwandtes Wort mit au gibt, zum Beispiel Bäume und Baum.",
-"modell": "eleven_v4"
-},
-"satz/060386e205": {
-"text": "Hier schreibt man eu, weil es kein verwandtes Wort mit au gibt.",
-"text_orig": "Hier schreibt man eu, weil es kein verwandtes Wort mit au gibt.",
 "modell": "eleven_v4"
 },
 "satz/f211d96495": {
@@ -28954,11 +28829,6 @@
 "text_orig": "Hier hört man zuerst p und dann f.",
 "modell": "eleven_v4"
 },
-"satz/f61bcf8722": {
-"text": "Man schreibt pf.",
-"text_orig": "Man schreibt pf.",
-"modell": "eleven_v4"
-},
 "satz/15149e31a6": {
 "text": "Den Laut sch schreibt man mit s, c und h.",
 "text_orig": "Den Laut sch schreibt man mit s, c und h.",
@@ -28967,16 +28837,6 @@
 "satz/9c77c61bfc": {
 "text": "Dieses Wort schreibt man mit v.",
 "text_orig": "Dieses Wort schreibt man mit v.",
-"modell": "eleven_v4"
-},
-"satz/9a1babc13f": {
-"text": "Die Endung lich schreibt man mit ch, zum Beispiel fröhlich.",
-"text_orig": "Die Endung lich schreibt man mit ch, zum Beispiel fröhlich.",
-"modell": "eleven_v4"
-},
-"satz/467e8a3af8": {
-"text": "Die Endung ig schreibt man mit g, zum Beispiel lustig.",
-"text_orig": "Die Endung ig schreibt man mit g, zum Beispiel lustig.",
 "modell": "eleven_v4"
 },
 "satz/e8080f5283": {
@@ -29204,24 +29064,9 @@
 "text_orig": "Lies alle drei Hinweise noch einmal genau.",
 "modell": "eleven_v4"
 },
-"satz/9aad965bed": {
-"text": "Spiel zuerst eine andere Übung, dann bekommst du Sticker für deine Rätsel.",
-"text_orig": "Spiel zuerst eine andere Übung, dann bekommst du Sticker für deine Rätsel.",
-"modell": "eleven_v4"
-},
-"satz/813f6597d5": {
-"text": "Diese Stufe gibt es ab 10 Stickern.",
-"text_orig": "Diese Stufe gibt es ab 10 Stickern.",
-"modell": "eleven_v4"
-},
 "satz/d040cd01a6": {
 "text": "Sammle weiter!",
 "text_orig": "Sammle weiter!",
-"modell": "eleven_v4"
-},
-"satz/1c01ddd1b4": {
-"text": "Diese Stufe gibt es ab 20 Stickern.",
-"text_orig": "Diese Stufe gibt es ab 20 Stickern.",
 "modell": "eleven_v4"
 },
 "satz/5e57b5a622": {
@@ -29232,11 +29077,6 @@
 "satz/af8bb1c917": {
 "text": "Gesucht ist ein Nomen.",
 "text_orig": "Gesucht ist ein Nomen.",
-"modell": "eleven_v4"
-},
-"satz/ce2ad83eba": {
-"text": "Ein Nomen ist ein Name für einen Menschen, ein Tier, ein Ding oder ein Gefühl.",
-"text_orig": "Ein Nomen ist ein Name für einen Menschen, ein Tier, ein Ding oder ein Gefühl.",
 "modell": "eleven_v4"
 },
 "satz/de894fa4fa": {
@@ -31322,6 +31162,266 @@
 "satz/4170a99d5f": {
 "text": "Ich bin die Maus.",
 "text_orig": "Ich bin die Maus.",
+"modell": "eleven_v4"
+},
+"satz/3439f4d8ff": {
+"text": "Ein langes i schreibt man meistens mit zwei Buchstaben:",
+"text_orig": "Ein langes i schreibt man meistens mit zwei Buchstaben:",
+"modell": "eleven_v4"
+},
+"satz/a6c6c41ed4": {
+"text": "i und e.",
+"text_orig": "i und e.",
+"modell": "eleven_v4"
+},
+"satz/e207a999db": {
+"text": "Den Laut ei schreibt man fast immer mit e und i.",
+"text_orig": "Den Laut ei schreibt man fast immer mit e und i.",
+"modell": "eleven_v4"
+},
+"satz/eff83f89dd": {
+"text": "Nach einem kurzen Selbstlaut schreibt man oft zwei gleiche Mitlaute.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man oft zwei gleiche Mitlaute.",
+"modell": "eleven_v4"
+},
+"satz/214550d684": {
+"text": "Das klingt wie bei ich oder Buch, nicht wie bei Schule.",
+"text_orig": "Das klingt wie bei ich oder Buch, nicht wie bei Schule.",
+"modell": "eleven_v4"
+},
+"satz/f4d57807fe": {
+"text": "Man schreibt nur c und h.",
+"text_orig": "Man schreibt nur c und h.",
+"modell": "eleven_v4"
+},
+"satz/3dc0d091ec": {
+"text": "Nach einem kurzen Selbstlaut schreibt man c und k.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man c und k.",
+"modell": "eleven_v4"
+},
+"satz/40188c107a": {
+"text": "Nach einem kurzen Selbstlaut schreibt man t und z.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man t und z.",
+"modell": "eleven_v4"
+},
+"satz/020b6e1832": {
+"text": "Gibt es ein verwandtes Wort mit a und u?",
+"text_orig": "Gibt es ein verwandtes Wort mit a und u?",
+"modell": "eleven_v4"
+},
+"satz/e96447454e": {
+"text": "Dann schreibt man ä und u.",
+"text_orig": "Dann schreibt man ä und u.",
+"modell": "eleven_v4"
+},
+"satz/3202e66855": {
+"text": "Sonst schreibt man e und u.",
+"text_orig": "Sonst schreibt man e und u.",
+"modell": "eleven_v4"
+},
+"satz/70f08eb9bd": {
+"text": "Nach einem langen Selbstlaut oder nach ei, au und eu schreibt man ein scharfes s.",
+"text_orig": "Nach einem langen Selbstlaut oder nach ei, au und eu schreibt man ein scharfes s.",
+"modell": "eleven_v4"
+},
+"satz/25e645ddc3": {
+"text": "Nach einem kurzen Selbstlaut schreibt man Doppel-s.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man Doppel-s.",
+"modell": "eleven_v4"
+},
+"satz/0c8c339f0d": {
+"text": "Den Laut kw schreibt man mit q und u.",
+"text_orig": "Den Laut kw schreibt man mit q und u.",
+"modell": "eleven_v4"
+},
+"satz/3afa80ddb9": {
+"text": "Am Wortanfang schreibt man s und p, auch wenn man schp hört.",
+"text_orig": "Am Wortanfang schreibt man s und p, auch wenn man schp hört.",
+"modell": "eleven_v4"
+},
+"satz/4441184d72": {
+"text": "Am Wortanfang schreibt man s und t, auch wenn man scht hört.",
+"text_orig": "Am Wortanfang schreibt man s und t, auch wenn man scht hört.",
+"modell": "eleven_v4"
+},
+"satz/96d3de8006": {
+"text": "Ein Wort gehört nicht dazu.",
+"text_orig": "Ein Wort gehört nicht dazu.",
+"modell": "eleven_v4"
+},
+"satz/ef4c77af3f": {
+"text": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel Straße.",
+"text_orig": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel Straße.",
+"modell": "eleven_v4"
+},
+"satz/b75ca481c4": {
+"text": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel Wasser.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel Wasser.",
+"modell": "eleven_v4"
+},
+"satz/290cfb47f7": {
+"text": "Früher hat man hier ein scharfes s geschrieben, heute schreibt man Doppel-s.",
+"text_orig": "Früher hat man hier ein scharfes s geschrieben, heute schreibt man Doppel-s.",
+"modell": "eleven_v4"
+},
+"satz/8c3b6f65ef": {
+"text": "Ein langes i schreibt man meistens mit i und e, zum Beispiel Biene.",
+"text_orig": "Ein langes i schreibt man meistens mit i und e, zum Beispiel Biene.",
+"modell": "eleven_v4"
+},
+"satz/71ce1418ce": {
+"text": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel Brücke.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel Brücke.",
+"modell": "eleven_v4"
+},
+"satz/8488728fbb": {
+"text": "Hier schreibt man nur k, ohne c.",
+"text_orig": "Hier schreibt man nur k, ohne c.",
+"modell": "eleven_v4"
+},
+"satz/5239e374ef": {
+"text": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel Katze.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel Katze.",
+"modell": "eleven_v4"
+},
+"satz/1edd52edcd": {
+"text": "Hier schreibt man nur z, ohne t.",
+"text_orig": "Hier schreibt man nur z, ohne t.",
+"modell": "eleven_v4"
+},
+"satz/93bd9fc127": {
+"text": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel Bäume und Baum.",
+"text_orig": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel Bäume und Baum.",
+"modell": "eleven_v4"
+},
+"satz/b29e6ff640": {
+"text": "Hier schreibt man e und u, weil es kein verwandtes Wort mit a und u gibt.",
+"text_orig": "Hier schreibt man e und u, weil es kein verwandtes Wort mit a und u gibt.",
+"modell": "eleven_v4"
+},
+"satz/4ce435df9a": {
+"text": "Man schreibt beide Buchstaben.",
+"text_orig": "Man schreibt beide Buchstaben.",
+"modell": "eleven_v4"
+},
+"satz/e2500d7707": {
+"text": "Am Ende schreibt man l, i, c, h, zum Beispiel fröhlich.",
+"text_orig": "Am Ende schreibt man l, i, c, h, zum Beispiel fröhlich.",
+"modell": "eleven_v4"
+},
+"satz/13f0cdcc16": {
+"text": "Am Ende schreibt man i und g, zum Beispiel lustig.",
+"text_orig": "Am Ende schreibt man i und g, zum Beispiel lustig.",
+"modell": "eleven_v4"
+},
+"satz/95b58cb3bd": {
+"text": "Früher hat man dieses Wort mit scharfem s geschrieben.",
+"text_orig": "Früher hat man dieses Wort mit scharfem s geschrieben.",
+"modell": "eleven_v4"
+},
+"satz/6c7d3b689e": {
+"text": "Heute schreibt man nach einem kurzen Selbstlaut Doppel-s.",
+"text_orig": "Heute schreibt man nach einem kurzen Selbstlaut Doppel-s.",
+"modell": "eleven_v4"
+},
+"satz/55d279c433": {
+"text": "Schau, welches Wort davor steht.",
+"text_orig": "Schau, welches Wort davor steht.",
+"modell": "eleven_v4"
+},
+"satz/18f4ca97cf": {
+"text": "Steht ein Artikel davor, ist es ein Nomen.",
+"text_orig": "Steht ein Artikel davor, ist es ein Nomen.",
+"modell": "eleven_v4"
+},
+"satz/d919cd401c": {
+"text": "Das Sticker-Rätsel gibt es ab 5 Stickern.",
+"text_orig": "Das Sticker-Rätsel gibt es ab 5 Stickern.",
+"modell": "eleven_v4"
+},
+"satz/6286cc08cf": {
+"text": "Spiel die anderen Übungen, dann bekommst du Sticker.",
+"text_orig": "Spiel die anderen Übungen, dann bekommst du Sticker.",
+"modell": "eleven_v4"
+},
+"satz/07d1ec4823": {
+"text": "Diese Stufe gibt es ab 15 Stickern.",
+"text_orig": "Diese Stufe gibt es ab 15 Stickern.",
+"modell": "eleven_v4"
+},
+"satz/236a42f30b": {
+"text": "Diese Stufe gibt es ab 30 Stickern.",
+"text_orig": "Diese Stufe gibt es ab 30 Stickern.",
+"modell": "eleven_v4"
+},
+"satz/b0dd72fad9": {
+"text": "Du hast alle Rätsel gelöst!",
+"text_orig": "Du hast alle Rätsel gelöst!",
+"modell": "eleven_v4"
+},
+"satz/1b58709ccd": {
+"text": "Alle Rätsel gelöst!",
+"text_orig": "Alle Rätsel gelöst!",
+"modell": "eleven_v4"
+},
+"satz/ec71b4b2e9": {
+"text": "Schau zuerst auf eine Antwort.",
+"text_orig": "Schau zuerst auf eine Antwort.",
+"modell": "eleven_v4"
+},
+"satz/fef1107e4d": {
+"text": "Dann schau auf OK.",
+"text_orig": "Dann schau auf OK.",
+"modell": "eleven_v4"
+},
+"satz/0a79ebedbf": {
+"text": "Du bestätigst deine Antwort jetzt mit OK.",
+"text_orig": "Du bestätigst deine Antwort jetzt mit OK.",
+"modell": "eleven_v4"
+},
+"satz/46b72f9026": {
+"text": "Deine Antwort wird jetzt sofort geprüft.",
+"text_orig": "Deine Antwort wird jetzt sofort geprüft.",
+"modell": "eleven_v4"
+},
+"satz/0714a77757": {
+"text": "Ein Nomen ist ein Name für einen Menschen, ein Tier oder ein Ding.",
+"text_orig": "Ein Nomen ist ein Name für einen Menschen, ein Tier oder ein Ding.",
+"modell": "eleven_v4"
+},
+"satz/75de4e70d8": {
+"text": "Davor passt ein Artikel:",
+"text_orig": "Davor passt ein Artikel:",
+"modell": "eleven_v4"
+},
+"satz/8bce8d4046": {
+"text": "Laufen ist hier ein Nomen, weil der Artikel das davor steht.",
+"text_orig": "Laufen ist hier ein Nomen, weil der Artikel das davor steht.",
+"modell": "eleven_v4"
+},
+"satz/5b46fd3438": {
+"text": "Lesen ist hier ein Nomen.",
+"text_orig": "Lesen ist hier ein Nomen.",
+"modell": "eleven_v4"
+},
+"satz/e72b0983cf": {
+"text": "Beim heißt bei dem, und dem ist ein Artikel.",
+"text_orig": "Beim heißt bei dem, und dem ist ein Artikel.",
+"modell": "eleven_v4"
+},
+"satz/7b2ca1fe35": {
+"text": "Grün ist hier ein Nomen, weil der Artikel das davor steht.",
+"text_orig": "Grün ist hier ein Nomen, weil der Artikel das davor steht.",
+"modell": "eleven_v4"
+},
+"satz/3cd94a7ca4": {
+"text": "Lachen ist hier ein Nomen, weil der Artikel das davor steht.",
+"text_orig": "Lachen ist hier ein Nomen, weil der Artikel das davor steht.",
+"modell": "eleven_v4"
+},
+"satz/0fd985d793": {
+"text": "Singen ist hier ein Nomen, weil der Artikel das davor steht.",
+"text_orig": "Singen ist hier ein Nomen, weil der Artikel das davor steht.",
 "modell": "eleven_v4"
 }
 }

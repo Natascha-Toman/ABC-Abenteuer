@@ -770,3 +770,34 @@ body.dark .pstory.ptexts { border-color: #4a5a85; }
 /* Sticker-Rätsel */
 .pstory.praetsel { text-align: left; font-size: calc(4.6 * var(--u)); line-height: 1.45; }
 body.dark .pwahint, body.dark .pfield .pph { color: #aeb6d4; }
+/* Lese-Profi (Rückmeldung 2, 28.11.) */
+/* Antwort bestätigen: ausgewählte Antwort markiert, OK-Knopf fest rechts unten (daneben bleibt Platz frei) */
+#stage.mitok .options, #stage.mitok .ptiles, #stage.mitok .pchips { padding-right: calc(21 * var(--w)); }
+.gaze.okbtn { position: absolute; right: calc(2 * var(--w)); bottom: calc(5 * var(--u)); width: calc(18 * var(--w)); height: calc(26 * var(--u)); z-index: 50;
+  font-size: calc(6 * var(--u)); font-weight: 700; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(1 * var(--u));
+  background: #eef0f6; border-color: #d5d9e6; opacity: .45; }
+.gaze.okbtn .ico { font-size: calc(10 * var(--u)); line-height: 1; }
+.gaze.okbtn.bereit { background: #d9f7e4; border-color: var(--green); opacity: 1; }
+.gaze.chosen { outline: calc(1 * var(--u)) solid var(--orange); outline-offset: calc(.4 * var(--u)); background: #fff4e0; }
+body.dark .gaze.chosen { background: #4a4030; }
+body.lens:not(.eye-paused) #game.active .topbar:has(#btnConfirm:not([style*="none"])) { gap: calc(3 * var(--w)); }
+body.lens:not(.eye-paused) #game.active .topbar:has(#btnConfirm:not([style*="none"])) .progress .pill { font-size: calc(3.4 * var(--u)); height: calc(6.5 * var(--u)); }
+/* Menü: dezent unten in der Mitte, welcher Bereich gerade aktiv ist */
+.adminbar { position: relative; }
+.modehint { position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(1.2 * var(--u)); font-size: calc(2.4 * var(--u)); color: var(--soft); opacity: .8; pointer-events: none; white-space: nowrap; }
+body.dark .modehint { color: #aeb6d4; }
+/* Einstellungen: nur zeigen, was zum aktiven Bereich passt */
+body.modus-profi #settings .abconly { display: none; }
+body:not(.modus-profi) #settings .profionly { display: none; }
+/* Satz bauen / Groß oder klein: bei langen Sätzen alles etwas kleiner (--pz), damit kein Wortstein unter den Rand rutscht */
+.pslot { height: calc(11 * var(--u) * var(--pz, 1)); min-width: calc(14 * var(--w) * var(--pz, 1)); font-size: calc(6 * var(--u) * var(--pz, 1)); }
+.pslots.eng .pslot { min-width: calc(9 * var(--w) * var(--pz, 1)); font-size: calc(5 * var(--u) * var(--pz, 1)); }
+.pslots { row-gap: calc(5.5 * var(--u) * var(--pz, 1)); margin-bottom: calc(4 * var(--u) * var(--pz, 1)); }
+.pword, .pchip { height: calc(13 * var(--u) * var(--pz, 1)); min-width: calc(16 * var(--w) * var(--pz, 1)); font-size: calc(6 * var(--u) * var(--pz, 1)); }
+.ptiles, .pchips { gap: calc(2 * var(--u) * var(--pz, 1)) calc(2 * var(--w)); }
+/* Sticker-Rätsel: große Bild-Knöpfe, Symbole ganz sichtbar */
+#stage:has(.praetsel) .options { height: calc(30 * var(--u)); }
+.opt.pic.prpic { font-size: calc(17 * var(--u)); line-height: 1; overflow: visible; }
+/* Wortarten Stufe 3: warum ist es ein Nomen? */
+.pwarum { font-size: calc(3.6 * var(--u)); font-weight: 700; color: var(--green); text-align: center; margin-top: calc(1 * var(--u)); }
+.pwa .pinfo { padding: 0 calc(1 * var(--w)); text-align: center; line-height: 1.2; }

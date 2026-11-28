@@ -61,7 +61,23 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
     und Semmeln.
   - Neues Spiel „Sticker-Rätsel“ statt des Sticker-Albums: Der Lese-Profi hat eine eigene Sticker-Sammlung;
     zu den eigenen Stickern gibt es Rätsel zum Lesen. Je mehr Sticker, desto mehr Rätsel und Stufen
-    (Stufe 2 ab 10, Stufe 3 ab 20 Stickern).
+    (Stufe 1 ab 5, Stufe 2 ab 15, Stufe 3 ab 30 Stickern). Im Rätsel selbst gibt es keine Sticker;
+    größere Bild-Knöpfe, die Symbole werden nicht mehr abgeschnitten.
+- Lese-Profi nach dem zweiten Ausprobieren:
+  - **Antwort bestätigen** (für die Augensteuerung): Antwort auswählen, dann mit ✔️ OK rechts unten bestätigen.
+    Standard an; umschaltbar in den Einstellungen und im Spiel mit dem Knopf ☑️ oben.
+  - Satz bauen: Bei langen Sätzen rutschten Wortsteine unter den Bildschirmrand (das gesuchte Wort fehlte) –
+    Lücken und Steine werden jetzt so weit verkleinert, dass alles sichtbar ist. Stufe 3: „Ein Wort gehört nicht dazu.“
+  - Diktat: „⌫ Wort“ steht oben neben ABC/QWERTZ.
+  - Rechtschreib-Tipps logisch gesprochen: Buchstabengruppen werden einzeln genannt („mit i und e“, „c und k“),
+    „scharfes s“ statt „es-zett“, „Doppel-s“ statt „ss“. Wer ß nach alter Rechtschreibung schreibt (Fluß),
+    bekommt das erklärt (Diktat, Richtig geschrieben?, Buchstaben-Detektiv).
+  - Wortarten: Nomen „Menschen, Tiere, Dinge – mit Artikel“ statt „Gefühle und Gedanken“; in Stufe 3 erklärt
+    Emil, wenn ein Wort nur durch den Artikel davor zum Nomen wird („Laufen ist hier ein Nomen, weil der Artikel
+    das davor steht.“).
+  - Einstellungen zeigen nur, was zum aktiven Bereich passt. Lernstand im Lese-Profi je Übung (wo noch Lernbedarf ist)
+    statt je Buchstabe. Im Menü steht unten in der Mitte dezent der aktive Bereich.
+  - Aussprache von „Roller“ und „Quark“ korrigiert.
 
 ## 4.5 – 27.11.2026
 

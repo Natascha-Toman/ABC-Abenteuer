@@ -37,8 +37,8 @@
   const FRUIT_ORANGE = '<phoneme alphabet="ipa" ph="oˈʁɑ̃ːʒə">Orange</phoneme>';
   const wordPh = t => t.replace(/\b(Rose)\b/g, w => `<phoneme alphabet="ipa" ph="${WORD_IPA[w]}">${w}</phoneme>`);
   // nur in Sätzen (Wörter und Silben haben schon ausgewählte Aufnahmen): Kamel und Roller klangen falsch (27.11.2026)
-  const SATZ_IPA = { Kamel: "kaˈmeːl", Roller: "ˈʁɔlɐ" };
-  const satzPh = t => wordPh(t).replace(/\b(Kamel|Roller)\b/g, w => `<phoneme alphabet="ipa" ph="${SATZ_IPA[w]}">${w}</phoneme>`);
+  const SATZ_IPA = { Kamel: "kaˈmeːl", Roller: "ˈʁɔlɐ", Quark: "kvaʁk" };
+  const satzPh = t => wordPh(t).replace(/\b(Kamel|Roller|Quark)\b/g, w => `<phoneme alphabet="ipa" ph="${SATZ_IPA[w]}">${w}</phoneme>`);
 
   const out = { laut: {}, name: {}, wort: {}, silben: {}, satz: [] };
   const seen = new Set();
@@ -190,7 +190,7 @@
     WORDS.forEach(w => { const mz = PROFI_MEHRZAHL[w.w]; if (!mz) return; add(4, `${EIN[w.g]} ${w.w}, viele …?`); add(4, `Viele ${mz}.`); });
     PROFI_MEHRZAHL_SCHWER.forEach(x => add(4, `Viele ${x.m}.`));
     PROFI_ARTIKEL.forEach(x => { add(4, `${x.g} ${x.w}`); if (x.teil) add(4, x.teil); });
-    [ "Buchstaben-Detektiv", "Verlängere das Wort:", "Jetzt hörst du es besser.", "Wie heißt die Einzahl?", "Das ist nicht die Einzahl.",
+    [ "Buchstaben-Detektiv", "Wie heißt die Einzahl?", "Das ist nicht die Einzahl.",
       "Sprich laut: ein …, viele … Was klingt richtig?", "Wörter auf ung, heit, keit und schaft haben immer den Artikel die.",
       "Wörter auf chen und lein haben immer den Artikel das.", "Bei zusammengesetzten Wörtern bestimmt das letzte Wort den Artikel:",
     ].concat(PROFI_LAUTE.map(g => g.tipp)).forEach(t => add(1, t));
@@ -206,6 +206,8 @@
       Object.keys(PROFI_WA_INFO).forEach(k => add(1, pWaSatz(k)));
       PROFI_WORTARTEN.forEach(a => { add(1, `${a.name}, ${a.fach}`); add(1, `Das ist ein ${a.name}, also ein ${a.fach}.`); });
       PROFI_STICKER.forEach(x => { x.r.forEach(r => add(3, r)); add(4, `Ich bin ${x.g} ${x.w}.`); });
+      // Rückmeldung 2 (28.11.): Wortarten Stufe 3 – warum ist das Wort ein Nomen?
+      PROFI_WORTART_SAETZE.forEach(s => { const w = pWaWarum(s); if (w) add(1, w); });
     }
   }
 

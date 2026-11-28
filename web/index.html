@@ -38,6 +38,7 @@
   </div>
   <div class="grid" id="menuGrid"></div>
   <div class="adminbar">
+    <span class="modehint" id="modeHint"></span>
     <button class="adminbtn" id="btnFullscreen">⛶ Vollbild</button>
     <button class="adminbtn setbtn" id="btnSettings" title="Einstellungen (für Erwachsene)" aria-label="Einstellungen">⚙<span class="lbl">Einstellungen</span></button>
   </div>
@@ -50,6 +51,7 @@
     <div class="topbtn gaze" id="btnHome" data-say="Zurück zum Menü">🏠</div>
     <div class="progress" id="progress"></div>
     <div class="topbtn gaze sylhelpbtn" id="btnSylHelp" style="display:none" data-nosay="1" title="Silben vorsagen und vorklatschen an/aus">👏<span class="strike"></span></div>
+    <div class="topbtn gaze sylhelpbtn" id="btnConfirm" style="display:none" data-nosay="1" title="Antwort mit OK bestätigen an/aus">☑️<span class="strike"></span></div>
     <div class="topbtn gaze talkbtn" data-say="Ich möchte etwas sagen">💬</div>
     <div class="topbtn gaze mutebtn" data-say="Ton" title="Ton an/aus">🔊</div>
     <div class="topbtn gaze saybtn" id="btnRepeat" data-nosay="1" title="Noch einmal vorlesen">🦉</div>
@@ -196,7 +198,7 @@
 
     <h3>🎓 Spielbereich</h3>
     <label><span>Gerade aktiv: <b id="modeNow"></b></span><button id="btnModeSwitch" type="button"></button></label>
-    <div class="note"><b>ABC-Abenteuer</b>: Buchstaben, Laute, Silben und erste Wörter. <b>Lese-Profi</b>: komplexere Lese- und Schreibübungen für etwas ältere Kinder (Sätze verstehen, Lückensätze, Diktat, Rechtschreibung, Wortarten). Gewählt wird auch auf der Startseite. Mitteil-Tafel, Einstellungen und Sticker gelten für beide.</div>
+    <div class="note"><b>ABC-Abenteuer</b>: Buchstaben, Laute, Silben und erste Wörter. <b>Lese-Profi</b>: komplexere Lese- und Schreibübungen für etwas ältere Kinder (Sätze verstehen, Lückensätze, Diktat, Rechtschreibung, Wortarten). Gewählt wird auch auf der Startseite. Mitteil-Tafel und Einstellungen gelten für beide; Sticker und Lernstand hat jeder Bereich für sich. Einstellungen, die nur einen Bereich betreffen, werden nur dort angezeigt.</div>
 
     <h3>👤 Profile (optional)</h3>
     <label><span>Profile für mehrere Kinder verwenden</span><input type="checkbox" id="setProfilesOn"></label>
@@ -221,6 +223,8 @@
     <label><span>Verweilzeit große Kacheln: <b id="valDwellBig"></b></span><input type="range" id="setDwellBigMs" min="400" max="4000" step="100"></label>
     <label><span>Verweilzeit Knöpfe oben (🏠 🔊 ⏸️ …): <b id="valDwell"></b></span><input type="range" id="setDwellMs" min="400" max="4000" step="100"></label>
     <label><span>Farbe der Blick-Markierung (Augensteuerung und Verweilen)</span><select id="setLookColor"><option value="blau">Blau (Standard)</option><option value="tuerkis">Türkis</option><option value="gruen">Grün</option><option value="orange">Orange</option><option value="lila">Lila</option><option value="rosa">Rosa</option></select></label>
+    <label class="profionly"><span>Lese-Profi: Antwort mit ✔️ OK bestätigen</span><input type="checkbox" id="setConfirm"></label>
+    <div class="note profionly">Das Kind wählt eine Antwort aus (sie wird markiert) und bestätigt sie mit dem Knopf ✔️ OK rechts unten. So kann es mit der Augensteuerung alle Antworten in Ruhe anschauen, ohne dass gleich gewertet wird. Umschalten auch im Spiel mit dem Knopf ☑️ oben. Standard: an.</div>
     <label><span>Erst zuhören, dann antworten</span><input type="checkbox" id="setSpeechPause"></label>
     <div class="note">Solange Emil die Aufgabe vorliest, lassen sich die Antworten noch nicht auswählen – so antwortet das Kind nicht aus Versehen, bevor es die Frage gehört hat. Unten links steht dann „🔊 Erst zuhören …“. Gilt nur, wenn der Ton an ist.</div>
     <label><span>Lupe für die Knöpfe oben (vergrößert sie, sobald der Blick nach oben geht)</span><input type="checkbox" id="setLens"></label>
@@ -232,14 +236,14 @@
     <label><span>Ton aus (Spiele stumm)</span><input type="checkbox" id="setMuted"></label>
     <label><span>Lautstärke: <b id="valVolume"></b></span><input type="range" id="setVolume" min="10" max="100" step="5"></label>
     <div class="note">Schnell umschalten: Lautsprecher 🔊/🔇 oben im Menü und im Spiel, oder Taste <b>F8</b>. Die Mitteil-Tafel 💬 spricht immer – auch wenn der Ton aus ist.</div>
-    <label><span>Buchstaben sprechen als</span><select id="setLetterVoice"><option value="laut">Laut – „l“, „m“, „k“ (zum Lesenlernen)</option><option value="name">Buchstabenname – „el“, „em“, „ka“</option></select></label>
+    <label class="abconly"><span>Buchstaben sprechen als</span><select id="setLetterVoice"><option value="laut">Laut – „l“, „m“, „k“ (zum Lesenlernen)</option><option value="name">Buchstabenname – „el“, „em“, „ka“</option></select></label>
     <label><span>Felder vorlesen, sobald der Blick oder die Maus darauf ruht</span><input type="checkbox" id="setHoverSay"></label>
     <label><span>Geräusche (Jubel, Plopp …)</span><input type="checkbox" id="setSfx"></label>
 
     <h3>🎨 Darstellung</h3>
     <label><span>Dunkler Hintergrund (dunkelblau – blendet weniger)</span><input type="checkbox" id="setDark"></label>
     <label><span>Schrift</span><select id="setCase"><option value="upper">GROSSBUCHSTABEN</option><option value="mixed">Groß und klein (Maus)</option><option value="lower">nur klein (maus)</option></select></label>
-    <label><span>Silben farbig markieren (beim Lesen)</span><input type="checkbox" id="setSylColor"></label>
+    <label class="abconly"><span>Silben farbig markieren (beim Lesen)</span><input type="checkbox" id="setSylColor"></label>
     <div class="nativeonly">
       <label><span>Ohne Grafikbeschleunigung starten (nur falls das Bild flackert – wirkt beim nächsten Start)</span><input type="checkbox" id="setNoGpu"></label>
     </div>
@@ -255,12 +259,13 @@
     <p><button id="btnResetLevels">Freischaltungen zurücksetzen</button></p>
 
     <h3>🎲 Einzelne Spiele</h3>
-    <label><span>Silben klatschen: Wort in Silben vorsagen und vorklatschen</span><input type="checkbox" id="setSylHelp"></label>
-    <div class="note">Ausgeschaltet fragt Emil nur „Wie viele Silben hat …?“ – das Kind spricht und klatscht selbst (gilt für alle Stufen). Umschalten auch im Spiel mit dem kleinen 👏-Knopf oben. Nach der richtigen Antwort werden die Silben weiterhin gezeigt und geklatscht.</div>
-    <label><span>Lese-Profi, Diktat: höchstens</span><select id="setDiktatMax"><option value="0">so lang wie die Stufe vorsieht</option><option value="8">8 Zeichen</option><option value="15">15 Zeichen</option><option value="25">25 Zeichen</option><option value="40">40 Zeichen</option></select></label>
-    <div class="note">Für Kinder, die mit Augensteuerung oder Kopfmaus länger zum Schreiben brauchen: Die sprachliche Schwierigkeit (Stufe) bleibt, aber die Wörter und Sätze werden nicht länger als eingestellt.</div>
-    <label><span>Ballon-Tempo</span><select id="setBalloonSpeed"><option value="0.4">sehr langsam</option><option value="0.65">langsam</option><option value="1">normal</option><option value="1.4">schnell</option></select></label>
+    <label class="abconly"><span>Silben klatschen: Wort in Silben vorsagen und vorklatschen</span><input type="checkbox" id="setSylHelp"></label>
+    <div class="note abconly">Ausgeschaltet fragt Emil nur „Wie viele Silben hat …?“ – das Kind spricht und klatscht selbst (gilt für alle Stufen). Umschalten auch im Spiel mit dem kleinen 👏-Knopf oben. Nach der richtigen Antwort werden die Silben weiterhin gezeigt und geklatscht.</div>
+    <label class="profionly"><span>Lese-Profi, Diktat: höchstens</span><select id="setDiktatMax"><option value="0">so lang wie die Stufe vorsieht</option><option value="8">8 Zeichen</option><option value="15">15 Zeichen</option><option value="25">25 Zeichen</option><option value="40">40 Zeichen</option></select></label>
+    <div class="note profionly">Für Kinder, die mit Augensteuerung oder Kopfmaus länger zum Schreiben brauchen: Die sprachliche Schwierigkeit (Stufe) bleibt, aber die Wörter und Sätze werden nicht länger als eingestellt.</div>
+    <label class="abconly"><span>Ballon-Tempo</span><select id="setBalloonSpeed"><option value="0.4">sehr langsam</option><option value="0.65">langsam</option><option value="1">normal</option><option value="1.4">schnell</option></select></label>
 
+    <div class="abconly">
     <h3>🔤 Buchstaben, die geübt werden</h3>
     <div class="letterbtns">
       <button type="button" data-preset="all">✔ Alle auswählen</button>
@@ -272,6 +277,7 @@
     <div class="letters" id="setLetters"></div>
     <div class="note" id="letterNote"></div>
     <div class="note">Mindestens 2 Buchstaben auswählen. Selbstlaute sind <b class="vowelmark">farbig</b> markiert. Neue Buchstaben einfach dazunehmen, sobald sie im Unterricht eingeführt wurden.</div>
+    </div>
 
     <h3>💬 Mitteil-Tafel</h3>
     <div class="note">Eine Zeile pro Feld: <b>Bild ; Beschriftung ; Satz, der gesprochen wird</b>. Als Bild ein Emoji (z. B. 🍎) oder <b>[schaukel]</b>. Bis zu 12 Felder.</div>
@@ -288,7 +294,7 @@
 
     <h3>📊 Lernstand</h3>
     <div id="stats"></div>
-    <p><button id="btnResetStats">Lernstand zurücksetzen</button> <button id="btnResetStickers">Sticker-Album leeren</button></p>
+    <p><button id="btnResetStats">Lernstand zurücksetzen</button> <button id="btnResetStickers">Sticker leeren</button></p>
 
     <h3>💾 Sichern &amp; Wiederherstellen</h3>
     <div class="note">Speichert alle Profile mit Lernstand, Stufen, Stickern, Einstellungen und Mitteil-Tafel in eine Datei (z. B. auf einen USB-Stick) – zum Aufbewahren oder um alles auf ein anderes Gerät mitzunehmen.</div>
