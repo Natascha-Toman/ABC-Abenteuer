@@ -20,7 +20,7 @@ ABC-Abenteuer ist ein kostenloses Lernprogramm für Kinder. Es wurde besonders m
 
 ## 🎮 Was kann ABC-Abenteuer?
 
-- **Zwei Bereiche:** *ABC-Abenteuer* mit 11 Lernspielen rund um Buchstaben, Silben, Wörter und Farben – und *Lese-Profi* mit 10 Übungen für Fortgeschrittene (Lesen und verstehen, Lückensatz, Satz bauen, Diktat, Rechtschreibung, Groß/klein, der/die/das, Mehrzahl, Wortarten)
+- **Zwei Bereiche:** *ABC-Abenteuer* mit 11 Lernspielen rund um Buchstaben, Silben, Wörter und Farben – und *Lese-Profi* mit 10 Übungen für Fortgeschrittene (Lesen und verstehen, Lückensatz, Satz bauen, Diktat, Buchstaben-Detektiv, Richtig geschrieben?, Groß/klein, der/die/das, Mehrzahl, Wortarten)
 - **Drei Schwierigkeitsstufen** zum schrittweisen Üben
 - **Augensteuerung** mit einstellbarer Verweilzeit und großen Auswahlflächen
 - **Natürliche Sprachausgabe**: Emil, die Eule, spricht Aufgaben, Rückmeldungen, Laute und Silben deutlich vor

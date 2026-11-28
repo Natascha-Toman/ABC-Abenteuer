@@ -738,3 +738,8 @@ body.dark .pfrage { color: #8fb8ff; }
 #stage:has(.pstory) .prompt .bubble { display: none; }
 .pstory { font-size: calc(4.2 * var(--u)); padding: calc(1.5 * var(--u)) calc(2.5 * var(--w)); }
 .pcol:has(.pstory) { gap: calc(1 * var(--u)); }
+/* Lese-Profi: Alltagstexte (Einladung, Speisekarte, Fahrplan …) als Karte mit Zeilen */
+.pstory.ptexts { font-size: calc(4 * var(--u)); line-height: 1.35; text-align: left; border: calc(.4 * var(--u)) solid #e3d7b4; }
+.pstory.ptexts .ptitel { font-weight: 700; font-size: calc(4.6 * var(--u)); color: var(--blue); margin-bottom: calc(.6 * var(--u)); }
+.pstory.ptexts .psatz { display: block; }
+body.dark .pstory.ptexts { border-color: #4a5a85; }

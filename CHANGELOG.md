@@ -6,21 +6,38 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 4.6 – 28.11.2026
 
 **Verbessert**
-- Lese-Profi deutlich anspruchsvoller, mit von Hand geschriebenen, altersgerechten Inhalten und weniger
-  Hilfen durch Emil:
-  - Lesen und verstehen: 16 abwechslungsreiche Geschichten (drei bis fünf Sätze) mit Fragen – auch
-    „Warum …?“ und „Wie fühlt sich …?“; nach zwei Fehlern wird der Satz mit der Antwort markiert.
-  - Lückensatz: längere Sätze; Stufe 1 Sinn, Stufe 2 richtige Form (fährt/fahren …), Stufe 3 Bindewörter,
-    Fälle und Zeiten. Es passt immer genau ein Wort (keine Farben/Größen mehr, die mehrdeutig waren).
-  - Satz bauen: jede richtige Satzstellung zählt; ab Stufe 2 liest Emil den Satz nicht mehr vor.
-  - Diktat: Groß- und Kleinschreibung und Satzzeichen zählen; Groß-Taste und Satzzeichen auf der
-    Tastatur; gezielte Hinweise (Groß/klein, Satzzeichen); schwierige Wörter, Sätze und Fragen.
+- Lese-Profi deutlich anspruchsvoller und fachlich überarbeitet: Die Stufen unterscheiden sich durch die
+  Lernanforderung, nicht nur durch die Zahl der Antworten. Es gibt immer genau eine richtige Antwort,
+  österreichische Ausdrücke (Semmel, Hausübung) werden nie als falsch gewertet.
+  - Lesen und verstehen: Stufe 1 Angaben finden, Stufe 2 Angaben verbinden, Stufe 3 schlussfolgern
+    („Warum nimmt Emma einen Regenschirm mit?“) – auch mit Alltagstexten (Einladung, Speisekarte,
+    Öffnungszeiten, Nachricht, Rezept, Veranstaltung, Fahrplan, Steckbrief). Neue Geschichten mit
+    Kindern mit Rollstuhl, Sprachcomputer oder Augensteuerung. Nach zwei Fehlern wird der Satz mit der
+    Antwort markiert.
+  - Lückensatz: Stufe 1 kurze Sätze mit Bild, Stufe 2 richtige Form, Stufe 3 Bindewörter, Fälle und
+    Zeiten; mehrdeutige Sätze überarbeitet (z. B. Jacke: denn, Spanien: flog).
+  - Satz bauen: Stufe 1 kurzer vorgelesener Satz, genau nachbauen; ab Stufe 2 zählt jede richtige
+    Satzstellung („Ein spannendes Buch liest Mia.“); Stufe 3 mit einem überflüssigen Wort.
+  - Diktat: Stufe 1 leichte Wörter, Stufe 2 schwierige Wörter, Stufe 3 Sätze und Fragen. Groß- und
+    Kleinschreibung und Satzzeichen zählen (Groß-Taste, Satzzeichen-Tasten, gezielte Hinweise).
+    Neue Einstellung „Diktat: höchstens … Zeichen“ für Kinder, die länger zum Schreiben brauchen.
+  - „Schwierige Laute“ heißt jetzt „Buchstaben-Detektiv“, mit neuen Bereichen: Doppelmitlaute,
+    Dehnungs-h, d/g/b am Wortende, i/ie, s/ss/ß, ä/äu, v, sp/st. Nach Fehlern erklärt Emil eine
+    Strategie („Verlängere das Wort: viele Hunde. Jetzt hörst du es besser.“). Falsche Optionen ergeben
+    nie ein anderes echtes Wort.
   - Richtig geschrieben?: falsche Schreibweisen sind nie ein anderes echtes Wort und sehen nie gleich aus
     (automatisch geprüft); schwierigere Wörter, Stufe 3 ohne Vorlesen.
-  - Groß oder klein: längere Sätze, Stufe 3 mit zwei Sätzen und Namenwörtern aus Tunwörtern.
-  - der/die/das, Mehrzahl, Schwierige Laute: Bilder und Ansagen nur noch in Stufe 1; schwierigere Wörter.
-  - Wortarten Stufe 3: ein markiertes Wort im Satz bestimmen (auch „das Laufen“).
-  - Die Lösung wird erst nach dem dritten Fehler gezeigt, davor gibt es passende Tipps.
+  - Groß oder klein: längere Sätze, Stufe 3 mit Satzpaaren zum Vergleichen („Ich lese gerne. Das Lesen
+    macht mir Spaß.“).
+  - der/die/das: Stufe 3 mit Regelwörtern (-ung, -heit, -keit, -schaft, -chen, -lein, zusammengesetzte
+    Wörter); Emil erklärt die passende Regel. Wörter mit zwei üblichen Artikeln (Butter, Joghurt …)
+    kommen nicht mehr vor.
+  - Einzahl – Mehrzahl: Stufen nach Bildungsart (regelmäßig, Umlaut/-er, besondere Formen), in Stufe 3
+    auch umgekehrt („die Mäuse – eine …?“).
+  - Wortarten: genauere Erklärungen (Namenwörter auch für Gefühle und Gedanken, Tunwörter auch für
+    sein und werden); Wörter wie Freude oder Angst; Stufe 3 ein markiertes Wort im Satz.
+  - Bilder und Ansagen nur noch in Stufe 1; die Lösung wird erst nach dem dritten Fehler gezeigt, davor
+    gibt es passende Tipps.
 
 ## 4.5 – 27.11.2026
 

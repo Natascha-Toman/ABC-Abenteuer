@@ -185,12 +185,18 @@
     PROFI_GESCHICHTEN.forEach(g => g.q.forEach(q => add(3, q.f)));
     PROFI_LUECKEN.forEach(x => add(3, x.t));
     PROFI_SATZBAU.forEach(x => [x.t].concat(x.alt || []).forEach(v => add(3, v)));
-    [2, 3].forEach(k => PROFI_DIKTAT[k].forEach(x => add(3, x)));
+    PROFI_DIKTAT[3].forEach(x => add(3, x));
     const EIN = { der: "Ein", die: "Eine", das: "Ein" };
     WORDS.forEach(w => { const mz = PROFI_MEHRZAHL[w.w]; if (!mz) return; add(4, `${EIN[w.g]} ${w.w}, viele …?`); add(4, `Viele ${mz}.`); });
     PROFI_MEHRZAHL_SCHWER.forEach(x => add(4, `Viele ${x.m}.`));
-    PROFI_ARTIKEL.forEach(x => add(4, `${x.g} ${x.w}`));
-    PROFI_DIKTAT[1].concat(PROFI_WOERTER, PROFI_VERBEN, PROFI_ADJEKTIVE, PROFI_ARTIKEL.map(x => x.w))
+    PROFI_ARTIKEL.forEach(x => { add(4, `${x.g} ${x.w}`); if (x.teil) add(4, x.teil); });
+    [ "Buchstaben-Detektiv", "Verlängere das Wort:", "Jetzt hörst du es besser.", "Wie heißt die Einzahl?", "Das ist nicht die Einzahl.",
+      "Sprich laut: ein …, viele … Was klingt richtig?", "Wörter auf ung, heit, keit und schaft haben immer den Artikel die.",
+      "Wörter auf chen und lein haben immer den Artikel das.", "Bei zusammengesetzten Wörtern bestimmt das letzte Wort den Artikel:",
+    ].concat(PROFI_LAUTE.map(g => g.tipp)).forEach(t => add(1, t));
+    Object.entries(PROFI_MEHRZAHL).forEach(([w, m]) => add(4, `Viele ${m}.`));
+    WORDS.filter(w => PROFI_MEHRZAHL[w.w]).concat(PROFI_MEHRZAHL_SCHWER).forEach(w => add(4, `${EIN[w.g]} ${w.w}.`));
+    PROFI_DIKTAT[1].concat(PROFI_DIKTAT[2], PROFI_WOERTER, PROFI_VERBEN, PROFI_ADJEKTIVE, PROFI_NOMEN_BEGRIFFE, PROFI_ARTIKEL.map(x => x.w))
       .forEach(x => { if (!out.wort[slug(x)]) out.wort[slug(x)] = cap(x) + "."; });
   }
 
