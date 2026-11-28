@@ -160,28 +160,38 @@
   });
 
   // ---- Lese-Profi (zweiter Modus, web/profi.js + profi-daten.js) ----
-  if (typeof PROFI_SAETZE !== "undefined") {
+  if (typeof PROFI_GESCHICHTEN !== "undefined") {
     [
       "Hallo! Ich bin Emil, die Eule. Willkommen beim Lese-Profi! Such dir eine Übung aus.",
       "Was möchtest du üben?", "Was möchtest du üben? Such dir ein Bild aus.", "ABC-Abenteuer", "Lese-Profi",
       "Lesen und verstehen", "Lückensatz", "Satz bauen", "Diktat", "Schwierige Laute", "Richtig geschrieben?",
       "Groß oder klein", "der, die, das", "Einzahl – Mehrzahl", "Wortarten",
-      "Lies die Geschichte.", "Welches Wort passt in die Lücke?", "Das passt nicht.", "Lege den Satz!", "Lege den Satz.",
-      "Welches Wort kommt jetzt?", "Schau, dieses Wort kommt jetzt.", "Schreib, was ich sage.", "Das stimmt noch nicht ganz.",
-      "Hör noch einmal.", "Schau, so schreibt man das.", "Schreib es noch einmal.", "So schreibt man das:",
-      "Welche Buchstaben fehlen?", "Welches Wort ist richtig geschrieben?", "Schau noch einmal genau.",
-      "Welche Wörter schreibt man groß?", "Welches Wort schreibt man groß?", "Dieses Wort schreibt man klein.",
-      "Welcher Artikel passt?", "Das ist nicht die Mehrzahl.", "Probier es noch einmal.",
-      "Ist das ein Namenwort oder ein Tunwort?", "Ist das ein Namenwort, ein Tunwort oder ein Wiewort?",
-      "Namenwort", "Tunwort", "Wiewort", "Das ist ein Namenwort.", "Das ist ein Tunwort.", "Das ist ein Wiewort.",
-      "Das stimmt nicht.", "Überleg noch einmal.",
-    ].forEach(t => add(1, t));
-    SENT_ANIMALS.forEach(a => add(3, `Was hat ${a.g} ${a.w}?`));
-    SENT_THINGS.forEach(d => add(3, `Wer hat ${ACC[d.g]} ${d.w}?`));
-    PROFI_SAETZE.forEach(s => add(3, s.t));
+      "Lies die Geschichte und beantworte die Frage.", "Lies noch einmal genau.", "Schau dir den markierten Satz noch einmal an.",
+      "Welches Wort passt in die Lücke?", "Das passt nicht.", "Lege den Satz.", "Bilde aus den Wörtern einen richtigen Satz.",
+      "Das passt hier noch nicht.", "Überleg: Wer tut etwas? Was passiert? Wo und wann?", "Schau, dieses Wort passt jetzt.",
+      "Schreib das Wort, das ich sage.", "Schreib den Satz, den ich sage.", "Schreib zuerst etwas.", "Das stimmt noch nicht ganz.",
+      "Fast! Achte auf die Groß- und Kleinschreibung.", "Fast! Achte auf das Satzzeichen.", "Hör noch einmal.",
+      "Schau, so schreibt man das. Schreib es noch einmal.", "So schreibt man das:",
+      "Welche Buchstaben fehlen?", "Sprich das Wort langsam:", "Welches Wort ist richtig geschrieben?", "Schau noch einmal genau.",
+      "Vergleiche die Wörter Buchstabe für Buchstabe.", "Welche Wörter schreibt man groß?", "Dieses Wort schreibt man klein.",
+      "Vor ein Namenwort passt der, die oder das.", "Denk an die Satzanfänge und an die Namenwörter. Vor ein Namenwort passt der, die oder das.",
+      "Schau, dieses Wort schreibt man groß.", "Welcher Artikel passt?", "Achte auf die Endung des Wortes.",
+      "Sprich laut: der, die oder das? Was klingt richtig?", "Wie heißt die Mehrzahl?", "Das ist nicht die Mehrzahl.",
+      "Sprich die Mehrzahl laut. Was klingt richtig?", "Ist das ein Namenwort, ein Tunwort oder ein Wiewort?",
+      "Welche Wortart hat das markierte Wort?", "Namenwort", "Tunwort", "Wiewort", "Das ist ein Namenwort.", "Das ist ein Tunwort.",
+      "Das ist ein Wiewort.", "Das stimmt nicht. Überleg noch einmal.",
+      "Tipp: Vor ein Namenwort passt der, die oder das. Ein Tunwort sagt, was man tut. Ein Wiewort sagt, wie etwas ist.",
+    ].concat(PROFI_LUECKE_HILFE.filter(Boolean)).forEach(t => add(1, t));
+    PROFI_GESCHICHTEN.forEach(g => g.q.forEach(q => add(3, q.f)));
+    PROFI_LUECKEN.forEach(x => add(3, x.t));
+    PROFI_SATZBAU.forEach(x => [x.t].concat(x.alt || []).forEach(v => add(3, v)));
+    [2, 3].forEach(k => PROFI_DIKTAT[k].forEach(x => add(3, x)));
     const EIN = { der: "Ein", die: "Eine", das: "Ein" };
     WORDS.forEach(w => { const mz = PROFI_MEHRZAHL[w.w]; if (!mz) return; add(4, `${EIN[w.g]} ${w.w}, viele …?`); add(4, `Viele ${mz}.`); });
-    PROFI_VERBEN.concat(PROFI_ADJEKTIVE).forEach(x => { if (!out.wort[slug(x)]) out.wort[slug(x)] = cap(x) + "."; });
+    PROFI_MEHRZAHL_SCHWER.forEach(x => add(4, `Viele ${x.m}.`));
+    PROFI_ARTIKEL.forEach(x => add(4, `${x.g} ${x.w}`));
+    PROFI_DIKTAT[1].concat(PROFI_WOERTER, PROFI_VERBEN, PROFI_ADJEKTIVE, PROFI_ARTIKEL.map(x => x.w))
+      .forEach(x => { if (!out.wort[slug(x)]) out.wort[slug(x)] = cap(x) + "."; });
   }
 
   document.getElementById("out").textContent = "SAMMLUNG:" + JSON.stringify(out);

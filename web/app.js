@@ -97,7 +97,7 @@ fit();
 //  Speicher & Einstellungen
 // ---------------------------------------------------------------------
 // Programmversion – bei größeren Änderungen erhöhen (erscheint auf dem Startbildschirm, in den Einstellungen und in der Anleitung)
-const APP_VERSION = "4.5", APP_DATE = "27.11.2026";
+const APP_VERSION = "4.6", APP_DATE = "28.11.2026";
 // Farben für die Blick-/Verweil-Markierung: gut sichtbar, aber nicht grell (Werte als R, G, B)
 const LOOK_COLORS = { blau: "77, 150, 255", tuerkis: "38, 166, 154", gruen: "67, 160, 71", orange: "245, 140, 40", lila: "142, 108, 200", rosa: "224, 104, 150" };
 const SETTINGS_VERSION = 8;
@@ -1349,7 +1349,7 @@ function choiceTask(t, cfg) {
         await sleep(500);
         d.classList.remove("wrong");
         d.classList.add("disabled");
-        if (errors >= 2) els.find(e => e._opt.correct).classList.add("hint");
+        if (errors >= (cfg.hintAt || 2)) els.find(e => e._opt.correct).classList.add("hint");   // Lese-Profi: später (hintAt)
         busy = false;
         const fb = cfg.onWrong ? cfg.onWrong(o, errors) : pick(ENCOURAGE);
         if (typeof fb === "function") fb(); else say(fb);

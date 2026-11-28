@@ -721,3 +721,20 @@ body.dark .ploes { color: #aeb6d4; }
 body.dark .pmz .pfeil { color: #c2cae3; }
 .prow .bigword { white-space: nowrap; font-size: calc(11 * var(--u)); }
 .pkey.fn { flex-direction: row; gap: calc(.6 * var(--w)); white-space: nowrap; }
+/* Lese-Profi (Überarbeitung): Geschichte mit markierbarem Satz, Textantworten, Groß-Taste, markiertes Wort */
+.pstory .psatz { border-radius: calc(.8 * var(--u)); padding: 0 .1em; transition: background .3s; }
+.pstory .psatz.mark { background: #ffe066; box-shadow: 0 0 0 .08em #ffe066; }
+.pstory { font-size: calc(4.6 * var(--u)); line-height: 1.5; max-width: calc(70 * var(--w)); }
+.opt.word.ptext { font-size: calc(3.8 * var(--u)); letter-spacing: 0; white-space: normal; line-height: 1.2; padding: 0 calc(1.5 * var(--w)); text-align: center; }
+.pkey.fn.on { background: #ffd34d; border-color: #e0a800; }
+.pkey.punct { background: #eef0f6; }
+.pmark { background: #ffe066; border-radius: calc(.8 * var(--u)); padding: 0 .12em; }
+body.dark .pstory { color: var(--ink); }
+.pfrage { font-size: calc(4.8 * var(--u)); font-weight: 700; color: var(--blue); text-align: center; }
+body.dark .pfrage { color: #8fb8ff; }
+.pslots.eng .pslot { min-width: calc(9 * var(--w)); font-size: calc(5 * var(--u)); }
+/* Lesen und verstehen: mehr Platz für die Geschichte – Antworten niedriger, Text etwas kleiner */
+#stage:has(.pstory) .options { height: calc(20 * var(--u)); }
+#stage:has(.pstory) .prompt .bubble { display: none; }
+.pstory { font-size: calc(4.2 * var(--u)); padding: calc(1.5 * var(--u)) calc(2.5 * var(--w)); }
+.pcol:has(.pstory) { gap: calc(1 * var(--u)); }

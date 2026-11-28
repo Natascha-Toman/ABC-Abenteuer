@@ -3,6 +3,25 @@
 Alle wichtigen Änderungen, die neueste Version steht oben.
 
 
+## 4.6 – 28.11.2026
+
+**Verbessert**
+- Lese-Profi deutlich anspruchsvoller, mit von Hand geschriebenen, altersgerechten Inhalten und weniger
+  Hilfen durch Emil:
+  - Lesen und verstehen: 16 abwechslungsreiche Geschichten (drei bis fünf Sätze) mit Fragen – auch
+    „Warum …?“ und „Wie fühlt sich …?“; nach zwei Fehlern wird der Satz mit der Antwort markiert.
+  - Lückensatz: längere Sätze; Stufe 1 Sinn, Stufe 2 richtige Form (fährt/fahren …), Stufe 3 Bindewörter,
+    Fälle und Zeiten. Es passt immer genau ein Wort (keine Farben/Größen mehr, die mehrdeutig waren).
+  - Satz bauen: jede richtige Satzstellung zählt; ab Stufe 2 liest Emil den Satz nicht mehr vor.
+  - Diktat: Groß- und Kleinschreibung und Satzzeichen zählen; Groß-Taste und Satzzeichen auf der
+    Tastatur; gezielte Hinweise (Groß/klein, Satzzeichen); schwierige Wörter, Sätze und Fragen.
+  - Richtig geschrieben?: falsche Schreibweisen sind nie ein anderes echtes Wort und sehen nie gleich aus
+    (automatisch geprüft); schwierigere Wörter, Stufe 3 ohne Vorlesen.
+  - Groß oder klein: längere Sätze, Stufe 3 mit zwei Sätzen und Namenwörtern aus Tunwörtern.
+  - der/die/das, Mehrzahl, Schwierige Laute: Bilder und Ansagen nur noch in Stufe 1; schwierigere Wörter.
+  - Wortarten Stufe 3: ein markiertes Wort im Satz bestimmen (auch „das Laufen“).
+  - Die Lösung wird erst nach dem dritten Fehler gezeigt, davor gibt es passende Tipps.
+
 ## 4.5 – 27.11.2026
 
 **Neu**
