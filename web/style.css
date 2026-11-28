@@ -743,3 +743,30 @@ body.dark .pfrage { color: #8fb8ff; }
 .pstory.ptexts .ptitel { font-weight: 700; font-size: calc(4.6 * var(--u)); color: var(--blue); margin-bottom: calc(.6 * var(--u)); }
 .pstory.ptexts .psatz { display: block; }
 body.dark .pstory.ptexts { border-color: #4a5a85; }
+/* Lese-Profi (Rückmeldung 28.11.): Satz bauen und Diktat ohne Überlappung, Wortart-Hinweise, größere Tastatur */
+#stage:has(.pslots) .prompt, #stage:has(.pkb) .prompt { flex: 0 0 auto; }
+.pslots { row-gap: calc(5.5 * var(--u)); margin-bottom: calc(4 * var(--u)); }
+.pslot { position: relative; }
+.pwahint { font-size: calc(2.8 * var(--u)); font-weight: 700; color: #9aa0b8; white-space: nowrap; letter-spacing: 0; }
+.pslot .pwahint { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: calc(.5 * var(--u)); }
+.pword, .pchip { height: calc(13 * var(--u)); }
+#stage:has(.pkb) .prompt { gap: calc(2 * var(--w)); justify-content: flex-start; }
+#stage:has(.pkb) .mascot { font-size: calc(10 * var(--u)); }
+#stage:has(.pkb) .pfield { flex: 1 1 auto; min-width: 0; max-width: calc(68 * var(--w)); overflow: hidden; }
+.pfield .pph { color: #b4b9cc; font-weight: 400; font-size: calc(4 * var(--u)); margin-left: calc(1 * var(--w)); white-space: nowrap; }
+.pfield .pbad { color: var(--red); text-decoration: underline wavy var(--red); text-underline-offset: .15em; }
+.pkbswitch { flex: 0 0 auto; height: calc(10 * var(--u)); padding: 0 calc(2 * var(--w)); font-size: calc(3.8 * var(--u)); font-weight: 700;
+  background: #e3f1ff; border-radius: calc(2 * var(--u)); display: flex; align-items: center; justify-content: center; }
+.pinfo2 { display: flex; gap: calc(4 * var(--w)); align-items: center; justify-content: center; height: calc(5.5 * var(--u)); flex-shrink: 0; }
+.pinfo2 .ploes { height: auto; }
+.pkb { gap: calc(1.2 * var(--u)); }
+.pkrow { gap: calc(.6 * var(--w)); }
+.pkey { flex: 0 0 calc(8 * var(--w)); height: calc(12.5 * var(--u)); font-size: calc(7 * var(--u)); }
+.pkey.fn { flex: 0 0 calc(12 * var(--w)); font-size: calc(4.6 * var(--u)); }
+.pkey.fn.wide { flex-basis: calc(24 * var(--w)); }
+.pkey.fn.ok { flex-basis: calc(17 * var(--w)); }
+/* Wortarten: Fachbegriff gut lesbar unter dem deutschen Begriff */
+.pwa .pfach { font-size: calc(4 * var(--u)); color: var(--blue); }
+/* Sticker-Rätsel */
+.pstory.praetsel { text-align: left; font-size: calc(4.6 * var(--u)); line-height: 1.45; }
+body.dark .pwahint, body.dark .pfield .pph { color: #aeb6d4; }

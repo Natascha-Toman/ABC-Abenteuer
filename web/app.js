@@ -208,6 +208,7 @@ sanitizeSettings(S);
 if ((SAVED.v || 1) < SETTINGS_VERSION) { S.v = SETTINGS_VERSION; save("settings", S); }
 let stats = cleanStats(load("stats", {}));
 let stickers = cleanStickers(load("stickers", []));
+let stickersProfi = cleanStickers(load("stickersProfi", []));   // eigene Sammlung des Lese-Profis (Sticker-Rätsel)
 let levels = cleanLevels(load("levels", {}));     // { spielId: { max: 1..3, good: 0..10 } }
 let recent = cleanRecent(load("recent", {}));     // zuletzt benutzte Wörter je Spiel (für Abwechslung)
 
@@ -414,7 +415,14 @@ const LV = {
 };
 Object.assign(LV, typeof PROFI_LV === "object" ? PROFI_LV : {});      // Lese-Profi (profi.js)
 const LEVEL_TEXT = ["", "leicht", "mittel", "schwer"];
-function maxLevel(id) { return S.allLevels ? 3 : ((levels[id] && levels[id].max) || 1); }
+function maxLevel(id) {
+  if (id === "p_raetsel") {                              // Sticker-Rätsel: die Stufen hängen an der Zahl der gesammelten Sticker
+    if (S.allLevels) return 3;
+    const n = stickersProfi.length;
+    return [3, 2, 1].find(l => n >= PROFI_STICKER_STUFE[l]) || 0;
+  }
+  return S.allLevels ? 3 : ((levels[id] && levels[id].max) || 1);
+}
 const stars = n => "⭐".repeat(n);
 
 // ---------------------------------------------------------------------
@@ -1203,7 +1211,7 @@ const TASKS = { anlaut: taskAnlaut, hear: taskHear, read: taskRead, write: taskW
 Object.assign(TASKS, typeof PROFI_TASKS === "object" ? PROFI_TASKS : {});
 
 function openGame(id) {
-  if (LV[id] && maxLevel(id) > 1) showLevelSelect(id);
+  if (LV[id] && (maxLevel(id) > 1 || id === "p_raetsel")) showLevelSelect(id);   // Sticker-Rätsel: immer zeigen, ab wie vielen Stickern die Stufen frei werden
   else startGame(id, 1);
 }
 function showLevelSelect(id) {
@@ -1216,10 +1224,11 @@ function showLevelSelect(id) {
   [1, 2, 3].forEach(l => {
     const d = document.createElement("div");
     d.className = "gaze" + (l > max ? " locked" : "");
-    d.innerHTML = `<div class="st">${stars(l)}${l > max ? "<br>🔒" : ""}</div><div>Stufe ${l}</div><div style="font-size:${u(3)}">${LEVEL_TEXT[l]}</div>`;
+    const rae = id === "p_raetsel", ab = rae ? PROFI_STICKER_STUFE[l] : 0;
+    d.innerHTML = `<div class="st">${stars(l)}${l > max ? "<br>🔒" : ""}</div><div>Stufe ${l}</div><div style="font-size:${u(3)}">${rae && l > 1 ? `ab ${ab} Stickern` : LEVEL_TEXT[l]}</div>`;
     d.dataset.say = l > max ? `Stufe ${l} ist noch gesperrt` : `Stufe ${l}, ${LEVEL_TEXT[l]}`;
     onSelect(d, () => l > max
-      ? say("Diese Stufe ist noch gesperrt. Schaffe erst die Stufe davor.")
+      ? say(rae ? (l === 1 ? P_MSG.raetsel.keine : l === 2 ? P_MSG.raetsel.ab10 : P_MSG.raetsel.ab20) : "Diese Stufe ist noch gesperrt. Schaffe erst die Stufe davor.")
       : startGame(id, l));
     $("#lv").appendChild(d);
   });
@@ -1348,7 +1357,7 @@ function choiceTask(t, cfg) {
         if (cfg.letter && errors === 1) stat(cfg.letter, false);
         await sleep(500);
         d.classList.remove("wrong");
-        d.classList.add("disabled");
+        if (!String(G.game).startsWith("p_")) d.classList.add("disabled");   // Lese-Profi: bleibt auswählbar
         if (errors >= (cfg.hintAt || 2)) els.find(e => e._opt.correct).classList.add("hint");   // Lese-Profi: später (hintAt)
         busy = false;
         const fb = cfg.onWrong ? cfg.onWrong(o, errors) : pick(ENCOURAGE);
@@ -2117,7 +2126,7 @@ async function finishRound(t) {
   G.repeat = null;
   const id = G.game, lvl = G.level;
   let unlocked = false;
-  if (LV[id] && !S.allLevels) {
+  if (LV[id] && !S.allLevels && id !== "p_raetsel") {
     const p = levels[id] || (levels[id] = { max: 1, good: 0 });
     if (lvl === p.max && p.max < 3 && G.errors <= 2) {
       p.good++;
@@ -2125,9 +2134,17 @@ async function finishRound(t) {
     }
     save("levels", levels);
   }
-  const s = pick(STICKERS);
-  stickers.push(s);
-  save("stickers", stickers);
+  let s;
+  if (S.mode === "profi") {                              // Lese-Profi: eigene Sammlung, neue Sticker bevorzugt
+    const neu = PROFI_STICKER.filter(x => !stickersProfi.includes(x.e));
+    s = (neu.length && Math.random() < 0.7 ? pick(neu) : pick(PROFI_STICKER)).e;
+    stickersProfi.push(s);
+    save("stickersProfi", stickersProfi);
+  } else {
+    s = pick(STICKERS);
+    stickers.push(s);
+    save("stickers", stickers);
+  }
   $("#rewardSticker").textContent = s;
   $("#rewardMsg").textContent = unlocked
     ? `Neue Stufe freigeschaltet! ${stars(lvl + 1)}`
@@ -2736,7 +2753,7 @@ function renderProfiles() {
   });
 }
 // alle gespeicherten Daten eines Profils entfernen ("default" nutzt die Speicherplätze ohne Vorsilbe)
-const PROFILE_KEYS = ["settings", "stats", "stickers", "levels", "recent", "talklearn"];
+const PROFILE_KEYS = ["settings", "stats", "stickers", "stickersProfi", "levels", "recent", "talklearn"];
 function removeProfileData(id) {
   PROFILE_KEYS.forEach(k => { try { localStorage.removeItem("abc_" + (id === "default" ? k : "p_" + id + "_" + k)); } catch (e) { storageProblem(e, k); } });
 }
@@ -2843,7 +2860,7 @@ function renderStats() {
   }).join("");
   $("#stats").innerHTML = rows
     ? `<table><tr><th>Buchstabe</th><th>auf Anhieb richtig</th><th>mit Fehler</th><th>Quote</th></tr>${rows}</table>
-       <div class="note">Buchstaben mit niedriger Quote werden in den Spielen automatisch etwas häufiger geübt. Gesammelte Sticker: ${stickers.length}</div>`
+       <div class="note">Buchstaben mit niedriger Quote werden in den Spielen automatisch etwas häufiger geübt. Gesammelte Sticker: ${stickers.length} (ABC-Abenteuer), ${stickersProfi.length} (Lese-Profi)</div>`
     : `<div class="note">Noch keine Daten.</div>`;
   $("#levelInfo").innerHTML = `<table><tr><th>Spiel</th><th>freigeschaltet</th></tr>` +
     GAMES.filter(g => LV[g.id]).map(g => `<tr><td>${g.ico} ${g.name}</td><td>${stars(maxLevel(g.id))}</td></tr>`).join("") + `</table>`;
@@ -2967,7 +2984,7 @@ function bindSettings() {
 
   $("#btnResetLevels").onclick = () => { if (confirm("Alle Stufen wieder sperren?")) { levels = {}; save("levels", levels); renderStats(); } };
   $("#btnResetStats").onclick = () => { if (confirm("Lernstand wirklich löschen?")) { stats = {}; save("stats", stats); renderStats(); } };
-  $("#btnResetStickers").onclick = () => { if (confirm("Alle Sticker löschen?")) { stickers = []; save("stickers", stickers); renderStats(); } };
+  $("#btnResetStickers").onclick = () => { if (confirm("Alle Sticker löschen (ABC-Abenteuer und Lese-Profi)?")) { stickers = []; stickersProfi = []; save("stickers", stickers); save("stickersProfi", stickersProfi); renderStats(); } };
   $("#btnSettings").onclick = () => {
     renderStats(); fillVoiceSelect();
     $("#setMuted").checked = !!S.muted; ta.value = S.talk;

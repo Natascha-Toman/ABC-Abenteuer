@@ -198,6 +198,15 @@
     WORDS.filter(w => PROFI_MEHRZAHL[w.w]).concat(PROFI_MEHRZAHL_SCHWER).forEach(w => add(4, `${EIN[w.g]} ${w.w}.`));
     PROFI_DIKTAT[1].concat(PROFI_DIKTAT[2], PROFI_WOERTER, PROFI_VERBEN, PROFI_ADJEKTIVE, PROFI_NOMEN_BEGRIFFE, PROFI_ARTIKEL.map(x => x.w))
       .forEach(x => { if (!out.wort[slug(x)]) out.wort[slug(x)] = cap(x) + "."; });
+    // Rückmeldung 28.11.: alle festen Ansagen aus profi.js (P_MSG), Wortart-Hinweise, Sticker-Rätsel
+    if (typeof P_MSG !== "undefined") {
+      const alle = o => typeof o === "string" ? add(1, o) : Object.values(o).forEach(alle);
+      alle(P_MSG);
+      PROFI_GAMES.forEach(g => add(1, g.name));
+      Object.keys(PROFI_WA_INFO).forEach(k => add(1, pWaSatz(k)));
+      PROFI_WORTARTEN.forEach(a => { add(1, `${a.name}, ${a.fach}`); add(1, `Das ist ein ${a.name}, also ein ${a.fach}.`); });
+      PROFI_STICKER.forEach(x => { x.r.forEach(r => add(3, r)); add(4, `Ich bin ${x.g} ${x.w}.`); });
+    }
   }
 
   document.getElementById("out").textContent = "SAMMLUNG:" + JSON.stringify(out);

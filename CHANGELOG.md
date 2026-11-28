@@ -38,6 +38,30 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
     sein und werden); Wörter wie Freude oder Angst; Stufe 3 ein markiertes Wort im Satz.
   - Bilder und Ansagen nur noch in Stufe 1; die Lösung wird erst nach dem dritten Fehler gezeigt, davor
     gibt es passende Tipps.
+- Lese-Profi nach dem ersten Ausprobieren weiter verbessert:
+  - Neue Reihenfolge im Menü: der/die/das, Einzahl – Mehrzahl, Groß oder klein, Wortarten, Richtig
+    geschrieben?, Buchstaben-Detektiv, Diktat, Satz bauen, Lückensatz, Lesen und verstehen, Sticker-Rätsel.
+  - Viel mehr Inhalte, damit sich weniger wiederholt: z. B. 55 Geschichten und Alltagstexte, 87 Lückensätze,
+    49 Sätze zum Bauen, 92 Diktate, 40 Sätze bei Groß oder klein.
+  - Falsch gewählte Antworten werden nicht mehr ausgegraut, sie bleiben auswählbar.
+  - Satz bauen und Diktat: dezenter Hinweis, welche Wortart als Nächstes kommt (Artikel, Nomen, Verb,
+    Präposition …); bei einem Fehler erklärt Emil, was gesucht ist und was das bedeutet.
+  - Diktat: Emil, Schreibfeld und Umschalter ABC/QWERTZ in einer Zeile (nichts überlappt), größere Tastatur
+    in allen Stufen gleich groß, neuer Knopf „⌫ Wort“. Genaue Rückmeldung (ß/ss, ie/i, mm, stummes h,
+    tz, ck, d/g/b am Wortende, ä/äu, v, sp/st, -lich/-ig, Groß/klein, Satzzeichen, Lücken), das falsche
+    Wort wird markiert. Erst nach drei Fehlern erscheint die Lösung; die eigene Antwort bleibt stehen.
+    „Schreib das Wort“ bzw. „Schreib den Satz“ passend zur Aufgabe.
+  - Groß oder klein: Emil sagt bei Fehlern, warum man das Wort klein schreibt (Verb, Adjektiv, Artikel …).
+  - Richtig geschrieben?: Hinweis, wenn nur die Groß- und Kleinschreibung nicht stimmt.
+  - Buchstaben-Detektiv: verständlichere Strategie am Wortende („Sprich die Mehrzahl: viele Hunde.“);
+    ab Stufe 2 sagt Emil das Wort nach einem Fehler noch einmal.
+  - Wortarten: Fachbegriff (Nomen, Verb, Adjektiv) groß unter dem deutschen Begriff.
+  - Texte verbessert: „Worum geht es in Bens Buch?“, „Wann fährt der nächste Bus?“, „Max“ (klang
+    englisch) heißt jetzt Moritz, „weil“ und „denn“ nie gemeinsam zur Wahl, deutlichere Bilder für Wasser
+    und Semmeln.
+  - Neues Spiel „Sticker-Rätsel“ statt des Sticker-Albums: Der Lese-Profi hat eine eigene Sticker-Sammlung;
+    zu den eigenen Stickern gibt es Rätsel zum Lesen. Je mehr Sticker, desto mehr Rätsel und Stufen
+    (Stufe 2 ab 10, Stufe 3 ab 20 Stickern).
 
 ## 4.5 – 27.11.2026
 

@@ -2,7 +2,8 @@
 //  Lese-Profi – Inhalte (nur Daten). Wird vom Programm und von stimmen\sammeln.js geladen.
 //  Neue Sätze/Wörter hier eintragen; danach  python stimmen-erzeugen.py --los  (Tondateien).
 //  Alle Inhalte sind von Hand geschrieben und so gewählt, dass immer genau EINE Antwort richtig ist.
-//  Österreichische Ausdrücke (Semmel, Schultasche, Jänner …) werden bewusst verwendet.
+//  Österreichische Ausdrücke (Semmel, Schultasche, Jause, Hausübung …) werden bewusst verwendet.
+//  Namen: nur solche, die deutsch ausgesprochen werden (kein „Max“ – klingt englisch).
 // =====================================================================
 
 // ---------------------------------------------------------------------
@@ -11,12 +12,12 @@
 //  h = Nummer des Satzes / der Zeile, in dem die Antwort steht bzw. aus dem man sie erschließt
 // ---------------------------------------------------------------------
 const PROFI_GESCHICHTEN = [
-  // Stufe 1: zwei bis drei Sätze – einzelne Angaben finden
+  // Stufe 1: zwei bis drei kurze Sätze – einzelne Angaben finden
   { stufe: 1, s: ["Lena hat heute Geburtstag.", "Sie bekommt ein rotes Fahrrad.", "Am Nachmittag kommen ihre Freunde."],
     q: [{ f: "Was bekommt Lena?", a: ["ein rotes Fahrrad", "einen kleinen Hund", "ein dickes Buch"], h: 1 },
         { f: "Wann kommen ihre Freunde?", a: ["am Nachmittag", "am Morgen", "am Abend"], h: 2 }] },
   { stufe: 1, s: ["Tom geht mit seinem Hund Bello in den Park.", "Bello rennt einem Ball hinterher.", "Danach sind beide sehr müde."],
-    q: [{ f: "Wie heißt der Hund?", a: ["Bello", "Tom", "Max"], h: 0 },
+    q: [{ f: "Wie heißt der Hund?", a: ["Bello", "Tom", "Rex"], h: 0 },
         { f: "Wohin gehen Tom und Bello?", a: ["in den Park", "in die Schule", "zum Bäcker"], h: 0 }] },
   { stufe: 1, s: ["Im Garten wächst ein großer Apfelbaum.", "Im Herbst pflückt Oma die Äpfel.", "Dann backt sie einen Apfelkuchen."],
     q: [{ f: "Wer pflückt die Äpfel?", a: ["Oma", "Opa", "der Nachbar"], h: 1 },
@@ -31,8 +32,45 @@ const PROFI_GESCHICHTEN = [
     q: [{ f: "Womit fährt Jonas zur Schule?", a: ["mit dem Bus", "mit dem Fahrrad", "mit dem Auto"], h: 0 },
         { f: "Wann kommt der Bus sonst?", a: ["um sieben Uhr", "um acht Uhr", "am Mittag"], h: 1 }] },
   { stufe: 1, s: ["Ben fährt mit seinem Rollstuhl zur Bücherei.", "Dort leiht er sich ein Buch über Dinosaurier aus."],
-    q: [{ f: "Worüber ist Bens Buch?", a: ["über Dinosaurier", "über Pferde", "über Autos"], h: 1 },
+    q: [{ f: "Worum geht es in Bens Buch?", a: ["um Dinosaurier", "um Pferde", "um Autos"], h: 1 },
         { f: "Wohin fährt Ben?", a: ["zur Bücherei", "in den Zoo", "in die Schule"], h: 0 }] },
+  { stufe: 1, s: ["Lukas hat einen kleinen Hasen.", "Der Hase heißt Hoppel.", "Er frisst am liebsten Karotten."],
+    q: [{ f: "Wie heißt der Hase?", a: ["Hoppel", "Lukas", "Bello"], h: 1 },
+        { f: "Was frisst Hoppel am liebsten?", a: ["Karotten", "Äpfel", "Salat"], h: 2 }] },
+  { stufe: 1, s: ["Heute ist Sonntag.", "Papa macht Palatschinken.", "Lea isst drei Stück."],
+    q: [{ f: "Was macht Papa?", a: ["Palatschinken", "einen Kuchen", "Kekse"], h: 1 },
+        { f: "Wie viele Palatschinken isst Lea?", a: ["drei", "zwei", "fünf"], h: 2 }] },
+  { stufe: 1, s: ["Sara geht mit Opa in den Wald.", "Dort sehen sie ein Reh.", "Das Reh läuft schnell weg."],
+    q: [{ f: "Was sehen die beiden im Wald?", a: ["ein Reh", "einen Fuchs", "einen Hasen"], h: 1 },
+        { f: "Mit wem geht Sara in den Wald?", a: ["mit Opa", "mit Oma", "mit Papa"], h: 0 }] },
+  { stufe: 1, s: ["Elif malt ein Bild.", "Sie malt eine gelbe Sonne und ein rotes Haus.", "Das Bild schenkt sie ihrer Mama."],
+    q: [{ f: "Welche Farbe hat das Haus?", a: ["rot", "gelb", "blau"], h: 1 },
+        { f: "Wem schenkt Elif das Bild?", a: ["ihrer Mama", "ihrem Opa", "ihrer Lehrerin"], h: 2 }] },
+  { stufe: 1, s: ["Im Sommer fährt Familie Berger ans Meer.", "Die Kinder bauen eine große Sandburg.", "Am Abend essen alle ein Eis."],
+    q: [{ f: "Was bauen die Kinder?", a: ["eine Sandburg", "ein Baumhaus", "einen Schneemann"], h: 1 },
+        { f: "Wann essen alle ein Eis?", a: ["am Abend", "am Morgen", "zu Mittag"], h: 2 }] },
+  { stufe: 1, s: ["Florian spielt Fußball im Verein.", "Am Samstag hat seine Mannschaft ein Spiel.", "Florian schießt zwei Tore."],
+    q: [{ f: "Wie viele Tore schießt Florian?", a: ["zwei", "eins", "drei"], h: 2 },
+        { f: "Wann ist das Spiel?", a: ["am Samstag", "am Montag", "am Sonntag"], h: 1 }] },
+  { stufe: 1, s: ["Hanna hat Bauchweh.", "Sie bleibt heute zu Hause im Bett.", "Mama kocht ihr einen Tee."],
+    q: [{ f: "Was kocht Mama?", a: ["einen Tee", "eine Suppe", "einen Kakao"], h: 2 },
+        { f: "Wo bleibt Hanna heute?", a: ["zu Hause im Bett", "in der Schule", "bei Oma"], h: 1 }] },
+  { stufe: 1, s: ["Noah fährt mit seinem Rollstuhl in den Park.", "Dort trifft er seinen Freund Ali.", "Zusammen spielen sie mit einem Ball."],
+    q: [{ f: "Wen trifft Noah im Park?", a: ["seinen Freund Ali", "seine Oma", "seinen Lehrer"], h: 1 },
+        { f: "Womit spielen die beiden?", a: ["mit einem Ball", "mit einem Drachen", "mit Karten"], h: 2 }] },
+  { stufe: 1, s: ["Es ist Winter.", "Die Kinder bauen einen Schneemann.", "Er bekommt eine Karotte als Nase."],
+    q: [{ f: "Was bauen die Kinder?", a: ["einen Schneemann", "eine Sandburg", "ein Baumhaus"], h: 1 },
+        { f: "Was ist die Nase des Schneemanns?", a: ["eine Karotte", "ein Stein", "ein Knopf"], h: 2 }] },
+  { stufe: 1, s: ["Lina hat heute ihren ersten Schultag.", "Sie hat eine neue blaue Schultasche.", "Ihre Lehrerin heißt Frau Wolf."],
+    q: [{ f: "Welche Farbe hat die Schultasche?", a: ["blau", "rot", "grün"], h: 1 },
+        { f: "Wie heißt die Lehrerin?", a: ["Frau Wolf", "Frau Lina", "Frau Huber"], h: 2 }] },
+  { stufe: 1, s: ["Ein kleiner Vogel sitzt auf dem Fensterbrett.", "Er singt ein lautes Lied.", "Die Katze schaut ihn neugierig an."],
+    q: [{ f: "Wo sitzt der Vogel?", a: ["auf dem Fensterbrett", "auf dem Dach", "im Baum"], h: 0 },
+        { f: "Wer schaut den Vogel an?", a: ["die Katze", "der Hund", "das Baby"], h: 2 }] },
+  { stufe: 1, s: ["Jakob geht mit Papa einkaufen.", "Sie kaufen Milch, Brot und Bananen.", "Jakob darf den Einkaufswagen schieben."],
+    q: [{ f: "Was darf Jakob schieben?", a: ["den Einkaufswagen", "das Fahrrad", "den Kinderwagen"], h: 2 },
+        { f: "Welches Obst kaufen sie?", a: ["Bananen", "Äpfel", "Birnen"], h: 1 }] },
+
   // Stufe 2: vier Sätze – Angaben finden und verbinden
   { stufe: 2, s: ["Am Samstag besucht Emma ihre Tante am See.", "Die beiden mieten ein kleines Ruderboot.", "In der Mitte des Sees sehen sie zwei Schwäne.", "Emma macht ein Foto für ihren Bruder."],
     q: [{ f: "Mit wem ist Emma am See?", a: ["mit ihrer Tante", "mit ihrem Bruder", "mit ihrer Oma", "mit ihrer Freundin"], h: 0 },
@@ -66,6 +104,35 @@ const PROFI_GESCHICHTEN = [
     q: [{ f: "Was bekommen die beiden am Eingang?", a: ["einen Plan", "ein Eis", "einen Luftballon", "ein Foto"], h: 1 },
         { f: "Welche Tiere besuchen sie zuerst?", a: ["die Elefanten", "die Pinguine", "die Affen", "die Löwen"], h: 2 },
         { f: "Wo essen sie ein Eis?", a: ["beim Pinguinbecken", "am Eingang", "bei den Elefanten", "zu Hause"], h: 3 }] },
+  { stufe: 2, s: ["Am Montag hat die Klasse 2a Turnen.", "Heute spielen die Kinder Völkerball.", "Leon fängt fast jeden Ball.", "Am Ende gewinnt seine Mannschaft mit zwei Punkten Vorsprung."],
+    q: [{ f: "Was spielen die Kinder?", a: ["Völkerball", "Fußball", "Fangen", "Verstecken"], h: 1 },
+        { f: "Wer fängt fast jeden Ball?", a: ["Leon", "die Lehrerin", "Lisa", "niemand"], h: 2 },
+        { f: "Wann hat die Klasse Turnen?", a: ["am Montag", "am Freitag", "jeden Tag", "am Mittwoch"], h: 0 }] },
+  { stufe: 2, s: ["Oma Rosa wohnt auf einem Bauernhof.", "Sie hat zwei Kühe, drei Ziegen und viele Hühner.", "Jeden Morgen sammelt Tim mit ihr die Eier.", "Danach trinken die beiden gemeinsam Kakao."],
+    q: [{ f: "Wie viele Ziegen hat Oma Rosa?", a: ["drei", "zwei", "vier", "keine"], h: 1 },
+        { f: "Was sammelt Tim am Morgen?", a: ["die Eier", "die Äpfel", "das Heu", "die Milch"], h: 2 },
+        { f: "Was trinken die beiden danach?", a: ["Kakao", "Tee", "Saft", "Wasser"], h: 3 }] },
+  { stufe: 2, s: ["Lara hat ihr Lieblingsbuch verloren.", "Sie sucht im Kinderzimmer und in der Küche.", "Schließlich findet ihr Hund das Buch unter dem Sofa.", "Lara gibt ihm zur Belohnung einen Knochen."],
+    q: [{ f: "Wo liegt das Buch?", a: ["unter dem Sofa", "in der Küche", "im Kinderzimmer", "im Garten"], h: 2 },
+        { f: "Wer findet das Buch?", a: ["der Hund", "Lara", "ihre Mama", "ihr Bruder"], h: 2 },
+        { f: "Was bekommt der Hund als Belohnung?", a: ["einen Knochen", "ein Buch", "einen Ball", "eine Wurst"], h: 3 }] },
+  { stufe: 2, s: ["Ali und sein Vater gehen am Sonntag wandern.", "Sie steigen auf einen hohen Berg.", "Oben essen sie ihre Jause.", "Von dort sehen sie bis zum See."],
+    q: [{ f: "Wann gehen die beiden wandern?", a: ["am Sonntag", "am Samstag", "am Montag", "in den Ferien"], h: 0 },
+        { f: "Was machen sie oben auf dem Berg?", a: ["Sie essen ihre Jause.", "Sie schwimmen im See.", "Sie schlafen ein.", "Sie bauen ein Zelt auf."], h: 2 },
+        { f: "Was sehen sie von oben?", a: ["den See", "das Meer", "ihre Schule", "einen Bären"], h: 3 }] },
+  { stufe: 2, s: ["In der Klasse gibt es ein neues Haustier.", "Es ist ein Goldfisch namens Flocke.", "Jeden Tag darf ein anderes Kind ihn füttern.", "Heute ist Sophie an der Reihe."],
+    q: [{ f: "Wie heißt der Goldfisch?", a: ["Flocke", "Sophie", "Goldi", "Blubb"], h: 1 },
+        { f: "Wer füttert Flocke heute?", a: ["Sophie", "die Lehrerin", "alle Kinder", "niemand"], h: 3 },
+        { f: "Wie oft wird Flocke gefüttert?", a: ["jeden Tag", "einmal in der Woche", "nie", "nur am Montag"], h: 2 }] },
+  { stufe: 2, s: ["Jonas steuert den Computer mit seinen Augen.", "Damit spielt er mit seiner Schwester Memory.", "Er findet die meisten Paare.", "Seine Schwester sagt: Nächstes Mal gewinne ich!"],
+    q: [{ f: "Womit steuert Jonas den Computer?", a: ["mit seinen Augen", "mit einer Maus", "mit der Tastatur", "mit seiner Stimme"], h: 0 },
+        { f: "Was spielen die beiden?", a: ["Memory", "Fußball", "Schach", "Verstecken"], h: 1 },
+        { f: "Wer findet die meisten Paare?", a: ["Jonas", "seine Schwester", "beide gleich viele", "niemand"], h: 2 }] },
+  { stufe: 2, s: ["Am Freitag ist in der Schule ein Flohmarkt.", "Mila verkauft alte Spielsachen und Bücher.", "Von dem Geld kauft sie sich ein Springseil.", "Den Rest spendet sie dem Tierheim."],
+    q: [{ f: "Was verkauft Mila?", a: ["alte Spielsachen und Bücher", "Kuchen", "Kleidung", "Blumen"], h: 1 },
+        { f: "Was kauft sie sich?", a: ["ein Springseil", "ein Buch", "einen Ball", "ein Eis"], h: 2 },
+        { f: "Wer bekommt den Rest des Geldes?", a: ["das Tierheim", "die Schule", "ihre Oma", "der Zoo"], h: 3 }] },
+
   // Stufe 3: Zusammenhänge erkennen und Schlussfolgerungen ziehen
   { stufe: 3, s: ["Emma möchte mit ihrer Freundin auf den Spielplatz gehen.", "Als sie aus dem Fenster schaut, sieht sie dunkle Wolken.", "Sie steckt einen Regenschirm in ihre Tasche."],
     q: [{ f: "Warum nimmt Emma einen Regenschirm mit?", a: ["Sie glaubt, dass es regnen könnte.", "Die Sonne scheint so stark.", "Sie möchte schwimmen gehen.", "Ihre Freundin hat Geburtstag."], h: 1 }] },
@@ -73,10 +140,10 @@ const PROFI_GESCHICHTEN = [
     q: [{ f: "Welche Jahreszeit ist es?", a: ["Winter", "Sommer", "Frühling", "Herbst"], h: 1 },
         { f: "Was wollen die Kinder am Hügel machen?", a: ["Schlitten fahren", "schwimmen", "einen Drachen steigen lassen", "Blumen pflücken"], h: 3 },
         { f: "Warum zieht Leonie ihre dicke Jacke an?", a: ["Es hat geschneit und ist kalt.", "Sie geht gleich in die Schule.", "Es regnet sehr stark.", "Ihre Jacke ist neu."], h: 1 }] },
-  { stufe: 3, s: ["Max hat für Montag ein Referat über Pinguine vorbereitet.", "Am Sonntagabend merkt er, dass sein Plakat fehlt.", "Er sucht im ganzen Haus.", "Schließlich findet seine Schwester es hinter dem Schrank.", "Max ist erleichtert und bedankt sich bei ihr."],
-    q: [{ f: "Wer findet das Plakat?", a: ["seine Schwester", "seine Mutter", "Max selbst", "sein Vater"], h: 3 },
-        { f: "Wie fühlt sich Max am Ende?", a: ["erleichtert", "wütend", "traurig", "gelangweilt"], h: 4 },
-        { f: "Warum sucht Max am Sonntagabend im ganzen Haus?", a: ["Er braucht das Plakat am Montag.", "Er hat Langeweile.", "Seine Schwester hat es versteckt.", "Er sucht seine Schultasche."], h: 1 }] },
+  { stufe: 3, s: ["Moritz hat für Montag ein Referat über Pinguine vorbereitet.", "Am Sonntagabend merkt er, dass sein Plakat fehlt.", "Er sucht im ganzen Haus.", "Schließlich findet seine Schwester es hinter dem Schrank.", "Moritz ist erleichtert und bedankt sich bei ihr."],
+    q: [{ f: "Wer findet das Plakat?", a: ["seine Schwester", "seine Mutter", "Moritz selbst", "sein Vater"], h: 3 },
+        { f: "Wie fühlt sich Moritz am Ende?", a: ["erleichtert", "wütend", "traurig", "gelangweilt"], h: 4 },
+        { f: "Warum sucht Moritz am Sonntagabend im ganzen Haus?", a: ["Er braucht das Plakat am Montag.", "Er hat Langeweile.", "Seine Schwester hat es versteckt.", "Er sucht seine Schultasche."], h: 1 }] },
   { stufe: 3, s: ["Im Zoo darf die Klasse 3b bei der Fütterung zuschauen.", "Der Tierpfleger wirft den Seelöwen Fische zu.", "Ein Seelöwe fängt jeden Fisch geschickt mit dem Maul.", "Die Kinder klatschen begeistert.", "Der Tierpfleger erzählt, dass Seelöwen jeden Tag viel Fisch fressen."],
     q: [{ f: "Was können Seelöwen besonders gut?", a: ["Fische fangen", "klettern", "singen", "graben"], h: 2 },
         { f: "Warum klatschen die Kinder?", a: ["Der Seelöwe fängt die Fische so geschickt.", "Die Pause beginnt.", "Es fängt an zu regnen.", "Der Zoo schließt."], h: 2 }] },
@@ -92,6 +159,17 @@ const PROFI_GESCHICHTEN = [
     q: [{ f: "Wie schreibt Jakob die Buchstaben?", a: ["mit seinen Augen", "mit einem Stift", "mit Kreide", "mit der Stimme"], h: 1 },
         { f: "Woran erkennt man, dass Jakob geduldig ist?", a: ["Er gibt nicht auf, obwohl es dauert.", "Er schickt ein Foto.", "Er schreibt am Abend.", "Er hat eine Oma."], h: 2 },
         { f: "Warum ist das Foto lustig?", a: ["Oma trägt einen riesigen Sonnenhut.", "Oma macht die Augen zu.", "Das Foto ist unscharf.", "Es zeigt Jakob."], h: 4 }] },
+  { stufe: 3, s: ["Paula wacht auf und schaut auf die Uhr.", "Erschrocken springt sie aus dem Bett.", "Ohne Frühstück läuft sie zur Bushaltestelle.", "Als sie ankommt, fährt der Bus gerade los."],
+    q: [{ f: "Warum erschrickt Paula?", a: ["Sie hat verschlafen.", "Sie hört ein lautes Geräusch.", "Es ist noch dunkel.", "Sie hat schlecht geträumt."], h: 0 },
+        { f: "Warum frühstückt Paula nicht?", a: ["Sie hat keine Zeit mehr.", "Sie hat keinen Hunger.", "Es gibt kein Brot.", "Sie ist krank."], h: 2 },
+        { f: "Erreicht Paula den Bus?", a: ["Nein, er fährt gerade weg.", "Ja, gerade noch.", "Ja, sie ist zu früh.", "Das steht nicht im Text."], h: 3 }] },
+  { stufe: 3, s: ["Moritz und Ella bauen im Garten ein Vogelhaus.", "Sie hängen es an einen Ast vor dem Küchenfenster.", "Jeden Morgen legen sie Körner hinein.", "Bald kommen jeden Tag Meisen und Spatzen."],
+    q: [{ f: "Warum kommen die Vögel jeden Tag?", a: ["Im Vogelhaus finden sie Futter.", "Sie wohnen in der Küche.", "Die Kinder rufen sie.", "Es ist warm im Haus."], h: 2 },
+        { f: "Was legen die Kinder ins Vogelhaus?", a: ["Körner", "Brot", "Würmer", "Blätter"], h: 2 },
+        { f: "Wo hängt das Vogelhaus?", a: ["vor dem Küchenfenster", "im Kinderzimmer", "auf dem Dach", "im Keller"], h: 1 }] },
+  { stufe: 3, s: ["Lena hat ihrer Freundin Greta versprochen, mit ihr zu spielen.", "Doch dann ruft Tim an und lädt sie ins Kino ein.", "Lena überlegt lange.", "Schließlich sagt sie Tim ab und geht zu Greta."],
+    q: [{ f: "Warum geht Lena zu Greta?", a: ["Sie hat es Greta versprochen.", "Sie mag kein Kino.", "Tim ist krank.", "Greta hat Geburtstag."], h: 0 },
+        { f: "Woran merkt man, dass Lena die Entscheidung schwerfällt?", a: ["Sie überlegt lange.", "Tim ruft an.", "Sie geht zu Greta.", "Sie mag Tim nicht."], h: 2 }] },
   // Stufe 3: Alltagstexte (titel = Überschrift, s = Zeilen)
   { stufe: 3, titel: "Einladung", s: ["Liebe Klasse 3b!", "Ich lade euch zu meinem Geburtstag ein.", "Wann: Samstag, 14. März, um 15 Uhr", "Wo: Gartenstraße 7", "Bitte bringt Badesachen mit!", "Eure Lea"],
     q: [{ f: "Wann beginnt die Feier?", a: ["um 15 Uhr", "um 14 Uhr", "um 17 Uhr", "um 7 Uhr"], h: 2 },
@@ -116,17 +194,28 @@ const PROFI_GESCHICHTEN = [
         { f: "Was kostet der Eintritt?", a: ["nichts", "5 Euro", "2 Euro", "10 Euro"], h: 2 },
         { f: "Wo spielt die Musikschule, wenn die Sonne scheint?", a: ["im Stadtpark", "im Rathaus", "in der Musikschule", "im Zoo"], h: 0 }] },
   { stufe: 3, titel: "Bus 12 – Haltestelle Schule", s: ["7:15 Uhr", "7:45 Uhr", "8:15 Uhr", "12:30 Uhr", "13:30 Uhr"],
-    q: [{ f: "Jakob ist um 7:30 Uhr an der Haltestelle. Wann fährt sein Bus?", a: ["um 7:45 Uhr", "um 7:15 Uhr", "um 8:15 Uhr", "um 12:30 Uhr"], h: 1 },
+    q: [{ f: "Jakob ist um 7:30 Uhr an der Haltestelle. Wann fährt der nächste Bus?", a: ["um 7:45 Uhr", "um 7:15 Uhr", "um 8:15 Uhr", "um 12:30 Uhr"], h: 1 },
         { f: "Wie viele Busse fahren vor 9 Uhr?", a: ["drei", "zwei", "vier", "fünf"], h: 2 }] },
   { stufe: 3, titel: "Steckbrief: Igel", s: ["Größe: etwa 25 Zentimeter", "Nahrung: Käfer, Würmer und Schnecken", "Lebensraum: Gärten, Hecken und Wälder", "Besonderheit: Er hat viele tausend Stacheln.", "Im Winter hält der Igel Winterschlaf."],
     q: [{ f: "Wovon ernährt sich der Igel?", a: ["von Käfern, Würmern und Schnecken", "von Äpfeln und Birnen", "von Gras und Blättern", "von Fischen"], h: 1 },
         { f: "Was macht der Igel im Winter?", a: ["Er hält Winterschlaf.", "Er baut ein Nest im Baum.", "Er fliegt in den Süden.", "Er sammelt Nüsse."], h: 4 }] },
+  { stufe: 3, titel: "Wetterbericht für Montag", s: ["Vormittag: Sonne, 12 Grad", "Nachmittag: Regen, 9 Grad", "Abend: Wind, 6 Grad"],
+    q: [{ f: "Wann regnet es?", a: ["am Nachmittag", "am Vormittag", "am Abend", "den ganzen Tag"], h: 1 },
+        { f: "Was solltest du am Nachmittag mitnehmen?", a: ["einen Regenschirm", "eine Sonnenbrille", "eine Badehose", "einen Schlitten"], h: 1 },
+        { f: "Wann ist es am wärmsten?", a: ["am Vormittag", "am Nachmittag", "am Abend", "in der Nacht"], h: 0 }] },
+  { stufe: 3, titel: "Bastelanleitung: Papierflieger", s: ["Du brauchst: 1 Blatt Papier", "1. Falte das Blatt in der Mitte.", "2. Knicke die oberen Ecken zur Mitte.", "3. Falte die Seiten nach unten.", "4. Wirf den Flieger vorsichtig in die Luft."],
+    q: [{ f: "Was brauchst du zum Basteln?", a: ["ein Blatt Papier", "eine Schere", "Kleber", "Farben"], h: 0 },
+        { f: "Was machst du ganz zum Schluss?", a: ["den Flieger werfen", "das Blatt in der Mitte falten", "die Ecken zur Mitte knicken", "die Seiten nach unten falten"], h: 4 }] },
+  { stufe: 3, titel: "Elternbrief: Ausflug", s: ["Liebe Eltern!", "Am Mittwoch fährt die Klasse 2b in den Tiergarten.", "Treffpunkt: 8 Uhr vor der Schule", "Bitte geben Sie Ihrem Kind eine Jause und eine Trinkflasche mit.", "Wir sind um 14 Uhr zurück."],
+    q: [{ f: "Wohin fährt die Klasse?", a: ["in den Tiergarten", "ins Museum", "ins Schwimmbad", "in den Wald"], h: 1 },
+        { f: "Wann sind die Kinder zurück?", a: ["um 14 Uhr", "um 8 Uhr", "um 12 Uhr", "am Abend"], h: 4 },
+        { f: "Was sollen die Kinder mitnehmen?", a: ["eine Jause und eine Trinkflasche", "Badesachen", "Geld", "ein Buch"], h: 3 }] },
 ];
 
 // ---------------------------------------------------------------------
 //  Lückensatz – l = Antworten (die erste ist richtig; alle anderen passen sicher NICHT)
 //  Stufe 1: Welches Wort ergibt Sinn? (kurze Sätze, mit Bild)  Stufe 2: Welche Form ist richtig?
-//  Stufe 3: Bindewörter, Fälle und Zeiten
+//  Stufe 3: Bindewörter, Fälle und Zeiten. Nie „weil“ und „denn“ zusammen (zu verwirrend).
 // ---------------------------------------------------------------------
 const PROFI_LUECKEN = [
   { stufe: 1, t: "Der Hund frisst sein Futter.", e: "🐕", l: ["Futter", "Fahrrad", "Fenster", "Lied"] },
@@ -135,18 +224,32 @@ const PROFI_LUECKEN = [
   { stufe: 1, t: "Ich putze meine Zähne.", e: "🪥", l: ["Zähne", "Wolken", "Gabeln", "Steine"] },
   { stufe: 1, t: "Der Vogel baut ein Nest.", e: "🐦", l: ["Nest", "Auto", "Sofa", "Klavier"] },
   { stufe: 1, t: "Das Baby schläft im Bett.", e: "👶", l: ["schläft", "kocht", "fliegt", "rechnet"] },
-  { stufe: 1, t: "Der Bäcker backt Semmeln.", e: "🥖", l: ["Semmeln", "Schuhe", "Steine", "Socken"] },
+  { stufe: 1, t: "Der Bäcker backt Semmeln.", e: "🧑‍🍳", l: ["Semmeln", "Schuhe", "Steine", "Socken"] },
   { stufe: 1, t: "Die Biene macht Honig.", e: "🐝", l: ["Honig", "Käse", "Brot", "Wurst"] },
   { stufe: 1, t: "Der Fisch schwimmt im Wasser.", e: "🐟", l: ["schwimmt", "läuft", "fliegt", "klettert"] },
-  { stufe: 1, t: "Ich trinke ein Glas Wasser.", e: "🥛", l: ["Wasser", "Brot", "Holz", "Sand"] },
+  { stufe: 1, t: "Ich trinke ein Glas Wasser.", e: "🚰", l: ["Wasser", "Brot", "Holz", "Sand"] },
   { stufe: 1, t: "Im Herbst fallen die Blätter.", e: "🍂", l: ["Blätter", "Autos", "Häuser", "Teller"] },
   { stufe: 1, t: "Die Katze klettert auf den Baum.", e: "🐈", l: ["klettert", "schwimmt", "liest", "bellt"] },
   { stufe: 1, t: "Ein Schmetterling hat bunte Flügel.", e: "🦋", l: ["Flügel", "Räder", "Zähne", "Hufe"] },
   { stufe: 1, t: "In der Bücherei leiht man Bücher aus.", e: "📚", l: ["Bücher", "Kühe", "Autos", "Wolken"] },
-  { stufe: 1, t: "Die Feuerwehr löscht das Feuer im Haus.", e: "🚒", l: ["löscht", "malt", "isst", "kämmt"] },
-  { stufe: 1, t: "Der Pilot landet das Flugzeug sicher auf der Landebahn.", e: "✈️", l: ["landet", "kocht", "bügelt", "strickt"] },
-  { stufe: 1, t: "Der Gärtner gießt die Blumen mit der Gießkanne.", e: "🌷", l: ["gießt", "schneidet", "pflückt", "kämmt"] },
-  { stufe: 1, t: "Mein Opa liest die Zeitung mit seiner Brille.", e: "👓", l: ["Brille", "Gabel", "Zahnbürste", "Mütze"] },
+  { stufe: 1, t: "Die Feuerwehr löscht das Feuer.", e: "🚒", l: ["löscht", "malt", "isst", "kämmt"] },
+  { stufe: 1, t: "Der Pilot fliegt das Flugzeug.", e: "✈️", l: ["fliegt", "kocht", "bügelt", "strickt"] },
+  { stufe: 1, t: "Der Gärtner gießt die Blumen.", e: "🌷", l: ["gießt", "kämmt", "liest", "bellt"] },
+  { stufe: 1, t: "Opa liest mit seiner Brille.", e: "👓", l: ["Brille", "Gabel", "Zahnbürste", "Mütze"] },
+  { stufe: 1, t: "Die Kuh gibt Milch.", e: "🐄", l: ["Milch", "Eier", "Wolle", "Honig"] },
+  { stufe: 1, t: "Das Huhn legt ein Ei.", e: "🐔", l: ["Ei", "Brot", "Haus", "Buch"] },
+  { stufe: 1, t: "Der Hase frisst eine Karotte.", e: "🐇", l: ["Karotte", "Lampe", "Gabel", "Socke"] },
+  { stufe: 1, t: "Ich schneide das Papier mit der Schere.", e: "✂️", l: ["Schere", "Gabel", "Bürste", "Mütze"] },
+  { stufe: 1, t: "Das Auto fährt auf der Straße.", e: "🚗", l: ["fährt", "schwimmt", "fliegt", "singt"] },
+  { stufe: 1, t: "Der Hund bellt laut.", e: "🐕", l: ["bellt", "miaut", "muht", "quakt"] },
+  { stufe: 1, t: "Die Ente schwimmt im Teich.", e: "🦆", l: ["schwimmt", "bellt", "liest", "kocht"] },
+  { stufe: 1, t: "Im Sommer ist es heiß.", e: "☀️", l: ["heiß", "eisig", "dunkel", "nass"] },
+  { stufe: 1, t: "Mit dem Schlüssel sperre ich die Tür auf.", e: "🔑", l: ["Schlüssel", "Löffel", "Kamm", "Pinsel"] },
+  { stufe: 1, t: "Der Affe isst eine Banane.", e: "🐒", l: ["Banane", "Schraube", "Kerze", "Socke"] },
+  { stufe: 1, t: "Die Blume braucht Wasser.", e: "🌻", l: ["Wasser", "Schuhe", "Bücher", "Steine"] },
+  { stufe: 1, t: "Im Winter trage ich Handschuhe.", e: "🧤", l: ["Handschuhe", "Sandalen", "Badehosen", "Sonnenbrillen"] },
+  { stufe: 1, t: "Der Frosch springt in den Teich.", e: "🐸", l: ["springt", "fliegt", "liest", "kocht"] },
+  { stufe: 1, t: "Ich esse die Suppe mit dem Löffel.", e: "🥣", l: ["Löffel", "Kamm", "Hammer", "Stift"] },
   { stufe: 2, t: "Meine Schwester fährt jeden Tag mit dem Fahrrad zur Schule.", l: ["fährt", "fahren", "fährst", "fahre"] },
   { stufe: 2, t: "Wir spielen nach der Schule zusammen im Park.", l: ["spielen", "spielt", "spielst", "spiele"] },
   { stufe: 2, t: "Gestern sind wir mit dem Zug nach Wien gefahren.", l: ["gefahren", "fahren", "fährt", "fuhr"] },
@@ -163,8 +266,21 @@ const PROFI_LUECKEN = [
   { stufe: 2, t: "Das Mädchen gibt ihrer Freundin ein Geschenk.", l: ["ihrer", "ihre", "ihren", "ihr"] },
   { stufe: 2, t: "Morgen fahren wir in den Urlaub.", l: ["fahren", "fahrt", "fährt", "fahre"] },
   { stufe: 2, t: "Die Vögel bauen im Frühling ihre Nester.", l: ["bauen", "baut", "baue", "gebaut"] },
-  { stufe: 3, t: "Ich ziehe eine Jacke an, weil es draußen kalt ist.", l: ["weil", "denn", "damit", "aber"] },
-  { stufe: 3, t: "Wir bleiben im Haus, denn es regnet sehr stark.", l: ["denn", "weil", "obwohl", "damit"] },
+  { stufe: 2, t: "Du liest ein spannendes Buch.", l: ["liest", "lese", "lesen", "lest"] },
+  { stufe: 2, t: "Ihr kommt heute zu uns.", l: ["kommt", "kommen", "kommst", "komme"] },
+  { stufe: 2, t: "Ich male einen bunten Regenbogen.", l: ["male", "malt", "malen", "malst"] },
+  { stufe: 2, t: "Mein Freund hat einen kleinen Hund.", l: ["einen", "ein", "einem", "eine"] },
+  { stufe: 2, t: "Wir sitzen auf der Bank.", l: ["der", "die", "den", "das"] },
+  { stufe: 2, t: "Der Hund läuft schnell zu seinem Napf.", l: ["läuft", "laufen", "läufst", "laufe"] },
+  { stufe: 2, t: "Hast du den ganzen Kuchen gegessen?", l: ["gegessen", "essen", "gegesst", "isst"] },
+  { stufe: 2, t: "Ich gebe dem Hund einen Knochen.", l: ["dem", "den", "der", "die"] },
+  { stufe: 2, t: "Die Kinder haben im Garten gespielt.", l: ["haben", "hat", "hast", "habe"] },
+  { stufe: 2, t: "Oma schenkt mir ein neues Buch.", l: ["mir", "mich", "ich", "mein"] },
+  { stufe: 2, t: "Wir haben im Wald einen Fuchs gesehen.", l: ["gesehen", "sehen", "gesieht", "sah"] },
+  { stufe: 2, t: "Ich wasche mir die Hände.", l: ["mir", "mich", "mein", "ich"] },
+  { stufe: 2, t: "Er gibt seiner Schwester ein Stück Kuchen.", l: ["seiner", "seine", "seinen", "sein"] },
+  { stufe: 2, t: "Die Katzen schlafen auf dem Sofa.", l: ["schlafen", "schläft", "schläfst", "schlafe"] },
+  { stufe: 3, t: "Ich ziehe eine Jacke an, weil es draußen kalt ist.", l: ["weil", "obwohl", "oder", "aber"] },
   { stufe: 3, t: "Obwohl Paul müde war, spielte er noch eine Runde Fußball.", l: ["Obwohl", "Damit", "Denn", "Und"] },
   { stufe: 3, t: "Nachdem wir gegessen hatten, räumten wir den Tisch ab.", l: ["Nachdem", "Denn", "Aber", "Oder"] },
   { stufe: 3, t: "Leon fragt seine Mutter, ob er ins Kino gehen darf.", l: ["ob", "dass", "denn", "als"] },
@@ -172,50 +288,115 @@ const PROFI_LUECKEN = [
   { stufe: 3, t: "Die Sonne scheint, deshalb gehen wir ins Schwimmbad.", l: ["deshalb", "weil", "obwohl", "dass"] },
   { stufe: 3, t: "Gestern haben wir einen spannenden Film gesehen.", l: ["gesehen", "sehen", "sahen", "gesieht"] },
   { stufe: 3, t: "Letzten Sommer flogen wir mit dem Flugzeug nach Spanien.", l: ["flogen", "flog", "geflogen", "fliegt"] },
-  { stufe: 3, t: "Der Junge, der neben mir sitzt, heißt Max.", l: ["der", "die", "das", "den"] },
+  { stufe: 3, t: "Der Junge, der neben mir sitzt, heißt Moritz.", l: ["der", "die", "das", "den"] },
   { stufe: 3, t: "Ich wünsche mir zum Geburtstag ein neues Fahrrad.", l: ["neues", "neuer", "neuen", "neue"] },
   { stufe: 3, t: "Wenn es morgen schneit, bauen wir einen Schneemann.", l: ["Wenn", "Als", "Ob", "Denn"] },
   { stufe: 3, t: "Mit dem schweren Rucksack konnte sie kaum gehen.", l: ["schweren", "schwerer", "schwere", "schweres"] },
+  { stufe: 3, t: "Ich putze mir die Zähne, damit sie gesund bleiben.", l: ["damit", "obwohl", "oder", "als"] },
+  { stufe: 3, t: "Lisa möchte ein Eis, aber sie hat kein Geld dabei.", l: ["aber", "weil", "damit", "ob"] },
+  { stufe: 3, t: "Möchtest du Saft oder lieber Wasser?", l: ["oder", "aber", "weil", "dass"] },
+  { stufe: 3, t: "Während Mama kocht, deckt Tim den Tisch.", l: ["Während", "Ob", "Denn", "Aber"] },
+  { stufe: 3, t: "Gestern habe ich meiner Oma einen Brief geschrieben.", l: ["geschrieben", "schreiben", "geschreibt", "schrieb"] },
+  { stufe: 3, t: "Letzte Woche gingen wir in den Zoo.", l: ["gingen", "gehen", "gegangen", "geht"] },
+  { stufe: 3, t: "Morgen werde ich meinen Freund besuchen.", l: ["werde", "wurde", "wird", "war"] },
+  { stufe: 3, t: "Das Buch, das auf dem Tisch liegt, gehört mir.", l: ["das", "der", "die", "den"] },
+  { stufe: 3, t: "Ich helfe dem alten Mann über die Straße.", l: ["alten", "alter", "altes", "alte"] },
+  { stufe: 3, t: "Das Fahrrad meines Bruders ist rot.", l: ["meines", "meinem", "meinen", "meiner"] },
+  { stufe: 3, t: "Wir freuen uns, dass du kommst.", l: ["dass", "das", "ob", "als"] },
+  { stufe: 3, t: "Als es dunkel wurde, gingen wir nach Hause.", l: ["Als", "Ob", "Denn", "Aber"] },
+  { stufe: 3, t: "Der Lehrer lobt die fleißigen Kinder.", l: ["fleißigen", "fleißige", "fleißiger", "fleißiges"] },
 ];
 // gezielte Hilfe nach dem zweiten Fehler – passend zur Art der Aufgabe
 const PROFI_LUECKE_HILFE = ["", "Lies den ganzen Satz. Welches Wort ergibt einen Sinn?",
   "Achte darauf, wer etwas tut, und auf die Endung des Wortes.", "Achte darauf, wie die Satzteile zusammenpassen."];
 
 // ---------------------------------------------------------------------
-//  Satz bauen – t = Satz, alt = weitere richtige Satzstellungen, x = Wort, das nicht dazugehört (Stufe 3)
+//  Satz bauen – t = Satz, alt = weitere richtige Satzstellungen, x = Wort, das nicht dazugehört (Stufe 3).
+//  x ist immer eine falsche Form (z. B. fährst statt fahren), damit es kein anderes Wort sinnvoll ersetzen kann.
 //  Stufe 1: kurze Sätze, Emil liest vor – genau diese Reihenfolge. Ab Stufe 2 zählt jede richtige Satzstellung.
 // ---------------------------------------------------------------------
 const PROFI_SATZBAU = [
   { stufe: 1, t: "Der Hund bellt." }, { stufe: 1, t: "Die Katze schläft." }, { stufe: 1, t: "Der Ball rollt." },
   { stufe: 1, t: "Mia liest ein Buch." }, { stufe: 1, t: "Wir spielen Fußball." }, { stufe: 1, t: "Opa kocht Suppe." },
-  { stufe: 1, t: "Ich male ein Bild." }, { stufe: 1, t: "Die Sonne scheint." },
+  { stufe: 1, t: "Ich male ein Bild." }, { stufe: 1, t: "Die Sonne scheint." }, { stufe: 1, t: "Das Baby lacht." },
+  { stufe: 1, t: "Der Vogel singt." }, { stufe: 1, t: "Papa liest die Zeitung." }, { stufe: 1, t: "Ich trinke Kakao." },
+  { stufe: 1, t: "Lena tanzt gern." }, { stufe: 1, t: "Der Zug fährt schnell." }, { stufe: 1, t: "Der Fisch schwimmt." },
+  { stufe: 1, t: "Oma backt Kekse." }, { stufe: 1, t: "Die Kinder lachen." }, { stufe: 1, t: "Tim isst einen Apfel." },
+  { stufe: 1, t: "Das Pferd läuft." }, { stufe: 1, t: "Die Blume blüht." },
   { stufe: 2, t: "Mia liest ein spannendes Buch.", alt: ["Ein spannendes Buch liest Mia."] },
   { stufe: 2, t: "Meine Oma strickt mir einen warmen Schal.",
     alt: ["Mir strickt meine Oma einen warmen Schal.", "Einen warmen Schal strickt mir meine Oma.", "Einen warmen Schal strickt meine Oma mir."] },
   { stufe: 2, t: "Am Samstag gehen wir ins Schwimmbad.", alt: ["Wir gehen am Samstag ins Schwimmbad.", "Ins Schwimmbad gehen wir am Samstag."] },
   { stufe: 2, t: "Tim schenkt seiner Schwester ein Buch.", alt: ["Seiner Schwester schenkt Tim ein Buch.", "Ein Buch schenkt Tim seiner Schwester."] },
   { stufe: 2, t: "Nach der Schule spielen die Kinder Fußball.", alt: ["Die Kinder spielen nach der Schule Fußball.", "Fußball spielen die Kinder nach der Schule."] },
-  { stufe: 2, t: "Der Bäcker backt am Morgen frische Semmeln.", alt: ["Am Morgen backt der Bäcker frische Semmeln.", "Frische Semmeln backt der Bäcker am Morgen."] },
-  { stufe: 2, t: "Im Zoo sehen wir einen großen Elefanten.", alt: ["Wir sehen im Zoo einen großen Elefanten.", "Einen großen Elefanten sehen wir im Zoo."] },
+  { stufe: 2, t: "Der Bäcker backt am Morgen frische Semmeln.",
+    alt: ["Am Morgen backt der Bäcker frische Semmeln.", "Frische Semmeln backt der Bäcker am Morgen.", "Der Bäcker backt frische Semmeln am Morgen."] },
+  { stufe: 2, t: "Im Zoo sehen wir einen großen Elefanten.",
+    alt: ["Wir sehen im Zoo einen großen Elefanten.", "Einen großen Elefanten sehen wir im Zoo.", "Wir sehen einen großen Elefanten im Zoo."] },
   { stufe: 2, t: "Heute Abend kochen wir gemeinsam Suppe.",
     alt: ["Wir kochen heute Abend gemeinsam Suppe.", "Gemeinsam kochen wir heute Abend Suppe.", "Suppe kochen wir heute Abend gemeinsam."] },
-  { stufe: 3, t: "Am Wochenende fahren wir mit dem Zug zu meiner Oma.", x: "Fahrrad",
+  { stufe: 2, t: "Lisa trinkt am Morgen warmen Kakao.", alt: ["Am Morgen trinkt Lisa warmen Kakao.", "Warmen Kakao trinkt Lisa am Morgen."] },
+  { stufe: 2, t: "Der Hund spielt im Garten mit dem Ball.",
+    alt: ["Im Garten spielt der Hund mit dem Ball.", "Mit dem Ball spielt der Hund im Garten.", "Der Hund spielt mit dem Ball im Garten."] },
+  { stufe: 2, t: "Opa erzählt uns eine lustige Geschichte.",
+    alt: ["Uns erzählt Opa eine lustige Geschichte.", "Eine lustige Geschichte erzählt uns Opa.", "Eine lustige Geschichte erzählt Opa uns."] },
+  { stufe: 2, t: "Im Winter bauen wir einen Schneemann.", alt: ["Wir bauen im Winter einen Schneemann.", "Einen Schneemann bauen wir im Winter."] },
+  { stufe: 2, t: "Die Katze schläft auf dem warmen Sofa.", alt: ["Auf dem warmen Sofa schläft die Katze."] },
+  { stufe: 2, t: "Am Nachmittag besucht Ben seinen Freund.",
+    alt: ["Ben besucht am Nachmittag seinen Freund.", "Seinen Freund besucht Ben am Nachmittag.", "Ben besucht seinen Freund am Nachmittag."] },
+  { stufe: 2, t: "Mama kauft im Supermarkt frisches Obst.",
+    alt: ["Im Supermarkt kauft Mama frisches Obst.", "Frisches Obst kauft Mama im Supermarkt.", "Mama kauft frisches Obst im Supermarkt."] },
+  { stufe: 2, t: "Heute fahren wir mit dem Bus in die Stadt.",
+    alt: ["Wir fahren heute mit dem Bus in die Stadt.", "Mit dem Bus fahren wir heute in die Stadt.", "In die Stadt fahren wir heute mit dem Bus."] },
+  { stufe: 3, t: "Am Wochenende fahren wir mit dem Zug zu meiner Oma.", x: "fährst",
     alt: ["Wir fahren am Wochenende mit dem Zug zu meiner Oma.", "Mit dem Zug fahren wir am Wochenende zu meiner Oma.",
-          "Zu meiner Oma fahren wir am Wochenende mit dem Zug."] },
-  { stufe: 3, t: "In den Ferien haben wir am Meer eine Sandburg gebaut.", x: "Schnee",
+          "Zu meiner Oma fahren wir am Wochenende mit dem Zug.", "Wir fahren mit dem Zug am Wochenende zu meiner Oma.",
+          "Am Wochenende fahren wir zu meiner Oma mit dem Zug."] },
+  { stufe: 3, t: "In den Ferien haben wir am Meer eine Sandburg gebaut.", x: "baute",
     alt: ["Wir haben in den Ferien am Meer eine Sandburg gebaut.", "Am Meer haben wir in den Ferien eine Sandburg gebaut.",
-          "Eine Sandburg haben wir in den Ferien am Meer gebaut."] },
-  { stufe: 3, t: "Jeden Morgen putzt Lena vor dem Frühstück ihre Zähne.", x: "Abend",
+          "Eine Sandburg haben wir in den Ferien am Meer gebaut.", "Wir haben am Meer in den Ferien eine Sandburg gebaut."] },
+  { stufe: 3, t: "Jeden Morgen putzt Lena vor dem Frühstück ihre Zähne.", x: "putzen",
     alt: ["Lena putzt jeden Morgen vor dem Frühstück ihre Zähne.", "Vor dem Frühstück putzt Lena jeden Morgen ihre Zähne.",
-          "Ihre Zähne putzt Lena jeden Morgen vor dem Frühstück."] },
+          "Ihre Zähne putzt Lena jeden Morgen vor dem Frühstück.", "Lena putzt vor dem Frühstück jeden Morgen ihre Zähne.",
+          "Jeden Morgen putzt Lena ihre Zähne vor dem Frühstück."] },
   { stufe: 3, t: "Gestern hat unser Hund einen Knochen im Garten vergraben.", x: "morgen",
     alt: ["Unser Hund hat gestern einen Knochen im Garten vergraben.", "Im Garten hat unser Hund gestern einen Knochen vergraben.",
-          "Einen Knochen hat unser Hund gestern im Garten vergraben."] },
-  { stufe: 3, t: "Im Herbst sammeln die Eichhörnchen Nüsse für den Winter.", x: "Sommer",
+          "Einen Knochen hat unser Hund gestern im Garten vergraben.", "Gestern hat unser Hund im Garten einen Knochen vergraben.",
+          "Unser Hund hat gestern im Garten einen Knochen vergraben."] },
+  { stufe: 3, t: "Im Herbst sammeln die Eichhörnchen Nüsse für den Winter.", x: "sammelt",
     alt: ["Die Eichhörnchen sammeln im Herbst Nüsse für den Winter.", "Nüsse sammeln die Eichhörnchen im Herbst für den Winter.",
-          "Für den Winter sammeln die Eichhörnchen im Herbst Nüsse."] },
-  { stufe: 3, t: "Nach dem Abendessen liest Papa uns eine Geschichte vor.", x: "Frühstück",
-    alt: ["Papa liest uns nach dem Abendessen eine Geschichte vor.", "Eine Geschichte liest Papa uns nach dem Abendessen vor."] },
+          "Für den Winter sammeln die Eichhörnchen im Herbst Nüsse.", "Im Herbst sammeln die Eichhörnchen für den Winter Nüsse.",
+          "Die Eichhörnchen sammeln im Herbst für den Winter Nüsse."] },
+  { stufe: 3, t: "Nach dem Abendessen liest Papa uns eine Geschichte vor.", x: "lesen",
+    alt: ["Papa liest uns nach dem Abendessen eine Geschichte vor.", "Eine Geschichte liest Papa uns nach dem Abendessen vor.",
+          "Nach dem Abendessen liest uns Papa eine Geschichte vor.", "Uns liest Papa nach dem Abendessen eine Geschichte vor."] },
+  { stufe: 3, t: "Nach der Schule hilft Jonas seiner Oma im Garten.", x: "hilfst",
+    alt: ["Jonas hilft nach der Schule seiner Oma im Garten.", "Jonas hilft seiner Oma nach der Schule im Garten.",
+          "Seiner Oma hilft Jonas nach der Schule im Garten.", "Im Garten hilft Jonas nach der Schule seiner Oma.",
+          "Nach der Schule hilft Jonas im Garten seiner Oma."] },
+  { stufe: 3, t: "Am Abend hat Mia ihrem Opa einen langen Brief geschrieben.", x: "schreibt",
+    alt: ["Mia hat am Abend ihrem Opa einen langen Brief geschrieben.", "Mia hat ihrem Opa am Abend einen langen Brief geschrieben.",
+          "Ihrem Opa hat Mia am Abend einen langen Brief geschrieben.", "Einen langen Brief hat Mia am Abend ihrem Opa geschrieben.",
+          "Mia hat ihrem Opa einen langen Brief am Abend geschrieben."] },
+  { stufe: 3, t: "Im Sommer schwimmen die Kinder jeden Tag im See.", x: "schwimmt",
+    alt: ["Die Kinder schwimmen im Sommer jeden Tag im See.", "Jeden Tag schwimmen die Kinder im Sommer im See.",
+          "Im See schwimmen die Kinder im Sommer jeden Tag.", "Die Kinder schwimmen jeden Tag im Sommer im See."] },
+  { stufe: 3, t: "Am Nachmittag spielen die Kinder im Park Verstecken.", x: "spielt",
+    alt: ["Die Kinder spielen am Nachmittag im Park Verstecken.", "Im Park spielen die Kinder am Nachmittag Verstecken.",
+          "Verstecken spielen die Kinder am Nachmittag im Park.", "Die Kinder spielen im Park am Nachmittag Verstecken.",
+          "Am Nachmittag spielen die Kinder Verstecken im Park."] },
+  { stufe: 3, t: "Zum Geburtstag hat Oma mir ein spannendes Buch geschenkt.", x: "schenkst",
+    alt: ["Oma hat mir zum Geburtstag ein spannendes Buch geschenkt.", "Ein spannendes Buch hat Oma mir zum Geburtstag geschenkt.",
+          "Zum Geburtstag hat mir Oma ein spannendes Buch geschenkt.", "Mir hat Oma zum Geburtstag ein spannendes Buch geschenkt.",
+          "Oma hat mir ein spannendes Buch zum Geburtstag geschenkt."] },
+  { stufe: 3, t: "Jeden Abend liest Lena ihrem kleinen Bruder ein Märchen vor.", x: "lest",
+    alt: ["Lena liest jeden Abend ihrem kleinen Bruder ein Märchen vor.", "Lena liest ihrem kleinen Bruder jeden Abend ein Märchen vor.",
+          "Ihrem kleinen Bruder liest Lena jeden Abend ein Märchen vor.", "Ein Märchen liest Lena jeden Abend ihrem kleinen Bruder vor.",
+          "Jeden Abend liest Lena ein Märchen ihrem kleinen Bruder vor."] },
+  { stufe: 3, t: "Morgen besuchen wir mit unserer Klasse das Museum.", x: "besucht",
+    alt: ["Wir besuchen morgen mit unserer Klasse das Museum.", "Mit unserer Klasse besuchen wir morgen das Museum.",
+          "Das Museum besuchen wir morgen mit unserer Klasse.", "Wir besuchen mit unserer Klasse morgen das Museum.",
+          "Morgen besuchen wir das Museum mit unserer Klasse.", "Wir besuchen morgen das Museum mit unserer Klasse."] },
 ];
 
 // ---------------------------------------------------------------------
@@ -223,13 +404,18 @@ const PROFI_SATZBAU = [
 //  (Groß/klein und Satzzeichen zählen; die höchste Länge lässt sich in den Einstellungen begrenzen)
 // ---------------------------------------------------------------------
 const PROFI_DIKTAT = {
-  1: ["Ball", "Haus", "Maus", "Nase", "Hase", "Blume", "malen", "lesen", "Hund", "Sofa", "rot", "Kuh", "Mond", "Oma", "Tomate", "rufen"],
+  1: ["Ball", "Haus", "Maus", "Nase", "Hase", "Blume", "malen", "lesen", "Hund", "Sofa", "rot", "Kuh", "Mond", "Oma", "Tomate", "rufen",
+      "Auto", "Baum", "Kind", "Tisch", "Fisch", "Sonne", "Hose", "Igel", "Mama", "Papa", "laufen", "Brot", "Wolke", "Esel", "Dose", "Hut"],
   2: ["Fahrrad", "Schmetterling", "Geburtstag", "Kühlschrank", "Frühstück", "Eichhörnchen", "gefährlich", "schwimmen", "Straße",
-      "Zahnbürste", "springen", "Fenster", "Brücke", "Spielplatz", "verstecken", "Regenschirm", "fröhlich", "schreiben"],
-  3: ["Wer ist da?", "Ich bin müde.", "Wo ist Mia?", "Der Hund bellt laut.", "Wir spielen Fußball.", "Ich esse gern Äpfel.", "Mama kocht Suppe.", "Lisa malt ein Bild.",
-      "Wo ist mein Ball?", "Kommst du mit?", "Der Zug fährt schnell.", "Am Montag fahren wir mit dem Bus zur Schule.",
-      "Hast du schon deine Hausübung gemacht?", "Im Sommer gehen wir oft ins Schwimmbad.", "Warum ist der Himmel blau?",
-      "Mein Bruder spielt am Nachmittag Fußball.", "Im Herbst fallen bunte Blätter von den Bäumen."],
+      "Zahnbürste", "springen", "Fenster", "Brücke", "Spielplatz", "verstecken", "Regenschirm", "fröhlich", "schreiben",
+      "Fußball", "Wasser", "Schlüssel", "Taschenlampe", "Weihnachten", "Glocke", "Katze", "Zucker", "Mütze", "Vogel", "Biene",
+      "fahren", "Zahn", "Stuhl"],
+  3: ["Wer ist da?", "Ich bin müde.", "Wo ist Mia?", "Ich bin da.", "Wo ist Papa?", "Mia lacht laut.", "Der Ball ist rot.",
+      "Kommst du heute?", "Ich mag Katzen.", "Der Hund bellt laut.", "Wir spielen Fußball.", "Ich esse gern Äpfel.",
+      "Mama kocht Suppe.", "Lisa malt ein Bild.", "Wo ist mein Ball?", "Kommst du mit?", "Der Zug fährt schnell.",
+      "Wir spielen im Park.", "Wann kommt der Bus?", "Ich habe einen Hund.", "Oma backt einen Kuchen.", "Die Sonne scheint heute.",
+      "Am Montag fahren wir mit dem Bus zur Schule.", "Hast du schon deine Hausübung gemacht?", "Im Sommer gehen wir oft ins Schwimmbad.",
+      "Warum ist der Himmel blau?", "Mein Bruder spielt am Nachmittag Fußball.", "Im Herbst fallen bunte Blätter von den Bäumen."],
 };
 
 // ---------------------------------------------------------------------
@@ -243,12 +429,28 @@ const PROFI_GROSS = [
   { stufe: 1, t: "Ein großer Vogel sitzt auf dem Dach." },
   { stufe: 1, t: "Der Bäcker verkauft frische Semmeln." },
   { stufe: 1, t: "Wir fahren mit dem Zug in die Stadt." },
+  { stufe: 1, t: "Die Kinder spielen im Garten." },
+  { stufe: 1, t: "Mein Papa trinkt gern Tee." },
+  { stufe: 1, t: "Der Hase frisst eine Karotte." },
+  { stufe: 1, t: "Wir lesen ein Buch in der Schule." },
+  { stufe: 1, t: "Mein Bruder isst gern Nudeln." },
+  { stufe: 1, t: "Die Ente schwimmt im Teich." },
+  { stufe: 1, t: "Oma strickt einen warmen Schal." },
+  { stufe: 1, t: "Das Pferd frisst frisches Heu." },
   { stufe: 2, t: "Meine Schwester trinkt jeden Morgen eine Tasse heißen Kakao." },
   { stufe: 2, t: "Am Wochenende besuchen wir den Zoo und sehen die Giraffen." },
   { stufe: 2, t: "In den Ferien fahren meine Eltern mit uns ans Meer." },
   { stufe: 2, t: "Der freundliche Busfahrer wartet an der Haltestelle auf die Kinder." },
   { stufe: 2, t: "Mein Opa repariert das kaputte Fahrrad in der Garage." },
   { stufe: 2, t: "Die mutige Feuerwehrfrau rettet die Katze vom Baum." },
+  { stufe: 2, t: "Im Herbst sammeln die Kinder bunte Blätter im Park." },
+  { stufe: 2, t: "Meine Oma backt am Sonntag einen leckeren Kuchen mit Äpfeln." },
+  { stufe: 2, t: "Der kleine Bruder von Lisa spielt mit seinem Teddy im Kinderzimmer." },
+  { stufe: 2, t: "Nach der Schule geht Ben mit seinem Hund in den Wald." },
+  { stufe: 2, t: "Am Abend liest meine Mutter mir eine spannende Geschichte vor." },
+  { stufe: 2, t: "Im Winter bauen die Kinder einen großen Schneemann im Garten." },
+  { stufe: 2, t: "Der Tierarzt untersucht den kranken Hund in seiner Praxis." },
+  { stufe: 2, t: "Unsere Lehrerin erklärt der Klasse die neue Aufgabe." },
   { stufe: 3, t: "Ich lese gerne. Das Lesen macht mir Spaß." },
   { stufe: 3, t: "Wir schwimmen im See. Beim Schwimmen werde ich müde." },
   { stufe: 3, t: "Ich esse gerne Nudeln. Das Essen schmeckt gut." },
@@ -257,6 +459,10 @@ const PROFI_GROSS = [
   { stufe: 3, t: "Ich kann gut schreiben. Beim Schreiben brauche ich Ruhe." },
   { stufe: 3, t: "Unser Hund heißt Bruno. Er spielt gern mit seinem roten Ball." },
   { stufe: 3, t: "Zum Frühstück gibt es Brot mit Honig. Danach putze ich meine Zähne." },
+  { stufe: 3, t: "Wir tanzen gern. Das Tanzen macht uns fröhlich." },
+  { stufe: 3, t: "Ich male ein Bild. Beim Malen bin ich ganz ruhig." },
+  { stufe: 3, t: "Der Himmel ist blau. Das Blau ist sehr schön." },
+  { stufe: 3, t: "Lena singt laut. Ihr Singen hört man im ganzen Haus." },
 ];
 
 // ---------------------------------------------------------------------
@@ -268,7 +474,8 @@ const PROFI_WOERTER = ["Vogel", "Vulkan", "Qualle", "Quark", "Fuß", "Gruß", "S
   "Wasser", "Geschichte", "Bäckerei", "Höhle", "Quelle", "Kaninchen", "Pfütze", "Tasche", "Mütze", "Jacke",
   "Schlüssel", "Heizung", "Spiegel", "Fliege", "Blitz", "Katze", "Schatz", "Brille", "Glocke", "Puppe",
   "Sonne", "Hammer", "Teller", "Mutter", "Zahn", "Uhr", "Huhn", "Stuhl", "Spinne", "Spiel", "Stein", "Stern",
-  "Vater", "Tiger", "Igel", "Rose", "Nase", "Berg", "Wald", "Kind", "Korb", "Gras", "Käse", "Bär", "Häuser", "Bäume"];
+  "Vater", "Tiger", "Igel", "Rose", "Nase", "Berg", "Wald", "Kind", "Korb", "Gras", "Käse", "Bär", "Häuser", "Bäume",
+  "Pferd", "Hand", "Zug", "Lehrer", "Kirsche", "Pflanze", "Schwester", "Bruder", "Ritter", "Wiese"];
 
 // ---------------------------------------------------------------------
 //  der, die, das – Stufe 3: Wörter mit erkennbaren Regeln (-ung, -heit, -keit, -schaft, -chen, -lein,
@@ -277,13 +484,17 @@ const PROFI_WOERTER = ["Vogel", "Vulkan", "Qualle", "Quark", "Fuß", "Gruß", "S
 // ---------------------------------------------------------------------
 const PROFI_ARTIKEL = [
   { w: "Heizung", g: "die" }, { w: "Zeitung", g: "die" }, { w: "Wohnung", g: "die" }, { w: "Rechnung", g: "die" },
-  { w: "Freiheit", g: "die" }, { w: "Gesundheit", g: "die" }, { w: "Krankheit", g: "die" },
-  { w: "Freundlichkeit", g: "die" }, { w: "Schwierigkeit", g: "die" }, { w: "Freundschaft", g: "die" }, { w: "Mannschaft", g: "die" },
+  { w: "Zeichnung", g: "die" }, { w: "Übung", g: "die" }, { w: "Freiheit", g: "die" }, { w: "Gesundheit", g: "die" },
+  { w: "Krankheit", g: "die" }, { w: "Sicherheit", g: "die" }, { w: "Freundlichkeit", g: "die" }, { w: "Schwierigkeit", g: "die" },
+  { w: "Möglichkeit", g: "die" }, { w: "Freundschaft", g: "die" }, { w: "Mannschaft", g: "die" },
   { w: "Mädchen", g: "das" }, { w: "Häuschen", g: "das" }, { w: "Kätzchen", g: "das" }, { w: "Brötchen", g: "das" },
-  { w: "Büchlein", g: "das" }, { w: "Entlein", g: "das" },
+  { w: "Bärchen", g: "das" }, { w: "Büchlein", g: "das" }, { w: "Entlein", g: "das" }, { w: "Tischlein", g: "das" },
   { w: "Haustür", g: "die", teil: "die Tür" }, { w: "Baumhaus", g: "das", teil: "das Haus" }, { w: "Apfelbaum", g: "der", teil: "der Baum" },
   { w: "Schultasche", g: "die", teil: "die Tasche" }, { w: "Kinderzimmer", g: "das", teil: "das Zimmer" },
   { w: "Fahrradhelm", g: "der", teil: "der Helm" }, { w: "Sonnenhut", g: "der", teil: "der Hut" }, { w: "Zahnbürste", g: "die", teil: "die Bürste" },
+  { w: "Regenschirm", g: "der", teil: "der Schirm" }, { w: "Gartentür", g: "die", teil: "die Tür" }, { w: "Spielplatz", g: "der", teil: "der Platz" },
+  { w: "Handtuch", g: "das", teil: "das Tuch" }, { w: "Kühlschrank", g: "der", teil: "der Schrank" }, { w: "Taschenlampe", g: "die", teil: "die Lampe" },
+  { w: "Schneemann", g: "der", teil: "der Mann" }, { w: "Fußball", g: "der", teil: "der Ball" },
 ];
 const PROFI_ARTIKEL_NICHT = ["Joghurt", "Butter", "Ketchup", "Cola", "Radiergummi", "Spaghetti", "Nudeln"];   // mehrere Artikel üblich / Mehrzahl
 
@@ -312,7 +523,8 @@ const PROFI_MEHRZAHL_SCHWER = [
   { w: "Stadt", g: "die", m: "Städte" }, { w: "Blatt", g: "das", m: "Blätter" }, { w: "Dorf", g: "das", m: "Dörfer" },
   { w: "Nacht", g: "die", m: "Nächte" }, { w: "Wurst", g: "die", m: "Würste" }, { w: "Mann", g: "der", m: "Männer" },
   { w: "Lehrerin", g: "die", m: "Lehrerinnen" }, { w: "Garten", g: "der", m: "Gärten" }, { w: "Schloss", g: "das", m: "Schlösser" },
-  { w: "Kissen", g: "das", m: "Kissen" }, { w: "Zimmer", g: "das", m: "Zimmer" }
+  { w: "Kissen", g: "das", m: "Kissen" }, { w: "Zimmer", g: "das", m: "Zimmer" }, { w: "Bus", g: "der", m: "Busse" },
+  { w: "Wand", g: "die", m: "Wände" }, { w: "Koffer", g: "der", m: "Koffer" }, { w: "Kaktus", g: "der", m: "Kakteen" },
 ];
 
 // ---------------------------------------------------------------------
@@ -329,9 +541,9 @@ const PROFI_ADJEKTIVE = ["groß", "klein", "rot", "blau", "grün", "gelb", "schn
 // Namenwörter für Gefühle, Gedanken und Begriffe (zusätzlich zu den Wörtern mit Bild)
 const PROFI_NOMEN_BEGRIFFE = ["Freude", "Angst", "Liebe", "Mut", "Glück", "Idee", "Hunger", "Durst", "Wut", "Traum", "Spaß", "Zeit"];
 const PROFI_WORTARTEN = [
-  { id: "nomen", name: "Namenwort", info: "Nomen – Menschen, Tiere, Dinge, Gefühle und Gedanken", ico: "🏷️" },
-  { id: "verb", name: "Tunwort", info: "Verb – was jemand tut, was geschieht oder ist", ico: "🏃" },
-  { id: "adj", name: "Wiewort", info: "Adjektiv – wie jemand oder etwas ist", ico: "🎨" },
+  { id: "nomen", name: "Namenwort", fach: "Nomen", info: "Menschen, Tiere, Dinge, Gefühle und Gedanken", ico: "🏷️" },
+  { id: "verb", name: "Tunwort", fach: "Verb", info: "was jemand tut, was geschieht oder ist", ico: "🏃" },
+  { id: "adj", name: "Wiewort", fach: "Adjektiv", info: "wie jemand oder etwas ist", ico: "🎨" },
 ];
 // Stufe 3: ein Wort im Satz bestimmen – auch Namenwörter aus Tun- und Wiewörtern (das Laufen, das Grün), Gefühle, sein/werden
 const PROFI_WORTART_SAETZE = [
@@ -356,26 +568,78 @@ const PROFI_WORTART_SAETZE = [
   { t: "Es wird bald dunkel.", w: "wird", a: "verb" },
   { t: "Mein Bruder ist sehr mutig.", w: "mutig", a: "adj" },
   { t: "Ihre Liebe zu Tieren ist groß.", w: "Liebe", a: "nomen" },
+  { t: "Die Katze trinkt warme Milch.", w: "warme", a: "adj" },
+  { t: "Mein Opa schläft im Sessel.", w: "schläft", a: "verb" },
+  { t: "Das Singen macht mir Freude.", w: "Singen", a: "nomen" },
+  { t: "Der Ritter zeigt großen Mut.", w: "Mut", a: "nomen" },
+  { t: "Die Kinder sind fröhlich.", w: "fröhlich", a: "adj" },
+  { t: "Wir bleiben heute zu Hause.", w: "bleiben", a: "verb" },
+  { t: "Der Hund ist hungrig.", w: "hungrig", a: "adj" },
+  { t: "Ihr Traum ist ein eigenes Pferd.", w: "Traum", a: "nomen" },
+  { t: "Mein Bruder wird bald zehn Jahre alt.", w: "wird", a: "verb" },
 ];
 
 // ---------------------------------------------------------------------
+//  Wortarten für Hinweise (Satz bauen, Diktat, Groß oder klein):
+//  Was kommt als Nächstes? Warum schreibt man ein Wort klein?
+//  Wörter, die groß geschrieben im Satz stehen (nicht am Satzanfang), sind Nomen.
+// ---------------------------------------------------------------------
+const PROFI_WA_INFO = {
+  N:   { name: "Nomen", de: "Namenwort", ein: "ein", erkl: "Ein Nomen ist ein Name für einen Menschen, ein Tier, ein Ding oder ein Gefühl. Man schreibt es groß." },
+  V:   { name: "Verb", de: "Tunwort", ein: "ein", erkl: "Ein Verb sagt, was jemand tut oder was geschieht." },
+  A:   { name: "Adjektiv", de: "Wiewort", ein: "ein", erkl: "Ein Adjektiv sagt, wie jemand oder etwas ist." },
+  ART: { name: "Artikel", de: "Begleiter", ein: "ein", erkl: "Ein Artikel begleitet ein Nomen, zum Beispiel der, die, das oder ein." },
+  PRO: { name: "Pronomen", de: "Fürwort", ein: "ein", erkl: "Ein Pronomen steht für ein Nomen oder begleitet es, zum Beispiel ich, wir, mein oder unser." },
+  PRP: { name: "Präposition", de: "Verhältniswort", ein: "eine", erkl: "Eine Präposition sagt, wo, wann oder womit etwas ist, zum Beispiel in, auf, mit oder nach." },
+  ADV: { name: "Adverb", de: "Umstandswort", ein: "ein", erkl: "Ein Adverb sagt, wann, wo oder wie etwas geschieht, zum Beispiel heute, oft oder gern." },
+  KON: { name: "Konjunktion", de: "Bindewort", ein: "eine", erkl: "Eine Konjunktion verbindet Wörter oder Sätze, zum Beispiel und, oder, aber, weil." },
+  FW:  { name: "Fragewort", de: "", ein: "ein", erkl: "Mit einem Fragewort beginnt eine Frage, zum Beispiel wer, wo, wann oder warum." },
+  NUM: { name: "Zahlwort", de: "", ein: "ein", erkl: "Ein Zahlwort sagt, wie viele es sind, zum Beispiel zwei oder drei." },
+  VZ:  { name: "Teil des Verbs", de: "", ein: "der", erkl: "Manche Verben haben zwei Teile. Der zweite Teil steht am Ende des Satzes, zum Beispiel: Papa liest vor." },
+};
+// klein geschriebene Wörter (und Satzanfänge) – alles, was hier fehlt und groß im Satz steht, ist ein Nomen
+const PROFI_WA_LEX = (() => {
+  const L = {};
+  const g = (tag, s) => s.split(/\s+/).forEach(w => { if (w) L[w] = tag; });
+  g("ART", "der die das den dem des ein eine einen einem einer eines");
+  g("PRO", "ich du er sie es wir ihr mir mich dir dich uns euch ihm ihn mein meine meinen meinem meiner meines dein deine " +
+    "sein seine seinen seinem seiner seines ihre ihren ihrem ihrer unser unsere unseren unserem unserer jeden jede jeder alle man");
+  g("PRP", "in im ins an am ans auf aus bei beim mit nach von vom vor zu zum zur für über unter neben hinter durch um");
+  g("ADV", "heute morgen gestern gern gerne oft schon noch sehr bald dann danach hier da dort nicht immer jetzt wieder auch " +
+    "zusammen gemeinsam draußen heim lieber kaum bitte ganz");
+  g("KON", "und oder aber weil denn dass ob als wenn obwohl damit nachdem während deshalb");
+  g("FW", "wer wo wann warum was wie womit");
+  g("NUM", "zwei drei vier fünf sechs zehn viele");
+  g("V", "bellt schläft rollt liest spielen kocht male scheint lacht singt trinke tanzt fährt schwimmt backt lachen isst läuft blüht " +
+    "strickt gehen schenkt backt sehen kochen trinkt spielt bauen besucht kauft fahren erzählt haben gebaut putzt hat vergraben " +
+    "sammeln hilft geschrieben besuchen bin ist kommst mag esse lacht kommt habe gemacht fallen frisst blühen sitzt verkauft " +
+    "lesen sind besuchen wartet repariert rettet sammeln geht lese schwimmen werde gibt putze kann schreiben brauche heißt " +
+    "spielt tanzen macht malt gefällt vergeht schmeckt bellt trinkt singt hört brauche bin gibt mögen gehe " +
+    "fährst baute putzen morgen sammelt lesen hilfst schreibt besucht geschenkt schenkst lest untersucht erklärt");
+  g("A", "kleine kleinen alte warmen großer frische freundliche kaputte mutige bunte heißen leckeren spannendes warmen " +
+    "lustige großen frisches laut schnell rot blau gut müde roten schön fröhlich langen ruhig ganzen spannende kranken neue");
+  L.morgen = "ADV";
+  return L;
+})();
+
+// ---------------------------------------------------------------------
 //  Buchstaben-Detektiv (Rechtschreibung): re = wo im Wort (klein geschrieben), f = falsche Möglichkeiten,
-//  tipp = Strategie, die Emil nach einem Fehler erklärt. "$1" in f/g = der gefundene Buchstabe (Doppelmitlaut, Dehnungs-h).
+//  tipp = Strategie, die Emil nach einem Fehler erklärt. verl = Mehrzahl hilft (Auslaut d/g/b).
 // ---------------------------------------------------------------------
 const PROFI_LAUTE = [
   { id: "sch", re: "sch", f: ["sh", "ch", "s"], stufe: 1, tipp: "Den Laut sch schreibt man mit drei Buchstaben: s, c und h." },
   { id: "ie", re: "ie", f: ["i", "ei", "ih"], stufe: 1, tipp: "Ein langes i schreibt man meistens ie." },
   { id: "ei", re: "ei", f: ["ai", "ie", "eu"], stufe: 1, tipp: "Den Laut ei schreibt man fast immer ei." },
   { id: "doppel", re: "(nn|mm|ll|pp|tt|ff|rr)", stufe: 1, tipp: "Nach einem kurzen Selbstlaut folgen oft zwei gleiche Mitlaute." },
-  { id: "auslaut-d", re: "d$", f: ["t", "tt"], stufe: 1, verl: true, tipp: "Verlängere das Wort, dann hörst du es besser." },
+  { id: "auslaut-d", re: "d$", f: ["t", "tt"], stufe: 1, verl: true, tipp: "Am Wortende klingt d wie t. Sprich ein längeres Wort aus derselben Familie, dann hörst du es." },
   { id: "ch", re: "(?<!s)ch", f: ["sch", "h", "k"], stufe: 2, tipp: "Hör genau: ch klingt anders als sch." },
   { id: "ck", re: "ck", f: ["k", "kk", "g"], stufe: 2, tipp: "Nach einem kurzen Selbstlaut schreibt man ck." },
   { id: "tz", re: "tz", f: ["z", "zz", "ts"], stufe: 2, tipp: "Nach einem kurzen Selbstlaut schreibt man tz." },
   { id: "pf", re: "pf", f: ["f", "p", "ph"], stufe: 2, tipp: "Sprich genau: Man hört zuerst p und dann f." },
   { id: "eu", re: "eu", f: ["äu", "oi", "ei"], stufe: 2, tipp: "Gibt es ein verwandtes Wort mit au? Dann schreibt man äu. Sonst schreibt man eu." },
   { id: "dehnung", re: "([aeiouäöü])h(?=[lmnr])", stufe: 2, tipp: "Der Selbstlaut ist lang. Vor l, m, n und r steht oft ein h." },
-  { id: "auslaut-g", re: "g$", f: ["k", "ck"], stufe: 2, verl: true, tipp: "Verlängere das Wort, dann hörst du es besser." },
-  { id: "auslaut-b", re: "b$", f: ["p", "pp"], stufe: 2, verl: true, tipp: "Verlängere das Wort, dann hörst du es besser." },
+  { id: "auslaut-g", re: "g$", f: ["k", "ck"], stufe: 2, verl: true, tipp: "Am Wortende klingt g wie k. Sprich ein längeres Wort aus derselben Familie, dann hörst du es." },
+  { id: "auslaut-b", re: "b$", f: ["p", "pp"], stufe: 2, verl: true, tipp: "Am Wortende klingt b wie p. Sprich ein längeres Wort aus derselben Familie, dann hörst du es." },
   { id: "i", re: "(?<![aeu])i(?![ech])", f: ["ie", "ih"], stufe: 2, tipp: "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel Tiger und Igel. Das muss man sich merken." },
   { id: "ß", re: "ß", f: ["ss", "s"], stufe: 3, tipp: "Nach einem langen Selbstlaut oder nach ei, au und eu schreibt man ß." },
   { id: "ss", re: "ss", f: ["ß", "s"], stufe: 3, tipp: "Nach einem kurzen Selbstlaut schreibt man ss." },
@@ -387,3 +651,51 @@ const PROFI_LAUTE = [
   { id: "sp", re: "^sp", f: ["schp"], stufe: 3, tipp: "Am Wortanfang schreibt man sp, auch wenn man schp hört." },
   { id: "st", re: "^st", f: ["scht"], stufe: 3, tipp: "Am Wortanfang schreibt man st, auch wenn man scht hört." },
 ];
+
+// ---------------------------------------------------------------------
+//  Sticker-Rätsel (eigene Sticker-Sammlung des Lese-Profis): Zu jedem Sticker ein Rätsel aus drei Hinweisen.
+//  Die drei Hinweise zusammen passen nur zu diesem Sticker.
+// ---------------------------------------------------------------------
+const PROFI_STICKER = [
+  { e: "🐶", w: "Hund", g: "der", r: ["Ich bin ein Haustier.", "Ich habe vier Beine und einen Schwanz.", "Ich belle, wenn jemand an der Tür läutet."] },
+  { e: "🐱", w: "Katze", g: "die", r: ["Ich lebe gern bei Menschen.", "Ich habe ein weiches Fell und lange Schnurrhaare.", "Ich fange Mäuse und sage miau."] },
+  { e: "🐰", w: "Hase", g: "der", r: ["Ich lebe auf der Wiese.", "Ich habe lange Ohren.", "Ich hoppele und fresse gern Karotten."] },
+  { e: "🦁", w: "Löwe", g: "der", r: ["Ich lebe in Afrika.", "Ich bin eine sehr große Katze.", "Ich habe eine große Mähne und brülle laut."] },
+  { e: "🐘", w: "Elefant", g: "der", r: ["Ich bin sehr groß und schwer.", "Ich habe große Ohren.", "Ich trinke mit meinem langen Rüssel."] },
+  { e: "🦒", w: "Giraffe", g: "die", r: ["Ich lebe in Afrika.", "Ich fresse Blätter von hohen Bäumen.", "Ich habe einen sehr langen Hals."] },
+  { e: "🐧", w: "Pinguin", g: "der", r: ["Ich bin ein Vogel.", "Ich kann nicht fliegen, aber sehr gut schwimmen.", "Ich bin schwarz und weiß und lebe im Eis."] },
+  { e: "🐢", w: "Schildkröte", g: "die", r: ["Ich bin sehr langsam.", "Ich kann sehr alt werden.", "Ich habe einen harten Panzer auf dem Rücken."] },
+  { e: "🐸", w: "Frosch", g: "der", r: ["Ich lebe am Teich.", "Ich bin grün und kann weit springen.", "Ich sage quak."] },
+  { e: "🦊", w: "Fuchs", g: "der", r: ["Ich lebe im Wald.", "Mein Fell ist rot und mein Schwanz ist buschig.", "In Geschichten bin ich oft sehr schlau."] },
+  { e: "🦉", w: "Eule", g: "die", r: ["Ich bin ein Vogel.", "Ich bin vor allem in der Nacht wach.", "Ich habe große runde Augen und rufe huhu."] },
+  { e: "🐝", w: "Biene", g: "die", r: ["Ich habe sechs Beine und Flügel.", "Ich fliege von Blüte zu Blüte.", "Ich mache Honig."] },
+  { e: "🦋", w: "Schmetterling", g: "der", r: ["Ich habe bunte Flügel.", "Ich fliege von Blume zu Blume.", "Früher war ich eine Raupe."] },
+  { e: "🐙", w: "Krake", g: "die", r: ["Ich lebe im Meer.", "Ich habe keine Knochen.", "Ich habe acht Arme."] },
+  { e: "🐳", w: "Wal", g: "der", r: ["Ich lebe im Meer.", "Ich bin riesig groß.", "Ich atme Luft und spritze eine Wasserfontäne in die Höhe."] },
+  { e: "🐬", w: "Delfin", g: "der", r: ["Ich lebe im Meer.", "Ich bin klug und verspielt.", "Ich springe gern hoch aus dem Wasser."] },
+  { e: "🐞", w: "Marienkäfer", g: "der", r: ["Ich bin ein kleiner Käfer.", "Ich bin rot.", "Ich habe schwarze Punkte auf dem Rücken."] },
+  { e: "🦄", w: "Einhorn", g: "das", r: ["Mich gibt es nur im Märchen.", "Ich sehe aus wie ein Pferd.", "Ich habe ein Horn auf der Stirn."] },
+  { e: "🦖", w: "Dinosaurier", g: "der", r: ["Ich habe vor sehr langer Zeit gelebt.", "Heute findet man nur noch meine Knochen.", "Ich war eine riesige Echse."] },
+  { e: "🐄", w: "Kuh", g: "die", r: ["Ich lebe auf dem Bauernhof.", "Ich fresse Gras.", "Ich gebe Milch und sage muh."] },
+  { e: "🐷", w: "Schwein", g: "das", r: ["Ich lebe auf dem Bauernhof.", "Ich wälze mich gern im Schlamm.", "Ich bin rosa und habe einen Ringelschwanz."] },
+  { e: "🍓", w: "Erdbeere", g: "die", r: ["Ich bin eine Frucht.", "Ich wachse im Frühsommer im Garten.", "Ich bin rot und habe kleine Kerne außen."] },
+  { e: "🍌", w: "Banane", g: "die", r: ["Ich bin eine Frucht.", "Ich bin krumm.", "Meine Schale ist gelb, und Affen fressen mich gern."] },
+  { e: "🍉", w: "Melone", g: "die", r: ["Ich bin eine große Frucht.", "Außen bin ich grün, innen rot.", "Ich habe viele schwarze Kerne und viel Saft."] },
+  { e: "🍦", w: "Eis", g: "das", r: ["Ich bin süß und kalt.", "Im Sommer mögen mich alle.", "Ich schmelze, wenn es heiß ist."] },
+  { e: "🎈", w: "Luftballon", g: "der", r: ["Ich bin bunt und leicht.", "Man bläst mich auf.", "Wenn man mich loslässt, fliege ich davon."] },
+  { e: "🚀", w: "Rakete", g: "die", r: ["Ich bin sehr schnell.", "Ich fliege mit einem lauten Feuerstrahl los.", "Ich bringe Menschen ins Weltall."] },
+  { e: "🌈", w: "Regenbogen", g: "der", r: ["Ich bin am Himmel.", "Man sieht mich, wenn Sonne und Regen zusammenkommen.", "Ich habe viele Farben."] },
+  { e: "🌻", w: "Sonnenblume", g: "die", r: ["Ich bin eine Pflanze.", "Ich werde sehr groß.", "Meine Blüte ist gelb und schaut zur Sonne."] },
+  { e: "⛄", w: "Schneemann", g: "der", r: ["Mich gibt es nur im Winter.", "Ich habe oft eine Karotte als Nase.", "Kinder bauen mich aus Schnee."] },
+  { e: "🧸", w: "Teddybär", g: "der", r: ["Ich bin ein Spielzeug.", "Ich bin weich und kuschelig.", "Ich sehe aus wie ein kleiner Bär."] },
+  { e: "🏰", w: "Burg", g: "die", r: ["Ich bin sehr alt.", "Ich habe hohe Türme und dicke Mauern.", "Früher haben in mir Ritter gewohnt."] },
+  { e: "🚂", w: "Zug", g: "der", r: ["Ich fahre auf Schienen.", "Ich ziehe viele Wagen hinter mir her.", "Ich halte am Bahnhof."] },
+  { e: "⚽", w: "Fußball", g: "der", r: ["Ich bin rund.", "Man spielt mit mir auf dem Rasen.", "Man schießt mich ins Tor."] },
+  { e: "🎁", w: "Geschenk", g: "das", r: ["Ich bin eingepackt.", "Man bekommt mich zum Geburtstag.", "Was in mir steckt, sieht man erst beim Auspacken."] },
+  { e: "🦜", w: "Papagei", g: "der", r: ["Ich bin ein bunter Vogel.", "Ich lebe im Regenwald.", "Ich kann Wörter nachsprechen."] },
+  { e: "🌙", w: "Mond", g: "der", r: ["Man sieht mich am Himmel.", "Manchmal bin ich rund, manchmal schmal.", "Ich leuchte in der Nacht."] },
+  { e: "🐌", w: "Schnecke", g: "die", r: ["Ich bin sehr langsam.", "Ich hinterlasse eine Schleimspur.", "Ich trage mein Haus auf dem Rücken."] },
+  { e: "🐭", w: "Maus", g: "die", r: ["Ich bin klein und grau.", "Ich habe einen langen, dünnen Schwanz.", "Ich mag Käse und sage piep."] },
+];
+// So viele Sticker braucht man für die Stufen des Sticker-Rätsels
+const PROFI_STICKER_STUFE = [0, 1, 10, 20];

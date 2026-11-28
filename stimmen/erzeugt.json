@@ -26644,11 +26644,6 @@
 "text_orig": "Wer findet das Plakat?",
 "modell": "eleven_v4"
 },
-"satz/1a9be965ed": {
-"text": "Wie fühlt sich Max am Ende?",
-"text_orig": "Wie fühlt sich Max am Ende?",
-"modell": "eleven_v4"
-},
 "satz/269e9c16d6": {
 "text": "Warum klatschen die Kinder?",
 "text_orig": "Warum klatschen die Kinder?",
@@ -26657,11 +26652,6 @@
 "satz/fdcb4f6665": {
 "text": "Was passiert, als Sofia zu spielen beginnt?",
 "text_orig": "Was passiert, als Sofia zu spielen beginnt?",
-"modell": "eleven_v4"
-},
-"satz/17a0fd24fc": {
-"text": "Mein Opa liest die Zeitung mit seiner Brille.",
-"text_orig": "Mein Opa liest die Zeitung mit seiner Brille.",
 "modell": "eleven_v4"
 },
 "satz/30719d5ff1": {
@@ -26749,11 +26739,6 @@
 "text_orig": "Ich ziehe eine Jacke an, weil es draußen kalt ist.",
 "modell": "eleven_v4"
 },
-"satz/716dfec4a0": {
-"text": "Wir bleiben im Haus, denn es regnet sehr stark.",
-"text_orig": "Wir bleiben im Haus, denn es regnet sehr stark.",
-"modell": "eleven_v4"
-},
 "satz/d3d1545a17": {
 "text": "Obwohl Paul müde war, spielte er noch eine Runde Fußball.",
 "text_orig": "Obwohl Paul müde war, spielte er noch eine Runde Fußball.",
@@ -26787,11 +26772,6 @@
 "satz/4e1ce3f66c": {
 "text": "Letzten Sommer flogen wir mit dem Flugzeug nach Spanien.",
 "text_orig": "Letzten Sommer flogen wir mit dem Flugzeug nach Spanien.",
-"modell": "eleven_v4"
-},
-"satz/78b37cdd83": {
-"text": "Der Junge, der neben mir sitzt, heißt Max.",
-"text_orig": "Der Junge, der neben mir sitzt, heißt Max.",
 "modell": "eleven_v4"
 },
 "satz/21be6e70b9": {
@@ -27509,11 +27489,6 @@
 "text_orig": "Nach einem kurzen Selbstlaut folgen oft zwei gleiche Mitlaute.",
 "modell": "eleven_v4"
 },
-"satz/23fc404ae4": {
-"text": "Verlängere das Wort, dann hörst du es besser.",
-"text_orig": "Verlängere das Wort, dann hörst du es besser.",
-"modell": "eleven_v4"
-},
 "satz/e59219208d": {
 "text": "ch klingt anders als sch.",
 "text_orig": "ch klingt anders als sch.",
@@ -27624,11 +27599,6 @@
 "text_orig": "Am Wortanfang schreibt man st, auch wenn man scht hört.",
 "modell": "eleven_v4"
 },
-"satz/514807912a": {
-"text": "Worüber ist Bens Buch?",
-"text_orig": "Worüber ist Bens Buch?",
-"modell": "eleven_v4"
-},
 "satz/0f563b49fd": {
 "text": "Wohin fährt Ben?",
 "text_orig": "Wohin fährt Ben?",
@@ -27687,11 +27657,6 @@
 "satz/0c4c933977": {
 "text": "Warum zieht Leonie ihre dicke Jacke an?",
 "text_orig": "Warum zieht Leonie ihre dicke Jacke an?",
-"modell": "eleven_v4"
-},
-"satz/24b18b4676": {
-"text": "Warum sucht Max am Sonntagabend im ganzen Haus?",
-"text_orig": "Warum sucht Max am Sonntagabend im ganzen Haus?",
 "modell": "eleven_v4"
 },
 "satz/b753a8acf8": {
@@ -27834,11 +27799,6 @@
 "text_orig": "30 Uhr an der Haltestelle.",
 "modell": "eleven_v4"
 },
-"satz/dcfef00aca": {
-"text": "Wann fährt sein Bus?",
-"text_orig": "Wann fährt sein Bus?",
-"modell": "eleven_v4"
-},
 "satz/77a5b7c592": {
 "text": "Wie viele Busse fahren vor 9 Uhr?",
 "text_orig": "Wie viele Busse fahren vor 9 Uhr?",
@@ -27912,21 +27872,6 @@
 "satz/8470fd048e": {
 "text": "In der Bücherei leiht man Bücher aus.",
 "text_orig": "In der Bücherei leiht man Bücher aus.",
-"modell": "eleven_v4"
-},
-"satz/5368c4b338": {
-"text": "Die Feuerwehr löscht das Feuer im Haus.",
-"text_orig": "Die Feuerwehr löscht das Feuer im Haus.",
-"modell": "eleven_v4"
-},
-"satz/8843f1d27d": {
-"text": "Der Pilot landet das Flugzeug sicher auf der Landebahn.",
-"text_orig": "Der Pilot landet das Flugzeug sicher auf der Landebahn.",
-"modell": "eleven_v4"
-},
-"satz/a4d79945f5": {
-"text": "Der Gärtner gießt die Blumen mit der Gießkanne.",
-"text_orig": "Der Gärtner gießt die Blumen mit der Gießkanne.",
 "modell": "eleven_v4"
 },
 "satz/42b6ac5a3d": {
@@ -28772,6 +28717,2611 @@
 "satz/90bf809ef7": {
 "text": "Wo ist Mia?",
 "text_orig": "Wo ist Mia?",
+"modell": "eleven_v4"
+},
+"wort/tisch": {
+"text": "Tisch.",
+"text_orig": "Tisch.",
+"modell": "eleven_v4"
+},
+"wort/hose": {
+"text": "Hose.",
+"text_orig": "Hose.",
+"modell": "eleven_v4"
+},
+"wort/mama": {
+"text": "Mama.",
+"text_orig": "Mama.",
+"modell": "eleven_v4"
+},
+"wort/papa": {
+"text": "Papa.",
+"text_orig": "Papa.",
+"modell": "eleven_v4"
+},
+"wort/lehrer": {
+"text": "Lehrer.",
+"text_orig": "Lehrer.",
+"modell": "eleven_v4"
+},
+"wort/pflanze": {
+"text": "Pflanze.",
+"text_orig": "Pflanze.",
+"modell": "eleven_v4"
+},
+"wort/schwester": {
+"text": "Schwester.",
+"text_orig": "Schwester.",
+"modell": "eleven_v4"
+},
+"wort/bruder": {
+"text": "Bruder.",
+"text_orig": "Bruder.",
+"modell": "eleven_v4"
+},
+"wort/ritter": {
+"text": "Ritter.",
+"text_orig": "Ritter.",
+"modell": "eleven_v4"
+},
+"wort/wiese": {
+"text": "Wiese.",
+"text_orig": "Wiese.",
+"modell": "eleven_v4"
+},
+"wort/zeichnung": {
+"text": "Zeichnung.",
+"text_orig": "Zeichnung.",
+"modell": "eleven_v4"
+},
+"wort/uebung": {
+"text": "Übung.",
+"text_orig": "Übung.",
+"modell": "eleven_v4"
+},
+"wort/sicherheit": {
+"text": "Sicherheit.",
+"text_orig": "Sicherheit.",
+"modell": "eleven_v4"
+},
+"wort/moeglichkeit": {
+"text": "Möglichkeit.",
+"text_orig": "Möglichkeit.",
+"modell": "eleven_v4"
+},
+"wort/baerchen": {
+"text": "Bärchen.",
+"text_orig": "Bärchen.",
+"modell": "eleven_v4"
+},
+"wort/tischlein": {
+"text": "Tischlein.",
+"text_orig": "Tischlein.",
+"modell": "eleven_v4"
+},
+"wort/gartentuer": {
+"text": "Gartentür.",
+"text_orig": "Gartentür.",
+"modell": "eleven_v4"
+},
+"wort/handtuch": {
+"text": "Handtuch.",
+"text_orig": "Handtuch.",
+"modell": "eleven_v4"
+},
+"satz/fa451d09f3": {
+"text": "Am Wortende klingt d wie t.",
+"text_orig": "Am Wortende klingt d wie t.",
+"modell": "eleven_v4"
+},
+"satz/17380fc2c4": {
+"text": "Sprich ein längeres Wort aus derselben Familie, dann hörst du es.",
+"text_orig": "Sprich ein längeres Wort aus derselben Familie, dann hörst du es.",
+"modell": "eleven_v4"
+},
+"satz/08dfc0b20a": {
+"text": "Am Wortende klingt g wie k.",
+"text_orig": "Am Wortende klingt g wie k.",
+"modell": "eleven_v4"
+},
+"satz/bf2d12be35": {
+"text": "Am Wortende klingt b wie p.",
+"text_orig": "Am Wortende klingt b wie p.",
+"modell": "eleven_v4"
+},
+"satz/95744044bd": {
+"text": "Verbessere deine Antwort.",
+"text_orig": "Verbessere deine Antwort.",
+"modell": "eleven_v4"
+},
+"satz/d3a5e4d3e1": {
+"text": "Schreib das Wort, das Emil sagt.",
+"text_orig": "Schreib das Wort, das Emil sagt.",
+"modell": "eleven_v4"
+},
+"satz/7042c499e5": {
+"text": "Schreib den Satz, den Emil sagt.",
+"text_orig": "Schreib den Satz, den Emil sagt.",
+"modell": "eleven_v4"
+},
+"satz/851b9db1be": {
+"text": "Am Satzanfang schreibt man groß.",
+"text_orig": "Am Satzanfang schreibt man groß.",
+"modell": "eleven_v4"
+},
+"satz/b0d5421f2b": {
+"text": "Nomen schreibt man groß.",
+"text_orig": "Nomen schreibt man groß.",
+"modell": "eleven_v4"
+},
+"satz/28effdaab4": {
+"text": "Am Ende des Satzes steht ein Punkt.",
+"text_orig": "Am Ende des Satzes steht ein Punkt.",
+"modell": "eleven_v4"
+},
+"satz/037e649dff": {
+"text": "Am Ende einer Frage steht ein Fragezeichen.",
+"text_orig": "Am Ende einer Frage steht ein Fragezeichen.",
+"modell": "eleven_v4"
+},
+"satz/ddf7dcf008": {
+"text": "Achte auf die Satzzeichen.",
+"text_orig": "Achte auf die Satzzeichen.",
+"modell": "eleven_v4"
+},
+"satz/9b5408d01f": {
+"text": "Ein einzelnes Wort braucht kein Satzzeichen.",
+"text_orig": "Ein einzelnes Wort braucht kein Satzzeichen.",
+"modell": "eleven_v4"
+},
+"satz/4865fa7735": {
+"text": "Denk an die Lücken zwischen den Wörtern.",
+"text_orig": "Denk an die Lücken zwischen den Wörtern.",
+"modell": "eleven_v4"
+},
+"satz/2b4131aad4": {
+"text": "Da fehlt ein Wort.",
+"text_orig": "Da fehlt ein Wort.",
+"modell": "eleven_v4"
+},
+"satz/487f2de7e1": {
+"text": "Da ist ein Wort zu viel.",
+"text_orig": "Da ist ein Wort zu viel.",
+"modell": "eleven_v4"
+},
+"satz/7598ef05b3": {
+"text": "Nach einem langen Selbstlaut schreibt man ß, zum Beispiel Straße.",
+"text_orig": "Nach einem langen Selbstlaut schreibt man ß, zum Beispiel Straße.",
+"modell": "eleven_v4"
+},
+"satz/ddc2e7280a": {
+"text": "Nach einem kurzen Selbstlaut schreibt man ss, zum Beispiel Wasser.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man ss, zum Beispiel Wasser.",
+"modell": "eleven_v4"
+},
+"satz/303d486d8a": {
+"text": "Ein langes i schreibt man meistens ie, zum Beispiel Biene.",
+"text_orig": "Ein langes i schreibt man meistens ie, zum Beispiel Biene.",
+"modell": "eleven_v4"
+},
+"satz/ebfc5bb626": {
+"text": "Hier schreibt man nur ein einfaches i.",
+"text_orig": "Hier schreibt man nur ein einfaches i.",
+"modell": "eleven_v4"
+},
+"satz/0182322f77": {
+"text": "Nach einem kurzen Selbstlaut schreibt man ck, zum Beispiel Brücke.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man ck, zum Beispiel Brücke.",
+"modell": "eleven_v4"
+},
+"satz/996ed9dfcb": {
+"text": "Hier schreibt man nur k, nicht ck.",
+"text_orig": "Hier schreibt man nur k, nicht ck.",
+"modell": "eleven_v4"
+},
+"satz/922e81a4c2": {
+"text": "Nach einem kurzen Selbstlaut schreibt man tz, zum Beispiel Katze.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man tz, zum Beispiel Katze.",
+"modell": "eleven_v4"
+},
+"satz/b9a512d7ec": {
+"text": "Hier schreibt man nur z, nicht tz.",
+"text_orig": "Hier schreibt man nur z, nicht tz.",
+"modell": "eleven_v4"
+},
+"satz/8c9f2553dc": {
+"text": "Hier schreibt man äu, weil es ein verwandtes Wort mit au gibt, zum Beispiel Bäume und Baum.",
+"text_orig": "Hier schreibt man äu, weil es ein verwandtes Wort mit au gibt, zum Beispiel Bäume und Baum.",
+"modell": "eleven_v4"
+},
+"satz/060386e205": {
+"text": "Hier schreibt man eu, weil es kein verwandtes Wort mit au gibt.",
+"text_orig": "Hier schreibt man eu, weil es kein verwandtes Wort mit au gibt.",
+"modell": "eleven_v4"
+},
+"satz/f211d96495": {
+"text": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel Äpfel und Apfel.",
+"text_orig": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel Äpfel und Apfel.",
+"modell": "eleven_v4"
+},
+"satz/8504c0aff4": {
+"text": "Hier schreibt man e, nicht ä.",
+"text_orig": "Hier schreibt man e, nicht ä.",
+"modell": "eleven_v4"
+},
+"satz/062946316d": {
+"text": "Hier hört man zuerst p und dann f.",
+"text_orig": "Hier hört man zuerst p und dann f.",
+"modell": "eleven_v4"
+},
+"satz/f61bcf8722": {
+"text": "Man schreibt pf.",
+"text_orig": "Man schreibt pf.",
+"modell": "eleven_v4"
+},
+"satz/15149e31a6": {
+"text": "Den Laut sch schreibt man mit s, c und h.",
+"text_orig": "Den Laut sch schreibt man mit s, c und h.",
+"modell": "eleven_v4"
+},
+"satz/9c77c61bfc": {
+"text": "Dieses Wort schreibt man mit v.",
+"text_orig": "Dieses Wort schreibt man mit v.",
+"modell": "eleven_v4"
+},
+"satz/9a1babc13f": {
+"text": "Die Endung lich schreibt man mit ch, zum Beispiel fröhlich.",
+"text_orig": "Die Endung lich schreibt man mit ch, zum Beispiel fröhlich.",
+"modell": "eleven_v4"
+},
+"satz/467e8a3af8": {
+"text": "Die Endung ig schreibt man mit g, zum Beispiel lustig.",
+"text_orig": "Die Endung ig schreibt man mit g, zum Beispiel lustig.",
+"modell": "eleven_v4"
+},
+"satz/e8080f5283": {
+"text": "Achte auf die Pünktchen:",
+"text_orig": "Achte auf die Pünktchen:",
+"modell": "eleven_v4"
+},
+"satz/ecbf300589": {
+"text": "ä, ö und ü.",
+"text_orig": "ä, ö und ü.",
+"modell": "eleven_v4"
+},
+"satz/daa3671f4d": {
+"text": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel schwimmen.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel schwimmen.",
+"modell": "eleven_v4"
+},
+"satz/089fbc72bc": {
+"text": "Hier schreibt man den Mitlaut nur einmal.",
+"text_orig": "Hier schreibt man den Mitlaut nur einmal.",
+"modell": "eleven_v4"
+},
+"satz/d276248a76": {
+"text": "Der Selbstlaut davor ist lang.",
+"text_orig": "Der Selbstlaut davor ist lang.",
+"modell": "eleven_v4"
+},
+"satz/c739c452ca": {
+"text": "Hier fehlt das stumme h.",
+"text_orig": "Hier fehlt das stumme h.",
+"modell": "eleven_v4"
+},
+"satz/63379fdb04": {
+"text": "Man hört es nicht, aber man schreibt es.",
+"text_orig": "Man hört es nicht, aber man schreibt es.",
+"modell": "eleven_v4"
+},
+"satz/1561820d8f": {
+"text": "Hier gehört kein h hin.",
+"text_orig": "Hier gehört kein h hin.",
+"modell": "eleven_v4"
+},
+"satz/fe529fa86d": {
+"text": "In einem Wort fehlt ein Buchstabe.",
+"text_orig": "In einem Wort fehlt ein Buchstabe.",
+"modell": "eleven_v4"
+},
+"satz/06bc5eceea": {
+"text": "In einem Wort ist ein Buchstabe zu viel.",
+"text_orig": "In einem Wort ist ein Buchstabe zu viel.",
+"modell": "eleven_v4"
+},
+"satz/ad1f662581": {
+"text": "In einem Wort sind zwei Buchstaben vertauscht.",
+"text_orig": "In einem Wort sind zwei Buchstaben vertauscht.",
+"modell": "eleven_v4"
+},
+"satz/71806757b4": {
+"text": "In einem Wort stimmt etwas nicht.",
+"text_orig": "In einem Wort stimmt etwas nicht.",
+"modell": "eleven_v4"
+},
+"satz/63a7c4b6ab": {
+"text": "Vergleiche Buchstabe für Buchstabe.",
+"text_orig": "Vergleiche Buchstabe für Buchstabe.",
+"modell": "eleven_v4"
+},
+"satz/0bb2764b7a": {
+"text": "Sprich die Mehrzahl:",
+"text_orig": "Sprich die Mehrzahl:",
+"modell": "eleven_v4"
+},
+"satz/984aac542f": {
+"text": "Jetzt hörst du es deutlich.",
+"text_orig": "Jetzt hörst du es deutlich.",
+"modell": "eleven_v4"
+},
+"satz/8ec2be4ce0": {
+"text": "Am Wortende hört man nicht genau, welcher Buchstabe es ist.",
+"text_orig": "Am Wortende hört man nicht genau, welcher Buchstabe es ist.",
+"modell": "eleven_v4"
+},
+"satz/209d65845f": {
+"text": "Die Buchstaben stimmen, aber achte auf die Groß- und Kleinschreibung.",
+"text_orig": "Die Buchstaben stimmen, aber achte auf die Groß- und Kleinschreibung.",
+"modell": "eleven_v4"
+},
+"satz/13835f5fe5": {
+"text": "Dieses Wort ist ein Verb.",
+"text_orig": "Dieses Wort ist ein Verb.",
+"modell": "eleven_v4"
+},
+"satz/2f4580491f": {
+"text": "Verben schreibt man klein.",
+"text_orig": "Verben schreibt man klein.",
+"modell": "eleven_v4"
+},
+"satz/bf22380137": {
+"text": "Dieses Wort ist ein Adjektiv.",
+"text_orig": "Dieses Wort ist ein Adjektiv.",
+"modell": "eleven_v4"
+},
+"satz/cc9451c876": {
+"text": "Adjektive schreibt man klein.",
+"text_orig": "Adjektive schreibt man klein.",
+"modell": "eleven_v4"
+},
+"satz/d8e7f718ce": {
+"text": "Dieses Wort ist ein Artikel.",
+"text_orig": "Dieses Wort ist ein Artikel.",
+"modell": "eleven_v4"
+},
+"satz/d6a262a096": {
+"text": "Artikel schreibt man klein, außer am Satzanfang.",
+"text_orig": "Artikel schreibt man klein, außer am Satzanfang.",
+"modell": "eleven_v4"
+},
+"satz/2e3c74412f": {
+"text": "Dieses Wort ist ein Pronomen.",
+"text_orig": "Dieses Wort ist ein Pronomen.",
+"modell": "eleven_v4"
+},
+"satz/a509dfc2da": {
+"text": "Pronomen schreibt man klein, außer am Satzanfang.",
+"text_orig": "Pronomen schreibt man klein, außer am Satzanfang.",
+"modell": "eleven_v4"
+},
+"satz/5ca54f96e0": {
+"text": "Dieses Wort ist eine Präposition.",
+"text_orig": "Dieses Wort ist eine Präposition.",
+"modell": "eleven_v4"
+},
+"satz/df5afea26c": {
+"text": "Präpositionen schreibt man klein, außer am Satzanfang.",
+"text_orig": "Präpositionen schreibt man klein, außer am Satzanfang.",
+"modell": "eleven_v4"
+},
+"satz/5c4fd1cdf8": {
+"text": "Dieses Wort ist ein Adverb.",
+"text_orig": "Dieses Wort ist ein Adverb.",
+"modell": "eleven_v4"
+},
+"satz/6ad6c93563": {
+"text": "Adverbien schreibt man klein, außer am Satzanfang.",
+"text_orig": "Adverbien schreibt man klein, außer am Satzanfang.",
+"modell": "eleven_v4"
+},
+"satz/e7080cd359": {
+"text": "Dieses Wort ist eine Konjunktion.",
+"text_orig": "Dieses Wort ist eine Konjunktion.",
+"modell": "eleven_v4"
+},
+"satz/c531987db2": {
+"text": "Konjunktionen schreibt man klein, außer am Satzanfang.",
+"text_orig": "Konjunktionen schreibt man klein, außer am Satzanfang.",
+"modell": "eleven_v4"
+},
+"satz/92a60c9d1e": {
+"text": "Dieses Wort ist ein Fragewort.",
+"text_orig": "Dieses Wort ist ein Fragewort.",
+"modell": "eleven_v4"
+},
+"satz/0adac69eb9": {
+"text": "Fragewörter schreibt man klein, außer am Satzanfang.",
+"text_orig": "Fragewörter schreibt man klein, außer am Satzanfang.",
+"modell": "eleven_v4"
+},
+"satz/62b0a8c5bc": {
+"text": "Dieses Wort ist ein Zahlwort.",
+"text_orig": "Dieses Wort ist ein Zahlwort.",
+"modell": "eleven_v4"
+},
+"satz/9ab7fac09b": {
+"text": "Zahlwörter schreibt man klein.",
+"text_orig": "Zahlwörter schreibt man klein.",
+"modell": "eleven_v4"
+},
+"satz/3ef9d9606b": {
+"text": "Dieses Wort ist ein Teil des Verbs.",
+"text_orig": "Dieses Wort ist ein Teil des Verbs.",
+"modell": "eleven_v4"
+},
+"satz/5ae51e0ccd": {
+"text": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel das Lesen.",
+"text_orig": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel das Lesen.",
+"modell": "eleven_v4"
+},
+"satz/51614766cc": {
+"text": "Vor ein Nomen passt der, die oder das.",
+"text_orig": "Vor ein Nomen passt der, die oder das.",
+"modell": "eleven_v4"
+},
+"satz/ee136890b2": {
+"text": "Denk an die Satzanfänge und an die Nomen.",
+"text_orig": "Denk an die Satzanfänge und an die Nomen.",
+"modell": "eleven_v4"
+},
+"satz/ace34f04f7": {
+"text": "Ein Verb sagt, was man tut.",
+"text_orig": "Ein Verb sagt, was man tut.",
+"modell": "eleven_v4"
+},
+"satz/2705b219c1": {
+"text": "Ein Adjektiv sagt, wie etwas ist.",
+"text_orig": "Ein Adjektiv sagt, wie etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/751d8508bc": {
+"text": "Lies das Rätsel.",
+"text_orig": "Lies das Rätsel.",
+"modell": "eleven_v4"
+},
+"satz/cc304e6bd4": {
+"text": "Wer bin ich?",
+"text_orig": "Wer bin ich?",
+"modell": "eleven_v4"
+},
+"satz/37a6cb857e": {
+"text": "Das bin ich nicht.",
+"text_orig": "Das bin ich nicht.",
+"modell": "eleven_v4"
+},
+"satz/066af0f2e4": {
+"text": "Lies alle drei Hinweise noch einmal genau.",
+"text_orig": "Lies alle drei Hinweise noch einmal genau.",
+"modell": "eleven_v4"
+},
+"satz/9aad965bed": {
+"text": "Spiel zuerst eine andere Übung, dann bekommst du Sticker für deine Rätsel.",
+"text_orig": "Spiel zuerst eine andere Übung, dann bekommst du Sticker für deine Rätsel.",
+"modell": "eleven_v4"
+},
+"satz/813f6597d5": {
+"text": "Diese Stufe gibt es ab 10 Stickern.",
+"text_orig": "Diese Stufe gibt es ab 10 Stickern.",
+"modell": "eleven_v4"
+},
+"satz/d040cd01a6": {
+"text": "Sammle weiter!",
+"text_orig": "Sammle weiter!",
+"modell": "eleven_v4"
+},
+"satz/1c01ddd1b4": {
+"text": "Diese Stufe gibt es ab 20 Stickern.",
+"text_orig": "Diese Stufe gibt es ab 20 Stickern.",
+"modell": "eleven_v4"
+},
+"satz/5e57b5a622": {
+"text": "Sticker-Rätsel",
+"text_orig": "Sticker-Rätsel",
+"modell": "eleven_v4"
+},
+"satz/af8bb1c917": {
+"text": "Gesucht ist ein Nomen.",
+"text_orig": "Gesucht ist ein Nomen.",
+"modell": "eleven_v4"
+},
+"satz/ce2ad83eba": {
+"text": "Ein Nomen ist ein Name für einen Menschen, ein Tier, ein Ding oder ein Gefühl.",
+"text_orig": "Ein Nomen ist ein Name für einen Menschen, ein Tier, ein Ding oder ein Gefühl.",
+"modell": "eleven_v4"
+},
+"satz/de894fa4fa": {
+"text": "Man schreibt es groß.",
+"text_orig": "Man schreibt es groß.",
+"modell": "eleven_v4"
+},
+"satz/d80aaa3631": {
+"text": "Gesucht ist ein Verb.",
+"text_orig": "Gesucht ist ein Verb.",
+"modell": "eleven_v4"
+},
+"satz/48e7f958db": {
+"text": "Ein Verb sagt, was jemand tut oder was geschieht.",
+"text_orig": "Ein Verb sagt, was jemand tut oder was geschieht.",
+"modell": "eleven_v4"
+},
+"satz/bebbed8b22": {
+"text": "Gesucht ist ein Adjektiv.",
+"text_orig": "Gesucht ist ein Adjektiv.",
+"modell": "eleven_v4"
+},
+"satz/b7eeac190a": {
+"text": "Ein Adjektiv sagt, wie jemand oder etwas ist.",
+"text_orig": "Ein Adjektiv sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/eacac693da": {
+"text": "Gesucht ist ein Artikel.",
+"text_orig": "Gesucht ist ein Artikel.",
+"modell": "eleven_v4"
+},
+"satz/fe077de100": {
+"text": "Ein Artikel begleitet ein Nomen, zum Beispiel der, die, das oder ein.",
+"text_orig": "Ein Artikel begleitet ein Nomen, zum Beispiel der, die, das oder ein.",
+"modell": "eleven_v4"
+},
+"satz/ef9b9e0041": {
+"text": "Gesucht ist ein Pronomen.",
+"text_orig": "Gesucht ist ein Pronomen.",
+"modell": "eleven_v4"
+},
+"satz/db5c36b5ec": {
+"text": "Ein Pronomen steht für ein Nomen oder begleitet es, zum Beispiel ich, wir, mein oder unser.",
+"text_orig": "Ein Pronomen steht für ein Nomen oder begleitet es, zum Beispiel ich, wir, mein oder unser.",
+"modell": "eleven_v4"
+},
+"satz/55d902bf18": {
+"text": "Gesucht ist eine Präposition.",
+"text_orig": "Gesucht ist eine Präposition.",
+"modell": "eleven_v4"
+},
+"satz/a633c64a4f": {
+"text": "Eine Präposition sagt, wo, wann oder womit etwas ist, zum Beispiel in, auf, mit oder nach.",
+"text_orig": "Eine Präposition sagt, wo, wann oder womit etwas ist, zum Beispiel in, auf, mit oder nach.",
+"modell": "eleven_v4"
+},
+"satz/515d6ca179": {
+"text": "Gesucht ist ein Adverb.",
+"text_orig": "Gesucht ist ein Adverb.",
+"modell": "eleven_v4"
+},
+"satz/37906b8421": {
+"text": "Ein Adverb sagt, wann, wo oder wie etwas geschieht, zum Beispiel heute, oft oder gern.",
+"text_orig": "Ein Adverb sagt, wann, wo oder wie etwas geschieht, zum Beispiel heute, oft oder gern.",
+"modell": "eleven_v4"
+},
+"satz/a2591411c7": {
+"text": "Gesucht ist eine Konjunktion.",
+"text_orig": "Gesucht ist eine Konjunktion.",
+"modell": "eleven_v4"
+},
+"satz/803af95915": {
+"text": "Eine Konjunktion verbindet Wörter oder Sätze, zum Beispiel und, oder, aber, weil.",
+"text_orig": "Eine Konjunktion verbindet Wörter oder Sätze, zum Beispiel und, oder, aber, weil.",
+"modell": "eleven_v4"
+},
+"satz/d5a4bfe6f2": {
+"text": "Gesucht ist ein Fragewort.",
+"text_orig": "Gesucht ist ein Fragewort.",
+"modell": "eleven_v4"
+},
+"satz/a050665e71": {
+"text": "Mit einem Fragewort beginnt eine Frage, zum Beispiel wer, wo, wann oder warum.",
+"text_orig": "Mit einem Fragewort beginnt eine Frage, zum Beispiel wer, wo, wann oder warum.",
+"modell": "eleven_v4"
+},
+"satz/74c30dbe3a": {
+"text": "Gesucht ist ein Zahlwort.",
+"text_orig": "Gesucht ist ein Zahlwort.",
+"modell": "eleven_v4"
+},
+"satz/328a85dff2": {
+"text": "Ein Zahlwort sagt, wie viele es sind, zum Beispiel zwei oder drei.",
+"text_orig": "Ein Zahlwort sagt, wie viele es sind, zum Beispiel zwei oder drei.",
+"modell": "eleven_v4"
+},
+"satz/85ab17c3aa": {
+"text": "Gesucht ist der zweite Teil des Verbs.",
+"text_orig": "Gesucht ist der zweite Teil des Verbs.",
+"modell": "eleven_v4"
+},
+"satz/aa39eb2cc4": {
+"text": "Manche Verben haben zwei Teile.",
+"text_orig": "Manche Verben haben zwei Teile.",
+"modell": "eleven_v4"
+},
+"satz/433222bd06": {
+"text": "Der zweite Teil steht am Ende des Satzes, zum Beispiel:",
+"text_orig": "Der zweite Teil steht am Ende des Satzes, zum Beispiel:",
+"modell": "eleven_v4"
+},
+"satz/edda218e9a": {
+"text": "Papa liest vor.",
+"text_orig": "Papa liest vor.",
+"modell": "eleven_v4"
+},
+"satz/805ee43b3b": {
+"text": "Namenwort, Nomen",
+"text_orig": "Namenwort, Nomen",
+"modell": "eleven_v4"
+},
+"satz/ddc15c2312": {
+"text": "Das ist ein Namenwort, also ein Nomen.",
+"text_orig": "Das ist ein Namenwort, also ein Nomen.",
+"modell": "eleven_v4"
+},
+"satz/edd502cc1a": {
+"text": "Tunwort, Verb",
+"text_orig": "Tunwort, Verb",
+"modell": "eleven_v4"
+},
+"satz/ad820992dd": {
+"text": "Das ist ein Tunwort, also ein Verb.",
+"text_orig": "Das ist ein Tunwort, also ein Verb.",
+"modell": "eleven_v4"
+},
+"satz/fdcba54cbc": {
+"text": "Wiewort, Adjektiv",
+"text_orig": "Wiewort, Adjektiv",
+"modell": "eleven_v4"
+},
+"satz/c50e937c33": {
+"text": "Das ist ein Wiewort, also ein Adjektiv.",
+"text_orig": "Das ist ein Wiewort, also ein Adjektiv.",
+"modell": "eleven_v4"
+},
+"satz/437c53f7a9": {
+"text": "Worum geht es in Bens Buch?",
+"text_orig": "Worum geht es in Bens Buch?",
+"modell": "eleven_v4"
+},
+"satz/690e7c62a6": {
+"text": "Wie heißt der Hase?",
+"text_orig": "Wie heißt der Hase?",
+"modell": "eleven_v4"
+},
+"satz/4861dc9f19": {
+"text": "Was frisst Hoppel am liebsten?",
+"text_orig": "Was frisst Hoppel am liebsten?",
+"modell": "eleven_v4"
+},
+"satz/eaf471897d": {
+"text": "Was macht Papa?",
+"text_orig": "Was macht Papa?",
+"modell": "eleven_v4"
+},
+"satz/3cb541133b": {
+"text": "Wie viele Palatschinken isst Lea?",
+"text_orig": "Wie viele Palatschinken isst Lea?",
+"modell": "eleven_v4"
+},
+"satz/0a0779f8f0": {
+"text": "Was sehen die beiden im Wald?",
+"text_orig": "Was sehen die beiden im Wald?",
+"modell": "eleven_v4"
+},
+"satz/09087c062d": {
+"text": "Mit wem geht Sara in den Wald?",
+"text_orig": "Mit wem geht Sara in den Wald?",
+"modell": "eleven_v4"
+},
+"satz/42d6ef3553": {
+"text": "Wem schenkt Elif das Bild?",
+"text_orig": "Wem schenkt Elif das Bild?",
+"modell": "eleven_v4"
+},
+"satz/c6c10e700e": {
+"text": "Was bauen die Kinder?",
+"text_orig": "Was bauen die Kinder?",
+"modell": "eleven_v4"
+},
+"satz/1c8ebfa012": {
+"text": "Wann essen alle ein Eis?",
+"text_orig": "Wann essen alle ein Eis?",
+"modell": "eleven_v4"
+},
+"satz/8ce99a2d09": {
+"text": "Wie viele Tore schießt Florian?",
+"text_orig": "Wie viele Tore schießt Florian?",
+"modell": "eleven_v4"
+},
+"satz/12abb03589": {
+"text": "Wann ist das Spiel?",
+"text_orig": "Wann ist das Spiel?",
+"modell": "eleven_v4"
+},
+"satz/9b70be1c8c": {
+"text": "Was kocht Mama?",
+"text_orig": "Was kocht Mama?",
+"modell": "eleven_v4"
+},
+"satz/896c6ee127": {
+"text": "Wo bleibt Hanna heute?",
+"text_orig": "Wo bleibt Hanna heute?",
+"modell": "eleven_v4"
+},
+"satz/c2bb5d1ce3": {
+"text": "Wen trifft Noah im Park?",
+"text_orig": "Wen trifft Noah im Park?",
+"modell": "eleven_v4"
+},
+"satz/e84f53ef62": {
+"text": "Womit spielen die beiden?",
+"text_orig": "Womit spielen die beiden?",
+"modell": "eleven_v4"
+},
+"satz/a044e2cf76": {
+"text": "Was ist die Nase des Schneemanns?",
+"text_orig": "Was ist die Nase des Schneemanns?",
+"modell": "eleven_v4"
+},
+"satz/b938c55faa": {
+"text": "Welche Farbe hat die Schultasche?",
+"text_orig": "Welche Farbe hat die Schultasche?",
+"modell": "eleven_v4"
+},
+"satz/e6d198ceb6": {
+"text": "Wie heißt die Lehrerin?",
+"text_orig": "Wie heißt die Lehrerin?",
+"modell": "eleven_v4"
+},
+"satz/7ad0d53f0f": {
+"text": "Wo sitzt der Vogel?",
+"text_orig": "Wo sitzt der Vogel?",
+"modell": "eleven_v4"
+},
+"satz/5725205b69": {
+"text": "Wer schaut den Vogel an?",
+"text_orig": "Wer schaut den Vogel an?",
+"modell": "eleven_v4"
+},
+"satz/ee8c887452": {
+"text": "Was darf Jakob schieben?",
+"text_orig": "Was darf Jakob schieben?",
+"modell": "eleven_v4"
+},
+"satz/3686f09b05": {
+"text": "Welches Obst kaufen sie?",
+"text_orig": "Welches Obst kaufen sie?",
+"modell": "eleven_v4"
+},
+"satz/062472a771": {
+"text": "Was spielen die Kinder?",
+"text_orig": "Was spielen die Kinder?",
+"modell": "eleven_v4"
+},
+"satz/20477ca863": {
+"text": "Wer fängt fast jeden Ball?",
+"text_orig": "Wer fängt fast jeden Ball?",
+"modell": "eleven_v4"
+},
+"satz/baf3295d9b": {
+"text": "Wann hat die Klasse Turnen?",
+"text_orig": "Wann hat die Klasse Turnen?",
+"modell": "eleven_v4"
+},
+"satz/a7547f2548": {
+"text": "Wie viele Ziegen hat Oma Rosa?",
+"text_orig": "Wie viele Ziegen hat Oma Rosa?",
+"modell": "eleven_v4"
+},
+"satz/6d00c87988": {
+"text": "Was sammelt Tim am Morgen?",
+"text_orig": "Was sammelt Tim am Morgen?",
+"modell": "eleven_v4"
+},
+"satz/ad81b2be4f": {
+"text": "Was trinken die beiden danach?",
+"text_orig": "Was trinken die beiden danach?",
+"modell": "eleven_v4"
+},
+"satz/e9a5b60fe2": {
+"text": "Wo liegt das Buch?",
+"text_orig": "Wo liegt das Buch?",
+"modell": "eleven_v4"
+},
+"satz/bc80c558c3": {
+"text": "Wer findet das Buch?",
+"text_orig": "Wer findet das Buch?",
+"modell": "eleven_v4"
+},
+"satz/ef0af28e73": {
+"text": "Was bekommt der Hund als Belohnung?",
+"text_orig": "Was bekommt der Hund als Belohnung?",
+"modell": "eleven_v4"
+},
+"satz/6657ce800b": {
+"text": "Wann gehen die beiden wandern?",
+"text_orig": "Wann gehen die beiden wandern?",
+"modell": "eleven_v4"
+},
+"satz/d0dd111045": {
+"text": "Was machen sie oben auf dem Berg?",
+"text_orig": "Was machen sie oben auf dem Berg?",
+"modell": "eleven_v4"
+},
+"satz/625414e411": {
+"text": "Was sehen sie von oben?",
+"text_orig": "Was sehen sie von oben?",
+"modell": "eleven_v4"
+},
+"satz/8f81a8acc7": {
+"text": "Wie heißt der Goldfisch?",
+"text_orig": "Wie heißt der Goldfisch?",
+"modell": "eleven_v4"
+},
+"satz/2cd84380f2": {
+"text": "Wer füttert Flocke heute?",
+"text_orig": "Wer füttert Flocke heute?",
+"modell": "eleven_v4"
+},
+"satz/4dc625f3e4": {
+"text": "Wie oft wird Flocke gefüttert?",
+"text_orig": "Wie oft wird Flocke gefüttert?",
+"modell": "eleven_v4"
+},
+"satz/d671c8df9c": {
+"text": "Womit steuert Jonas den Computer?",
+"text_orig": "Womit steuert Jonas den Computer?",
+"modell": "eleven_v4"
+},
+"satz/170a6e6880": {
+"text": "Was spielen die beiden?",
+"text_orig": "Was spielen die beiden?",
+"modell": "eleven_v4"
+},
+"satz/73b5768d0d": {
+"text": "Wer findet die meisten Paare?",
+"text_orig": "Wer findet die meisten Paare?",
+"modell": "eleven_v4"
+},
+"satz/30c0de57aa": {
+"text": "Was verkauft Mila?",
+"text_orig": "Was verkauft Mila?",
+"modell": "eleven_v4"
+},
+"satz/af0ed77569": {
+"text": "Was kauft sie sich?",
+"text_orig": "Was kauft sie sich?",
+"modell": "eleven_v4"
+},
+"satz/a7689ee508": {
+"text": "Wer bekommt den Rest des Geldes?",
+"text_orig": "Wer bekommt den Rest des Geldes?",
+"modell": "eleven_v4"
+},
+"satz/682bba903e": {
+"text": "Wie fühlt sich Moritz am Ende?",
+"text_orig": "Wie fühlt sich Moritz am Ende?",
+"modell": "eleven_v4"
+},
+"satz/bb50064fc9": {
+"text": "Warum sucht Moritz am Sonntagabend im ganzen Haus?",
+"text_orig": "Warum sucht Moritz am Sonntagabend im ganzen Haus?",
+"modell": "eleven_v4"
+},
+"satz/4a496549a3": {
+"text": "Warum erschrickt Paula?",
+"text_orig": "Warum erschrickt Paula?",
+"modell": "eleven_v4"
+},
+"satz/1b4061e7db": {
+"text": "Warum frühstückt Paula nicht?",
+"text_orig": "Warum frühstückt Paula nicht?",
+"modell": "eleven_v4"
+},
+"satz/999aca0b18": {
+"text": "Erreicht Paula den Bus?",
+"text_orig": "Erreicht Paula den Bus?",
+"modell": "eleven_v4"
+},
+"satz/bd12a7f819": {
+"text": "Warum kommen die Vögel jeden Tag?",
+"text_orig": "Warum kommen die Vögel jeden Tag?",
+"modell": "eleven_v4"
+},
+"satz/e1f25ac874": {
+"text": "Was legen die Kinder ins Vogelhaus?",
+"text_orig": "Was legen die Kinder ins Vogelhaus?",
+"modell": "eleven_v4"
+},
+"satz/662b87f1a1": {
+"text": "Wo hängt das Vogelhaus?",
+"text_orig": "Wo hängt das Vogelhaus?",
+"modell": "eleven_v4"
+},
+"satz/e6183b13da": {
+"text": "Warum geht Lena zu Greta?",
+"text_orig": "Warum geht Lena zu Greta?",
+"modell": "eleven_v4"
+},
+"satz/c04bbf376d": {
+"text": "Woran merkt man, dass Lena die Entscheidung schwerfällt?",
+"text_orig": "Woran merkt man, dass Lena die Entscheidung schwerfällt?",
+"modell": "eleven_v4"
+},
+"satz/f1f2331a62": {
+"text": "Wann fährt der nächste Bus?",
+"text_orig": "Wann fährt der nächste Bus?",
+"modell": "eleven_v4"
+},
+"satz/99f10d8b13": {
+"text": "Wann regnet es?",
+"text_orig": "Wann regnet es?",
+"modell": "eleven_v4"
+},
+"satz/b1ce2fdab0": {
+"text": "Was solltest du am Nachmittag mitnehmen?",
+"text_orig": "Was solltest du am Nachmittag mitnehmen?",
+"modell": "eleven_v4"
+},
+"satz/b42349cb7e": {
+"text": "Wann ist es am wärmsten?",
+"text_orig": "Wann ist es am wärmsten?",
+"modell": "eleven_v4"
+},
+"satz/abffb6139c": {
+"text": "Was brauchst du zum Basteln?",
+"text_orig": "Was brauchst du zum Basteln?",
+"modell": "eleven_v4"
+},
+"satz/6bb70a1664": {
+"text": "Was machst du ganz zum Schluss?",
+"text_orig": "Was machst du ganz zum Schluss?",
+"modell": "eleven_v4"
+},
+"satz/9318760854": {
+"text": "Wohin fährt die Klasse?",
+"text_orig": "Wohin fährt die Klasse?",
+"modell": "eleven_v4"
+},
+"satz/81d7f3249e": {
+"text": "Wann sind die Kinder zurück?",
+"text_orig": "Wann sind die Kinder zurück?",
+"modell": "eleven_v4"
+},
+"satz/83f13edb5a": {
+"text": "Was sollen die Kinder mitnehmen?",
+"text_orig": "Was sollen die Kinder mitnehmen?",
+"modell": "eleven_v4"
+},
+"satz/7d5501dfc7": {
+"text": "Die Feuerwehr löscht das Feuer.",
+"text_orig": "Die Feuerwehr löscht das Feuer.",
+"modell": "eleven_v4"
+},
+"satz/b8496823cd": {
+"text": "Der Pilot fliegt das Flugzeug.",
+"text_orig": "Der Pilot fliegt das Flugzeug.",
+"modell": "eleven_v4"
+},
+"satz/9aa7f54275": {
+"text": "Der Gärtner gießt die Blumen.",
+"text_orig": "Der Gärtner gießt die Blumen.",
+"modell": "eleven_v4"
+},
+"satz/cd578d4de2": {
+"text": "Opa liest mit seiner Brille.",
+"text_orig": "Opa liest mit seiner Brille.",
+"modell": "eleven_v4"
+},
+"satz/ff1fd4343d": {
+"text": "Die Kuh gibt Milch.",
+"text_orig": "Die Kuh gibt Milch.",
+"modell": "eleven_v4"
+},
+"satz/5dcd8180b1": {
+"text": "Das Huhn legt ein Ei.",
+"text_orig": "Das Huhn legt ein Ei.",
+"modell": "eleven_v4"
+},
+"satz/8f68207268": {
+"text": "Der Hase frisst eine Karotte.",
+"text_orig": "Der Hase frisst eine Karotte.",
+"modell": "eleven_v4"
+},
+"satz/8a1a0348cd": {
+"text": "Ich schneide das Papier mit der Schere.",
+"text_orig": "Ich schneide das Papier mit der Schere.",
+"modell": "eleven_v4"
+},
+"satz/ce273ca118": {
+"text": "Das Auto fährt auf der Straße.",
+"text_orig": "Das Auto fährt auf der Straße.",
+"modell": "eleven_v4"
+},
+"satz/e8d1ea0f5e": {
+"text": "Die Ente schwimmt im Teich.",
+"text_orig": "Die Ente schwimmt im Teich.",
+"modell": "eleven_v4"
+},
+"satz/1bd5132553": {
+"text": "Im Sommer ist es heiß.",
+"text_orig": "Im Sommer ist es heiß.",
+"modell": "eleven_v4"
+},
+"satz/464579b0d4": {
+"text": "Mit dem Schlüssel sperre ich die Tür auf.",
+"text_orig": "Mit dem Schlüssel sperre ich die Tür auf.",
+"modell": "eleven_v4"
+},
+"satz/8b53ef8b1c": {
+"text": "Der Affe isst eine Banane.",
+"text_orig": "Der Affe isst eine Banane.",
+"modell": "eleven_v4"
+},
+"satz/57d2897182": {
+"text": "Die Blume braucht Wasser.",
+"text_orig": "Die Blume braucht Wasser.",
+"modell": "eleven_v4"
+},
+"satz/ce4214485d": {
+"text": "Im Winter trage ich Handschuhe.",
+"text_orig": "Im Winter trage ich Handschuhe.",
+"modell": "eleven_v4"
+},
+"satz/56dbef4216": {
+"text": "Der Frosch springt in den Teich.",
+"text_orig": "Der Frosch springt in den Teich.",
+"modell": "eleven_v4"
+},
+"satz/87eac69657": {
+"text": "Ich esse die Suppe mit dem Löffel.",
+"text_orig": "Ich esse die Suppe mit dem Löffel.",
+"modell": "eleven_v4"
+},
+"satz/ad838407f2": {
+"text": "Du liest ein spannendes Buch.",
+"text_orig": "Du liest ein spannendes Buch.",
+"modell": "eleven_v4"
+},
+"satz/683a3e5635": {
+"text": "Ihr kommt heute zu uns.",
+"text_orig": "Ihr kommt heute zu uns.",
+"modell": "eleven_v4"
+},
+"satz/9bbf079e33": {
+"text": "Ich male einen bunten Regenbogen.",
+"text_orig": "Ich male einen bunten Regenbogen.",
+"modell": "eleven_v4"
+},
+"satz/3296b43dab": {
+"text": "Mein Freund hat einen kleinen Hund.",
+"text_orig": "Mein Freund hat einen kleinen Hund.",
+"modell": "eleven_v4"
+},
+"satz/908ee1a226": {
+"text": "Wir sitzen auf der Bank.",
+"text_orig": "Wir sitzen auf der Bank.",
+"modell": "eleven_v4"
+},
+"satz/218b7a214c": {
+"text": "Der Hund läuft schnell zu seinem Napf.",
+"text_orig": "Der Hund läuft schnell zu seinem Napf.",
+"modell": "eleven_v4"
+},
+"satz/1983b3ddce": {
+"text": "Hast du den ganzen Kuchen gegessen?",
+"text_orig": "Hast du den ganzen Kuchen gegessen?",
+"modell": "eleven_v4"
+},
+"satz/2d9ec9bdd9": {
+"text": "Ich gebe dem Hund einen Knochen.",
+"text_orig": "Ich gebe dem Hund einen Knochen.",
+"modell": "eleven_v4"
+},
+"satz/93d71e8277": {
+"text": "Die Kinder haben im Garten gespielt.",
+"text_orig": "Die Kinder haben im Garten gespielt.",
+"modell": "eleven_v4"
+},
+"satz/a063a96298": {
+"text": "Oma schenkt mir ein neues Buch.",
+"text_orig": "Oma schenkt mir ein neues Buch.",
+"modell": "eleven_v4"
+},
+"satz/4569b39672": {
+"text": "Wir haben im Wald einen Fuchs gesehen.",
+"text_orig": "Wir haben im Wald einen Fuchs gesehen.",
+"modell": "eleven_v4"
+},
+"satz/d0fb773820": {
+"text": "Ich wasche mir die Hände.",
+"text_orig": "Ich wasche mir die Hände.",
+"modell": "eleven_v4"
+},
+"satz/8b967b04b8": {
+"text": "Er gibt seiner Schwester ein Stück Kuchen.",
+"text_orig": "Er gibt seiner Schwester ein Stück Kuchen.",
+"modell": "eleven_v4"
+},
+"satz/f9aebdb5c1": {
+"text": "Die Katzen schlafen auf dem Sofa.",
+"text_orig": "Die Katzen schlafen auf dem Sofa.",
+"modell": "eleven_v4"
+},
+"satz/f8745b728d": {
+"text": "Der Junge, der neben mir sitzt, heißt Moritz.",
+"text_orig": "Der Junge, der neben mir sitzt, heißt Moritz.",
+"modell": "eleven_v4"
+},
+"satz/2198a4353f": {
+"text": "Ich putze mir die Zähne, damit sie gesund bleiben.",
+"text_orig": "Ich putze mir die Zähne, damit sie gesund bleiben.",
+"modell": "eleven_v4"
+},
+"satz/62403bfffb": {
+"text": "Lisa möchte ein Eis, aber sie hat kein Geld dabei.",
+"text_orig": "Lisa möchte ein Eis, aber sie hat kein Geld dabei.",
+"modell": "eleven_v4"
+},
+"satz/1fd79ce172": {
+"text": "Möchtest du Saft oder lieber Wasser?",
+"text_orig": "Möchtest du Saft oder lieber Wasser?",
+"modell": "eleven_v4"
+},
+"satz/6e776177f0": {
+"text": "Während Mama kocht, deckt Tim den Tisch.",
+"text_orig": "Während Mama kocht, deckt Tim den Tisch.",
+"modell": "eleven_v4"
+},
+"satz/de33e6e722": {
+"text": "Gestern habe ich meiner Oma einen Brief geschrieben.",
+"text_orig": "Gestern habe ich meiner Oma einen Brief geschrieben.",
+"modell": "eleven_v4"
+},
+"satz/fdcd00236b": {
+"text": "Letzte Woche gingen wir in den Zoo.",
+"text_orig": "Letzte Woche gingen wir in den Zoo.",
+"modell": "eleven_v4"
+},
+"satz/e5b31b0a9b": {
+"text": "Morgen werde ich meinen Freund besuchen.",
+"text_orig": "Morgen werde ich meinen Freund besuchen.",
+"modell": "eleven_v4"
+},
+"satz/e54d84df5b": {
+"text": "Das Buch, das auf dem Tisch liegt, gehört mir.",
+"text_orig": "Das Buch, das auf dem Tisch liegt, gehört mir.",
+"modell": "eleven_v4"
+},
+"satz/ce387c7092": {
+"text": "Ich helfe dem alten Mann über die Straße.",
+"text_orig": "Ich helfe dem alten Mann über die Straße.",
+"modell": "eleven_v4"
+},
+"satz/d07bc3b60b": {
+"text": "Das Fahrrad meines Bruders ist rot.",
+"text_orig": "Das Fahrrad meines Bruders ist rot.",
+"modell": "eleven_v4"
+},
+"satz/22b76db65b": {
+"text": "Wir freuen uns, dass du kommst.",
+"text_orig": "Wir freuen uns, dass du kommst.",
+"modell": "eleven_v4"
+},
+"satz/12191590f8": {
+"text": "Als es dunkel wurde, gingen wir nach Hause.",
+"text_orig": "Als es dunkel wurde, gingen wir nach Hause.",
+"modell": "eleven_v4"
+},
+"satz/f17946fc67": {
+"text": "Der Lehrer lobt die fleißigen Kinder.",
+"text_orig": "Der Lehrer lobt die fleißigen Kinder.",
+"modell": "eleven_v4"
+},
+"satz/ee3ee35e90": {
+"text": "Das Baby lacht.",
+"text_orig": "Das Baby lacht.",
+"modell": "eleven_v4"
+},
+"satz/dc940e03b5": {
+"text": "Der Vogel singt.",
+"text_orig": "Der Vogel singt.",
+"modell": "eleven_v4"
+},
+"satz/7e7511df9b": {
+"text": "Papa liest die Zeitung.",
+"text_orig": "Papa liest die Zeitung.",
+"modell": "eleven_v4"
+},
+"satz/5ab1757770": {
+"text": "Ich trinke Kakao.",
+"text_orig": "Ich trinke Kakao.",
+"modell": "eleven_v4"
+},
+"satz/af48659f74": {
+"text": "Lena tanzt gern.",
+"text_orig": "Lena tanzt gern.",
+"modell": "eleven_v4"
+},
+"satz/0aaeecdc59": {
+"text": "Der Fisch schwimmt.",
+"text_orig": "Der Fisch schwimmt.",
+"modell": "eleven_v4"
+},
+"satz/ecd5034ad4": {
+"text": "Oma backt Kekse.",
+"text_orig": "Oma backt Kekse.",
+"modell": "eleven_v4"
+},
+"satz/f2bcf4403a": {
+"text": "Die Kinder lachen.",
+"text_orig": "Die Kinder lachen.",
+"modell": "eleven_v4"
+},
+"satz/e7e39db75f": {
+"text": "Tim isst einen Apfel.",
+"text_orig": "Tim isst einen Apfel.",
+"modell": "eleven_v4"
+},
+"satz/eb508a4455": {
+"text": "Das Pferd läuft.",
+"text_orig": "Das Pferd läuft.",
+"modell": "eleven_v4"
+},
+"satz/5ea0d75938": {
+"text": "Die Blume blüht.",
+"text_orig": "Die Blume blüht.",
+"modell": "eleven_v4"
+},
+"satz/ddb7ce426b": {
+"text": "Der Bäcker backt frische Semmeln am Morgen.",
+"text_orig": "Der Bäcker backt frische Semmeln am Morgen.",
+"modell": "eleven_v4"
+},
+"satz/b2d1fb45af": {
+"text": "Wir sehen einen großen Elefanten im Zoo.",
+"text_orig": "Wir sehen einen großen Elefanten im Zoo.",
+"modell": "eleven_v4"
+},
+"satz/1b27d39d9c": {
+"text": "Lisa trinkt am Morgen warmen Kakao.",
+"text_orig": "Lisa trinkt am Morgen warmen Kakao.",
+"modell": "eleven_v4"
+},
+"satz/b5407cf423": {
+"text": "Am Morgen trinkt Lisa warmen Kakao.",
+"text_orig": "Am Morgen trinkt Lisa warmen Kakao.",
+"modell": "eleven_v4"
+},
+"satz/58279b5657": {
+"text": "Warmen Kakao trinkt Lisa am Morgen.",
+"text_orig": "Warmen Kakao trinkt Lisa am Morgen.",
+"modell": "eleven_v4"
+},
+"satz/40f95cde56": {
+"text": "Der Hund spielt im Garten mit dem Ball.",
+"text_orig": "Der Hund spielt im Garten mit dem Ball.",
+"modell": "eleven_v4"
+},
+"satz/c119896f66": {
+"text": "Im Garten spielt der Hund mit dem Ball.",
+"text_orig": "Im Garten spielt der Hund mit dem Ball.",
+"modell": "eleven_v4"
+},
+"satz/ec0246efda": {
+"text": "Mit dem Ball spielt der Hund im Garten.",
+"text_orig": "Mit dem Ball spielt der Hund im Garten.",
+"modell": "eleven_v4"
+},
+"satz/371652be33": {
+"text": "Der Hund spielt mit dem Ball im Garten.",
+"text_orig": "Der Hund spielt mit dem Ball im Garten.",
+"modell": "eleven_v4"
+},
+"satz/42e60120f1": {
+"text": "Opa erzählt uns eine lustige Geschichte.",
+"text_orig": "Opa erzählt uns eine lustige Geschichte.",
+"modell": "eleven_v4"
+},
+"satz/52ae97dfb1": {
+"text": "Uns erzählt Opa eine lustige Geschichte.",
+"text_orig": "Uns erzählt Opa eine lustige Geschichte.",
+"modell": "eleven_v4"
+},
+"satz/e221690f29": {
+"text": "Eine lustige Geschichte erzählt uns Opa.",
+"text_orig": "Eine lustige Geschichte erzählt uns Opa.",
+"modell": "eleven_v4"
+},
+"satz/f42ccb60f4": {
+"text": "Eine lustige Geschichte erzählt Opa uns.",
+"text_orig": "Eine lustige Geschichte erzählt Opa uns.",
+"modell": "eleven_v4"
+},
+"satz/89afab1032": {
+"text": "Im Winter bauen wir einen Schneemann.",
+"text_orig": "Im Winter bauen wir einen Schneemann.",
+"modell": "eleven_v4"
+},
+"satz/61b8a3d487": {
+"text": "Wir bauen im Winter einen Schneemann.",
+"text_orig": "Wir bauen im Winter einen Schneemann.",
+"modell": "eleven_v4"
+},
+"satz/1cda56f79f": {
+"text": "Einen Schneemann bauen wir im Winter.",
+"text_orig": "Einen Schneemann bauen wir im Winter.",
+"modell": "eleven_v4"
+},
+"satz/bf19793793": {
+"text": "Die Katze schläft auf dem warmen Sofa.",
+"text_orig": "Die Katze schläft auf dem warmen Sofa.",
+"modell": "eleven_v4"
+},
+"satz/60e9dceb24": {
+"text": "Auf dem warmen Sofa schläft die Katze.",
+"text_orig": "Auf dem warmen Sofa schläft die Katze.",
+"modell": "eleven_v4"
+},
+"satz/82c356f96d": {
+"text": "Am Nachmittag besucht Ben seinen Freund.",
+"text_orig": "Am Nachmittag besucht Ben seinen Freund.",
+"modell": "eleven_v4"
+},
+"satz/0e331ddb71": {
+"text": "Ben besucht am Nachmittag seinen Freund.",
+"text_orig": "Ben besucht am Nachmittag seinen Freund.",
+"modell": "eleven_v4"
+},
+"satz/0efa713048": {
+"text": "Seinen Freund besucht Ben am Nachmittag.",
+"text_orig": "Seinen Freund besucht Ben am Nachmittag.",
+"modell": "eleven_v4"
+},
+"satz/ee19a6e5a0": {
+"text": "Ben besucht seinen Freund am Nachmittag.",
+"text_orig": "Ben besucht seinen Freund am Nachmittag.",
+"modell": "eleven_v4"
+},
+"satz/74df2ed4c2": {
+"text": "Mama kauft im Supermarkt frisches Obst.",
+"text_orig": "Mama kauft im Supermarkt frisches Obst.",
+"modell": "eleven_v4"
+},
+"satz/265d558ba0": {
+"text": "Im Supermarkt kauft Mama frisches Obst.",
+"text_orig": "Im Supermarkt kauft Mama frisches Obst.",
+"modell": "eleven_v4"
+},
+"satz/7b30aae053": {
+"text": "Frisches Obst kauft Mama im Supermarkt.",
+"text_orig": "Frisches Obst kauft Mama im Supermarkt.",
+"modell": "eleven_v4"
+},
+"satz/38b3a79e98": {
+"text": "Mama kauft frisches Obst im Supermarkt.",
+"text_orig": "Mama kauft frisches Obst im Supermarkt.",
+"modell": "eleven_v4"
+},
+"satz/d1ef8cd3a1": {
+"text": "Heute fahren wir mit dem Bus in die Stadt.",
+"text_orig": "Heute fahren wir mit dem Bus in die Stadt.",
+"modell": "eleven_v4"
+},
+"satz/ef14bffa65": {
+"text": "Wir fahren heute mit dem Bus in die Stadt.",
+"text_orig": "Wir fahren heute mit dem Bus in die Stadt.",
+"modell": "eleven_v4"
+},
+"satz/5d823010be": {
+"text": "Mit dem Bus fahren wir heute in die Stadt.",
+"text_orig": "Mit dem Bus fahren wir heute in die Stadt.",
+"modell": "eleven_v4"
+},
+"satz/f520381d39": {
+"text": "In die Stadt fahren wir heute mit dem Bus.",
+"text_orig": "In die Stadt fahren wir heute mit dem Bus.",
+"modell": "eleven_v4"
+},
+"satz/43faae5fcf": {
+"text": "Wir fahren mit dem Zug am Wochenende zu meiner Oma.",
+"text_orig": "Wir fahren mit dem Zug am Wochenende zu meiner Oma.",
+"modell": "eleven_v4"
+},
+"satz/b2a3c0fc04": {
+"text": "Am Wochenende fahren wir zu meiner Oma mit dem Zug.",
+"text_orig": "Am Wochenende fahren wir zu meiner Oma mit dem Zug.",
+"modell": "eleven_v4"
+},
+"satz/4601f4553b": {
+"text": "Wir haben am Meer in den Ferien eine Sandburg gebaut.",
+"text_orig": "Wir haben am Meer in den Ferien eine Sandburg gebaut.",
+"modell": "eleven_v4"
+},
+"satz/1b9efa8a8b": {
+"text": "Lena putzt vor dem Frühstück jeden Morgen ihre Zähne.",
+"text_orig": "Lena putzt vor dem Frühstück jeden Morgen ihre Zähne.",
+"modell": "eleven_v4"
+},
+"satz/231ac875c3": {
+"text": "Jeden Morgen putzt Lena ihre Zähne vor dem Frühstück.",
+"text_orig": "Jeden Morgen putzt Lena ihre Zähne vor dem Frühstück.",
+"modell": "eleven_v4"
+},
+"satz/fe81666852": {
+"text": "Gestern hat unser Hund im Garten einen Knochen vergraben.",
+"text_orig": "Gestern hat unser Hund im Garten einen Knochen vergraben.",
+"modell": "eleven_v4"
+},
+"satz/f4bc64c609": {
+"text": "Unser Hund hat gestern im Garten einen Knochen vergraben.",
+"text_orig": "Unser Hund hat gestern im Garten einen Knochen vergraben.",
+"modell": "eleven_v4"
+},
+"satz/cc4d47246c": {
+"text": "Im Herbst sammeln die Eichhörnchen für den Winter Nüsse.",
+"text_orig": "Im Herbst sammeln die Eichhörnchen für den Winter Nüsse.",
+"modell": "eleven_v4"
+},
+"satz/d67728fc82": {
+"text": "Die Eichhörnchen sammeln im Herbst für den Winter Nüsse.",
+"text_orig": "Die Eichhörnchen sammeln im Herbst für den Winter Nüsse.",
+"modell": "eleven_v4"
+},
+"satz/6ecd05cc06": {
+"text": "Nach dem Abendessen liest uns Papa eine Geschichte vor.",
+"text_orig": "Nach dem Abendessen liest uns Papa eine Geschichte vor.",
+"modell": "eleven_v4"
+},
+"satz/0211c0e223": {
+"text": "Uns liest Papa nach dem Abendessen eine Geschichte vor.",
+"text_orig": "Uns liest Papa nach dem Abendessen eine Geschichte vor.",
+"modell": "eleven_v4"
+},
+"satz/bb7663fcac": {
+"text": "Nach der Schule hilft Jonas seiner Oma im Garten.",
+"text_orig": "Nach der Schule hilft Jonas seiner Oma im Garten.",
+"modell": "eleven_v4"
+},
+"satz/3b33d0724f": {
+"text": "Jonas hilft nach der Schule seiner Oma im Garten.",
+"text_orig": "Jonas hilft nach der Schule seiner Oma im Garten.",
+"modell": "eleven_v4"
+},
+"satz/b40ba1c69d": {
+"text": "Jonas hilft seiner Oma nach der Schule im Garten.",
+"text_orig": "Jonas hilft seiner Oma nach der Schule im Garten.",
+"modell": "eleven_v4"
+},
+"satz/080fb0af47": {
+"text": "Seiner Oma hilft Jonas nach der Schule im Garten.",
+"text_orig": "Seiner Oma hilft Jonas nach der Schule im Garten.",
+"modell": "eleven_v4"
+},
+"satz/d7e72a3ae5": {
+"text": "Im Garten hilft Jonas nach der Schule seiner Oma.",
+"text_orig": "Im Garten hilft Jonas nach der Schule seiner Oma.",
+"modell": "eleven_v4"
+},
+"satz/96b00619c5": {
+"text": "Nach der Schule hilft Jonas im Garten seiner Oma.",
+"text_orig": "Nach der Schule hilft Jonas im Garten seiner Oma.",
+"modell": "eleven_v4"
+},
+"satz/5d92a7553d": {
+"text": "Am Abend hat Mia ihrem Opa einen langen Brief geschrieben.",
+"text_orig": "Am Abend hat Mia ihrem Opa einen langen Brief geschrieben.",
+"modell": "eleven_v4"
+},
+"satz/344c3fb030": {
+"text": "Mia hat am Abend ihrem Opa einen langen Brief geschrieben.",
+"text_orig": "Mia hat am Abend ihrem Opa einen langen Brief geschrieben.",
+"modell": "eleven_v4"
+},
+"satz/9285f26d1c": {
+"text": "Mia hat ihrem Opa am Abend einen langen Brief geschrieben.",
+"text_orig": "Mia hat ihrem Opa am Abend einen langen Brief geschrieben.",
+"modell": "eleven_v4"
+},
+"satz/3672299b68": {
+"text": "Ihrem Opa hat Mia am Abend einen langen Brief geschrieben.",
+"text_orig": "Ihrem Opa hat Mia am Abend einen langen Brief geschrieben.",
+"modell": "eleven_v4"
+},
+"satz/1f75484bd6": {
+"text": "Einen langen Brief hat Mia am Abend ihrem Opa geschrieben.",
+"text_orig": "Einen langen Brief hat Mia am Abend ihrem Opa geschrieben.",
+"modell": "eleven_v4"
+},
+"satz/b901ffc5df": {
+"text": "Mia hat ihrem Opa einen langen Brief am Abend geschrieben.",
+"text_orig": "Mia hat ihrem Opa einen langen Brief am Abend geschrieben.",
+"modell": "eleven_v4"
+},
+"satz/de4bc0bbe9": {
+"text": "Im Sommer schwimmen die Kinder jeden Tag im See.",
+"text_orig": "Im Sommer schwimmen die Kinder jeden Tag im See.",
+"modell": "eleven_v4"
+},
+"satz/4ee8b333cc": {
+"text": "Die Kinder schwimmen im Sommer jeden Tag im See.",
+"text_orig": "Die Kinder schwimmen im Sommer jeden Tag im See.",
+"modell": "eleven_v4"
+},
+"satz/9474cae91f": {
+"text": "Jeden Tag schwimmen die Kinder im Sommer im See.",
+"text_orig": "Jeden Tag schwimmen die Kinder im Sommer im See.",
+"modell": "eleven_v4"
+},
+"satz/d885a72d36": {
+"text": "Im See schwimmen die Kinder im Sommer jeden Tag.",
+"text_orig": "Im See schwimmen die Kinder im Sommer jeden Tag.",
+"modell": "eleven_v4"
+},
+"satz/9e5054cce1": {
+"text": "Die Kinder schwimmen jeden Tag im Sommer im See.",
+"text_orig": "Die Kinder schwimmen jeden Tag im Sommer im See.",
+"modell": "eleven_v4"
+},
+"satz/cb9a796f52": {
+"text": "Am Nachmittag spielen die Kinder im Park Verstecken.",
+"text_orig": "Am Nachmittag spielen die Kinder im Park Verstecken.",
+"modell": "eleven_v4"
+},
+"satz/d5e79db5b5": {
+"text": "Die Kinder spielen am Nachmittag im Park Verstecken.",
+"text_orig": "Die Kinder spielen am Nachmittag im Park Verstecken.",
+"modell": "eleven_v4"
+},
+"satz/d077c9a1c6": {
+"text": "Im Park spielen die Kinder am Nachmittag Verstecken.",
+"text_orig": "Im Park spielen die Kinder am Nachmittag Verstecken.",
+"modell": "eleven_v4"
+},
+"satz/afda754d5f": {
+"text": "Verstecken spielen die Kinder am Nachmittag im Park.",
+"text_orig": "Verstecken spielen die Kinder am Nachmittag im Park.",
+"modell": "eleven_v4"
+},
+"satz/54f8112c87": {
+"text": "Die Kinder spielen im Park am Nachmittag Verstecken.",
+"text_orig": "Die Kinder spielen im Park am Nachmittag Verstecken.",
+"modell": "eleven_v4"
+},
+"satz/56dfbd1c0d": {
+"text": "Am Nachmittag spielen die Kinder Verstecken im Park.",
+"text_orig": "Am Nachmittag spielen die Kinder Verstecken im Park.",
+"modell": "eleven_v4"
+},
+"satz/8db96836f9": {
+"text": "Zum Geburtstag hat Oma mir ein spannendes Buch geschenkt.",
+"text_orig": "Zum Geburtstag hat Oma mir ein spannendes Buch geschenkt.",
+"modell": "eleven_v4"
+},
+"satz/b662603275": {
+"text": "Oma hat mir zum Geburtstag ein spannendes Buch geschenkt.",
+"text_orig": "Oma hat mir zum Geburtstag ein spannendes Buch geschenkt.",
+"modell": "eleven_v4"
+},
+"satz/476df871b4": {
+"text": "Ein spannendes Buch hat Oma mir zum Geburtstag geschenkt.",
+"text_orig": "Ein spannendes Buch hat Oma mir zum Geburtstag geschenkt.",
+"modell": "eleven_v4"
+},
+"satz/a544d8eefa": {
+"text": "Zum Geburtstag hat mir Oma ein spannendes Buch geschenkt.",
+"text_orig": "Zum Geburtstag hat mir Oma ein spannendes Buch geschenkt.",
+"modell": "eleven_v4"
+},
+"satz/af01fe579b": {
+"text": "Mir hat Oma zum Geburtstag ein spannendes Buch geschenkt.",
+"text_orig": "Mir hat Oma zum Geburtstag ein spannendes Buch geschenkt.",
+"modell": "eleven_v4"
+},
+"satz/4a562b89d3": {
+"text": "Oma hat mir ein spannendes Buch zum Geburtstag geschenkt.",
+"text_orig": "Oma hat mir ein spannendes Buch zum Geburtstag geschenkt.",
+"modell": "eleven_v4"
+},
+"satz/baaf8efb67": {
+"text": "Jeden Abend liest Lena ihrem kleinen Bruder ein Märchen vor.",
+"text_orig": "Jeden Abend liest Lena ihrem kleinen Bruder ein Märchen vor.",
+"modell": "eleven_v4"
+},
+"satz/c8937c8250": {
+"text": "Lena liest jeden Abend ihrem kleinen Bruder ein Märchen vor.",
+"text_orig": "Lena liest jeden Abend ihrem kleinen Bruder ein Märchen vor.",
+"modell": "eleven_v4"
+},
+"satz/f270d249a1": {
+"text": "Lena liest ihrem kleinen Bruder jeden Abend ein Märchen vor.",
+"text_orig": "Lena liest ihrem kleinen Bruder jeden Abend ein Märchen vor.",
+"modell": "eleven_v4"
+},
+"satz/373a46b754": {
+"text": "Ihrem kleinen Bruder liest Lena jeden Abend ein Märchen vor.",
+"text_orig": "Ihrem kleinen Bruder liest Lena jeden Abend ein Märchen vor.",
+"modell": "eleven_v4"
+},
+"satz/dba8eb3c32": {
+"text": "Ein Märchen liest Lena jeden Abend ihrem kleinen Bruder vor.",
+"text_orig": "Ein Märchen liest Lena jeden Abend ihrem kleinen Bruder vor.",
+"modell": "eleven_v4"
+},
+"satz/7e57d87852": {
+"text": "Jeden Abend liest Lena ein Märchen ihrem kleinen Bruder vor.",
+"text_orig": "Jeden Abend liest Lena ein Märchen ihrem kleinen Bruder vor.",
+"modell": "eleven_v4"
+},
+"satz/1b5daf0247": {
+"text": "Morgen besuchen wir mit unserer Klasse das Museum.",
+"text_orig": "Morgen besuchen wir mit unserer Klasse das Museum.",
+"modell": "eleven_v4"
+},
+"satz/38de6a516d": {
+"text": "Wir besuchen morgen mit unserer Klasse das Museum.",
+"text_orig": "Wir besuchen morgen mit unserer Klasse das Museum.",
+"modell": "eleven_v4"
+},
+"satz/00dfd3fd7f": {
+"text": "Mit unserer Klasse besuchen wir morgen das Museum.",
+"text_orig": "Mit unserer Klasse besuchen wir morgen das Museum.",
+"modell": "eleven_v4"
+},
+"satz/cd924c71a5": {
+"text": "Das Museum besuchen wir morgen mit unserer Klasse.",
+"text_orig": "Das Museum besuchen wir morgen mit unserer Klasse.",
+"modell": "eleven_v4"
+},
+"satz/fa47549b19": {
+"text": "Wir besuchen mit unserer Klasse morgen das Museum.",
+"text_orig": "Wir besuchen mit unserer Klasse morgen das Museum.",
+"modell": "eleven_v4"
+},
+"satz/8ac8b61777": {
+"text": "Morgen besuchen wir das Museum mit unserer Klasse.",
+"text_orig": "Morgen besuchen wir das Museum mit unserer Klasse.",
+"modell": "eleven_v4"
+},
+"satz/3f077ee4c5": {
+"text": "Wir besuchen morgen das Museum mit unserer Klasse.",
+"text_orig": "Wir besuchen morgen das Museum mit unserer Klasse.",
+"modell": "eleven_v4"
+},
+"satz/ec958a763e": {
+"text": "Ich bin da.",
+"text_orig": "Ich bin da.",
+"modell": "eleven_v4"
+},
+"satz/52212320bd": {
+"text": "Wo ist Papa?",
+"text_orig": "Wo ist Papa?",
+"modell": "eleven_v4"
+},
+"satz/480d3b7f1f": {
+"text": "Mia lacht laut.",
+"text_orig": "Mia lacht laut.",
+"modell": "eleven_v4"
+},
+"satz/ac45de7efa": {
+"text": "Der Ball ist rot.",
+"text_orig": "Der Ball ist rot.",
+"modell": "eleven_v4"
+},
+"satz/588ea5321c": {
+"text": "Kommst du heute?",
+"text_orig": "Kommst du heute?",
+"modell": "eleven_v4"
+},
+"satz/47e3e922c0": {
+"text": "Ich mag Katzen.",
+"text_orig": "Ich mag Katzen.",
+"modell": "eleven_v4"
+},
+"satz/18f8473d5a": {
+"text": "Wir spielen im Park.",
+"text_orig": "Wir spielen im Park.",
+"modell": "eleven_v4"
+},
+"satz/c211fbfcd7": {
+"text": "Wann kommt der Bus?",
+"text_orig": "Wann kommt der Bus?",
+"modell": "eleven_v4"
+},
+"satz/9b80783b24": {
+"text": "Ich habe einen Hund.",
+"text_orig": "Ich habe einen Hund.",
+"modell": "eleven_v4"
+},
+"satz/a8f7f80ff8": {
+"text": "Oma backt einen Kuchen.",
+"text_orig": "Oma backt einen Kuchen.",
+"modell": "eleven_v4"
+},
+"satz/901b2d7d35": {
+"text": "Die Sonne scheint heute.",
+"text_orig": "Die Sonne scheint heute.",
+"modell": "eleven_v4"
+},
+"satz/9eaa2a7da2": {
+"text": "Ich bin ein Haustier.",
+"text_orig": "Ich bin ein Haustier.",
+"modell": "eleven_v4"
+},
+"satz/d547403b97": {
+"text": "Ich habe vier Beine und einen Schwanz.",
+"text_orig": "Ich habe vier Beine und einen Schwanz.",
+"modell": "eleven_v4"
+},
+"satz/09dfbac89a": {
+"text": "Ich belle, wenn jemand an der Tür läutet.",
+"text_orig": "Ich belle, wenn jemand an der Tür läutet.",
+"modell": "eleven_v4"
+},
+"satz/f3a21da3ef": {
+"text": "Ich lebe gern bei Menschen.",
+"text_orig": "Ich lebe gern bei Menschen.",
+"modell": "eleven_v4"
+},
+"satz/f249ac8b0e": {
+"text": "Ich habe ein weiches Fell und lange Schnurrhaare.",
+"text_orig": "Ich habe ein weiches Fell und lange Schnurrhaare.",
+"modell": "eleven_v4"
+},
+"satz/32bd8bd82b": {
+"text": "Ich fange Mäuse und sage miau.",
+"text_orig": "Ich fange Mäuse und sage miau.",
+"modell": "eleven_v4"
+},
+"satz/f34972ee2e": {
+"text": "Ich lebe auf der Wiese.",
+"text_orig": "Ich lebe auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/24cd09d95e": {
+"text": "Ich habe lange Ohren.",
+"text_orig": "Ich habe lange Ohren.",
+"modell": "eleven_v4"
+},
+"satz/92400dbfbb": {
+"text": "Ich hoppele und fresse gern Karotten.",
+"text_orig": "Ich hoppele und fresse gern Karotten.",
+"modell": "eleven_v4"
+},
+"satz/61b337a9b9": {
+"text": "Ich lebe in Afrika.",
+"text_orig": "Ich lebe in Afrika.",
+"modell": "eleven_v4"
+},
+"satz/d5e103bee7": {
+"text": "Ich bin eine sehr große Katze.",
+"text_orig": "Ich bin eine sehr große Katze.",
+"modell": "eleven_v4"
+},
+"satz/a26a9655c5": {
+"text": "Ich habe eine große Mähne und brülle laut.",
+"text_orig": "Ich habe eine große Mähne und brülle laut.",
+"modell": "eleven_v4"
+},
+"satz/ae391f24f3": {
+"text": "Ich bin sehr groß und schwer.",
+"text_orig": "Ich bin sehr groß und schwer.",
+"modell": "eleven_v4"
+},
+"satz/947e84292f": {
+"text": "Ich habe große Ohren.",
+"text_orig": "Ich habe große Ohren.",
+"modell": "eleven_v4"
+},
+"satz/3f3716d79f": {
+"text": "Ich trinke mit meinem langen Rüssel.",
+"text_orig": "Ich trinke mit meinem langen Rüssel.",
+"modell": "eleven_v4"
+},
+"satz/094c475588": {
+"text": "Ich fresse Blätter von hohen Bäumen.",
+"text_orig": "Ich fresse Blätter von hohen Bäumen.",
+"modell": "eleven_v4"
+},
+"satz/b6eeb89e45": {
+"text": "Ich habe einen sehr langen Hals.",
+"text_orig": "Ich habe einen sehr langen Hals.",
+"modell": "eleven_v4"
+},
+"satz/e717afd1f9": {
+"text": "Ich bin ein Vogel.",
+"text_orig": "Ich bin ein Vogel.",
+"modell": "eleven_v4"
+},
+"satz/e618eb5204": {
+"text": "Ich kann nicht fliegen, aber sehr gut schwimmen.",
+"text_orig": "Ich kann nicht fliegen, aber sehr gut schwimmen.",
+"modell": "eleven_v4"
+},
+"satz/243ff83913": {
+"text": "Ich bin schwarz und weiß und lebe im Eis.",
+"text_orig": "Ich bin schwarz und weiß und lebe im Eis.",
+"modell": "eleven_v4"
+},
+"satz/4d49f24d53": {
+"text": "Ich bin sehr langsam.",
+"text_orig": "Ich bin sehr langsam.",
+"modell": "eleven_v4"
+},
+"satz/c3693a12c4": {
+"text": "Ich kann sehr alt werden.",
+"text_orig": "Ich kann sehr alt werden.",
+"modell": "eleven_v4"
+},
+"satz/2307bc8e36": {
+"text": "Ich habe einen harten Panzer auf dem Rücken.",
+"text_orig": "Ich habe einen harten Panzer auf dem Rücken.",
+"modell": "eleven_v4"
+},
+"satz/230c426968": {
+"text": "Ich lebe am Teich.",
+"text_orig": "Ich lebe am Teich.",
+"modell": "eleven_v4"
+},
+"satz/a5dc7cce77": {
+"text": "Ich bin grün und kann weit springen.",
+"text_orig": "Ich bin grün und kann weit springen.",
+"modell": "eleven_v4"
+},
+"satz/c19990da42": {
+"text": "Ich sage quak.",
+"text_orig": "Ich sage quak.",
+"modell": "eleven_v4"
+},
+"satz/84b038faad": {
+"text": "Ich lebe im Wald.",
+"text_orig": "Ich lebe im Wald.",
+"modell": "eleven_v4"
+},
+"satz/0600b95db1": {
+"text": "Mein Fell ist rot und mein Schwanz ist buschig.",
+"text_orig": "Mein Fell ist rot und mein Schwanz ist buschig.",
+"modell": "eleven_v4"
+},
+"satz/a2f20cdc71": {
+"text": "In Geschichten bin ich oft sehr schlau.",
+"text_orig": "In Geschichten bin ich oft sehr schlau.",
+"modell": "eleven_v4"
+},
+"satz/b7beacbb39": {
+"text": "Ich bin vor allem in der Nacht wach.",
+"text_orig": "Ich bin vor allem in der Nacht wach.",
+"modell": "eleven_v4"
+},
+"satz/62cc741c9e": {
+"text": "Ich habe große runde Augen und rufe huhu.",
+"text_orig": "Ich habe große runde Augen und rufe huhu.",
+"modell": "eleven_v4"
+},
+"satz/682ae7d851": {
+"text": "Ich habe sechs Beine und Flügel.",
+"text_orig": "Ich habe sechs Beine und Flügel.",
+"modell": "eleven_v4"
+},
+"satz/08a7e22ffc": {
+"text": "Ich fliege von Blüte zu Blüte.",
+"text_orig": "Ich fliege von Blüte zu Blüte.",
+"modell": "eleven_v4"
+},
+"satz/4a467225a3": {
+"text": "Ich mache Honig.",
+"text_orig": "Ich mache Honig.",
+"modell": "eleven_v4"
+},
+"satz/5f1e2aad77": {
+"text": "Ich habe bunte Flügel.",
+"text_orig": "Ich habe bunte Flügel.",
+"modell": "eleven_v4"
+},
+"satz/b0e3f3f74c": {
+"text": "Ich fliege von Blume zu Blume.",
+"text_orig": "Ich fliege von Blume zu Blume.",
+"modell": "eleven_v4"
+},
+"satz/ecdad00b14": {
+"text": "Früher war ich eine Raupe.",
+"text_orig": "Früher war ich eine Raupe.",
+"modell": "eleven_v4"
+},
+"satz/9b8f630a1f": {
+"text": "Ich lebe im Meer.",
+"text_orig": "Ich lebe im Meer.",
+"modell": "eleven_v4"
+},
+"satz/c3a563ac85": {
+"text": "Ich habe keine Knochen.",
+"text_orig": "Ich habe keine Knochen.",
+"modell": "eleven_v4"
+},
+"satz/97d2fc3e7f": {
+"text": "Ich habe acht Arme.",
+"text_orig": "Ich habe acht Arme.",
+"modell": "eleven_v4"
+},
+"satz/b4cd3deb82": {
+"text": "Ich bin riesig groß.",
+"text_orig": "Ich bin riesig groß.",
+"modell": "eleven_v4"
+},
+"satz/48f9a2c3dd": {
+"text": "Ich atme Luft und spritze eine Wasserfontäne in die Höhe.",
+"text_orig": "Ich atme Luft und spritze eine Wasserfontäne in die Höhe.",
+"modell": "eleven_v4"
+},
+"satz/0c58838015": {
+"text": "Ich bin klug und verspielt.",
+"text_orig": "Ich bin klug und verspielt.",
+"modell": "eleven_v4"
+},
+"satz/8cf141d261": {
+"text": "Ich springe gern hoch aus dem Wasser.",
+"text_orig": "Ich springe gern hoch aus dem Wasser.",
+"modell": "eleven_v4"
+},
+"satz/1f90d56157": {
+"text": "Ich bin ein kleiner Käfer.",
+"text_orig": "Ich bin ein kleiner Käfer.",
+"modell": "eleven_v4"
+},
+"satz/99b514ae37": {
+"text": "Ich bin rot.",
+"text_orig": "Ich bin rot.",
+"modell": "eleven_v4"
+},
+"satz/bca547bb18": {
+"text": "Ich habe schwarze Punkte auf dem Rücken.",
+"text_orig": "Ich habe schwarze Punkte auf dem Rücken.",
+"modell": "eleven_v4"
+},
+"satz/6342201a47": {
+"text": "Mich gibt es nur im Märchen.",
+"text_orig": "Mich gibt es nur im Märchen.",
+"modell": "eleven_v4"
+},
+"satz/a766f9da63": {
+"text": "Ich sehe aus wie ein Pferd.",
+"text_orig": "Ich sehe aus wie ein Pferd.",
+"modell": "eleven_v4"
+},
+"satz/96b6080e9f": {
+"text": "Ich habe ein Horn auf der Stirn.",
+"text_orig": "Ich habe ein Horn auf der Stirn.",
+"modell": "eleven_v4"
+},
+"satz/dd94259c4e": {
+"text": "Ich habe vor sehr langer Zeit gelebt.",
+"text_orig": "Ich habe vor sehr langer Zeit gelebt.",
+"modell": "eleven_v4"
+},
+"satz/c9db424e84": {
+"text": "Heute findet man nur noch meine Knochen.",
+"text_orig": "Heute findet man nur noch meine Knochen.",
+"modell": "eleven_v4"
+},
+"satz/026d73a931": {
+"text": "Ich war eine riesige Echse.",
+"text_orig": "Ich war eine riesige Echse.",
+"modell": "eleven_v4"
+},
+"satz/e51a2c2cb4": {
+"text": "Ich lebe auf dem Bauernhof.",
+"text_orig": "Ich lebe auf dem Bauernhof.",
+"modell": "eleven_v4"
+},
+"satz/2140a8fd70": {
+"text": "Ich fresse Gras.",
+"text_orig": "Ich fresse Gras.",
+"modell": "eleven_v4"
+},
+"satz/ac0947d400": {
+"text": "Ich gebe Milch und sage muh.",
+"text_orig": "Ich gebe Milch und sage muh.",
+"modell": "eleven_v4"
+},
+"satz/ed581a8667": {
+"text": "Ich wälze mich gern im Schlamm.",
+"text_orig": "Ich wälze mich gern im Schlamm.",
+"modell": "eleven_v4"
+},
+"satz/2dfded9fb6": {
+"text": "Ich bin rosa und habe einen Ringelschwanz.",
+"text_orig": "Ich bin rosa und habe einen Ringelschwanz.",
+"modell": "eleven_v4"
+},
+"satz/6a92c6c599": {
+"text": "Ich bin eine Frucht.",
+"text_orig": "Ich bin eine Frucht.",
+"modell": "eleven_v4"
+},
+"satz/ad9c473f83": {
+"text": "Ich wachse im Frühsommer im Garten.",
+"text_orig": "Ich wachse im Frühsommer im Garten.",
+"modell": "eleven_v4"
+},
+"satz/6f12e2f5e4": {
+"text": "Ich bin rot und habe kleine Kerne außen.",
+"text_orig": "Ich bin rot und habe kleine Kerne außen.",
+"modell": "eleven_v4"
+},
+"satz/28ff717464": {
+"text": "Ich bin krumm.",
+"text_orig": "Ich bin krumm.",
+"modell": "eleven_v4"
+},
+"satz/04833cb3cb": {
+"text": "Meine Schale ist gelb, und Affen fressen mich gern.",
+"text_orig": "Meine Schale ist gelb, und Affen fressen mich gern.",
+"modell": "eleven_v4"
+},
+"satz/614da64ae8": {
+"text": "Ich bin eine große Frucht.",
+"text_orig": "Ich bin eine große Frucht.",
+"modell": "eleven_v4"
+},
+"satz/a7f3057990": {
+"text": "Außen bin ich grün, innen rot.",
+"text_orig": "Außen bin ich grün, innen rot.",
+"modell": "eleven_v4"
+},
+"satz/df3e2d86c4": {
+"text": "Ich habe viele schwarze Kerne und viel Saft.",
+"text_orig": "Ich habe viele schwarze Kerne und viel Saft.",
+"modell": "eleven_v4"
+},
+"satz/60edd9d049": {
+"text": "Ich bin süß und kalt.",
+"text_orig": "Ich bin süß und kalt.",
+"modell": "eleven_v4"
+},
+"satz/cb2e5a61bd": {
+"text": "Im Sommer mögen mich alle.",
+"text_orig": "Im Sommer mögen mich alle.",
+"modell": "eleven_v4"
+},
+"satz/34e76f6484": {
+"text": "Ich schmelze, wenn es heiß ist.",
+"text_orig": "Ich schmelze, wenn es heiß ist.",
+"modell": "eleven_v4"
+},
+"satz/eb135aaddd": {
+"text": "Ich bin bunt und leicht.",
+"text_orig": "Ich bin bunt und leicht.",
+"modell": "eleven_v4"
+},
+"satz/3b7cf28700": {
+"text": "Man bläst mich auf.",
+"text_orig": "Man bläst mich auf.",
+"modell": "eleven_v4"
+},
+"satz/ddd08cf0d0": {
+"text": "Wenn man mich loslässt, fliege ich davon.",
+"text_orig": "Wenn man mich loslässt, fliege ich davon.",
+"modell": "eleven_v4"
+},
+"satz/9c57220a0e": {
+"text": "Ich bin sehr schnell.",
+"text_orig": "Ich bin sehr schnell.",
+"modell": "eleven_v4"
+},
+"satz/65db0c4e6f": {
+"text": "Ich fliege mit einem lauten Feuerstrahl los.",
+"text_orig": "Ich fliege mit einem lauten Feuerstrahl los.",
+"modell": "eleven_v4"
+},
+"satz/7fb32e6d2c": {
+"text": "Ich bringe Menschen ins Weltall.",
+"text_orig": "Ich bringe Menschen ins Weltall.",
+"modell": "eleven_v4"
+},
+"satz/92c609f438": {
+"text": "Ich bin am Himmel.",
+"text_orig": "Ich bin am Himmel.",
+"modell": "eleven_v4"
+},
+"satz/ed03a14dc1": {
+"text": "Man sieht mich, wenn Sonne und Regen zusammenkommen.",
+"text_orig": "Man sieht mich, wenn Sonne und Regen zusammenkommen.",
+"modell": "eleven_v4"
+},
+"satz/5a4e3a692a": {
+"text": "Ich habe viele Farben.",
+"text_orig": "Ich habe viele Farben.",
+"modell": "eleven_v4"
+},
+"satz/cf25b91658": {
+"text": "Ich bin eine Pflanze.",
+"text_orig": "Ich bin eine Pflanze.",
+"modell": "eleven_v4"
+},
+"satz/7270462253": {
+"text": "Ich werde sehr groß.",
+"text_orig": "Ich werde sehr groß.",
+"modell": "eleven_v4"
+},
+"satz/92a18cc193": {
+"text": "Meine Blüte ist gelb und schaut zur Sonne.",
+"text_orig": "Meine Blüte ist gelb und schaut zur Sonne.",
+"modell": "eleven_v4"
+},
+"satz/7126b6cc88": {
+"text": "Mich gibt es nur im Winter.",
+"text_orig": "Mich gibt es nur im Winter.",
+"modell": "eleven_v4"
+},
+"satz/7227b39a79": {
+"text": "Ich habe oft eine Karotte als Nase.",
+"text_orig": "Ich habe oft eine Karotte als Nase.",
+"modell": "eleven_v4"
+},
+"satz/420091ecb9": {
+"text": "Kinder bauen mich aus Schnee.",
+"text_orig": "Kinder bauen mich aus Schnee.",
+"modell": "eleven_v4"
+},
+"satz/48a734936f": {
+"text": "Ich bin ein Spielzeug.",
+"text_orig": "Ich bin ein Spielzeug.",
+"modell": "eleven_v4"
+},
+"satz/602ae3442f": {
+"text": "Ich bin weich und kuschelig.",
+"text_orig": "Ich bin weich und kuschelig.",
+"modell": "eleven_v4"
+},
+"satz/ae43722b75": {
+"text": "Ich sehe aus wie ein kleiner Bär.",
+"text_orig": "Ich sehe aus wie ein kleiner Bär.",
+"modell": "eleven_v4"
+},
+"satz/6b3a8b379c": {
+"text": "Ich bin sehr alt.",
+"text_orig": "Ich bin sehr alt.",
+"modell": "eleven_v4"
+},
+"satz/a3555e2d7b": {
+"text": "Ich habe hohe Türme und dicke Mauern.",
+"text_orig": "Ich habe hohe Türme und dicke Mauern.",
+"modell": "eleven_v4"
+},
+"satz/8169191242": {
+"text": "Früher haben in mir Ritter gewohnt.",
+"text_orig": "Früher haben in mir Ritter gewohnt.",
+"modell": "eleven_v4"
+},
+"satz/f75b231cb7": {
+"text": "Ich fahre auf Schienen.",
+"text_orig": "Ich fahre auf Schienen.",
+"modell": "eleven_v4"
+},
+"satz/af55e1a256": {
+"text": "Ich ziehe viele Wagen hinter mir her.",
+"text_orig": "Ich ziehe viele Wagen hinter mir her.",
+"modell": "eleven_v4"
+},
+"satz/b9c8a109c9": {
+"text": "Ich halte am Bahnhof.",
+"text_orig": "Ich halte am Bahnhof.",
+"modell": "eleven_v4"
+},
+"satz/3be64329c9": {
+"text": "Ich bin rund.",
+"text_orig": "Ich bin rund.",
+"modell": "eleven_v4"
+},
+"satz/e9c1da9524": {
+"text": "Man spielt mit mir auf dem Rasen.",
+"text_orig": "Man spielt mit mir auf dem Rasen.",
+"modell": "eleven_v4"
+},
+"satz/938693ba0a": {
+"text": "Man schießt mich ins Tor.",
+"text_orig": "Man schießt mich ins Tor.",
+"modell": "eleven_v4"
+},
+"satz/f75c672a71": {
+"text": "Ich bin eingepackt.",
+"text_orig": "Ich bin eingepackt.",
+"modell": "eleven_v4"
+},
+"satz/53ae2c0515": {
+"text": "Man bekommt mich zum Geburtstag.",
+"text_orig": "Man bekommt mich zum Geburtstag.",
+"modell": "eleven_v4"
+},
+"satz/2b4aa5f71d": {
+"text": "Was in mir steckt, sieht man erst beim Auspacken.",
+"text_orig": "Was in mir steckt, sieht man erst beim Auspacken.",
+"modell": "eleven_v4"
+},
+"satz/f8cfe8fb80": {
+"text": "Ich bin ein bunter Vogel.",
+"text_orig": "Ich bin ein bunter Vogel.",
+"modell": "eleven_v4"
+},
+"satz/bfd43f710d": {
+"text": "Ich lebe im Regenwald.",
+"text_orig": "Ich lebe im Regenwald.",
+"modell": "eleven_v4"
+},
+"satz/f0d190c5a2": {
+"text": "Ich kann Wörter nachsprechen.",
+"text_orig": "Ich kann Wörter nachsprechen.",
+"modell": "eleven_v4"
+},
+"satz/580be13a47": {
+"text": "Man sieht mich am Himmel.",
+"text_orig": "Man sieht mich am Himmel.",
+"modell": "eleven_v4"
+},
+"satz/b1e6decd5d": {
+"text": "Manchmal bin ich rund, manchmal schmal.",
+"text_orig": "Manchmal bin ich rund, manchmal schmal.",
+"modell": "eleven_v4"
+},
+"satz/8685f6c0a9": {
+"text": "Ich leuchte in der Nacht.",
+"text_orig": "Ich leuchte in der Nacht.",
+"modell": "eleven_v4"
+},
+"satz/7be3002a86": {
+"text": "Ich hinterlasse eine Schleimspur.",
+"text_orig": "Ich hinterlasse eine Schleimspur.",
+"modell": "eleven_v4"
+},
+"satz/da2a215661": {
+"text": "Ich trage mein Haus auf dem Rücken.",
+"text_orig": "Ich trage mein Haus auf dem Rücken.",
+"modell": "eleven_v4"
+},
+"satz/60f2609650": {
+"text": "Ich bin klein und grau.",
+"text_orig": "Ich bin klein und grau.",
+"modell": "eleven_v4"
+},
+"satz/e04111c992": {
+"text": "Ich habe einen langen, dünnen Schwanz.",
+"text_orig": "Ich habe einen langen, dünnen Schwanz.",
+"modell": "eleven_v4"
+},
+"satz/f4dc5dbb87": {
+"text": "Ich mag Käse und sage piep.",
+"text_orig": "Ich mag Käse und sage piep.",
+"modell": "eleven_v4"
+},
+"satz/fd0ef0ca1e": {
+"text": "Viele Wände.",
+"text_orig": "Viele Wände.",
+"modell": "eleven_v4"
+},
+"satz/38560adcfa": {
+"text": "Viele Koffer.",
+"text_orig": "Viele Koffer.",
+"modell": "eleven_v4"
+},
+"satz/b200b9140a": {
+"text": "Viele Kakteen.",
+"text_orig": "Viele Kakteen.",
+"modell": "eleven_v4"
+},
+"satz/a2fcc3bb67": {
+"text": "die Zeichnung",
+"text_orig": "die Zeichnung",
+"modell": "eleven_v4"
+},
+"satz/c2dda9621c": {
+"text": "die Übung",
+"text_orig": "die Übung",
+"modell": "eleven_v4"
+},
+"satz/6900298060": {
+"text": "die Sicherheit",
+"text_orig": "die Sicherheit",
+"modell": "eleven_v4"
+},
+"satz/6f41bda5b7": {
+"text": "die Möglichkeit",
+"text_orig": "die Möglichkeit",
+"modell": "eleven_v4"
+},
+"satz/9899889cc0": {
+"text": "das Bärchen",
+"text_orig": "das Bärchen",
+"modell": "eleven_v4"
+},
+"satz/8c39eee24b": {
+"text": "das Tischlein",
+"text_orig": "das Tischlein",
+"modell": "eleven_v4"
+},
+"satz/0261024e5f": {
+"text": "der Regenschirm",
+"text_orig": "der Regenschirm",
+"modell": "eleven_v4"
+},
+"satz/80092a4002": {
+"text": "der Schirm",
+"text_orig": "der Schirm",
+"modell": "eleven_v4"
+},
+"satz/97d39abed9": {
+"text": "die Gartentür",
+"text_orig": "die Gartentür",
+"modell": "eleven_v4"
+},
+"satz/f7459968af": {
+"text": "der Spielplatz",
+"text_orig": "der Spielplatz",
+"modell": "eleven_v4"
+},
+"satz/f3a08a2545": {
+"text": "der Platz",
+"text_orig": "der Platz",
+"modell": "eleven_v4"
+},
+"satz/0849cef484": {
+"text": "das Handtuch",
+"text_orig": "das Handtuch",
+"modell": "eleven_v4"
+},
+"satz/896b3314db": {
+"text": "das Tuch",
+"text_orig": "das Tuch",
+"modell": "eleven_v4"
+},
+"satz/4ce5f1a1aa": {
+"text": "der Kühlschrank",
+"text_orig": "der Kühlschrank",
+"modell": "eleven_v4"
+},
+"satz/c37e5fe153": {
+"text": "der Schrank",
+"text_orig": "der Schrank",
+"modell": "eleven_v4"
+},
+"satz/c7e18cd6ed": {
+"text": "die Taschenlampe",
+"text_orig": "die Taschenlampe",
+"modell": "eleven_v4"
+},
+"satz/1d345a6643": {
+"text": "der Schneemann",
+"text_orig": "der Schneemann",
+"modell": "eleven_v4"
+},
+"satz/37f4e2c883": {
+"text": "der Mann",
+"text_orig": "der Mann",
+"modell": "eleven_v4"
+},
+"satz/6edbfb516a": {
+"text": "der Fußball",
+"text_orig": "der Fußball",
+"modell": "eleven_v4"
+},
+"satz/218204906b": {
+"text": "der Ball",
+"text_orig": "der Ball",
+"modell": "eleven_v4"
+},
+"satz/9b6e71f2a9": {
+"text": "Eine Wand.",
+"text_orig": "Eine Wand.",
+"modell": "eleven_v4"
+},
+"satz/da00cc09c4": {
+"text": "Ein Koffer.",
+"text_orig": "Ein Koffer.",
+"modell": "eleven_v4"
+},
+"satz/fb8db8df64": {
+"text": "Ein Kaktus.",
+"text_orig": "Ein Kaktus.",
+"modell": "eleven_v4"
+},
+"satz/e90cc3f635": {
+"text": "Ich bin der Hund.",
+"text_orig": "Ich bin der Hund.",
+"modell": "eleven_v4"
+},
+"satz/cb529c7274": {
+"text": "Ich bin die Katze.",
+"text_orig": "Ich bin die Katze.",
+"modell": "eleven_v4"
+},
+"satz/6376d73803": {
+"text": "Ich bin der Hase.",
+"text_orig": "Ich bin der Hase.",
+"modell": "eleven_v4"
+},
+"satz/61f0133426": {
+"text": "Ich bin der Löwe.",
+"text_orig": "Ich bin der Löwe.",
+"modell": "eleven_v4"
+},
+"satz/e84b7ef138": {
+"text": "Ich bin der Elefant.",
+"text_orig": "Ich bin der Elefant.",
+"modell": "eleven_v4"
+},
+"satz/e6e6cb370a": {
+"text": "Ich bin die Giraffe.",
+"text_orig": "Ich bin die Giraffe.",
+"modell": "eleven_v4"
+},
+"satz/812d7a53d0": {
+"text": "Ich bin der Pinguin.",
+"text_orig": "Ich bin der Pinguin.",
+"modell": "eleven_v4"
+},
+"satz/c78a93dc0d": {
+"text": "Ich bin die Schildkröte.",
+"text_orig": "Ich bin die Schildkröte.",
+"modell": "eleven_v4"
+},
+"satz/e5b6d008a2": {
+"text": "Ich bin der Frosch.",
+"text_orig": "Ich bin der Frosch.",
+"modell": "eleven_v4"
+},
+"satz/f89854648f": {
+"text": "Ich bin der Fuchs.",
+"text_orig": "Ich bin der Fuchs.",
+"modell": "eleven_v4"
+},
+"satz/1f611854f1": {
+"text": "Ich bin die Eule.",
+"text_orig": "Ich bin die Eule.",
+"modell": "eleven_v4"
+},
+"satz/ea3ed4f3dc": {
+"text": "Ich bin die Biene.",
+"text_orig": "Ich bin die Biene.",
+"modell": "eleven_v4"
+},
+"satz/ada8aca338": {
+"text": "Ich bin der Schmetterling.",
+"text_orig": "Ich bin der Schmetterling.",
+"modell": "eleven_v4"
+},
+"satz/1270fba573": {
+"text": "Ich bin die Krake.",
+"text_orig": "Ich bin die Krake.",
+"modell": "eleven_v4"
+},
+"satz/1dd027f427": {
+"text": "Ich bin der Wal.",
+"text_orig": "Ich bin der Wal.",
+"modell": "eleven_v4"
+},
+"satz/d4f63cb660": {
+"text": "Ich bin der Delfin.",
+"text_orig": "Ich bin der Delfin.",
+"modell": "eleven_v4"
+},
+"satz/2db6642843": {
+"text": "Ich bin der Marienkäfer.",
+"text_orig": "Ich bin der Marienkäfer.",
+"modell": "eleven_v4"
+},
+"satz/f6482c58c3": {
+"text": "Ich bin das Einhorn.",
+"text_orig": "Ich bin das Einhorn.",
+"modell": "eleven_v4"
+},
+"satz/d6648e7502": {
+"text": "Ich bin der Dinosaurier.",
+"text_orig": "Ich bin der Dinosaurier.",
+"modell": "eleven_v4"
+},
+"satz/9da8f131eb": {
+"text": "Ich bin die Kuh.",
+"text_orig": "Ich bin die Kuh.",
+"modell": "eleven_v4"
+},
+"satz/ff1fcb8121": {
+"text": "Ich bin das Schwein.",
+"text_orig": "Ich bin das Schwein.",
+"modell": "eleven_v4"
+},
+"satz/953656f0a9": {
+"text": "Ich bin die Erdbeere.",
+"text_orig": "Ich bin die Erdbeere.",
+"modell": "eleven_v4"
+},
+"satz/1eae891f36": {
+"text": "Ich bin die Banane.",
+"text_orig": "Ich bin die Banane.",
+"modell": "eleven_v4"
+},
+"satz/774b3db3aa": {
+"text": "Ich bin die Melone.",
+"text_orig": "Ich bin die Melone.",
+"modell": "eleven_v4"
+},
+"satz/1b098dde60": {
+"text": "Ich bin das Eis.",
+"text_orig": "Ich bin das Eis.",
+"modell": "eleven_v4"
+},
+"satz/a5a898bcbd": {
+"text": "Ich bin der Luftballon.",
+"text_orig": "Ich bin der Luftballon.",
+"modell": "eleven_v4"
+},
+"satz/115c90f178": {
+"text": "Ich bin die Rakete.",
+"text_orig": "Ich bin die Rakete.",
+"modell": "eleven_v4"
+},
+"satz/74dd8d6930": {
+"text": "Ich bin der Regenbogen.",
+"text_orig": "Ich bin der Regenbogen.",
+"modell": "eleven_v4"
+},
+"satz/86e7d5d88d": {
+"text": "Ich bin die Sonnenblume.",
+"text_orig": "Ich bin die Sonnenblume.",
+"modell": "eleven_v4"
+},
+"satz/7646494aed": {
+"text": "Ich bin der Schneemann.",
+"text_orig": "Ich bin der Schneemann.",
+"modell": "eleven_v4"
+},
+"satz/0c0e7619e8": {
+"text": "Ich bin der Teddybär.",
+"text_orig": "Ich bin der Teddybär.",
+"modell": "eleven_v4"
+},
+"satz/6ccfee9fbc": {
+"text": "Ich bin die Burg.",
+"text_orig": "Ich bin die Burg.",
+"modell": "eleven_v4"
+},
+"satz/23a3cd373f": {
+"text": "Ich bin der Zug.",
+"text_orig": "Ich bin der Zug.",
+"modell": "eleven_v4"
+},
+"satz/e7561d47c5": {
+"text": "Ich bin der Fußball.",
+"text_orig": "Ich bin der Fußball.",
+"modell": "eleven_v4"
+},
+"satz/59f3b35169": {
+"text": "Ich bin das Geschenk.",
+"text_orig": "Ich bin das Geschenk.",
+"modell": "eleven_v4"
+},
+"satz/4dbcba5faa": {
+"text": "Ich bin der Papagei.",
+"text_orig": "Ich bin der Papagei.",
+"modell": "eleven_v4"
+},
+"satz/aa5d36e03d": {
+"text": "Ich bin der Mond.",
+"text_orig": "Ich bin der Mond.",
+"modell": "eleven_v4"
+},
+"satz/0ce9539ff3": {
+"text": "Ich bin die Schnecke.",
+"text_orig": "Ich bin die Schnecke.",
+"modell": "eleven_v4"
+},
+"satz/4170a99d5f": {
+"text": "Ich bin die Maus.",
+"text_orig": "Ich bin die Maus.",
 "modell": "eleven_v4"
 }
 }
