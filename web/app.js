@@ -97,7 +97,7 @@ fit();
 //  Speicher & Einstellungen
 // ---------------------------------------------------------------------
 // Programmversion – bei größeren Änderungen erhöhen (erscheint auf dem Startbildschirm, in den Einstellungen und in der Anleitung)
-const APP_VERSION = "4.6", APP_DATE = "28.11.2026";
+const APP_VERSION = "4.7", APP_DATE = "29.11.2026";
 // Farben für die Blick-/Verweil-Markierung: gut sichtbar, aber nicht grell (Werte als R, G, B)
 const LOOK_COLORS = { blau: "77, 150, 255", tuerkis: "38, 166, 154", gruen: "67, 160, 71", orange: "245, 140, 40", lila: "142, 108, 200", rosa: "224, 104, 150" };
 const SETTINGS_VERSION = 8;
@@ -172,6 +172,11 @@ function cleanStatsProfi(x) {
   });
   return out;
 }
+function cleanRaetsel(x) {
+  const out = {};
+  if (isObj(x)) [1, 2, 3].forEach(k => { if (Array.isArray(x[k])) out[k] = [...new Set(x[k].filter(v => typeof v === "string" && v.length <= 16))]; });
+  return out;
+}
 function cleanStats(x) {
   const out = {};
   if (isObj(x)) Object.keys(x).forEach(k => {
@@ -185,7 +190,7 @@ function cleanLevels(x) {
   const out = {};
   if (isObj(x)) Object.keys(x).forEach(k => {
     const v = x[k];
-    if (/^[a-z]{2,12}$/.test(k) && isObj(v)) out[k] = { max: Math.min(3, Math.max(1, Math.floor(+v.max) || 1)), good: Math.min(10, Math.max(0, Math.floor(+v.good) || 0)) };
+    if (/^(p_)?[a-z]{2,12}$/.test(k) && isObj(v)) out[k] = { max: Math.min(3, Math.max(1, Math.floor(+v.max) || 1)), good: Math.min(10, Math.max(0, Math.floor(+v.good) || 0)) };
   });
   return out;
 }
@@ -219,7 +224,8 @@ if ((SAVED.v || 1) < SETTINGS_VERSION) { S.v = SETTINGS_VERSION; save("settings"
 let stats = cleanStats(load("stats", {}));
 let statsProfi = cleanStatsProfi(load("statsProfi", {}));   // Lese-Profi: Lernstand je Übung
 let stickers = cleanStickers(load("stickers", []));
-let stickersProfi = cleanStickers(load("stickersProfi", []));   // eigene Sammlung des Lese-Profis (Sticker-Rätsel)
+let stickersProfi = cleanStickers(load("stickersProfi", []));
+let raetselGeloest = cleanRaetsel(load("raetsel", {}));   // Sticker-Rätsel: gelöste Rätsel je Stufe { 1: [Sticker …], 2: …, 3: … }   // eigene Sammlung des Lese-Profis (Sticker-Rätsel)
 let levels = cleanLevels(load("levels", {}));     // { spielId: { max: 1..3, good: 0..10 } }
 let recent = cleanRecent(load("recent", {}));     // zuletzt benutzte Wörter je Spiel (für Abwechslung)
 
@@ -1237,7 +1243,7 @@ function showLevelSelect(id) {
     const d = document.createElement("div");
     d.className = "gaze" + (l > max ? " locked" : "");
     const rae = id === "p_raetsel", ab = rae ? PROFI_STICKER_STUFE[l] : 0;
-    d.innerHTML = `<div class="st">${stars(l)}${l > max ? "<br>🔒" : ""}</div><div>Stufe ${l}</div><div style="font-size:${u(3)}">${rae ? `ab ${ab} Stickern` : LEVEL_TEXT[l]}</div>`;
+    d.innerHTML = `<div class="st">${stars(l)}${l > max ? "<br>🔒" : ""}</div><div>Stufe ${l}</div><div style="font-size:${u(3)}">${rae ? (l > max ? `ab ${ab} Stickern` : (r => `${r.n} von ${r.m} Rätseln gelöst`)(pRaetselStand(l))) : LEVEL_TEXT[l]}</div>`;
     d.dataset.say = l > max ? `Stufe ${l} ist noch gesperrt` : `Stufe ${l}, ${LEVEL_TEXT[l]}`;
     onSelect(d, () => l > max
       ? say(rae ? P_MSG.raetsel["ab" + ab] : "Diese Stufe ist noch gesperrt. Schaffe erst die Stufe davor.")
@@ -1381,7 +1387,7 @@ function updateConfirmBtn() {
 }
 function toggleConfirm() {
   S.confirm = !S.confirm; saveS(); updateConfirmBtn();
-  if ($("#stage .options, #stage .ptiles, #stage .pchips")) confirmSetup();      // eine schon markierte Antwort wird nicht gewertet
+  if ($("#stage .options, #stage .ptiles, #stage .pchips")) { confirmSetup(); fitText($("#stage")); if (typeof pPassend === "function") pPassend($("#stage")); }
   document.querySelectorAll("#stage .chosen").forEach(e => e.classList.remove("chosen"));
   say(S.confirm ? P_MSG.ok.an : P_MSG.ok.aus, "info", 1, { force: true });
 }
@@ -2222,7 +2228,8 @@ async function finishRound(t) {
     save("stickers", stickers);
   }
   $("#rewardSticker").textContent = s;
-  $("#rewardMsg").textContent = id === "p_raetsel" ? P_MSG.raetsel.fertigText : unlocked
+  const rst = id === "p_raetsel" ? pRaetselStand(lvl) : null;
+  $("#rewardMsg").textContent = rst ? `${rst.n} von ${rst.m} Rätseln gelöst` : unlocked
     ? `Neue Stufe freigeschaltet! ${stars(lvl + 1)}`
     : "Super gemacht! Ein neuer Sticker für dich!";
   const canNext = LV[id] && lvl < maxLevel(id);
@@ -2233,7 +2240,7 @@ async function finishRound(t) {
   confetti();
   await sleep(900);
   if (t !== G.token) return;
-  say(id === "p_raetsel" ? P_MSG.raetsel.fertig : unlocked
+  say(rst ? (rst.n < rst.m ? P_MSG.raetsel.fertig : rst.m >= PROFI_STICKER.length ? P_MSG.raetsel.alleAlle : P_MSG.raetsel.alle) : unlocked
     ? "Wow! Du hast einen Sticker bekommen und eine neue Stufe freigeschaltet!"
     : "Super gemacht! Du hast einen neuen Sticker bekommen! Möchtest du nochmal spielen?");
 }
@@ -2829,7 +2836,7 @@ function renderProfiles() {
   });
 }
 // alle gespeicherten Daten eines Profils entfernen ("default" nutzt die Speicherplätze ohne Vorsilbe)
-const PROFILE_KEYS = ["settings", "stats", "statsProfi", "stickers", "stickersProfi", "levels", "recent", "talklearn"];
+const PROFILE_KEYS = ["settings", "stats", "statsProfi", "stickers", "stickersProfi", "raetsel", "levels", "recent", "talklearn"];
 function removeProfileData(id) {
   PROFILE_KEYS.forEach(k => { try { localStorage.removeItem("abc_" + (id === "default" ? k : "p_" + id + "_" + k)); } catch (e) { storageProblem(e, k); } });
 }
@@ -3179,7 +3186,7 @@ function init() {
     quitArmed = -1e9; $("#btnQuit").classList.remove("armed");
     $("#quitAsk").classList.add("show");
     G.prevRepeat = G.repeat;
-    G.repeat = () => say("Möchtest du das ABC-Abenteuer beenden? Ja oder nein?", "info", 1, { force: true });
+    G.repeat = () => say("Möchtest du für heute aufhören? Ja oder nein?", "info", 1, { force: true });
     G.repeat();
   };
   onSelect($("#btnQuit"), () => {

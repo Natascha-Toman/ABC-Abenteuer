@@ -16,12 +16,12 @@ const pIcoText = (t, col = "#4d96ff") => `<svg viewBox="0 0 100 100" width="1em"
 
 // Reihenfolge im Menü: von leicht (einzelne Wörter) zu schwer (Sätze, Texte), zum Schluss das Sticker-Rätsel
 const PROFI_GAMES = [
+  { id: "p_laute", ico: "🕵️", name: "Buchstaben-Detektiv" },
   { id: "p_artikel", ico: pIcoText("der", "#9b72cf"), name: "der, die, das" },
+  { id: "p_wortart", ico: "🏷️", name: "Wortarten" },
   { id: "p_mehrzahl", ico: "🍎", name: "Einzahl – Mehrzahl" },
   { id: "p_gross", ico: pIcoText("Aa", "#3cb371"), name: "Groß oder klein" },
-  { id: "p_wortart", ico: "🏷️", name: "Wortarten" },
   { id: "p_richtig", ico: "✅", name: "Richtig geschrieben?" },
-  { id: "p_laute", ico: "🕵️", name: "Buchstaben-Detektiv" },
   { id: "p_diktat", ico: "🎧", name: "Diktat" },
   { id: "p_satzbau", ico: "🧱", name: "Satz bauen" },
   { id: "p_luecke", ico: "📝", name: "Lückensatz" },
@@ -49,10 +49,11 @@ const P_MSG = {
   passtNicht: "Das passt nicht.",
   hoerNoch: "Hör noch einmal:",
   verstehen: { intro: "Lies die Geschichte und beantworte die Frage.", w1: "Lies noch einmal genau.", w2: "Schau dir den markierten Satz noch einmal an." },
-  satzbau: { lege: "Lege den Satz.", bilde: "Bilde aus den Wörtern einen richtigen Satz.", bilde3: "Bilde aus den Wörtern einen richtigen Satz. Ein Wort gehört nicht dazu.",
+  satzbau: { extra: "Das Wort passt nicht in diesen Satz. Ein Wort gehört nicht dazu.", lege: "Lege den Satz.", bilde: "Bilde aus den Wörtern einen richtigen Satz.", bilde3: "Bilde aus den Wörtern einen richtigen Satz. Ein Wort gehört nicht dazu.",
     zeig: "Schau, dieses Wort passt jetzt." },
   diktat: {
     wort: "Schreib das Wort, das ich sage.", satz: "Schreib den Satz, den ich sage.", leer: "Schreib zuerst etwas.",
+    ausbessern: "Schau auf das rot markierte Wort. Dann kannst du es gleich dort ausbessern.",
     nochmal: "Hör noch einmal.", zeigen: "Schau, so schreibt man das. Verbessere deine Antwort.", loesung: "So schreibt man das:",
     phWort: "Schreib das Wort, das Emil sagt.", phSatz: "Schreib den Satz, den Emil sagt.",
   },
@@ -84,7 +85,7 @@ const P_MSG = {
     lich: "Am Ende schreibt man l, i, c, h, zum Beispiel fröhlich.", ig: "Am Ende schreibt man i und g, zum Beispiel lustig.",
     punkte: "Achte auf die Pünktchen: ä, ö und ü.",
     doppel: "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel schwimmen.",
-    nichtDoppel: "Hier schreibt man den Mitlaut nur einmal. Der Selbstlaut davor ist lang.",
+    nichtDoppel: "Hier schreibt man den Mitlaut nur einmal, nicht doppelt.",
     hFehlt: "Hier fehlt das stumme h. Man hört es nicht, aber man schreibt es.",
     hZuviel: "Hier gehört kein h hin.",
     d: "Am Wortende klingt d wie t. Sprich ein längeres Wort aus derselben Familie, dann hörst du es.",
@@ -93,16 +94,25 @@ const P_MSG = {
     sp: "Am Wortanfang schreibt man s und p, auch wenn man schp hört.",
     st: "Am Wortanfang schreibt man s und t, auch wenn man scht hört.",
     fehlt: "In einem Wort fehlt ein Buchstabe.", zuviel: "In einem Wort ist ein Buchstabe zu viel.",
+    // bei einzelnen Wörtern (Stufe 1 und 2)
+    wfehlt: "Da fehlt ein Buchstabe.", wzuviel: "Da ist ein Buchstabe zu viel.", wvertauscht: "Da sind zwei Buchstaben vertauscht.",
+    wfalsch: "Da stimmt etwas nicht. Vergleiche Buchstabe für Buchstabe.",
     vertauscht: "In einem Wort sind zwei Buchstaben vertauscht.", falsch: "In einem Wort stimmt etwas nicht. Vergleiche Buchstabe für Buchstabe.",
   },
-  mehrzahl: { sprich: "Sprich die Mehrzahl:", deutlich: "Jetzt hörst du es deutlich.", unklar: "Am Wortende hört man nicht genau, welcher Buchstabe es ist." },
+  mehrzahl: { sprich: "Sprich die Mehrzahl:", deutlich: "Jetzt hörst du es deutlich.", unklar: "Am Wortende hört man nicht genau, welcher Buchstabe es ist.",
+    nicht: "Das ist nicht die Mehrzahl.", nichtEinz: "Das ist nicht die Einzahl.",
+    gleich: "Hier bleibt das Wort gleich. Nur der Artikel ändert sich.", merke: "Diese Mehrzahl ist besonders. Die muss man sich merken." },
   richtig: { gk: "Die Buchstaben stimmen, aber achte auf die Groß- und Kleinschreibung. Nomen schreibt man groß." },
   // alte Rechtschreibung: Fluß, Schloß, muß waren früher richtig
   alt: "Früher hat man dieses Wort mit scharfem s geschrieben. Heute schreibt man nach einem kurzen Selbstlaut Doppel-s.",
+  // Richtig geschrieben?: zwei Antworten unterscheiden sich nur durch ß und ss
+  ssNeu: "Die beiden Wörter unterscheiden sich nur durch Doppel-s und scharfes s. Mit scharfem s ist die alte Schreibweise. Heute schreibt man nach einem kurzen Selbstlaut Doppel-s.",
+  ssLang: "Die beiden Wörter unterscheiden sich nur durch scharfes s und Doppel-s. Nach einem langen Selbstlaut schreibt man ein scharfes s. Nur in der Schweiz schreibt man immer Doppel-s.",
+  ssKurz: "Die beiden Wörter unterscheiden sich nur durch Doppel-s und scharfes s. Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel Wasser.",
   // Groß oder klein: warum man ein Wort klein schreibt
   klein: {
     V: "Dieses Wort ist ein Verb. Verben schreibt man klein.",
-    A: "Dieses Wort ist ein Adjektiv. Adjektive schreibt man klein.",
+    A: "Dieses Wort ist ein Adjektiv. Adjektive schreibt man klein. Groß schreibt man sie nur, wenn sie selbst zum Nomen werden: Dann steht ein Artikel oder ein Wort wie etwas davor, und danach kommt kein Nomen, zum Beispiel das Gute oder etwas Schönes.",
     ART: "Dieses Wort ist ein Artikel. Artikel schreibt man klein, außer am Satzanfang.",
     PRO: "Dieses Wort ist ein Pronomen. Pronomen schreibt man klein, außer am Satzanfang.",
     PRP: "Dieses Wort ist eine Präposition. Präpositionen schreibt man klein, außer am Satzanfang.",
@@ -117,13 +127,19 @@ const P_MSG = {
     zeig: "Schau, dieses Wort schreibt man groß.",
   },
   wortart: { tipp: "Tipp: Vor ein Nomen passt der, die oder das. Ein Verb sagt, was man tut. Ein Adjektiv sagt, wie etwas ist.",
-    davor: "Tipp: Schau, welches Wort davor steht. Steht ein Artikel davor, ist es ein Nomen." },
+    davor: "Tipp: Schau, welches Wort davor steht. Steht ein Artikel davor, ist es ein Nomen.",
+    nomen: "Du kannst einen Artikel davor setzen:", adj: "Du kannst fragen: Wie ist jemand oder etwas?", verb: "Du kannst fragen: Was tut jemand?",
+    frag: "Frag:", sein: "Auch sein und werden sind Verben. Sie sagen, wie oder was jemand ist oder wird." },
+  // der, die, das: Wörter, deren Mehrzahl gleich aussieht (das Bärchen, die Bärchen)
+  artikel: { auch: "Auch richtig, wenn es mehrere sind:", fuerEins: "Für eins sagt man", mehrere: "Wenn es mehrere sind, passt auch die:" },
   raetsel: {
     frage: "Lies das Rätsel. Wer bin ich?", wer: "Wer bin ich?", w1: "Das bin ich nicht. Lies noch einmal.",
     w2: "Lies alle drei Hinweise noch einmal genau.",
     ab5: "Das Sticker-Rätsel gibt es ab 5 Stickern. Spiel die anderen Übungen, dann bekommst du Sticker.",
     ab15: "Diese Stufe gibt es ab 15 Stickern. Sammle weiter!", ab30: "Diese Stufe gibt es ab 30 Stickern. Sammle weiter!",
-    fertig: "Super gemacht! Du hast alle Rätsel gelöst!", fertigText: "Alle Rätsel gelöst!",
+    fertig: "Super gemacht! Spiel noch einmal, dann warten neue Rätsel auf dich.",
+    alle: "Super! Du hast alle Rätsel dieser Stufe gelöst. Sammle mehr Sticker, dann kommen neue Rätsel dazu.",
+    alleAlle: "Wow! Du hast alle Rätsel dieser Stufe gelöst!",
   },
   // Antwort bestätigen (Augensteuerung)
   ok: { zuerst: "Schau zuerst auf eine Antwort. Dann schau auf OK.", an: "Du bestätigst deine Antwort jetzt mit OK.", aus: "Deine Antwort wird jetzt sofort geprüft." },
@@ -164,6 +180,13 @@ function pWaSatz(tag) {
   return tag === "VZ" ? `Gesucht ist der zweite Teil des Verbs. ${a.erkl}` : `Gesucht ist ${a.ein} ${a.name}. ${a.erkl}`;
 }
 const pWaName = tag => (PROFI_WA_INFO[tag] || {}).name || "";
+// „Das ist auch ein Nomen, aber hier passt ein anderes.“
+function pWaAnders(tag) {
+  const a = PROFI_WA_INFO[tag]; if (!a || tag === "VZ") return "";
+  return `Das ist auch ${a.ein} ${a.name}, aber hier passt ${a.ein === "eine" ? "eine andere" : "ein anderes"}. Lies den Satz noch einmal.`;
+}
+// Wortart eines Wortsteins (Nomen und Namen stehen groß da)
+const pTagWort = w => /^[A-ZÄÖÜ]/.test(w) ? "N" : PROFI_WA_LEX[w.toLowerCase()] || null;
 
 // ---------------------------------------------------------------------
 //  1) Lesen und verstehen: echte kleine Geschichten, Fragen zum Text (auch Warum? und Wie fühlt sich …?)
@@ -209,7 +232,7 @@ function taskLuecke(t, used) {
     bubble: "Welches Wort passt in die Lücke?", letter: null, nosay: true, hintAt: 3,
     options: opts.map(x => ({ html: esc(pCase(x)), cls: "word" + (x.length > 7 ? " long" : ""), correct: x === wort })),
     speak: () => say("Welches Wort passt in die Lücke?"),
-    onWrong: (o, n) => n >= 2 ? PROFI_LUECKE_HILFE[c.stufe] : P_MSG.passtNicht,
+    onWrong: (o, n) => s.h ? s.h : n >= 2 ? PROFI_LUECKE_HILFE[c.stufe] : P_MSG.passtNicht,   // Stufe 2–3: gezielter Tipp (Wer? Wem? Zeit, Form)
     onRight: async () => { const g = $("#pgap"); if (g) { g.textContent = pCase(wort); g.classList.add("ok"); } await say(`${pick(PRAISE)} ${s.t}`); },
   });
 }
@@ -291,7 +314,10 @@ function taskSatzbau(t, used) {
           say(P_MSG.satzbau.zeig);
         } else {                                          // was wird gesucht – und was bedeutet das?
           const art = naechsteArt();
-          say(art ? pWaSatz(art) : P_MSG.passtNicht);
+          let m = art ? pWaSatz(art) : P_MSG.passtNicht;
+          if (art && pTagWort(d._w) === art)              // richtige Wortart, aber ein anderes Wort
+            m = s.x && k === s.x.toLowerCase() ? P_MSG.satzbau.extra : (pWaAnders(art) || m);
+          say(m);
         }
       }
     }));
@@ -345,6 +371,11 @@ function pWortFehler(ist, soll, anfang) {
 }
 // Was ist am ganzen Wort/Satz falsch? -> { m: Hinweis, i: Nummer des Wortes (zum Markieren), hoeren: noch einmal vorsprechen? }
 function pDiktatFehler(ist, ziel) {
+  const r = pDiktatFehler1(ist, ziel), M = P_MSG.dfehl;
+  if (!/\s/.test(ziel.trim())) r.m = ({ [M.fehlt]: M.wfehlt, [M.zuviel]: M.wzuviel, [M.vertauscht]: M.wvertauscht, [M.falsch]: M.wfalsch })[r.m] || r.m;
+  return r;
+}
+function pDiktatFehler1(ist, ziel) {
   const M = P_MSG.dfehl;
   const tk = s => s.replace(/[.,!?]/g, " ").split(/\s+/).filter(Boolean);
   const A = tk(ist), B = tk(ziel);
@@ -375,29 +406,47 @@ function taskDiktat(t, used) {
     const istSatz = /\s/.test(ziel);
     const zTok = ziel.replace(/[.,!?]/g, "").split(/\s+/);
     const zArt = istSatz ? zTok.map((_, i) => pTag(zTok, i)) : [];
-    let getippt = "", fehler = 0, busy = false, gross = false, mark = -1;
+    let getippt = "", fehler = 0, busy = false, gross = false, mark = -1, cur = 0, ausbGesagt = false;
     const stage = $("#stage");
     // Emil, Schreibfeld und Umschalter ABC/QWERTZ in einer Zeile – nichts überlappt; die Tastatur ist in allen Stufen gleich groß
     stage.innerHTML = promptHTML(`<div class="pfield" id="pfield"></div><div class="gaze pkbswitch" id="pwortweg" data-nosay="1">⌫ Wort</div><div class="gaze pkbswitch" id="pkbswitch" data-nosay="1"></div>`, "") +
       `<div class="pinfo2"><span class="ploes" id="ploes"></span><span class="pwahint" id="pwahint"></span></div><div class="pkb" id="pkb"></div>`;
     const feld = () => {
       const f = $("#pfield"); if (!f) return;
+      cur = Math.max(0, Math.min(cur, getippt.length));
+      f.classList.toggle("plupe", mark >= 0);
       if (!getippt) { f.innerHTML = `<span class="caret"></span><span class="pph">${esc(istSatz ? P_MSG.diktat.phSatz : P_MSG.diktat.phWort)}</span>`; }
       else {
-        let n = -1;                                        // das falsche Wort markieren
-        const html = getippt.split(/(\s+)/).map(p => { if (/^\s*$/.test(p)) return esc(p); n++; return n === mark ? `<span class="pbad">${esc(p)}</span>` : esc(p); }).join("");
-        f.innerHTML = `${html}<span class="caret"></span>`;
+        // Schreibmarke an der Stelle cur; das falsche Wort ist groß (Lupe) und auswählbar: anschauen oder anklicken -> dort ausbessern
+        const caret = `<span class="caret"></span>`;
+        let html = "", pos = 0, n = -1, gesetzt = false;
+        for (const p of getippt.split(/(\s+)/)) {
+          if (!p) continue;
+          const von = pos, bis = pos + p.length; pos = bis;
+          let inner = esc(p);
+          if (!gesetzt && cur >= von && cur < bis) { inner = esc(p.slice(0, cur - von)) + caret + esc(p.slice(cur - von)); gesetzt = true; }
+          if (/^\s+$/.test(p)) { html += inner; continue; }
+          n++;
+          html += n === mark ? `<span class="gaze pbad" data-nosay="1" data-bis="${bis}">${inner}</span>` : inner;
+        }
+        f.innerHTML = html + (gesetzt ? "" : caret);
+        const b = f.querySelector(".pbad");
+        if (b) onSelect(b, () => { if (busy || t !== G.token) return; cur = +b.dataset.bis; b.classList.add("pedit"); feld(); });
       }
       f.style.fontSize = `calc(${Math.min(7, 190 / Math.max(getippt.length + 2, 14)).toFixed(2)} * var(--u))`;
       // dezenter Hinweis: welche Wortart kommt jetzt?
       const h = $("#pwahint");
       if (h) {
-        const fertigeW = getippt.trim() ? getippt.trim().split(/\s+/).length - (/\s$/.test(getippt) ? 0 : 1) : 0;
+        const vor = getippt.slice(0, cur);
+        const fertigeW = vor.trim() ? vor.trim().split(/\s+/).length - (/\s$/.test(vor) ? 0 : 1) : 0;
         const art = zArt[fertigeW];
         h.textContent = art ? `Wortart: ${pWaName(art)}` : "";
       }
     };
     const tippe = fn => { mark = -1; fn(); feld(); };
+    const ins = z => { if (getippt.length >= 80) return; getippt = getippt.slice(0, cur) + z + getippt.slice(cur); cur += z.length; };
+    const zurueck = () => { if (cur > 0) { getippt = getippt.slice(0, cur - 1) + getippt.slice(cur); cur--; } };
+    const wortWeg = () => { const a = getippt.slice(0, cur).replace(/\s+$/, "").replace(/\S+$/, ""); getippt = a + getippt.slice(cur); cur = a.length; };
     const sag = () => say(ziel);
     const taste = (html, cls, fn) => {
       const d = document.createElement("div"); d.className = "gaze pkey " + cls; d.dataset.nosay = "1"; d.innerHTML = html;
@@ -414,7 +463,7 @@ function taskDiktat(t, used) {
           const satzz = ",.?".includes(ch);
           const k = taste("", (KB_VOWELS.includes(ch) ? "vowel" : "") + (satzz ? " punct" : ""), () => tippe(() => {
             const z = satzz || ch === "ß" ? ch : gross ? ch : ch.toLowerCase();
-            getippt = (getippt + z).slice(0, 80);
+            ins(z);
             if (gross) { gross = false; umsch.classList.remove("on"); beschrifte(); }
           }));
           k._ch = satzz || ch === "ß" ? ch : ch.toLowerCase();
@@ -426,8 +475,8 @@ function taskDiktat(t, used) {
       const unten = document.createElement("div"); unten.className = "pkrow";
       umsch = taste("⇧ Groß", "fn" + (gross ? " on" : ""), () => { gross = !gross; umsch.classList.toggle("on", gross); beschrifte(); });
       unten.appendChild(umsch);
-      unten.appendChild(taste(`<span class="spacebar"></span>`, "fn wide", () => tippe(() => { if (getippt && !getippt.endsWith(" ")) getippt += " "; })));
-      unten.appendChild(taste("⌫", "fn", () => tippe(() => { getippt = getippt.slice(0, -1); })));
+      unten.appendChild(taste(`<span class="spacebar"></span>`, "fn wide", () => tippe(() => { if (cur > 0 && getippt[cur - 1] !== " " && getippt[cur] !== " ") ins(" "); })));
+      unten.appendChild(taste("⌫", "fn", () => tippe(zurueck)));
       unten.appendChild(taste("🔊", "fn", () => sag()));
       unten.appendChild(taste("✔️ Fertig", "fn ok", pruefen));
       kb.appendChild(unten);
@@ -435,7 +484,7 @@ function taskDiktat(t, used) {
       $("#pkbswitch").textContent = S.talkKb === "qwertz" ? "ABC" : "QWERTZ";
       fitText && fitText(stage);
     };
-    onSelect($("#pwortweg"), () => { if (busy || t !== G.token) return; tippe(() => { getippt = getippt.replace(/\s+$/, "").replace(/\S+$/, ""); }); });
+    onSelect($("#pwortweg"), () => { if (busy || t !== G.token) return; tippe(wortWeg); });
     onSelect($("#pkbswitch"), () => { if (busy || t !== G.token) return; S.talkKb = S.talkKb === "qwertz" ? "abc" : "qwertz"; saveS(); baueTastatur(); });
     baueTastatur(); feld();
     G.repeat = async () => { await say(istSatz ? P_MSG.diktat.satz : P_MSG.diktat.wort); if (t === G.token) sag(); };
@@ -455,6 +504,7 @@ function taskDiktat(t, used) {
       mark = f.i != null ? f.i : -1; feld();
       if (fehler < 3) {
         await say(f.m);
+        if (mark >= 0 && !ausbGesagt && t === G.token) { ausbGesagt = true; await say(P_MSG.diktat.ausbessern); }
         if (f.hoeren && t === G.token) { await say(P_MSG.diktat.nochmal); if (t === G.token) sag(); }
       } else if (fehler < 6) {
         $("#ploes").textContent = pCase(ziel);              // ab dem dritten Fehler: Lösung zeigen, eigene Antwort bleibt stehen
@@ -462,7 +512,7 @@ function taskDiktat(t, used) {
         if (fehler === 3 && t === G.token) say(P_MSG.diktat.zeigen);
       } else {
         busy = true; G.repeat = null; mark = -1;
-        getippt = ziel; feld();
+        getippt = ziel; cur = ziel.length; feld();
         await say(`${P_MSG.diktat.loesung} ${ziel}`);
         if (t === G.token) resolve(true);
       }
@@ -527,11 +577,11 @@ function taskLaute(t, used) {
     content: `<div class="prow">${c.pool === "bild" ? pPic(w.e) : ""}<div class="bigword">${esc(pCase(vor))}<span class="pgap" id="pgap">&nbsp;?&nbsp;</span>${esc(pCase(nach))}</div></div>`,
     bubble: "Welche Buchstaben fehlen?", letter: null, nosay: true, hintAt: 3,
     options: opts.map(x => ({ html: esc(zeig(x)), val: x, cls: "word", correct: x === k.richtig })),
-    speak: () => c.pool === "bild" ? say("Welche Buchstaben fehlen?") : say(`Welche Buchstaben fehlen? ${w.w}.`),
+    speak: () => say(`Welche Buchstaben fehlen? ${w.w}.`),
     onWrong: (o, n) => {
       const alt = k.richtig === "ss" && o.val === "ß" && !/^[aeiouäöü]/i.test(nach);   // Fluß: früher richtig
       const m = alt ? P_MSG.alt : n >= 2 ? tipp : P_MSG.passtNicht;
-      return c.pool === "bild" ? m : `${m} ${P_MSG.hoerNoch} ${w.w}.`;      // ohne Bild: das Wort noch einmal hören
+      return `${m} ${P_MSG.hoerNoch} ${w.w}.`;                              // das Wort noch einmal hören
     },
     onRight: async () => { const p = $("#pgap"); if (p) { p.textContent = zeig(k.richtig); p.classList.add("ok"); } await say(`${pick(PRAISE)} ${w.w}.`); },
   });
@@ -585,15 +635,19 @@ function taskRichtig(t, used) {
     if (falsch.length >= c.n - 1) break;
   }
   const opts = shuffle([w.w, ...falsch]);
+  // unterscheiden sich zwei Antworten nur durch ß und ss? Dann erklärt Emil, warum (alte Schreibweise, langer/kurzer Selbstlaut)
+  const ssGleich = x => x !== w.w && x.replace(/ß/g, "ss") === w.w.replace(/ß/g, "ss");
+  const zwilling = falsch.find(ssGleich);
+  const ssErkl = !zwilling ? "" : /ß/.test(w.w) ? P_MSG.ssLang : /ß(?=$|[^aeiouäöü])/.test(zwilling) ? P_MSG.ssNeu : P_MSG.ssKurz;
   return choiceTask(t, {
     content: c.pool === "bild" ? pPic(w.e) : "",
     bubble: "Welches Wort ist richtig geschrieben?", letter: null, nosay: true, hintAt: 3,
     options: opts.map(x => ({ html: esc(zeig(x)), val: x, cls: "word" + (x.length > 7 ? " long" : ""), correct: x === w.w })),
     speak: () => c.sagen ? say(`Welches Wort ist richtig geschrieben? ${w.w}.`) : say("Welches Wort ist richtig geschrieben?"),
     onWrong: (o, n) => o.val && o.val.toLowerCase() === w.w.toLowerCase() ? P_MSG.richtig.gk     // nur Groß/klein falsch
-      : o.val && o.val === w.w.replace(/ss(?=$|[^aeiouäöü])/, "ß") ? P_MSG.alt                     // Fluß: früher richtig
+      : o.val && o.val === zwilling ? ssErkl                                                       // nur ß/ss anders
       : n >= 2 ? "Vergleiche die Wörter Buchstabe für Buchstabe." : "Schau noch einmal genau.",
-    onRight: () => say(`${pick(PRAISE)} ${w.w}.`),
+    onRight: () => say(`${pick(PRAISE)} ${w.w}.${ssErkl ? " " + ssErkl : ""}`),
   });
 }
 
@@ -652,6 +706,16 @@ function taskGross(t, used) {
 // ---------------------------------------------------------------------
 //  8) der, die, das – Stufe 1 mit Bild, Stufe 2 nur das Wort, Stufe 3 schwierigere Wörter (-ung, -chen …)
 // ---------------------------------------------------------------------
+// Nomen, deren Mehrzahl gleich aussieht: das Bärchen – die Bärchen, das Kinderzimmer – die Kinderzimmer
+const P_GLEICH_ENDE = ["chen", "lein", "zimmer", "fenster", "messer", "koffer", "lehrer", "teller", "löffel", "kuchen", "wagen", "eimer",
+  "schlüssel", "computer", "kissen", "becher", "spiegel", "pinsel", "würfel", "zettel", "schüler", "maler", "bäcker", "fahrer"];
+function pMzGleich(w) {
+  if (w.g === "die") return false;
+  const m = PROFI_MEHRZAHL[w.w] || (PROFI_MEHRZAHL_SCHWER.find(x => x.w === w.w) || {}).m;
+  if (m) return m === w.w;
+  const l = w.w.toLowerCase();
+  return P_GLEICH_ENDE.some(e => l.endsWith(e));
+}
 function taskArtikel(t, used) {
   const c = G.cfg;
   const pool = c.pool === "bild" ? WORDS.filter(x => !x.pl && !/[- ]/.test(x.w) && !PROFI_ARTIKEL_NICHT.includes(x.w)) : PROFI_ARTIKEL;
@@ -661,13 +725,20 @@ function taskArtikel(t, used) {
     : /(chen|lein)$/.test(w.w) ? "Wörter auf chen und lein haben immer den Artikel das."
     : w.teil ? `Bei zusammengesetzten Wörtern bestimmt das letzte Wort den Artikel: ${w.teil}.`
     : "Sprich laut: der, die oder das? Was klingt richtig?";
+  const zwei = pMzGleich(w);                             // das Bärchen – die Bärchen: beides möglich
   return choiceTask(t, {
     content: `<div class="prow">${c.pic ? pPic(w.e) : ""}<div class="bigword"><span class="pgap" id="pgap">&nbsp;?&nbsp;</span> ${esc(pCase(w.w))}</div></div>`,
     bubble: "Welcher Artikel passt?", letter: null, hintAt: 3,
-    options: ["der", "die", "das"].map(a => ({ html: esc(pCase(a)), say: a, cls: "word", correct: a === w.g })),
+    options: ["der", "die", "das"].map(a => ({ html: esc(pCase(a)), say: a, cls: "word", correct: a === w.g || (zwei && a === "die") })),
     speak: () => say("Welcher Artikel passt?"),
     onWrong: (o, n) => n >= 2 ? regel : P_MSG.passtNicht,
-    onRight: async () => { const g = $("#pgap"); if (g) { g.textContent = pCase(w.g); g.classList.add("ok"); } await say(`${pick(PRAISE)} ${w.g} ${w.w}.`); },
+    onRight: async d => {
+      const a = d && d._opt ? d._opt.say : w.g, mehr = zwei && a === "die";
+      const g = $("#pgap"); if (g) { g.textContent = pCase(a); g.classList.add("ok"); }
+      const A = P_MSG.artikel;
+      await say(mehr ? `${A.auch} die ${w.w}. ${A.fuerEins} ${w.g} ${w.w}.`
+        : `${pick(PRAISE)} ${w.g} ${w.w}.${zwei ? ` ${A.mehrere} die ${w.w}.` : ""}`);
+    },
   });
 }
 
@@ -691,6 +762,47 @@ function pMzFalsch(b, richtig, n) {
     : [b + "e", b + "en", b + "n", b + "s", b + "er", pUmlaut(b) + "e", pUmlaut(b) + "er", b];
   return shuffle([...new Set(kand)].filter(x => x !== richtig)).slice(0, n);
 }
+// Tipp: Wie wird die Mehrzahl gebildet? (Endung, Umlaut) – einz: umgekehrt (Einzahl gesucht)
+const P_UML = [["äu", "au"], ["ä", "a"], ["ö", "o"], ["ü", "u"]];
+const P_SUF = { n: "ein n", e: "ein e", s: "ein s", en: "e und n", er: "e und r" };
+const P_UML_NAME = { äu: "ä und u", au: "a und u", ä: "ä", a: "a", ö: "ö", o: "o", ü: "ü", u: "u" };
+function pMzBildung(sg, pl) {
+  if (sg === pl) return { gleich: true };
+  sg = sg.toLowerCase(); pl = pl.toLowerCase();
+  const L = sg.slice(-1);                                // Bus – Busse, Lehrerin – Lehrerinnen
+  for (const suf of ["en", "e"]) if (pl === sg + L + suf && "sn".includes(L)) return { dop: L, suf };
+  for (const suf of ["en", "er", "n", "e", "s", ""]) {
+    if (!pl.endsWith(suf)) continue;
+    const stamm = pl.slice(0, pl.length - suf.length);
+    if (stamm === sg) return { suf };
+    for (const [u, v] of P_UML) {
+      const i = stamm.lastIndexOf(u);
+      if (i >= 0 && stamm.slice(0, i) + v + stamm.slice(i + u.length) === sg) return { suf, u, v };
+    }
+  }
+  return {};
+}
+function pMzSatz(b, einz) {
+  const M = P_MSG.mehrzahl;
+  if (b.gleich) return M.gleich;
+  if (b.suf == null) return M.merke;
+  if (b.dop) return einz ? `Für die Einzahl fällt am Ende ${P_SUF[b.suf]} weg, und aus Doppel-${b.dop} wird ein ${b.dop}.`
+    : `Der letzte Buchstabe wird verdoppelt: Doppel-${b.dop}. Dann kommt ${P_SUF[b.suf]} dazu.`;
+  const s = b.suf ? P_SUF[b.suf] : "", u = b.u ? P_UML_NAME[b.u] : "", v = b.v ? P_UML_NAME[b.v] : "";
+  if (!einz) return b.u ? (s ? `Aus ${v} wird ${u}, und am Ende kommt ${s} dazu.` : `Aus ${v} wird ${u}.`) : `Am Ende kommt ${s} dazu.`;
+  return b.u ? (s ? `Für die Einzahl wird aus ${u} wieder ${v}, und am Ende fällt ${s} weg.` : `Für die Einzahl wird aus ${u} wieder ${v}.`)
+    : `Für die Einzahl fällt am Ende ${s} weg.`;
+}
+// alle möglichen Tipps (für die Tondateien)
+function pMzAlleTipps() {
+  const out = [];
+  [false, true].forEach(einz => ["", ...Object.keys(P_SUF)].forEach(suf => [null, ...P_UML].forEach(p => {
+    if (!suf && !p) return;
+    out.push(pMzSatz(p ? { suf, u: p[0], v: p[1] } : { suf }, einz));
+  })));
+  ["s", "n"].forEach(dop => ["e", "en"].forEach(suf => [false, true].forEach(einz => out.push(pMzSatz({ dop, suf }, einz)))));
+  return out;
+}
 function taskMehrzahl(t, used) {
   const c = G.cfg;
   const alle = WORDS.filter(x => PROFI_MEHRZAHL[x.w]).map(x => ({ w: x.w, g: x.g, e: x.e, m: PROFI_MEHRZAHL[x.w] }));
@@ -707,18 +819,17 @@ function taskMehrzahl(t, used) {
   } else falsch = pMzFalsch(w.w, w.m, c.n - 1);
   const opts = shuffle([richtig, ...falsch]);
   const bilder = c.pic ? `<div class="pmz"><span>${w.e}</span><span class="pfeil">➜</span><span class="viele">${w.e}${w.e}${w.e}</span></div>` : "";
-  const zeile = umgekehrt ? `${esc(pCase(`die ${w.m}`))} – ${esc(pCase(w.g === "die" ? "eine" : "ein"))} <span class="pgap" id="pgap">&nbsp;?&nbsp;</span>`
+  const zeile = umgekehrt ? `${esc(pCase(`die ${w.m}`))} – ${esc(pCase(w.g))} <span class="pgap" id="pgap">&nbsp;?&nbsp;</span>`
     : `${esc(pCase(`${w.g} ${w.w}`))} – ${esc(pCase("die"))} <span class="pgap" id="pgap">&nbsp;?&nbsp;</span>`;
   const frage = umgekehrt ? "Wie heißt die Einzahl?" : "Wie heißt die Mehrzahl?";
   return choiceTask(t, {
     content: `<div class="pcol">${bilder}<div class="sentence">${zeile}</div></div>`,
     bubble: frage, letter: null, nosay: true, hintAt: 3,
     options: opts.map(x => ({ html: esc(pCase(x)), cls: "word" + (x.length > 7 ? " long" : ""), correct: x === richtig })),
-    speak: () => c.sagen ? say(`${P_EIN[w.g]} ${w.w}, viele …?`) : say(frage),
-    onWrong: (o, n) => n >= 2 ? (umgekehrt ? "Sprich laut: ein …, viele … Was klingt richtig?" : "Sprich die Mehrzahl laut. Was klingt richtig?")
-      : (umgekehrt ? "Das ist nicht die Einzahl." : "Das ist nicht die Mehrzahl."),
+    speak: () => c.sagen ? say(`${capFirst(w.g)} ${w.w}, die …?`) : say(frage),
+    onWrong: (o, n) => n >= 2 ? pMzSatz(pMzBildung(w.w, w.m), umgekehrt) : (umgekehrt ? P_MSG.mehrzahl.nichtEinz : P_MSG.mehrzahl.nicht),
     onRight: async () => { const g = $("#pgap"); if (g) { g.textContent = pCase(richtig); g.classList.add("ok"); }
-      await say(umgekehrt ? `${pick(PRAISE)} ${P_EIN[w.g]} ${w.w}.` : `${pick(PRAISE)} Viele ${w.m}.`); },
+      await say(umgekehrt ? `${pick(PRAISE)} ${capFirst(w.g)} ${w.w}.` : `${pick(PRAISE)} Die ${w.m}.`); },
   });
 }
 
@@ -727,14 +838,25 @@ function taskMehrzahl(t, used) {
 //      Stufe 3: ein Wort im Satz bestimmen (auch das Laufen, das Grün). Antworten mit deutschem und Fachbegriff.
 // ---------------------------------------------------------------------
 // Stufe 3: Warum ist das ein Nomen? – weil ein Artikel davor steht (das Laufen, beim Lesen = bei dem Lesen)
-const pWaWarum = s => !s.vor ? "" : s.vor === "beim" ? `${s.w} ist hier ein Nomen. Beim heißt bei dem, und dem ist ein Artikel.`
-  : `${s.w} ist hier ein Nomen, weil der Artikel ${s.vor} davor steht.`;
+const pWaWarum = s => !s.vor ? "" : s.vor === "beim" ? `${s.w} ist hier ein Nomen. „Beim“ heißt „bei dem“, und „dem“ ist ein Artikel.`
+  : `${s.w} ist hier ein Nomen, weil der Artikel „${s.vor}“ davor steht.`;
+// Warum ist die Antwort richtig? (Probe: Artikel davor / Wie ist …? / Was tut …?)
+function pWaErkl(artId, wort, s) {
+  const M = P_MSG.wortart;
+  if (artId === "nomen") {
+    if (s && s.vor) return pWaWarum(s);
+    const g = PROFI_NOMEN_ARTIKEL[wort] || (WORDS.find(x => x.w === wort) || {}).g;
+    return g ? `${M.nomen} ${g} ${wort}.` : "";
+  }
+  if (s) return /^(sind|wird|ist|bin)$/.test(wort) ? M.sein : s.f ? `${M.frag} ${s.f}` : "";
+  return `${artId === "adj" ? M.adj : M.verb} ${capFirst(wort)}.`;
+}
 function taskWortart(t, used) {
   const c = G.cfg;
-  let wort, artId, inhalt, frage, warum = "";
+  let wort, artId, inhalt, frage, warum = "", satz = null;
   if (c.satz) {
     const s = pickFresh(pMitW(PROFI_WORTART_SAETZE), used);
-    wort = s.w; artId = s.a; warum = pWaWarum(s);
+    wort = s.w; artId = s.a; warum = pWaWarum(s); satz = s;
     let gesetzt = false;
     inhalt = `<div class="pcol"><div class="sentence">${s.t.split(" ").map(tok => { const k = tok.replace(/[.,!?]/g, "");
       if (!gesetzt && k === s.w) { gesetzt = true; return `<span class="pmark">${esc(k)}</span>${esc(tok.slice(k.length))}`; } return esc(tok); }).join(" ")}</div></div>`;
@@ -756,7 +878,7 @@ function taskWortart(t, used) {
     speak: () => say(frage),
     onWrong: (o, n) => n >= 2 ? (warum ? P_MSG.wortart.davor : P_MSG.wortart.tipp) : "Das stimmt nicht. Überleg noch einmal.",
     onRight: async () => { if (warum) { const m = $("#stage .prompt .pcol"); if (m) m.insertAdjacentHTML("beforeend", `<div class="pwarum">${esc(warum)}</div>`); }
-      await say(`${pick(PRAISE)} Das ist ein ${art_.name}, also ein ${art_.fach}. ${warum}`); },
+      await say(`${pick(PRAISE)} Das ist ein ${art_.name}, also ein ${art_.fach}. ${pWaErkl(artId, wort, satz)}`); },
   });
 }
 
@@ -764,26 +886,38 @@ function taskWortart(t, used) {
 //  11) Sticker-Rätsel – die eigene Sticker-Sammlung des Lese-Profis wird zum Spiel:
 //      Emil zeigt ein Rätsel (drei Hinweise), das Kind findet den passenden Sticker.
 //      Gefragt wird nach Stickern, die man schon gesammelt hat – je mehr Sticker, desto mehr Rätsel und Stufen
-//      (Stufe 1 ab 5, Stufe 2 ab 15, Stufe 3 ab 30 Stickern). Stufe 1: Emil liest vor, Bilder. Stufe 2: selbst lesen. Stufe 3: Wörter statt Bilder.
+//      (Stufe 1 ab 5, Stufe 2 ab 15, Stufe 3 ab 30 Stickern). Stufe 1: leichte Hinweise, Emil liest vor, Bilder.
+//      Stufe 2: schwerere Hinweise, selbst lesen, ähnliche Bilder. Stufe 3: Hinweise zum Nachdenken, ähnliche Wörter.
 //      Im Rätsel selbst gibt es keine Sticker.
 // ---------------------------------------------------------------------
 const pMeineSticker = () => [...new Set(typeof stickersProfi !== "undefined" ? stickersProfi : [])]
   .map(e => PROFI_STICKER.find(s => s.e === e)).filter(Boolean);
+// gelöste Rätsel je Stufe: raetselGeloest (app.js, wird gespeichert)
+const pGeloest = st => new Set(((typeof raetselGeloest === "object" && raetselGeloest[st]) || []));
+function pRaetselStand(st) { const m = pMeineSticker(), g = pGeloest(st); return { n: m.filter(x => g.has(x.e)).length, m: m.length }; }
 function taskRaetsel(t, used) {
-  const c = G.cfg;
+  const c = G.cfg, st = G.level;
   let meine = pMeineSticker();
   if (!meine.length) meine = PROFI_STICKER.slice(0, 3);
-  const s = pickFresh(meine, used);
-  const andere = shuffle(meine.filter(x => x !== s)).concat(shuffle(PROFI_STICKER.filter(x => x !== s && !meine.includes(x))));
+  const g = pGeloest(st), offen = meine.filter(x => !g.has(x.e));
+  const s = pickFresh(offen.length ? offen : meine, used);              // zuerst Rätsel, die noch nicht gelöst sind
+  // Stufe 1: leichte Hinweise, ganz andere Antworten. Stufe 2: schwerere Hinweise, ähnliche Antworten (gleiche Gruppe).
+  // Stufe 3: Hinweise zum Nachdenken („Ich bin keine Katze, aber …“), ähnliche Antworten als Wörter
+  const hinweise = st === 1 ? s.r : st === 2 ? s.r2 : s.r3;
+  const gleich = shuffle(PROFI_STICKER.filter(x => x !== s && x.k === s.k)), anders = shuffle(PROFI_STICKER.filter(x => x !== s && x.k !== s.k));
+  const andere = st === 1 ? anders : gleich.concat(anders);
   const opts = shuffle([s, ...andere.slice(0, c.n - 1)]);
   return choiceTask(t, {
-    content: `<div class="pcol"><div class="pstory praetsel">${s.r.map(x => `<div>${esc(pCase(x))}</div>`).join("")}</div><div class="pfrage">${esc(pCase("Wer bin ich?"))}</div></div>`,
+    content: `<div class="pcol"><div class="pstory praetsel">${hinweise.map(x => `<div>${esc(pCase(x))}</div>`).join("")}</div><div class="pfrage">${esc(pCase("Wer bin ich?"))}</div></div>`,
     bubble: "Wer bin ich?", letter: null, nosay: true, hintAt: 3,
     options: opts.map(x => c.woerter ? { html: esc(pCase(`${x.g} ${x.w}`)), cls: "word ptext", correct: x === s }
       : { html: x.e, cls: "pic prpic", correct: x === s }),
-    speak: () => c.lesen ? say(`${s.r.join(" ")} ${P_MSG.raetsel.wer}`) : say(P_MSG.raetsel.frage),
+    speak: () => c.lesen ? say(`${hinweise.join(" ")} ${P_MSG.raetsel.wer}`) : say(P_MSG.raetsel.frage),
     onWrong: (o, n) => n >= 2 ? P_MSG.raetsel.w2 : P_MSG.raetsel.w1,
-    onRight: () => say(`${pick(PRAISE)} Ich bin ${s.g} ${s.w}.`),
+    onRight: () => {
+      if (typeof raetselGeloest === "object") { const l = raetselGeloest[st] || (raetselGeloest[st] = []); if (!l.includes(s.e)) { l.push(s.e); save("raetsel", raetselGeloest); } }
+      return say(`${pick(PRAISE)} Ich bin ${s.g} ${s.w}.`);
+    },
   });
 }
 

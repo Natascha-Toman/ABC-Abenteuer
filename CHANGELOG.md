@@ -3,6 +3,35 @@
 Alle wichtigen Änderungen, die neueste Version steht oben.
 
 
+## 4.7 – 29.11.2026
+
+**Verbessert**
+- Lese-Profi nach dem dritten Ausprobieren:
+  - Menü: Buchstaben-Detektiv steht ganz am Anfang, Wortarten an dritter Stelle.
+  - Antwort bestätigen: Die ausgewählte Antwort bleibt gut lesbar (auch im dunklen Modus), der OK-Knopf ist
+    schmaler und drängt die Antworten nicht mehr zusammen. Ausgeschaltet ist der Knopf ☑️ grau mit rotem
+    Schild „aus“. Beim Umschalten werden lange Wörter neu eingepasst (nichts wird abgeschnitten).
+  - der, die, das: Bei Wörtern mit gleicher Mehrzahl (das Bärchen – die Bärchen) ist auch „die“ richtig, mit kurzer Erklärung.
+  - Einzahl – Mehrzahl: Emil spricht mit Artikel („das Auto – die …?“) und gibt passende Tipps zur Bildung
+    („Aus a wird ä, und am Ende kommt ein e dazu.“).
+  - Wortarten: Begründung bei der Lösung („Du kannst fragen: Wie ist jemand oder etwas?“, „Du kannst einen
+    Artikel davor setzen: der Hund“); Artikel in Begründungen werden deutlich hervorgehoben vorgelesen.
+  - Groß oder klein: Bei Adjektiven erklärt Emil, wann sie doch groß geschrieben werden.
+  - Richtig geschrieben?: Unterscheiden sich zwei Antworten nur durch ß und ss, erklärt Emil die Regel bzw. die alte Schreibweise.
+  - Buchstaben-Detektiv: Emil sagt das gesuchte Wort auch in Stufe 1.
+  - Diktat: Das rot markierte Wort wird vergrößert und lässt sich anschauen oder anklicken – die Schreibmarke
+    springt dorthin, das Wort kann gleich ausgebessert werden. Bei einzelnen Wörtern: „Da fehlt ein Buchstabe.“
+  - Satz bauen: Ist es die richtige Wortart, aber das falsche Wort, sagt Emil das.
+  - Lückensatz: Zu jedem Satz der Stufen 2 und 3 ein passender Tipp (Wer tut es? Wem-Fall/Wen-Fall mit
+    Ersatzwort, Zeit, Bedeutung von weil, obwohl, damit …).
+  - Sticker-Rätsel: Die Stufen werden inhaltlich schwerer (neue, schwierigere Rätsel, ähnliche Antworten).
+    Je Stufe steht, wie viele Rätsel schon gelöst sind; ungelöste kommen zuerst. Am Ende heißt es nicht mehr
+    „alle Rätsel gelöst“, sondern dass neue Rätsel warten.
+- Beenden: freundlichere Frage „Möchtest du für heute aufhören?“ (passt für beide Bereiche).
+
+**Behoben**
+- Lese-Profi: Freigeschaltete Stufen (Sterne) gingen beim Neustart verloren – sie werden jetzt gespeichert.
+
 ## 4.6 – 28.11.2026
 
 **Verbessert**

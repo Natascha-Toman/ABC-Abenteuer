@@ -801,3 +801,20 @@ body:not(.modus-profi) #settings .profionly { display: none; }
 /* Wortarten Stufe 3: warum ist es ein Nomen? */
 .pwarum { font-size: calc(3.6 * var(--u)); font-weight: 700; color: var(--green); text-align: center; margin-top: calc(1 * var(--u)); }
 .pwa .pinfo { padding: 0 calc(1 * var(--w)); text-align: center; line-height: 1.2; }
+/* Rückmeldung 29.11.: ausgewählte Antwort gut lesbar (hell, dunkle Schrift – auch im dunklen Modus),
+   OK-Knopf schmaler, Knopf ☑️ durchgestrichen deutlich erkennbar, falsches Wort im Diktat als Lupe */
+.gaze.chosen, body.dark .gaze.chosen { background: #fff3d6; color: var(--ink); outline: calc(1 * var(--u)) solid var(--orange); outline-offset: calc(.3 * var(--u)); }
+#stage.mitok .options, #stage.mitok .ptiles, #stage.mitok .pchips { padding-right: calc(16 * var(--w)); }
+.gaze.okbtn { width: calc(13 * var(--w)); height: calc(22 * var(--u)); right: calc(1.5 * var(--w)); font-size: calc(5 * var(--u)); }
+.gaze.okbtn .ico { font-size: calc(8 * var(--u)); }
+#btnConfirm.off .cico, #btnConfirm.off img { filter: grayscale(1); opacity: .4; }
+#btnConfirm .caus { display: none; position: absolute; right: calc(-.6 * var(--u)); bottom: calc(-.6 * var(--u)); font-size: calc(2.4 * var(--u)); font-weight: 700;
+  background: #e53935; color: #fff; border-radius: calc(1 * var(--u)); padding: 0 calc(.6 * var(--u)); line-height: 1.35; z-index: 3; pointer-events: none; }
+#btnConfirm.off .caus { display: block; }
+#btnConfirm { overflow: visible; }
+.pfield.plupe .pbad { display: inline-block; transform: scale(1.25); margin: 0 .25em; padding: 0 .1em; border-radius: calc(.8 * var(--u));
+  background: #ffe3e2; transition: transform .2s; cursor: pointer; }
+.pfield.plupe .pbad.looking, .pfield.plupe .pbad:hover { transform: scale(1.6); z-index: 5; position: relative; }
+.pfield.plupe .pbad.pedit { background: #fff3d6; }
+.pfield { overflow: visible; }
+#stage:has(.pkb) .pfield { overflow: visible; }

@@ -78,7 +78,7 @@
 "Was möchtest du spielen?", "Such dir ein Bild aus.", "Der Ton ist wieder an.",
     "Welche Stufe möchtest du spielen?", "Diese Stufe ist noch gesperrt.", "Schaffe erst die Stufe davor.",
     "Pause.", "Schau auf den Knopf, wenn es weitergehen soll.", "Weiter geht's!",
-    "Möchtest du das ABC-Abenteuer beenden?", "Ja oder nein?", "Möchtest du aufhören?", "Dann schau noch einmal auf die Tür.", "Ich sage die Silben vor und klatsche mit.", "Ich sage die Silben nicht mehr vor.", "Manchmal wird dieser Buchstabe aber auch so ausgesprochen:",
+    "Möchtest du das ABC-Abenteuer beenden?", "Möchtest du für heute aufhören?", "Ja oder nein?", "Möchtest du aufhören?", "Dann schau noch einmal auf die Tür.", "Ich sage die Silben vor und klatsche mit.", "Ich sage die Silben nicht mehr vor.", "Manchmal wird dieser Buchstabe aber auch so ausgesprochen:",
     "Tschüss!", "Bis bald!", "Schön, dann spielen wir weiter!",
     "Womit fängt das Wort an?", "Was fängt mit diesem Buchstaben an?", "Welcher Buchstabe fehlt am Ende?",
     "Hör genau!", "Hör mal.", "Hör zu:", "Hör genau:", "Hör noch einmal genau und klatsch mit.",
@@ -187,15 +187,15 @@
     PROFI_SATZBAU.forEach(x => [x.t].concat(x.alt || []).forEach(v => add(3, v)));
     PROFI_DIKTAT[3].forEach(x => add(3, x));
     const EIN = { der: "Ein", die: "Eine", das: "Ein" };
-    WORDS.forEach(w => { const mz = PROFI_MEHRZAHL[w.w]; if (!mz) return; add(4, `${EIN[w.g]} ${w.w}, viele …?`); add(4, `Viele ${mz}.`); });
-    PROFI_MEHRZAHL_SCHWER.forEach(x => add(4, `Viele ${x.m}.`));
+    WORDS.forEach(w => { const mz = PROFI_MEHRZAHL[w.w]; if (!mz) return; add(4, `${cap(w.g)} ${w.w}, die …?`); add(4, `Viele ${mz}.`); add(4, `Die ${mz}.`); });
+    PROFI_MEHRZAHL_SCHWER.forEach(x => { add(4, `Viele ${x.m}.`); add(4, `Die ${x.m}.`); });
     PROFI_ARTIKEL.forEach(x => { add(4, `${x.g} ${x.w}`); if (x.teil) add(4, x.teil); });
     [ "Buchstaben-Detektiv", "Wie heißt die Einzahl?", "Das ist nicht die Einzahl.",
       "Sprich laut: ein …, viele … Was klingt richtig?", "Wörter auf ung, heit, keit und schaft haben immer den Artikel die.",
       "Wörter auf chen und lein haben immer den Artikel das.", "Bei zusammengesetzten Wörtern bestimmt das letzte Wort den Artikel:",
     ].concat(PROFI_LAUTE.map(g => g.tipp)).forEach(t => add(1, t));
     Object.entries(PROFI_MEHRZAHL).forEach(([w, m]) => add(4, `Viele ${m}.`));
-    WORDS.filter(w => PROFI_MEHRZAHL[w.w]).concat(PROFI_MEHRZAHL_SCHWER).forEach(w => add(4, `${EIN[w.g]} ${w.w}.`));
+    WORDS.filter(w => PROFI_MEHRZAHL[w.w]).concat(PROFI_MEHRZAHL_SCHWER).forEach(w => add(4, `${cap(w.g)} ${w.w}.`));
     PROFI_DIKTAT[1].concat(PROFI_DIKTAT[2], PROFI_WOERTER, PROFI_VERBEN, PROFI_ADJEKTIVE, PROFI_NOMEN_BEGRIFFE, PROFI_ARTIKEL.map(x => x.w))
       .forEach(x => { if (!out.wort[slug(x)]) out.wort[slug(x)] = cap(x) + "."; });
     // Rückmeldung 28.11.: alle festen Ansagen aus profi.js (P_MSG), Wortart-Hinweise, Sticker-Rätsel
@@ -207,7 +207,16 @@
       PROFI_WORTARTEN.forEach(a => { add(1, `${a.name}, ${a.fach}`); add(1, `Das ist ein ${a.name}, also ein ${a.fach}.`); });
       PROFI_STICKER.forEach(x => { x.r.forEach(r => add(3, r)); add(4, `Ich bin ${x.g} ${x.w}.`); });
       // Rückmeldung 2 (28.11.): Wortarten Stufe 3 – warum ist das Wort ein Nomen?
-      PROFI_WORTART_SAETZE.forEach(s => { const w = pWaWarum(s); if (w) add(1, w); });
+      PROFI_WORTART_SAETZE.forEach(s => { const w = pWaWarum(s); if (w) add(1, w); if (s.f) add(1, s.f); });
+      // Rückmeldung 29.11.: Mehrzahl-Tipps, Lückensatz-Tipps, schwerere Rätsel, der/die/das mit gleicher Mehrzahl, Wortart-Begründungen
+      pMzAlleTipps().forEach(x => add(1, x));
+      PROFI_LUECKEN.forEach(x => { if (x.h) add(3, x.h); });
+      PROFI_STICKER.forEach(x => (x.r2 || []).concat(x.r3 || []).forEach(r => add(3, r)));
+      Object.keys(PROFI_WA_INFO).forEach(k => { const a = pWaAnders(k); if (a) add(1, a); });
+      WORDS.filter(x => !x.pl && !/[- ]/.test(x.w)).concat(PROFI_ARTIKEL).filter(pMzGleich)
+        .forEach(x => { add(4, `die ${x.w}.`); add(4, `Für eins sagt man ${x.g} ${x.w}.`); add(4, `${x.g} ${x.w}.`); });
+      Object.entries(PROFI_NOMEN_ARTIKEL).forEach(([w, g]) => add(4, `${g} ${w}.`));
+      PROFI_VERBEN.concat(PROFI_ADJEKTIVE).forEach(x => { if (!out.wort[slug(x)]) out.wort[slug(x)] = cap(x) + "."; });
     }
   }
 
