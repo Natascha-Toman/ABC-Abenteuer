@@ -437,7 +437,7 @@ function maxLevel(id) {
     if (S.allLevels) return 3;
     const n = stickersProfi.length;
     let max = 0;
-    for (const l of [1, 2, 3]) { if (n < PROFI_STICKER_STUFE[l] || (l > 1 && pRaetselStand(l - 1).n < PROFI_STICKER.length)) break; max = l; }
+    for (const l of [1, 2, 3]) { if (n < PROFI_STICKER_STUFE[l]) break; max = l; }
     return max;
   }
   return S.allLevels ? 3 : ((levels[id] && levels[id].max) || 1);
@@ -1245,10 +1245,10 @@ function showLevelSelect(id) {
     const d = document.createElement("div");
     d.className = "gaze" + (l > max ? " locked" : "");
     const rae = id === "p_raetsel", ab = rae ? PROFI_STICKER_STUFE[l] : 0;
-    d.innerHTML = `<div class="st">${stars(l)}${l > max ? "<br>🔒" : ""}</div><div>Stufe ${l}</div><div style="font-size:${u(3)}">${rae ? (l > max ? (stickersProfi.length < ab ? `ab ${ab} Stickern` : `erst alle Rätsel von Stufe ${l - 1} lösen`) : (r => `${r.n} von ${r.m} Rätseln gelöst`)(pRaetselStand(l))) : LEVEL_TEXT[l]}</div>`;
+    d.innerHTML = `<div class="st">${stars(l)}${l > max ? "<br>🔒" : ""}</div><div>Stufe ${l}</div><div style="font-size:${u(3)}">${rae ? (l > max ? `ab ${ab} Stickern` : (r => `${r.n} von ${r.m} Rätseln gelöst`)(pRaetselStand(l))) : LEVEL_TEXT[l]}</div>`;
     d.dataset.say = l > max ? `Stufe ${l} ist noch gesperrt` : `Stufe ${l}, ${LEVEL_TEXT[l]}`;
     onSelect(d, () => l > max
-      ? say(rae ? (stickersProfi.length < ab ? P_MSG.raetsel["ab" + ab] : P_MSG.raetsel.erstAlle) : "Diese Stufe ist noch gesperrt. Schaffe erst die Stufe davor.")
+      ? say(rae ? P_MSG.raetsel["ab" + ab] : "Diese Stufe ist noch gesperrt. Schaffe erst die Stufe davor.")
       : startGame(id, l));
     $("#lv").appendChild(d);
   });
@@ -2237,8 +2237,9 @@ async function finishRound(t) {
   const canNext = LV[id] && lvl < maxLevel(id) && (!rst || rst.n >= rst.m);
   $("#rewNext").classList.toggle("show", !!canNext);
   $("#rewRaetsel").classList.toggle("show", !!rst && !canNext);       // Sticker-Rätsel: zurück zu den Rätsel-Stufen
-  $("#rewAgain").innerHTML = rst ? `<span class="ico">➡️</span>Weiter` : `<span class="ico">🔁</span>Nochmal`;
-  $("#rewAgain").dataset.say = rst ? P_MSG.rae2.weiter : "Nochmal spielen";
+  const weiter = rst && rst.n < rst.m;                    // Sticker-Rätsel: alle gelöst -> „Nochmal“ statt „Weiter“
+  $("#rewAgain").innerHTML = weiter ? `<span class="ico">➡️</span>Weiter` : `<span class="ico">🔁</span>Nochmal`;
+  $("#rewAgain").dataset.say = weiter ? P_MSG.rae2.weiter : "Nochmal spielen";
   $("#rewNextStars").textContent = stars(Math.min(3, lvl + 1));
   $("#reward").classList.add("show");
   SFX.fanfare();

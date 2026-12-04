@@ -27044,11 +27044,6 @@
 "text_orig": "s, c und h.",
 "modell": "eleven_v4"
 },
-"satz/12cf5f62bd": {
-"text": "Sprich genau:",
-"text_orig": "Sprich genau:",
-"modell": "eleven_v4"
-},
 "satz/7fe4360c4e": {
 "text": "Man hört zuerst p und dann f.",
 "text_orig": "Man hört zuerst p und dann f.",
@@ -27065,8 +27060,8 @@
 "modell": "eleven_v4"
 },
 "satz/38140b4764": {
-"text": "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel Tiger und Igel.",
-"text_orig": "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel Tiger und Igel.",
+"text": "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel „Tiger“ und „Igel“.",
+"text_orig": "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel „Tiger“ und „Igel“.",
 "modell": "eleven_v4"
 },
 "satz/873461100d": {
@@ -27080,8 +27075,8 @@
 "modell": "eleven_v4"
 },
 "satz/9db4cc5ef3": {
-"text": "Haus, Häuser.",
-"text_orig": "Haus, Häuser.",
+"text": "„Haus“, „Häuser“.",
+"text_orig": "„Haus“, „Häuser“.",
 "modell": "eleven_v4"
 },
 "satz/e624434546": {
@@ -27095,8 +27090,8 @@
 "modell": "eleven_v4"
 },
 "satz/7cfd2df6bc": {
-"text": "Wörter wie Vogel, Vater und viel schreibt man mit v.",
-"text_orig": "Wörter wie Vogel, Vater und viel schreibt man mit v.",
+"text": "Wörter wie „Vogel“, „Vater“ und „viel“ schreibt man mit v.",
+"text_orig": "Wörter wie „Vogel“, „Vater“ und „viel“ schreibt man mit v.",
 "modell": "eleven_v4"
 },
 "satz/0f563b49fd": {
@@ -27680,8 +27675,8 @@
 "modell": "eleven_v4"
 },
 "satz/f0d67a81a2": {
-"text": "Apfel, Äpfel.",
-"text_orig": "Apfel, Äpfel.",
+"text": "„Apfel“, „Äpfel“.",
+"text_orig": "„Apfel“, „Äpfel“.",
 "modell": "eleven_v4"
 },
 "satz/14e027b984": {
@@ -27794,11 +27789,6 @@
 "text_orig": "Am Wortende klingt d wie t.",
 "modell": "eleven_v4"
 },
-"satz/17380fc2c4": {
-"text": "Sprich ein längeres Wort aus derselben Familie, dann hörst du es.",
-"text_orig": "Sprich ein längeres Wort aus derselben Familie, dann hörst du es.",
-"modell": "eleven_v4"
-},
 "satz/08dfc0b20a": {
 "text": "Am Wortende klingt g wie k.",
 "text_orig": "Am Wortende klingt g wie k.",
@@ -27875,8 +27865,8 @@
 "modell": "eleven_v4"
 },
 "satz/f211d96495": {
-"text": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel Äpfel und Apfel.",
-"text_orig": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel Äpfel und Apfel.",
+"text": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel „Äpfel“ und „Apfel“.",
+"text_orig": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel „Äpfel“ und „Apfel“.",
 "modell": "eleven_v4"
 },
 "satz/8504c0aff4": {
@@ -27910,8 +27900,8 @@
 "modell": "eleven_v4"
 },
 "satz/daa3671f4d": {
-"text": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel schwimmen.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel schwimmen.",
+"text": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel „schwimmen“.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel „schwimmen“.",
 "modell": "eleven_v4"
 },
 "satz/c739c452ca": {
@@ -27942,11 +27932,6 @@
 "satz/ad1f662581": {
 "text": "In einem Wort sind zwei Buchstaben vertauscht.",
 "text_orig": "In einem Wort sind zwei Buchstaben vertauscht.",
-"modell": "eleven_v4"
-},
-"satz/0bb2764b7a": {
-"text": "Sprich die Mehrzahl:",
-"text_orig": "Sprich die Mehrzahl:",
 "modell": "eleven_v4"
 },
 "satz/984aac542f": {
@@ -28060,13 +28045,13 @@
 "modell": "eleven_v4"
 },
 "satz/5ae51e0ccd": {
-"text": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel das Lesen.",
-"text_orig": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel das Lesen.",
+"text": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel „das Lesen“.",
+"text_orig": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel „das Lesen“.",
 "modell": "eleven_v4"
 },
 "satz/51614766cc": {
-"text": "Vor ein Nomen passt der, die oder das.",
-"text_orig": "Vor ein Nomen passt der, die oder das.",
+"text": "Vor ein Nomen passt „der“, „die“ oder „das“.",
+"text_orig": "Vor ein Nomen passt „der“, „die“ oder „das“.",
 "modell": "eleven_v4"
 },
 "satz/ee136890b2": {
@@ -28150,8 +28135,8 @@
 "modell": "eleven_v4"
 },
 "satz/fe077de100": {
-"text": "Ein Artikel begleitet ein Nomen, zum Beispiel der, die, das oder ein.",
-"text_orig": "Ein Artikel begleitet ein Nomen, zum Beispiel der, die, das oder ein.",
+"text": "Ein Artikel begleitet ein Nomen, zum Beispiel „der“, „die“, „das“ oder „ein“.",
+"text_orig": "Ein Artikel begleitet ein Nomen, zum Beispiel „der“, „die“, „das“ oder „ein“.",
 "modell": "eleven_v4"
 },
 "satz/ef9b9e0041": {
@@ -28160,8 +28145,8 @@
 "modell": "eleven_v4"
 },
 "satz/db5c36b5ec": {
-"text": "Ein Pronomen steht für ein Nomen oder begleitet es, zum Beispiel ich, wir, mein oder unser.",
-"text_orig": "Ein Pronomen steht für ein Nomen oder begleitet es, zum Beispiel ich, wir, mein oder unser.",
+"text": "Ein Pronomen steht für ein Nomen oder begleitet es, zum Beispiel „ich“, „wir“, „mein“ oder „unser“.",
+"text_orig": "Ein Pronomen steht für ein Nomen oder begleitet es, zum Beispiel „ich“, „wir“, „mein“ oder „unser“.",
 "modell": "eleven_v4"
 },
 "satz/55d902bf18": {
@@ -28170,8 +28155,8 @@
 "modell": "eleven_v4"
 },
 "satz/a633c64a4f": {
-"text": "Eine Präposition sagt, wo, wann oder womit etwas ist, zum Beispiel in, auf, mit oder nach.",
-"text_orig": "Eine Präposition sagt, wo, wann oder womit etwas ist, zum Beispiel in, auf, mit oder nach.",
+"text": "Eine Präposition sagt, wo, wann oder womit etwas ist, zum Beispiel „in“, „auf“, „mit“ oder „nach“.",
+"text_orig": "Eine Präposition sagt, wo, wann oder womit etwas ist, zum Beispiel „in“, „auf“, „mit“ oder „nach“.",
 "modell": "eleven_v4"
 },
 "satz/515d6ca179": {
@@ -28180,8 +28165,8 @@
 "modell": "eleven_v4"
 },
 "satz/37906b8421": {
-"text": "Ein Adverb sagt, wann, wo oder wie etwas geschieht, zum Beispiel heute, oft oder gern.",
-"text_orig": "Ein Adverb sagt, wann, wo oder wie etwas geschieht, zum Beispiel heute, oft oder gern.",
+"text": "Ein Adverb sagt, wann, wo oder wie etwas geschieht, zum Beispiel „heute“, „oft“ oder „gern“.",
+"text_orig": "Ein Adverb sagt, wann, wo oder wie etwas geschieht, zum Beispiel „heute“, „oft“ oder „gern“.",
 "modell": "eleven_v4"
 },
 "satz/a2591411c7": {
@@ -28190,8 +28175,8 @@
 "modell": "eleven_v4"
 },
 "satz/803af95915": {
-"text": "Eine Konjunktion verbindet Wörter oder Sätze, zum Beispiel und, oder, aber, weil.",
-"text_orig": "Eine Konjunktion verbindet Wörter oder Sätze, zum Beispiel und, oder, aber, weil.",
+"text": "Eine Konjunktion verbindet Wörter oder Sätze, zum Beispiel „und“, „oder“, „aber“, „weil“.",
+"text_orig": "Eine Konjunktion verbindet Wörter oder Sätze, zum Beispiel „und“, „oder“, „aber“, „weil“.",
 "modell": "eleven_v4"
 },
 "satz/d5a4bfe6f2": {
@@ -28200,8 +28185,8 @@
 "modell": "eleven_v4"
 },
 "satz/a050665e71": {
-"text": "Mit einem Fragewort beginnt eine Frage, zum Beispiel wer, wo, wann oder warum.",
-"text_orig": "Mit einem Fragewort beginnt eine Frage, zum Beispiel wer, wo, wann oder warum.",
+"text": "Mit einem Fragewort beginnt eine Frage, zum Beispiel „wer“, „wo“, „wann“ oder „warum“.",
+"text_orig": "Mit einem Fragewort beginnt eine Frage, zum Beispiel „wer“, „wo“, „wann“ oder „warum“.",
 "modell": "eleven_v4"
 },
 "satz/74c30dbe3a": {
@@ -28210,8 +28195,8 @@
 "modell": "eleven_v4"
 },
 "satz/328a85dff2": {
-"text": "Ein Zahlwort sagt, wie viele es sind, zum Beispiel zwei oder drei.",
-"text_orig": "Ein Zahlwort sagt, wie viele es sind, zum Beispiel zwei oder drei.",
+"text": "Ein Zahlwort sagt, wie viele es sind, zum Beispiel „zwei“ oder „drei“.",
+"text_orig": "Ein Zahlwort sagt, wie viele es sind, zum Beispiel „zwei“ oder „drei“.",
 "modell": "eleven_v4"
 },
 "satz/85ab17c3aa": {
@@ -30195,8 +30180,8 @@
 "modell": "eleven_v4"
 },
 "satz/214550d684": {
-"text": "Das klingt wie bei ich oder Buch, nicht wie bei Schule.",
-"text_orig": "Das klingt wie bei ich oder Buch, nicht wie bei Schule.",
+"text": "Das klingt wie bei „ich“ oder „Buch“, nicht wie bei „Schule“.",
+"text_orig": "Das klingt wie bei „ich“ oder „Buch“, nicht wie bei „Schule“.",
 "modell": "eleven_v4"
 },
 "satz/f4d57807fe": {
@@ -30260,13 +30245,13 @@
 "modell": "eleven_v4"
 },
 "satz/ef4c77af3f": {
-"text": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel Straße.",
-"text_orig": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel Straße.",
+"text": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel „Straße“.",
+"text_orig": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel „Straße“.",
 "modell": "eleven_v4"
 },
 "satz/b75ca481c4": {
-"text": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel Wasser.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel Wasser.",
+"text": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel „Wasser“.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel „Wasser“.",
 "modell": "eleven_v4"
 },
 "satz/290cfb47f7": {
@@ -30275,8 +30260,8 @@
 "modell": "eleven_v4"
 },
 "satz/71ce1418ce": {
-"text": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel Brücke.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel Brücke.",
+"text": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel „Brücke“.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel „Brücke“.",
 "modell": "eleven_v4"
 },
 "satz/8488728fbb": {
@@ -30285,8 +30270,8 @@
 "modell": "eleven_v4"
 },
 "satz/5239e374ef": {
-"text": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel Katze.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel Katze.",
+"text": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel „Katze“.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel „Katze“.",
 "modell": "eleven_v4"
 },
 "satz/1edd52edcd": {
@@ -30295,8 +30280,8 @@
 "modell": "eleven_v4"
 },
 "satz/93bd9fc127": {
-"text": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel Bäume und Baum.",
-"text_orig": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel Bäume und Baum.",
+"text": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel „Bäume“ und „Baum“.",
+"text_orig": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel „Bäume“ und „Baum“.",
 "modell": "eleven_v4"
 },
 "satz/b29e6ff640": {
@@ -30310,13 +30295,13 @@
 "modell": "eleven_v4"
 },
 "satz/e2500d7707": {
-"text": "Am Ende schreibt man l, i, c, h, zum Beispiel fröhlich.",
-"text_orig": "Am Ende schreibt man l, i, c, h, zum Beispiel fröhlich.",
+"text": "Am Ende schreibt man l, i, c, h, zum Beispiel „fröhlich“.",
+"text_orig": "Am Ende schreibt man l, i, c, h, zum Beispiel „fröhlich“.",
 "modell": "eleven_v4"
 },
 "satz/13f0cdcc16": {
-"text": "Am Ende schreibt man i und g, zum Beispiel lustig.",
-"text_orig": "Am Ende schreibt man i und g, zum Beispiel lustig.",
+"text": "Am Ende schreibt man i und g, zum Beispiel „lustig“.",
+"text_orig": "Am Ende schreibt man i und g, zum Beispiel „lustig“.",
 "modell": "eleven_v4"
 },
 "satz/95b58cb3bd": {
@@ -30500,8 +30485,8 @@
 "modell": "eleven_v4"
 },
 "satz/09f390ba0c": {
-"text": "Dann steht ein Artikel oder ein Wort wie etwas davor, und danach kommt kein Nomen, zum Beispiel das Gute oder etwas Schönes.",
-"text_orig": "Dann steht ein Artikel oder ein Wort wie etwas davor, und danach kommt kein Nomen, zum Beispiel das Gute oder etwas Schönes.",
+"text": "Dann steht ein Artikel oder ein Wort wie „etwas“ davor, und danach kommt kein Nomen, zum Beispiel „das Gute“ oder „etwas Schönes“.",
+"text_orig": "Dann steht ein Artikel oder ein Wort wie „etwas“ davor, und danach kommt kein Nomen, zum Beispiel „das Gute“ oder „etwas Schönes“.",
 "modell": "eleven_v4"
 },
 "satz/ad88c8589a": {
@@ -30530,8 +30515,8 @@
 "modell": "eleven_v4"
 },
 "satz/f70c474483": {
-"text": "Auch sein und werden sind Verben.",
-"text_orig": "Auch sein und werden sind Verben.",
+"text": "Auch „sein“ und „werden“ sind Verben.",
+"text_orig": "Auch „sein“ und „werden“ sind Verben.",
 "modell": "eleven_v4"
 },
 "satz/159be14a7b": {
@@ -31127,11 +31112,6 @@
 "satz/a5b213ca0b": {
 "text": "Wem gebe ich einen Knochen?",
 "text_orig": "Wem gebe ich einen Knochen?",
-"modell": "eleven_v4"
-},
-"satz/1dabd61af3": {
-"text": "Wem schenkt Oma ein Buch?",
-"text_orig": "Wem schenkt Oma ein Buch?",
 "modell": "eleven_v4"
 },
 "satz/7fd614f97b": {
@@ -31764,11 +31744,6 @@
 "text_orig": "Forscher graben meine Knochen aus.",
 "modell": "eleven_v4"
 },
-"satz/2ee37677b4": {
-"text": "Der Tyrannosaurus ist einer von uns.",
-"text_orig": "Der Tyrannosaurus ist einer von uns.",
-"modell": "eleven_v4"
-},
 "satz/4843bff6b8": {
 "text": "Ich habe vier Mägen.",
 "text_orig": "Ich habe vier Mägen.",
@@ -32182,11 +32157,6 @@
 "satz/b97a7f184c": {
 "text": "Ich kann nicht lenken.",
 "text_orig": "Ich kann nicht lenken.",
-"modell": "eleven_v4"
-},
-"satz/9b22c8175b": {
-"text": "Ich bin lang wie eine Schlange aus Wagen.",
-"text_orig": "Ich bin lang wie eine Schlange aus Wagen.",
 "modell": "eleven_v4"
 },
 "satz/4556fe925d": {
@@ -33675,8 +33645,8 @@
 "modell": "eleven_v4"
 },
 "satz/228077cb2e": {
-"text": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel Biene.",
-"text_orig": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel Biene.",
+"text": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel „Biene“.",
+"text_orig": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel „Biene“.",
 "modell": "eleven_v4"
 },
 "satz/5c375cfba2": {
@@ -33729,84 +33699,79 @@
 "text_orig": "Für die nächste Stufe brauchst du noch mehr Sticker.",
 "modell": "eleven_v4"
 },
-"satz/213be06f58": {
-"text": "Diese Stufe gibt es, wenn du alle Rätsel der Stufe davor gelöst hast.",
-"text_orig": "Diese Stufe gibt es, wenn du alle Rätsel der Stufe davor gelöst hast.",
-"modell": "eleven_v4"
-},
 "satz/bacb6a1047": {
-"text": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel Fuß.",
-"text_orig": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel Fuß.",
+"text": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel „Fuß“.",
+"text_orig": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel „Fuß“.",
 "modell": "eleven_v4"
 },
 "satz/00f283c9fd": {
-"text": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel Tasse.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel Tasse.",
+"text": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel „Tasse“.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel „Tasse“.",
 "modell": "eleven_v4"
 },
 "satz/a43957bdd3": {
-"text": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel Wiese.",
-"text_orig": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel Wiese.",
+"text": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel „Wiese“.",
+"text_orig": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel „Wiese“.",
 "modell": "eleven_v4"
 },
 "satz/d3c5e41f1e": {
-"text": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel Decke.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel Decke.",
+"text": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel „Decke“.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel „Decke“.",
 "modell": "eleven_v4"
 },
 "satz/04e26c1483": {
-"text": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel Mütze.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel Mütze.",
+"text": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel „Mütze“.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel „Mütze“.",
 "modell": "eleven_v4"
 },
 "satz/96248d3d35": {
-"text": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel Träume und Traum.",
-"text_orig": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel Träume und Traum.",
+"text": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel „Träume“ und „Traum“.",
+"text_orig": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel „Träume“ und „Traum“.",
 "modell": "eleven_v4"
 },
 "satz/a750375a7b": {
-"text": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel Bälle und Ball.",
-"text_orig": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel Bälle und Ball.",
+"text": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel „Bälle“ und „Ball“.",
+"text_orig": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel „Bälle“ und „Ball“.",
 "modell": "eleven_v4"
 },
 "satz/36716b3699": {
-"text": "Am Ende schreibt man l, i, c, h, zum Beispiel freundlich.",
-"text_orig": "Am Ende schreibt man l, i, c, h, zum Beispiel freundlich.",
+"text": "Am Ende schreibt man l, i, c, h, zum Beispiel „freundlich“.",
+"text_orig": "Am Ende schreibt man l, i, c, h, zum Beispiel „freundlich“.",
 "modell": "eleven_v4"
 },
 "satz/318b90dcba": {
-"text": "Am Ende schreibt man i und g, zum Beispiel mutig.",
-"text_orig": "Am Ende schreibt man i und g, zum Beispiel mutig.",
+"text": "Am Ende schreibt man i und g, zum Beispiel „mutig“.",
+"text_orig": "Am Ende schreibt man i und g, zum Beispiel „mutig“.",
 "modell": "eleven_v4"
 },
 "satz/9f37ba9094": {
-"text": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel Teller.",
-"text_orig": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel Teller.",
+"text": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel „Teller“.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel „Teller“.",
 "modell": "eleven_v4"
 },
 "satz/a9bb57146a": {
-"text": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel das Malen.",
-"text_orig": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel das Malen.",
+"text": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel „das Malen“.",
+"text_orig": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel „das Malen“.",
 "modell": "eleven_v4"
 },
 "satz/cd8f36ee22": {
-"text": "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel Biber und Bibel.",
-"text_orig": "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel Biber und Bibel.",
+"text": "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel „Biber“ und „Bibel“.",
+"text_orig": "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel „Biber“ und „Bibel“.",
 "modell": "eleven_v4"
 },
 "satz/2c19dccc53": {
-"text": "Baum, Bäume.",
-"text_orig": "Baum, Bäume.",
+"text": "„Baum“, „Bäume“.",
+"text_orig": "„Baum“, „Bäume“.",
 "modell": "eleven_v4"
 },
 "satz/2b80cb5765": {
-"text": "Ball, Bälle.",
-"text_orig": "Ball, Bälle.",
+"text": "„Ball“, „Bälle“.",
+"text_orig": "„Ball“, „Bälle“.",
 "modell": "eleven_v4"
 },
 "satz/a63631d3c8": {
-"text": "Wörter wie Vase, Vulkan und vier schreibt man mit v.",
-"text_orig": "Wörter wie Vase, Vulkan und vier schreibt man mit v.",
+"text": "Wörter wie „Vase“, „Vulkan“ und „vier“ schreibt man mit v.",
+"text_orig": "Wörter wie „Vase“, „Vulkan“ und „vier“ schreibt man mit v.",
 "modell": "eleven_v4"
 },
 "satz/85abbcb242": {
@@ -33909,24 +33874,9 @@
 "text_orig": "Das war gestern, also ist es schon vorbei.",
 "modell": "eleven_v4"
 },
-"satz/b215efcca2": {
-"text": "Nach „sind“ braucht man eine Form, die oft mit „ge“ beginnt.",
-"text_orig": "Nach „sind“ braucht man eine Form, die oft mit „ge“ beginnt.",
-"modell": "eleven_v4"
-},
-"satz/533fb56de8": {
-"text": "Sag zur Probe:",
-"text_orig": "Sag zur Probe:",
-"modell": "eleven_v4"
-},
 "satz/a67a5e0e7c": {
 "text": "Ich helfe mir.",
 "text_orig": "Ich helfe mir.",
-"modell": "eleven_v4"
-},
-"satz/fd2a0111f8": {
-"text": "„Mir“ hat drei Buchstaben, also ist es der dritte Fall, der „Wem“-Fall.",
-"text_orig": "„Mir“ hat drei Buchstaben, also ist es der dritte Fall, der „Wem“-Fall.",
 "modell": "eleven_v4"
 },
 "satz/9bfdb109e0": {
@@ -33964,11 +33914,6 @@
 "text_orig": "Welche Form passt dazu?",
 "modell": "eleven_v4"
 },
-"satz/9b8f7c7b5a": {
-"text": "Nach „hat“ braucht man eine Form, die oft mit „ge“ beginnt.",
-"text_orig": "Nach „hat“ braucht man eine Form, die oft mit „ge“ beginnt.",
-"modell": "eleven_v4"
-},
 "satz/4b3284986b": {
 "text": "Wer oder was schwimmt?",
 "text_orig": "Wer oder was schwimmt?",
@@ -33984,16 +33929,6 @@
 "text_orig": "Es sind viele Kinder.",
 "modell": "eleven_v4"
 },
-"satz/7f23e658e8": {
-"text": "Er hat mich gefunden.",
-"text_orig": "Er hat mich gefunden.",
-"modell": "eleven_v4"
-},
-"satz/22a79cf9a9": {
-"text": "„Mich“ hat vier Buchstaben, also ist es der vierte Fall, der „Wen“-Fall.",
-"text_orig": "„Mich“ hat vier Buchstaben, also ist es der vierte Fall, der „Wen“-Fall.",
-"modell": "eleven_v4"
-},
 "satz/85c6afbe1f": {
 "text": "Der Schlüssel ist männlich.",
 "text_orig": "Der Schlüssel ist männlich.",
@@ -34002,21 +33937,6 @@
 "satz/22214c6be7": {
 "text": "Wer oder was baut?",
 "text_orig": "Wer oder was baut?",
-"modell": "eleven_v4"
-},
-"satz/ccf95619df": {
-"text": "Nach „hast“ braucht man eine Form, die oft mit „ge“ beginnt.",
-"text_orig": "Nach „hast“ braucht man eine Form, die oft mit „ge“ beginnt.",
-"modell": "eleven_v4"
-},
-"satz/c8eb686705": {
-"text": "mit mir.",
-"text_orig": "mit mir.",
-"modell": "eleven_v4"
-},
-"satz/297dc96d79": {
-"text": "Nach „mit“ steht immer der „Wem“-Fall.",
-"text_orig": "Nach „mit“ steht immer der „Wem“-Fall.",
 "modell": "eleven_v4"
 },
 "satz/49d286557c": {
@@ -34064,11 +33984,6 @@
 "text_orig": "Der Hund ist männlich.",
 "modell": "eleven_v4"
 },
-"satz/7b3f111d26": {
-"text": "Welches Wort passt?",
-"text_orig": "Welches Wort passt?",
-"modell": "eleven_v4"
-},
 "satz/3d9d78b56c": {
 "text": "Bei der Frage „Wo?",
 "text_orig": "Bei der Frage „Wo?",
@@ -34094,29 +34009,9 @@
 "text_orig": "Welche Form passt zu „er“?",
 "modell": "eleven_v4"
 },
-"satz/4317f0b339": {
-"text": "Ich gebe mir einen Knochen.",
-"text_orig": "Ich gebe mir einen Knochen.",
-"modell": "eleven_v4"
-},
 "satz/a6e46ae30f": {
 "text": "Wer oder was hat gespielt?",
 "text_orig": "Wer oder was hat gespielt?",
-"modell": "eleven_v4"
-},
-"satz/73b0c9ab35": {
-"text": "Eselsbrücke:",
-"text_orig": "Eselsbrücke:",
-"modell": "eleven_v4"
-},
-"satz/e8c207ed59": {
-"text": "„mir“ hat drei Buchstaben wie der dritte Fall, „mich“ hat vier Buchstaben wie der vierte Fall.",
-"text_orig": "„mir“ hat drei Buchstaben wie der dritte Fall, „mich“ hat vier Buchstaben wie der vierte Fall.",
-"modell": "eleven_v4"
-},
-"satz/cdf383345d": {
-"text": "Nach „haben“ braucht man eine Form, die oft mit „ge“ beginnt.",
-"text_orig": "Nach „haben“ braucht man eine Form, die oft mit „ge“ beginnt.",
 "modell": "eleven_v4"
 },
 "satz/220668c872": {
@@ -34267,11 +34162,6 @@
 "satz/fc71f346df": {
 "text": "Welches Wort sagt das?",
 "text_orig": "Welches Wort sagt das?",
-"modell": "eleven_v4"
-},
-"satz/b7c96e31e3": {
-"text": "Nach „habe“ braucht man eine Form, die oft mit „ge“ beginnt.",
-"text_orig": "Nach „habe“ braucht man eine Form, die oft mit „ge“ beginnt.",
 "modell": "eleven_v4"
 },
 "satz/d919356854": {
@@ -35012,6 +34902,181 @@
 "satz/9b6e71f2a9": {
 "text": "Eine Wand.",
 "text_orig": "Eine Wand.",
+"modell": "eleven_v4"
+},
+"satz/fa04f9a766": {
+"text": "Sag dir im Kopf ein längeres Wort aus derselben Familie vor, dann hörst du es.",
+"text_orig": "Sag dir im Kopf ein längeres Wort aus derselben Familie vor, dann hörst du es.",
+"modell": "eleven_v4"
+},
+"satz/2eb2adaa58": {
+"text": "Sag dir das Wort im Kopf langsam vor:",
+"text_orig": "Sag dir das Wort im Kopf langsam vor:",
+"modell": "eleven_v4"
+},
+"satz/4ba130c0f1": {
+"text": "Schau auf ein rot markiertes Wort.",
+"text_orig": "Schau auf ein rot markiertes Wort.",
+"modell": "eleven_v4"
+},
+"satz/264ee9dc7a": {
+"text": "Da sind noch ein paar Fehler.",
+"text_orig": "Da sind noch ein paar Fehler.",
+"modell": "eleven_v4"
+},
+"satz/fbc37c788e": {
+"text": "Die Wörter sind rot markiert.",
+"text_orig": "Die Wörter sind rot markiert.",
+"modell": "eleven_v4"
+},
+"satz/e766146afd": {
+"text": "Sag dir im Kopf die Mehrzahl vor:",
+"text_orig": "Sag dir im Kopf die Mehrzahl vor:",
+"modell": "eleven_v4"
+},
+"satz/8262fd79c4": {
+"text": "Vergleiche dann die Wörter Buchstabe für Buchstabe.",
+"text_orig": "Vergleiche dann die Wörter Buchstabe für Buchstabe.",
+"modell": "eleven_v4"
+},
+"satz/918fea948a": {
+"text": "So schreibt man das Wort nicht.",
+"text_orig": "So schreibt man das Wort nicht.",
+"modell": "eleven_v4"
+},
+"satz/9170c9b2be": {
+"text": "Sag es dir im Kopf laut vor:",
+"text_orig": "Sag es dir im Kopf laut vor:",
+"modell": "eleven_v4"
+},
+"satz/88d4c87b9a": {
+"text": "Achte auf das Wort „sind“.",
+"text_orig": "Achte auf das Wort „sind“.",
+"modell": "eleven_v4"
+},
+"satz/2f40e23226": {
+"text": "Sag dir den Satz im Kopf mit jedem Wort vor.",
+"text_orig": "Sag dir den Satz im Kopf mit jedem Wort vor.",
+"modell": "eleven_v4"
+},
+"satz/6242052239": {
+"text": "Welches klingt richtig?",
+"text_orig": "Welches klingt richtig?",
+"modell": "eleven_v4"
+},
+"satz/a949c53071": {
+"text": "Probe:",
+"text_orig": "Probe:",
+"modell": "eleven_v4"
+},
+"satz/c50c374181": {
+"text": "„Mir“ hat drei Buchstaben:",
+"text_orig": "„Mir“ hat drei Buchstaben:",
+"modell": "eleven_v4"
+},
+"satz/259f23e9b9": {
+"text": "der dritte Fall, der „Wem“-Fall.",
+"text_orig": "der dritte Fall, der „Wem“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/1c3c46588d": {
+"text": "Achte auf das Wort „hat“.",
+"text_orig": "Achte auf das Wort „hat“.",
+"modell": "eleven_v4"
+},
+"satz/28d7bae80e": {
+"text": "Zwei Wörter beginnen mit „ge“, aber nur eins davon gibt es wirklich.",
+"text_orig": "Zwei Wörter beginnen mit „ge“, aber nur eins davon gibt es wirklich.",
+"modell": "eleven_v4"
+},
+"satz/9693865dc4": {
+"text": "Sag dir beide im Kopf vor.",
+"text_orig": "Sag dir beide im Kopf vor.",
+"modell": "eleven_v4"
+},
+"satz/d47a8eefb5": {
+"text": "Er erklärt mir die Aufgabe.",
+"text_orig": "Er erklärt mir die Aufgabe.",
+"modell": "eleven_v4"
+},
+"satz/707c61cf5c": {
+"text": "Du hast mich verloren.",
+"text_orig": "Du hast mich verloren.",
+"modell": "eleven_v4"
+},
+"satz/41d2026590": {
+"text": "„Mich“ hat vier Buchstaben:",
+"text_orig": "„Mich“ hat vier Buchstaben:",
+"modell": "eleven_v4"
+},
+"satz/4b3a2d4454": {
+"text": "der vierte Fall, der „Wen“-Fall.",
+"text_orig": "der vierte Fall, der „Wen“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/11c105a4d0": {
+"text": "Achte auf das Wort „hast“.",
+"text_orig": "Achte auf das Wort „hast“.",
+"modell": "eleven_v4"
+},
+"satz/1900e170c2": {
+"text": "Nach „mit“ kommt immer der dritte Fall, der „Wem“-Fall.",
+"text_orig": "Nach „mit“ kommt immer der dritte Fall, der „Wem“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/438f541bb3": {
+"text": "Die Freundin ist weiblich.",
+"text_orig": "Die Freundin ist weiblich.",
+"modell": "eleven_v4"
+},
+"satz/15671b5796": {
+"text": "Er gibt mir einen Knochen.",
+"text_orig": "Er gibt mir einen Knochen.",
+"modell": "eleven_v4"
+},
+"satz/477c3f3cc9": {
+"text": "Wem schenkt Oma ein neues Buch?",
+"text_orig": "Wem schenkt Oma ein neues Buch?",
+"modell": "eleven_v4"
+},
+"satz/2fac70e804": {
+"text": "Merke:",
+"text_orig": "Merke:",
+"modell": "eleven_v4"
+},
+"satz/12d4484a1c": {
+"text": "dritter Fall, drei Buchstaben.",
+"text_orig": "dritter Fall, drei Buchstaben.",
+"modell": "eleven_v4"
+},
+"satz/2b38fa5453": {
+"text": "Achte auf das Wort „haben“.",
+"text_orig": "Achte auf das Wort „haben“.",
+"modell": "eleven_v4"
+},
+"satz/b938bfa403": {
+"text": "Die Schwester ist weiblich.",
+"text_orig": "Die Schwester ist weiblich.",
+"modell": "eleven_v4"
+},
+"satz/77cb472d94": {
+"text": "Achte auf das Wort „habe“.",
+"text_orig": "Achte auf das Wort „habe“.",
+"modell": "eleven_v4"
+},
+"satz/e7b52bf371": {
+"text": "Ich bin sehr lang, denn ich habe viele Wagen.",
+"text_orig": "Ich bin sehr lang, denn ich habe viele Wagen.",
+"modell": "eleven_v4"
+},
+"satz/23f55d7f82": {
+"text": "die Berge.",
+"text_orig": "die Berge.",
+"modell": "eleven_v4"
+},
+"satz/759cb8870f": {
+"text": "die Körbe.",
+"text_orig": "die Körbe.",
 "modell": "eleven_v4"
 }
 }

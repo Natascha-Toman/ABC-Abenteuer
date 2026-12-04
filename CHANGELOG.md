@@ -24,6 +24,15 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   „Dieses Wort passt nicht in den Satz.“
 - Lückensatz: neue Tipps, die die Lösung nicht verraten – mit „Wer oder was?“, „Wem?“, „Wen oder was?“,
   „Wessen?“ und der Eselsbrücke „mir“ (drei Buchstaben, dritter Fall) / „mich“ (vier Buchstaben, vierter Fall).
+- Zweite Rückmeldung (04.12.):
+  - Sticker-Rätsel: Stufen wieder nur nach Stickern (5/15/30). „Nächste Stufe“ erst, wenn alle Rätsel gelöst sind;
+    dann „🔁 Nochmal“ statt „Weiter“. Einfachere Rätsel beim Dinosaurier und beim Zug.
+  - Lösung in allen Lese-Profi-Übungen erst nach dem vierten Fehler.
+  - „Sag es dir im Kopf vor“ statt „Sprich laut“; Endungen („ung“, „heit“ …) und Beispielwörter in Anführungszeichen;
+    kurze Pause vor „Vor ein Nomen passt …“.
+  - Richtig geschrieben?: Emil erklärt die Regel zur gewählten falschen Schreibweise.
+  - Diktat: Stufe 1–2 ohne Markierung; Stufe 3 zeigt und nennt alle Fehler auf einmal.
+  - Lückensatz: erst eine kurze Frage, beim nächsten Fehler kurz der Fall; „ge“-Tipps, die wirklich helfen.
 
 ## 4.7 – 29.11.2026
 

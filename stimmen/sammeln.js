@@ -217,7 +217,9 @@
       WORDS.filter(x => PROFI_MEHRZAHL[x.w]).map(x => ({ w: x.w, g: x.g, m: PROFI_MEHRZAHL[x.w] })).concat(PROFI_MEHRZAHL_SCHWER).filter(x => x.g === "die")
         .forEach(x => { add(4, `Eine ${x.w}, mehrere …?`); add(4, `Mehrere ${x.m}.`); add(4, `Eine ${x.w}.`); });
       WORDS.filter(x => !x.pl && !/[- ]/.test(x.w)).concat(PROFI_ARTIKEL).forEach(x => add(4, `${x.g} ${x.w}.`));
-      PROFI_LUECKEN.forEach(x => { if (x.h) add(3, x.h); });
+      PROFI_LUECKEN.forEach(x => { if (x.h) add(3, x.h); if (x.h2) add(3, x.h2); });
+      // 04.12. (2): Mehrzahl als Hilfe mit Artikel („die Hunde“)
+      Object.values(PROFI_MEHRZAHL).concat(PROFI_MEHRZAHL_SCHWER.map(x => x.m)).forEach(m => add(4, `die ${m}.`));
       PROFI_STICKER.forEach(x => (x.r2 || []).concat(x.r3 || []).forEach(r => add(3, r)));
       Object.keys(PROFI_WA_INFO).forEach(k => { const a = pWaAnders(k); if (a) add(1, a); });
       WORDS.filter(x => !x.pl && !/[- ]/.test(x.w)).concat(PROFI_ARTIKEL).filter(pMzGleich)
