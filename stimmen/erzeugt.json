@@ -27944,16 +27944,6 @@
 "text_orig": "In einem Wort sind zwei Buchstaben vertauscht.",
 "modell": "eleven_v4"
 },
-"satz/71806757b4": {
-"text": "In einem Wort stimmt etwas nicht.",
-"text_orig": "In einem Wort stimmt etwas nicht.",
-"modell": "eleven_v4"
-},
-"satz/63a7c4b6ab": {
-"text": "Vergleiche Buchstabe für Buchstabe.",
-"text_orig": "Vergleiche Buchstabe für Buchstabe.",
-"modell": "eleven_v4"
-},
 "satz/0bb2764b7a": {
 "text": "Sprich die Mehrzahl:",
 "text_orig": "Sprich die Mehrzahl:",
@@ -29489,11 +29479,6 @@
 "text_orig": "Ich bin vor allem in der Nacht wach.",
 "modell": "eleven_v4"
 },
-"satz/62cc741c9e": {
-"text": "Ich habe große runde Augen und rufe huhu.",
-"text_orig": "Ich habe große runde Augen und rufe huhu.",
-"modell": "eleven_v4"
-},
 "satz/682ae7d851": {
 "text": "Ich habe sechs Beine und Flügel.",
 "text_orig": "Ich habe sechs Beine und Flügel.",
@@ -30199,16 +30184,6 @@
 "text_orig": "Ich bin die Maus.",
 "modell": "eleven_v4"
 },
-"satz/3439f4d8ff": {
-"text": "Ein langes i schreibt man meistens mit zwei Buchstaben:",
-"text_orig": "Ein langes i schreibt man meistens mit zwei Buchstaben:",
-"modell": "eleven_v4"
-},
-"satz/a6c6c41ed4": {
-"text": "i und e.",
-"text_orig": "i und e.",
-"modell": "eleven_v4"
-},
 "satz/e207a999db": {
 "text": "Den Laut ei schreibt man fast immer mit e und i.",
 "text_orig": "Den Laut ei schreibt man fast immer mit e und i.",
@@ -30297,11 +30272,6 @@
 "satz/290cfb47f7": {
 "text": "Früher hat man hier ein scharfes s geschrieben, heute schreibt man Doppel-s.",
 "text_orig": "Früher hat man hier ein scharfes s geschrieben, heute schreibt man Doppel-s.",
-"modell": "eleven_v4"
-},
-"satz/8c3b6f65ef": {
-"text": "Ein langes i schreibt man meistens mit i und e, zum Beispiel Biene.",
-"text_orig": "Ein langes i schreibt man meistens mit i und e, zum Beispiel Biene.",
 "modell": "eleven_v4"
 },
 "satz/71ce1418ce": {
@@ -30454,11 +30424,6 @@
 "text_orig": "Möchtest du für heute aufhören?",
 "modell": "eleven_v4"
 },
-"satz/c05c0759be": {
-"text": "Das Wort passt nicht in diesen Satz.",
-"text_orig": "Das Wort passt nicht in diesen Satz.",
-"modell": "eleven_v4"
-},
 "satz/65a6720961": {
 "text": "Schau auf das rot markierte Wort.",
 "text_orig": "Schau auf das rot markierte Wort.",
@@ -30487,11 +30452,6 @@
 "satz/f3af3c46ac": {
 "text": "Da sind zwei Buchstaben vertauscht.",
 "text_orig": "Da sind zwei Buchstaben vertauscht.",
-"modell": "eleven_v4"
-},
-"satz/165c40096c": {
-"text": "Da stimmt etwas nicht.",
-"text_orig": "Da stimmt etwas nicht.",
 "modell": "eleven_v4"
 },
 "satz/0575213c7f": {
@@ -30532,11 +30492,6 @@
 "satz/7115891a41": {
 "text": "Nach einem langen Selbstlaut schreibt man ein scharfes s.",
 "text_orig": "Nach einem langen Selbstlaut schreibt man ein scharfes s.",
-"modell": "eleven_v4"
-},
-"satz/40d88d1883": {
-"text": "Nur in der Schweiz schreibt man immer Doppel-s.",
-"text_orig": "Nur in der Schweiz schreibt man immer Doppel-s.",
 "modell": "eleven_v4"
 },
 "satz/a3a83b8454": {
@@ -30584,34 +30539,9 @@
 "text_orig": "Sie sagen, wie oder was jemand ist oder wird.",
 "modell": "eleven_v4"
 },
-"satz/3f820f73d0": {
-"text": "Auch richtig, wenn es mehrere sind:",
-"text_orig": "Auch richtig, wenn es mehrere sind:",
-"modell": "eleven_v4"
-},
-"satz/357224c24f": {
-"text": "Für eins sagt man",
-"text_orig": "Für eins sagt man",
-"modell": "eleven_v4"
-},
-"satz/eb4fb28f78": {
-"text": "Wenn es mehrere sind, passt auch die:",
-"text_orig": "Wenn es mehrere sind, passt auch die:",
-"modell": "eleven_v4"
-},
-"satz/37f971e8b8": {
-"text": "Spiel noch einmal, dann warten neue Rätsel auf dich.",
-"text_orig": "Spiel noch einmal, dann warten neue Rätsel auf dich.",
-"modell": "eleven_v4"
-},
 "satz/b75e59910a": {
 "text": "Du hast alle Rätsel dieser Stufe gelöst.",
 "text_orig": "Du hast alle Rätsel dieser Stufe gelöst.",
-"modell": "eleven_v4"
-},
-"satz/0edce4c71d": {
-"text": "Sammle mehr Sticker, dann kommen neue Rätsel dazu.",
-"text_orig": "Sammle mehr Sticker, dann kommen neue Rätsel dazu.",
 "modell": "eleven_v4"
 },
 "satz/bc6cf7495b": {
@@ -31104,109 +31034,19 @@
 "text_orig": "Für die Einzahl fällt am Ende e und n weg, und aus Doppel-n wird ein n.",
 "modell": "eleven_v4"
 },
-"satz/fdbef7f4f2": {
-"text": "Das ist auch ein Nomen, aber hier passt ein anderes.",
-"text_orig": "Das ist auch ein Nomen, aber hier passt ein anderes.",
-"modell": "eleven_v4"
-},
 "satz/2fea2922b0": {
 "text": "Lies den Satz noch einmal.",
 "text_orig": "Lies den Satz noch einmal.",
 "modell": "eleven_v4"
 },
-"satz/7c51a40540": {
-"text": "Das ist auch ein Verb, aber hier passt ein anderes.",
-"text_orig": "Das ist auch ein Verb, aber hier passt ein anderes.",
-"modell": "eleven_v4"
-},
-"satz/d36bb1ea7e": {
-"text": "Das ist auch ein Adjektiv, aber hier passt ein anderes.",
-"text_orig": "Das ist auch ein Adjektiv, aber hier passt ein anderes.",
-"modell": "eleven_v4"
-},
-"satz/7e851846b7": {
-"text": "Das ist auch ein Artikel, aber hier passt ein anderes.",
-"text_orig": "Das ist auch ein Artikel, aber hier passt ein anderes.",
-"modell": "eleven_v4"
-},
-"satz/ad1c4fe2f7": {
-"text": "Das ist auch ein Pronomen, aber hier passt ein anderes.",
-"text_orig": "Das ist auch ein Pronomen, aber hier passt ein anderes.",
-"modell": "eleven_v4"
-},
-"satz/c9e56fd8e0": {
-"text": "Das ist auch eine Präposition, aber hier passt eine andere.",
-"text_orig": "Das ist auch eine Präposition, aber hier passt eine andere.",
-"modell": "eleven_v4"
-},
-"satz/ae2a0d90d0": {
-"text": "Das ist auch ein Adverb, aber hier passt ein anderes.",
-"text_orig": "Das ist auch ein Adverb, aber hier passt ein anderes.",
-"modell": "eleven_v4"
-},
-"satz/51ee869aad": {
-"text": "Das ist auch eine Konjunktion, aber hier passt eine andere.",
-"text_orig": "Das ist auch eine Konjunktion, aber hier passt eine andere.",
-"modell": "eleven_v4"
-},
-"satz/9dacc3d744": {
-"text": "Das ist auch ein Fragewort, aber hier passt ein anderes.",
-"text_orig": "Das ist auch ein Fragewort, aber hier passt ein anderes.",
-"modell": "eleven_v4"
-},
-"satz/bdb96739a0": {
-"text": "Das ist auch ein Zahlwort, aber hier passt ein anderes.",
-"text_orig": "Das ist auch ein Zahlwort, aber hier passt ein anderes.",
-"modell": "eleven_v4"
-},
-"satz/7159546fe3": {
-"text": "Wer fährt?",
-"text_orig": "Wer fährt?",
-"modell": "eleven_v4"
-},
 "satz/67de354552": {
-"text": "Meine Schwester, also sie.",
-"text_orig": "Meine Schwester, also sie.",
-"modell": "eleven_v4"
-},
-"satz/91dc23da6c": {
-"text": "Man sagt:",
-"text_orig": "Man sagt:",
-"modell": "eleven_v4"
-},
-"satz/0381fd11ab": {
-"text": "sie fährt.",
-"text_orig": "sie fährt.",
-"modell": "eleven_v4"
-},
-"satz/22f65ad503": {
-"text": "Wer spielt?",
-"text_orig": "Wer spielt?",
+"text": "Meine Schwester, also „sie“.",
+"text_orig": "Meine Schwester, also „sie“.",
 "modell": "eleven_v4"
 },
 "satz/13c6af1c2f": {
-"text": "Wir.",
-"text_orig": "Wir.",
-"modell": "eleven_v4"
-},
-"satz/d6c5e0f161": {
-"text": "wir spielen.",
-"text_orig": "wir spielen.",
-"modell": "eleven_v4"
-},
-"satz/9d3daf79e6": {
-"text": "Das war gestern, also schon vorbei.",
-"text_orig": "Das war gestern, also schon vorbei.",
-"modell": "eleven_v4"
-},
-"satz/506c83264e": {
-"text": "Nach „sind“ braucht man die Form mit ge:",
-"text_orig": "Nach „sind“ braucht man die Form mit ge:",
-"modell": "eleven_v4"
-},
-"satz/770a52ebba": {
-"text": "sind gefahren.",
-"text_orig": "sind gefahren.",
+"text": "„Wir“.",
+"text_orig": "„Wir“.",
 "modell": "eleven_v4"
 },
 "satz/ddc83484f0": {
@@ -31214,44 +31054,9 @@
 "text_orig": "Wem helfe ich?",
 "modell": "eleven_v4"
 },
-"satz/eb5a31b848": {
-"text": "Statt „meiner Mutter“ kannst du „ihr“ sagen.",
-"text_orig": "Statt „meiner Mutter“ kannst du „ihr“ sagen.",
-"modell": "eleven_v4"
-},
-"satz/86e633a81c": {
-"text": "Das ist der Wem-Fall, der dritte Fall.",
-"text_orig": "Das ist der Wem-Fall, der dritte Fall.",
-"modell": "eleven_v4"
-},
-"satz/f7bf24742c": {
-"text": "Wen oder was soll ich geben?",
-"text_orig": "Wen oder was soll ich geben?",
-"modell": "eleven_v4"
-},
-"satz/ca0c31ea30": {
-"text": "Statt „den Zucker“ kannst du „ihn“ sagen.",
-"text_orig": "Statt „den Zucker“ kannst du „ihn“ sagen.",
-"modell": "eleven_v4"
-},
-"satz/4e3ecf087d": {
-"text": "Das ist der Wen-Fall, der vierte Fall.",
-"text_orig": "Das ist der Wen-Fall, der vierte Fall.",
-"modell": "eleven_v4"
-},
-"satz/71f691edad": {
-"text": "Wer freut sich?",
-"text_orig": "Wer freut sich?",
-"modell": "eleven_v4"
-},
 "satz/1b9b7f27fe": {
-"text": "Die Kinder, also viele.",
-"text_orig": "Die Kinder, also viele.",
-"modell": "eleven_v4"
-},
-"satz/a0fd5a2eda": {
-"text": "sie freuen sich.",
-"text_orig": "sie freuen sich.",
+"text": "Die Kinder, also viele:",
+"text_orig": "Die Kinder, also viele:",
 "modell": "eleven_v4"
 },
 "satz/cd1e6181bf": {
@@ -31259,34 +31064,9 @@
 "text_orig": "Das ist schon passiert.",
 "modell": "eleven_v4"
 },
-"satz/eb63984a3e": {
-"text": "Nach „hat“ braucht man die Form mit ge:",
-"text_orig": "Nach „hat“ braucht man die Form mit ge:",
-"modell": "eleven_v4"
-},
-"satz/ed450a4ae6": {
-"text": "hat gebrochen.",
-"text_orig": "hat gebrochen.",
-"modell": "eleven_v4"
-},
-"satz/212e3ccad6": {
-"text": "Wer schwimmt?",
-"text_orig": "Wer schwimmt?",
-"modell": "eleven_v4"
-},
-"satz/f4eeb88788": {
-"text": "wir schwimmen.",
-"text_orig": "wir schwimmen.",
-"modell": "eleven_v4"
-},
 "satz/0867bb1f66": {
 "text": "Wem erklärt der Lehrer die Aufgabe?",
 "text_orig": "Wem erklärt der Lehrer die Aufgabe?",
-"modell": "eleven_v4"
-},
-"satz/901578e67a": {
-"text": "Statt „den Kindern“ kannst du „ihnen“ sagen.",
-"text_orig": "Statt „den Kindern“ kannst du „ihnen“ sagen.",
 "modell": "eleven_v4"
 },
 "satz/26e628cc5b": {
@@ -31294,34 +31074,9 @@
 "text_orig": "Wen oder was habe ich verloren?",
 "modell": "eleven_v4"
 },
-"satz/c0a326e9a4": {
-"text": "Statt „meinen Schlüssel“ kannst du „ihn“ sagen.",
-"text_orig": "Statt „meinen Schlüssel“ kannst du „ihn“ sagen.",
-"modell": "eleven_v4"
-},
-"satz/aceaaf1dc5": {
-"text": "Wer baut?",
-"text_orig": "Wer baut?",
-"modell": "eleven_v4"
-},
 "satz/be3dd5235d": {
-"text": "Lisa und Tom, also zwei.",
-"text_orig": "Lisa und Tom, also zwei.",
-"modell": "eleven_v4"
-},
-"satz/dadf667ea8": {
-"text": "sie bauen.",
-"text_orig": "sie bauen.",
-"modell": "eleven_v4"
-},
-"satz/ec4ec9e2e6": {
-"text": "Nach „hast“ braucht man die Form mit ge:",
-"text_orig": "Nach „hast“ braucht man die Form mit ge:",
-"modell": "eleven_v4"
-},
-"satz/5d0cbfae9e": {
-"text": "hast gemacht.",
-"text_orig": "hast gemacht.",
+"text": "Lisa und Tom, also zwei:",
+"text_orig": "Lisa und Tom, also zwei:",
 "modell": "eleven_v4"
 },
 "satz/b988e1aa5c": {
@@ -31329,79 +31084,29 @@
 "text_orig": "Mit wem gehen wir spazieren?",
 "modell": "eleven_v4"
 },
-"satz/491991453d": {
-"text": "Nach „mit“ kommt immer der Wem-Fall, der dritte Fall.",
-"text_orig": "Nach „mit“ kommt immer der Wem-Fall, der dritte Fall.",
-"modell": "eleven_v4"
-},
-"satz/856df4d92f": {
-"text": "Statt „unserem Hund“ kannst du „ihm“ sagen.",
-"text_orig": "Statt „unserem Hund“ kannst du „ihm“ sagen.",
-"modell": "eleven_v4"
-},
 "satz/a11bcb97a1": {
 "text": "Wem gibt das Mädchen ein Geschenk?",
 "text_orig": "Wem gibt das Mädchen ein Geschenk?",
 "modell": "eleven_v4"
 },
-"satz/b8e5bde48a": {
-"text": "Statt „ihrer Freundin“ kannst du „ihr“ sagen.",
-"text_orig": "Statt „ihrer Freundin“ kannst du „ihr“ sagen.",
-"modell": "eleven_v4"
-},
-"satz/ce8e53acc6": {
-"text": "wir fahren.",
-"text_orig": "wir fahren.",
-"modell": "eleven_v4"
-},
 "satz/41dc5ad0f6": {
-"text": "Die Vögel, also viele.",
-"text_orig": "Die Vögel, also viele.",
-"modell": "eleven_v4"
-},
-"satz/e5c3b4e369": {
-"text": "Wer liest?",
-"text_orig": "Wer liest?",
+"text": "Die Vögel, also viele:",
+"text_orig": "Die Vögel, also viele:",
 "modell": "eleven_v4"
 },
 "satz/fa114377ef": {
-"text": "Du.",
-"text_orig": "Du.",
-"modell": "eleven_v4"
-},
-"satz/58d3c33a47": {
-"text": "du liest.",
-"text_orig": "du liest.",
-"modell": "eleven_v4"
-},
-"satz/b4d7f7e5d5": {
-"text": "Wer kommt?",
-"text_orig": "Wer kommt?",
+"text": "„Du“.",
+"text_orig": "„Du“.",
 "modell": "eleven_v4"
 },
 "satz/14a1bc80e7": {
-"text": "Ihr.",
-"text_orig": "Ihr.",
-"modell": "eleven_v4"
-},
-"satz/e85b833073": {
-"text": "ihr kommt.",
-"text_orig": "ihr kommt.",
-"modell": "eleven_v4"
-},
-"satz/f07bc68e6e": {
-"text": "Wer malt?",
-"text_orig": "Wer malt?",
+"text": "„Ihr“.",
+"text_orig": "„Ihr“.",
 "modell": "eleven_v4"
 },
 "satz/ac97098edb": {
-"text": "Ich.",
-"text_orig": "Ich.",
-"modell": "eleven_v4"
-},
-"satz/a495d33982": {
-"text": "ich male.",
-"text_orig": "ich male.",
+"text": "„Ich“.",
+"text_orig": "„Ich“.",
 "modell": "eleven_v4"
 },
 "satz/959531b244": {
@@ -31409,44 +31114,14 @@
 "text_orig": "Wen oder was hat mein Freund?",
 "modell": "eleven_v4"
 },
-"satz/3a0ec29adb": {
-"text": "Statt „einen kleinen Hund“ kannst du „ihn“ sagen.",
-"text_orig": "Statt „einen kleinen Hund“ kannst du „ihn“ sagen.",
-"modell": "eleven_v4"
-},
 "satz/d0a91fd998": {
 "text": "Wo sitzen wir?",
 "text_orig": "Wo sitzen wir?",
 "modell": "eleven_v4"
 },
-"satz/69cf690544": {
-"text": "Bei der Frage wo steht der Wem-Fall:",
-"text_orig": "Bei der Frage wo steht der Wem-Fall:",
-"modell": "eleven_v4"
-},
-"satz/94721095e5": {
-"text": "die Bank, aber auf der Bank.",
-"text_orig": "die Bank, aber auf der Bank.",
-"modell": "eleven_v4"
-},
-"satz/9e23293c11": {
-"text": "Wer läuft?",
-"text_orig": "Wer läuft?",
-"modell": "eleven_v4"
-},
 "satz/c15bfd4468": {
-"text": "Der Hund, also er.",
-"text_orig": "Der Hund, also er.",
-"modell": "eleven_v4"
-},
-"satz/bb5222f015": {
-"text": "er läuft.",
-"text_orig": "er läuft.",
-"modell": "eleven_v4"
-},
-"satz/16fadb5f3a": {
-"text": "hast gegessen.",
-"text_orig": "hast gegessen.",
+"text": "Der Hund, also „er“.",
+"text_orig": "Der Hund, also „er“.",
 "modell": "eleven_v4"
 },
 "satz/a5b213ca0b": {
@@ -31454,39 +31129,9 @@
 "text_orig": "Wem gebe ich einen Knochen?",
 "modell": "eleven_v4"
 },
-"satz/70f34ee7aa": {
-"text": "Statt „dem Hund“ kannst du „ihm“ sagen.",
-"text_orig": "Statt „dem Hund“ kannst du „ihm“ sagen.",
-"modell": "eleven_v4"
-},
-"satz/11d2dfeddb": {
-"text": "Wer hat gespielt?",
-"text_orig": "Wer hat gespielt?",
-"modell": "eleven_v4"
-},
-"satz/0f0c444a7d": {
-"text": "sie haben.",
-"text_orig": "sie haben.",
-"modell": "eleven_v4"
-},
 "satz/1dabd61af3": {
 "text": "Wem schenkt Oma ein Buch?",
 "text_orig": "Wem schenkt Oma ein Buch?",
-"modell": "eleven_v4"
-},
-"satz/d33a187b2e": {
-"text": "Dann heißt es mir.",
-"text_orig": "Dann heißt es mir.",
-"modell": "eleven_v4"
-},
-"satz/db2bdd6585": {
-"text": "Nach „haben“ braucht man die Form mit ge:",
-"text_orig": "Nach „haben“ braucht man die Form mit ge:",
-"modell": "eleven_v4"
-},
-"satz/50337444c7": {
-"text": "haben gesehen.",
-"text_orig": "haben gesehen.",
 "modell": "eleven_v4"
 },
 "satz/7fd614f97b": {
@@ -31499,24 +31144,9 @@
 "text_orig": "Wem gibt er ein Stück Kuchen?",
 "modell": "eleven_v4"
 },
-"satz/a32a566b98": {
-"text": "Statt „seiner Schwester“ kannst du „ihr“ sagen.",
-"text_orig": "Statt „seiner Schwester“ kannst du „ihr“ sagen.",
-"modell": "eleven_v4"
-},
-"satz/18dfe67d6a": {
-"text": "Wer schläft?",
-"text_orig": "Wer schläft?",
-"modell": "eleven_v4"
-},
 "satz/731dcc4f92": {
-"text": "Die Katzen, also viele.",
-"text_orig": "Die Katzen, also viele.",
-"modell": "eleven_v4"
-},
-"satz/6f2f512360": {
-"text": "sie schlafen.",
-"text_orig": "sie schlafen.",
+"text": "Die Katzen, also viele:",
+"text_orig": "Die Katzen, also viele:",
 "modell": "eleven_v4"
 },
 "satz/b71cbd1072": {
@@ -31529,19 +31159,9 @@
 "text_orig": "Hier kommt ein Grund.",
 "modell": "eleven_v4"
 },
-"satz/c0458c1fec": {
-"text": "Für einen Grund steht „weil“.",
-"text_orig": "Für einen Grund steht „weil“.",
-"modell": "eleven_v4"
-},
 "satz/d018f21cad": {
 "text": "Paul ist müde und spielt trotzdem.",
 "text_orig": "Paul ist müde und spielt trotzdem.",
-"modell": "eleven_v4"
-},
-"satz/c12a69dc8a": {
-"text": "Für so ein Trotzdem steht „obwohl“.",
-"text_orig": "Für so ein Trotzdem steht „obwohl“.",
 "modell": "eleven_v4"
 },
 "satz/9e67ce2bfb": {
@@ -31549,114 +31169,14 @@
 "text_orig": "Zuerst essen, dann abräumen.",
 "modell": "eleven_v4"
 },
-"satz/e321f9259f": {
-"text": "Was zuerst passiert ist, beginnt mit „nachdem“.",
-"text_orig": "Was zuerst passiert ist, beginnt mit „nachdem“.",
-"modell": "eleven_v4"
-},
-"satz/724b49b194": {
-"text": "Leon fragt etwas und weiß die Antwort noch nicht.",
-"text_orig": "Leon fragt etwas und weiß die Antwort noch nicht.",
-"modell": "eleven_v4"
-},
-"satz/043ded8f16": {
-"text": "Dann steht „ob“.",
-"text_orig": "Dann steht „ob“.",
-"modell": "eleven_v4"
-},
-"satz/aa801d41e6": {
-"text": "Das war früher, einmal in der Vergangenheit.",
-"text_orig": "Das war früher, einmal in der Vergangenheit.",
-"modell": "eleven_v4"
-},
-"satz/6c91f561c3": {
-"text": "Dafür steht „als“.",
-"text_orig": "Dafür steht „als“.",
-"modell": "eleven_v4"
-},
-"satz/dfa2efda93": {
-"text": "Die Sonne scheint, und darum gehen wir schwimmen.",
-"text_orig": "Die Sonne scheint, und darum gehen wir schwimmen.",
-"modell": "eleven_v4"
-},
-"satz/5efd935f03": {
-"text": "Für darum steht „deshalb“.",
-"text_orig": "Für darum steht „deshalb“.",
-"modell": "eleven_v4"
-},
 "satz/bd79f01a51": {
 "text": "Das war gestern.",
 "text_orig": "Das war gestern.",
 "modell": "eleven_v4"
 },
-"satz/5b39ec26f4": {
-"text": "Das war letzten Sommer, also vorbei.",
-"text_orig": "Das war letzten Sommer, also vorbei.",
-"modell": "eleven_v4"
-},
-"satz/c303f5e728": {
-"text": "Wer flog?",
-"text_orig": "Wer flog?",
-"modell": "eleven_v4"
-},
-"satz/abb262f338": {
-"text": "wir flogen.",
-"text_orig": "wir flogen.",
-"modell": "eleven_v4"
-},
-"satz/d8bdd99047": {
-"text": "Das Wort gehört zu „der Junge“ vor dem Komma.",
-"text_orig": "Das Wort gehört zu „der Junge“ vor dem Komma.",
-"modell": "eleven_v4"
-},
-"satz/3a5bc82818": {
-"text": "Darum heißt es:",
-"text_orig": "Darum heißt es:",
-"modell": "eleven_v4"
-},
-"satz/cea4c46d6d": {
-"text": "der Junge, der neben mir sitzt.",
-"text_orig": "der Junge, der neben mir sitzt.",
-"modell": "eleven_v4"
-},
 "satz/3375d79f41": {
 "text": "Schau auf das Wort davor:",
 "text_orig": "Schau auf das Wort davor:",
-"modell": "eleven_v4"
-},
-"satz/459fd974fc": {
-"text": "ein Fahrrad, das Fahrrad.",
-"text_orig": "ein Fahrrad, das Fahrrad.",
-"modell": "eleven_v4"
-},
-"satz/a4df0b1a67": {
-"text": "Nach „ein“ endet das Wort hier auf e und s:",
-"text_orig": "Nach „ein“ endet das Wort hier auf e und s:",
-"modell": "eleven_v4"
-},
-"satz/03560ef041": {
-"text": "ein neues Fahrrad.",
-"text_orig": "ein neues Fahrrad.",
-"modell": "eleven_v4"
-},
-"satz/17b5261718": {
-"text": "Vielleicht schneit es morgen.",
-"text_orig": "Vielleicht schneit es morgen.",
-"modell": "eleven_v4"
-},
-"satz/9b7a816655": {
-"text": "Für etwas, das noch kommt und vielleicht passiert, steht „wenn“.",
-"text_orig": "Für etwas, das noch kommt und vielleicht passiert, steht „wenn“.",
-"modell": "eleven_v4"
-},
-"satz/238352160b": {
-"text": "Nach „mit dem“ endet das Wort auf e und n:",
-"text_orig": "Nach „mit dem“ endet das Wort auf e und n:",
-"modell": "eleven_v4"
-},
-"satz/8cc3557c31": {
-"text": "mit dem schweren Rucksack.",
-"text_orig": "mit dem schweren Rucksack.",
 "modell": "eleven_v4"
 },
 "satz/ae4b655e0c": {
@@ -31669,149 +31189,14 @@
 "text_orig": "Hier kommt ein Ziel.",
 "modell": "eleven_v4"
 },
-"satz/a67a10efcb": {
-"text": "Für ein Ziel steht „damit“.",
-"text_orig": "Für ein Ziel steht „damit“.",
-"modell": "eleven_v4"
-},
 "satz/23ddb683bb": {
 "text": "Lisa möchte ein Eis, doch es klappt nicht.",
 "text_orig": "Lisa möchte ein Eis, doch es klappt nicht.",
 "modell": "eleven_v4"
 },
-"satz/7f48ab125c": {
-"text": "Für so einen Gegensatz steht „aber“.",
-"text_orig": "Für so einen Gegensatz steht „aber“.",
-"modell": "eleven_v4"
-},
-"satz/e21fd6b338": {
-"text": "Du sollst wählen:",
-"text_orig": "Du sollst wählen:",
-"modell": "eleven_v4"
-},
-"satz/a821c5b04a": {
-"text": "Saft oder Wasser.",
-"text_orig": "Saft oder Wasser.",
-"modell": "eleven_v4"
-},
-"satz/a2c2f6470b": {
-"text": "Für eine Wahl steht „oder“.",
-"text_orig": "Für eine Wahl steht „oder“.",
-"modell": "eleven_v4"
-},
-"satz/83c4dd38f2": {
-"text": "Beides passiert zur gleichen Zeit.",
-"text_orig": "Beides passiert zur gleichen Zeit.",
-"modell": "eleven_v4"
-},
-"satz/b650ea102f": {
-"text": "Dafür steht „während“.",
-"text_orig": "Dafür steht „während“.",
-"modell": "eleven_v4"
-},
-"satz/1f06f9dfc7": {
-"text": "Nach „habe“ braucht man die Form mit ge:",
-"text_orig": "Nach „habe“ braucht man die Form mit ge:",
-"modell": "eleven_v4"
-},
-"satz/c5657ba998": {
-"text": "habe geschrieben.",
-"text_orig": "habe geschrieben.",
-"modell": "eleven_v4"
-},
-"satz/49ad8cce9a": {
-"text": "Das war letzte Woche, also vorbei.",
-"text_orig": "Das war letzte Woche, also vorbei.",
-"modell": "eleven_v4"
-},
-"satz/3203820891": {
-"text": "Wer ging?",
-"text_orig": "Wer ging?",
-"modell": "eleven_v4"
-},
-"satz/629dbe40f4": {
-"text": "wir gingen.",
-"text_orig": "wir gingen.",
-"modell": "eleven_v4"
-},
-"satz/ab84f1aac8": {
-"text": "Das passiert morgen, also erst später.",
-"text_orig": "Das passiert morgen, also erst später.",
-"modell": "eleven_v4"
-},
-"satz/e3eaee01f4": {
-"text": "Wer?",
-"text_orig": "Wer?",
-"modell": "eleven_v4"
-},
-"satz/8ceabb3255": {
-"text": "ich werde.",
-"text_orig": "ich werde.",
-"modell": "eleven_v4"
-},
-"satz/9ea1342225": {
-"text": "Das Wort gehört zu „das Buch“ vor dem Komma.",
-"text_orig": "Das Wort gehört zu „das Buch“ vor dem Komma.",
-"modell": "eleven_v4"
-},
-"satz/3bbad757bb": {
-"text": "das Buch, das auf dem Tisch liegt.",
-"text_orig": "das Buch, das auf dem Tisch liegt.",
-"modell": "eleven_v4"
-},
-"satz/d69f644c4c": {
-"text": "Nach „dem“ endet das Wort auf e und n:",
-"text_orig": "Nach „dem“ endet das Wort auf e und n:",
-"modell": "eleven_v4"
-},
-"satz/b5fdf039ab": {
-"text": "dem alten Mann.",
-"text_orig": "dem alten Mann.",
-"modell": "eleven_v4"
-},
-"satz/7ff85815f8": {
-"text": "Wessen Fahrrad?",
-"text_orig": "Wessen Fahrrad?",
-"modell": "eleven_v4"
-},
-"satz/151b380bb5": {
-"text": "Das Fahrrad meines Bruders.",
-"text_orig": "Das Fahrrad meines Bruders.",
-"modell": "eleven_v4"
-},
-"satz/a50bdf2a29": {
-"text": "Das ist der Wessen-Fall, der zweite Fall.",
-"text_orig": "Das ist der Wessen-Fall, der zweite Fall.",
-"modell": "eleven_v4"
-},
-"satz/7d75882b76": {
-"text": "Kannst du „dieses“ oder „welches“ einsetzen?",
-"text_orig": "Kannst du „dieses“ oder „welches“ einsetzen?",
-"modell": "eleven_v4"
-},
-"satz/a66068e473": {
-"text": "Dann schreibt man das mit einem s.",
-"text_orig": "Dann schreibt man das mit einem s.",
-"modell": "eleven_v4"
-},
-"satz/33cf79e3d0": {
-"text": "Geht das nicht, schreibt man „dass“ mit Doppel-s.",
-"text_orig": "Geht das nicht, schreibt man „dass“ mit Doppel-s.",
-"modell": "eleven_v4"
-},
 "satz/ac5a525efc": {
 "text": "Das ist einmal in der Vergangenheit passiert.",
 "text_orig": "Das ist einmal in der Vergangenheit passiert.",
-"modell": "eleven_v4"
-},
-"satz/66a924e6dc": {
-"text": "Nach „die“ und bei vielen Kindern endet das Wort auf e und n:",
-"text_orig": "Nach „die“ und bei vielen Kindern endet das Wort auf e und n:",
-"modell": "eleven_v4"
-},
-"satz/e75e8b61ff": {
-"text": "die fleißigen Kinder.",
-"text_orig": "die fleißigen Kinder.",
 "modell": "eleven_v4"
 },
 "satz/17ba2c75fe": {
@@ -34272,6 +33657,1361 @@
 "satz/9078ba5c7f": {
 "text": "das Singen.",
 "text_orig": "das Singen.",
+"modell": "eleven_v4"
+},
+"satz/2be06aa519": {
+"text": "Das i klingt lang.",
+"text_orig": "Das i klingt lang.",
+"modell": "eleven_v4"
+},
+"satz/82bda5a96e": {
+"text": "Dann schreibt man fast immer noch ein e dahinter.",
+"text_orig": "Dann schreibt man fast immer noch ein e dahinter.",
+"modell": "eleven_v4"
+},
+"satz/154d65c787": {
+"text": "Dieses Wort passt nicht in den Satz.",
+"text_orig": "Dieses Wort passt nicht in den Satz.",
+"modell": "eleven_v4"
+},
+"satz/228077cb2e": {
+"text": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel Biene.",
+"text_orig": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel Biene.",
+"modell": "eleven_v4"
+},
+"satz/5c375cfba2": {
+"text": "Da stimmt etwas noch nicht ganz.",
+"text_orig": "Da stimmt etwas noch nicht ganz.",
+"modell": "eleven_v4"
+},
+"satz/65b74ec24c": {
+"text": "Auch richtig, wenn du mehrere meinst:",
+"text_orig": "Auch richtig, wenn du mehrere meinst:",
+"modell": "eleven_v4"
+},
+"satz/87ba27d14c": {
+"text": "Bei nur einem sagt man:",
+"text_orig": "Bei nur einem sagt man:",
+"modell": "eleven_v4"
+},
+"satz/54ad75e4cb": {
+"text": "Bei mehreren sagt man:",
+"text_orig": "Bei mehreren sagt man:",
+"modell": "eleven_v4"
+},
+"satz/b60841fb36": {
+"text": "Achte auch auf den Anfang jedes Satzes.",
+"text_orig": "Achte auch auf den Anfang jedes Satzes.",
+"modell": "eleven_v4"
+},
+"satz/52d8212534": {
+"text": "Nächste Rätsel",
+"text_orig": "Nächste Rätsel",
+"modell": "eleven_v4"
+},
+"satz/f21ff589cc": {
+"text": "Rätsel-Stufen",
+"text_orig": "Rätsel-Stufen",
+"modell": "eleven_v4"
+},
+"satz/24f01e3fc2": {
+"text": "Weiter geht's mit den nächsten Rätseln.",
+"text_orig": "Weiter geht's mit den nächsten Rätseln.",
+"modell": "eleven_v4"
+},
+"satz/6aed5df5ce": {
+"text": "Jetzt kannst du die nächste Stufe spielen.",
+"text_orig": "Jetzt kannst du die nächste Stufe spielen.",
+"modell": "eleven_v4"
+},
+"satz/e8f48a39fb": {
+"text": "Für die nächste Stufe brauchst du noch mehr Sticker.",
+"text_orig": "Für die nächste Stufe brauchst du noch mehr Sticker.",
+"modell": "eleven_v4"
+},
+"satz/213be06f58": {
+"text": "Diese Stufe gibt es, wenn du alle Rätsel der Stufe davor gelöst hast.",
+"text_orig": "Diese Stufe gibt es, wenn du alle Rätsel der Stufe davor gelöst hast.",
+"modell": "eleven_v4"
+},
+"satz/bacb6a1047": {
+"text": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel Fuß.",
+"text_orig": "Nach einem langen Selbstlaut schreibt man ein scharfes s, zum Beispiel Fuß.",
+"modell": "eleven_v4"
+},
+"satz/00f283c9fd": {
+"text": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel Tasse.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man Doppel-s, zum Beispiel Tasse.",
+"modell": "eleven_v4"
+},
+"satz/a43957bdd3": {
+"text": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel Wiese.",
+"text_orig": "Dann schreibt man fast immer noch ein e dahinter, zum Beispiel Wiese.",
+"modell": "eleven_v4"
+},
+"satz/d3c5e41f1e": {
+"text": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel Decke.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man c und k, zum Beispiel Decke.",
+"modell": "eleven_v4"
+},
+"satz/04e26c1483": {
+"text": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel Mütze.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man t und z, zum Beispiel Mütze.",
+"modell": "eleven_v4"
+},
+"satz/96248d3d35": {
+"text": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel Träume und Traum.",
+"text_orig": "Hier schreibt man ä und u, weil es ein verwandtes Wort mit a und u gibt, zum Beispiel Träume und Traum.",
+"modell": "eleven_v4"
+},
+"satz/a750375a7b": {
+"text": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel Bälle und Ball.",
+"text_orig": "Hier schreibt man ä, weil es ein verwandtes Wort mit a gibt, zum Beispiel Bälle und Ball.",
+"modell": "eleven_v4"
+},
+"satz/36716b3699": {
+"text": "Am Ende schreibt man l, i, c, h, zum Beispiel freundlich.",
+"text_orig": "Am Ende schreibt man l, i, c, h, zum Beispiel freundlich.",
+"modell": "eleven_v4"
+},
+"satz/318b90dcba": {
+"text": "Am Ende schreibt man i und g, zum Beispiel mutig.",
+"text_orig": "Am Ende schreibt man i und g, zum Beispiel mutig.",
+"modell": "eleven_v4"
+},
+"satz/9f37ba9094": {
+"text": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel Teller.",
+"text_orig": "Nach einem kurzen Selbstlaut schreibt man den Mitlaut doppelt, zum Beispiel Teller.",
+"modell": "eleven_v4"
+},
+"satz/a9bb57146a": {
+"text": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel das Malen.",
+"text_orig": "Nur wenn ein Artikel davor steht, wird ein Verb zum Nomen, zum Beispiel das Malen.",
+"modell": "eleven_v4"
+},
+"satz/cd8f36ee22": {
+"text": "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel Biber und Bibel.",
+"text_orig": "Manche Wörter schreibt man mit einem einfachen i, zum Beispiel Biber und Bibel.",
+"modell": "eleven_v4"
+},
+"satz/2c19dccc53": {
+"text": "Baum, Bäume.",
+"text_orig": "Baum, Bäume.",
+"modell": "eleven_v4"
+},
+"satz/2b80cb5765": {
+"text": "Ball, Bälle.",
+"text_orig": "Ball, Bälle.",
+"modell": "eleven_v4"
+},
+"satz/a63631d3c8": {
+"text": "Wörter wie Vase, Vulkan und vier schreibt man mit v.",
+"text_orig": "Wörter wie Vase, Vulkan und vier schreibt man mit v.",
+"modell": "eleven_v4"
+},
+"satz/85abbcb242": {
+"text": "Das ist auch ein Nomen, aber hier passt ein anderes Nomen.",
+"text_orig": "Das ist auch ein Nomen, aber hier passt ein anderes Nomen.",
+"modell": "eleven_v4"
+},
+"satz/784a7e42c6": {
+"text": "Das ist auch ein Verb, aber hier passt ein anderes Verb.",
+"text_orig": "Das ist auch ein Verb, aber hier passt ein anderes Verb.",
+"modell": "eleven_v4"
+},
+"satz/d7a019ab81": {
+"text": "Das ist auch ein Adjektiv, aber hier passt ein anderes Adjektiv.",
+"text_orig": "Das ist auch ein Adjektiv, aber hier passt ein anderes Adjektiv.",
+"modell": "eleven_v4"
+},
+"satz/f473a6df42": {
+"text": "Das ist auch ein Artikel, aber hier passt ein anderer Artikel.",
+"text_orig": "Das ist auch ein Artikel, aber hier passt ein anderer Artikel.",
+"modell": "eleven_v4"
+},
+"satz/716282d146": {
+"text": "Das ist auch ein Pronomen, aber hier passt ein anderes Pronomen.",
+"text_orig": "Das ist auch ein Pronomen, aber hier passt ein anderes Pronomen.",
+"modell": "eleven_v4"
+},
+"satz/ff9024266a": {
+"text": "Das ist auch eine Präposition, aber hier passt eine andere Präposition.",
+"text_orig": "Das ist auch eine Präposition, aber hier passt eine andere Präposition.",
+"modell": "eleven_v4"
+},
+"satz/9796cb531b": {
+"text": "Das ist auch ein Adverb, aber hier passt ein anderes Adverb.",
+"text_orig": "Das ist auch ein Adverb, aber hier passt ein anderes Adverb.",
+"modell": "eleven_v4"
+},
+"satz/755213561b": {
+"text": "Das ist auch eine Konjunktion, aber hier passt eine andere Konjunktion.",
+"text_orig": "Das ist auch eine Konjunktion, aber hier passt eine andere Konjunktion.",
+"modell": "eleven_v4"
+},
+"satz/1cbe4c3c95": {
+"text": "Das ist auch ein Fragewort, aber hier passt ein anderes Fragewort.",
+"text_orig": "Das ist auch ein Fragewort, aber hier passt ein anderes Fragewort.",
+"modell": "eleven_v4"
+},
+"satz/438f5dcde1": {
+"text": "Das ist auch ein Zahlwort, aber hier passt ein anderes Zahlwort.",
+"text_orig": "Das ist auch ein Zahlwort, aber hier passt ein anderes Zahlwort.",
+"modell": "eleven_v4"
+},
+"satz/2f74ee4f73": {
+"text": "Ich habe große runde Augen und rufe nachts:",
+"text_orig": "Ich habe große runde Augen und rufe nachts:",
+"modell": "eleven_v4"
+},
+"satz/a0c40437ae": {
+"text": "Schuhu!",
+"text_orig": "Schuhu!",
+"modell": "eleven_v4"
+},
+"satz/48699e0290": {
+"text": "Ich lebe im Garten und im Wald.",
+"text_orig": "Ich lebe im Garten und im Wald.",
+"modell": "eleven_v4"
+},
+"satz/509abe2e12": {
+"text": "Ich habe viele Stacheln.",
+"text_orig": "Ich habe viele Stacheln.",
+"modell": "eleven_v4"
+},
+"satz/13b2b55492": {
+"text": "Bei Gefahr rolle ich mich zu einer Kugel zusammen.",
+"text_orig": "Bei Gefahr rolle ich mich zu einer Kugel zusammen.",
+"modell": "eleven_v4"
+},
+"satz/0314f98232": {
+"text": "Wer oder was fährt?",
+"text_orig": "Wer oder was fährt?",
+"modell": "eleven_v4"
+},
+"satz/0a132583db": {
+"text": "Welche Form passt zu „sie“?",
+"text_orig": "Welche Form passt zu „sie“?",
+"modell": "eleven_v4"
+},
+"satz/13167b77a4": {
+"text": "Wer oder was spielt?",
+"text_orig": "Wer oder was spielt?",
+"modell": "eleven_v4"
+},
+"satz/e6369a0694": {
+"text": "Welche Form passt zu „wir“?",
+"text_orig": "Welche Form passt zu „wir“?",
+"modell": "eleven_v4"
+},
+"satz/32ef7ca4d2": {
+"text": "Das war gestern, also ist es schon vorbei.",
+"text_orig": "Das war gestern, also ist es schon vorbei.",
+"modell": "eleven_v4"
+},
+"satz/b215efcca2": {
+"text": "Nach „sind“ braucht man eine Form, die oft mit „ge“ beginnt.",
+"text_orig": "Nach „sind“ braucht man eine Form, die oft mit „ge“ beginnt.",
+"modell": "eleven_v4"
+},
+"satz/533fb56de8": {
+"text": "Sag zur Probe:",
+"text_orig": "Sag zur Probe:",
+"modell": "eleven_v4"
+},
+"satz/a67a5e0e7c": {
+"text": "Ich helfe mir.",
+"text_orig": "Ich helfe mir.",
+"modell": "eleven_v4"
+},
+"satz/fd2a0111f8": {
+"text": "„Mir“ hat drei Buchstaben, also ist es der dritte Fall, der „Wem“-Fall.",
+"text_orig": "„Mir“ hat drei Buchstaben, also ist es der dritte Fall, der „Wem“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/9bfdb109e0": {
+"text": "Die Mutter ist weiblich.",
+"text_orig": "Die Mutter ist weiblich.",
+"modell": "eleven_v4"
+},
+"satz/090182ecaf": {
+"text": "Wen oder was soll ich dir geben?",
+"text_orig": "Wen oder was soll ich dir geben?",
+"modell": "eleven_v4"
+},
+"satz/9c51b796bb": {
+"text": "Das ist der vierte Fall, der „Wen“-Fall.",
+"text_orig": "Das ist der vierte Fall, der „Wen“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/4dc9285b02": {
+"text": "Der Zucker ist männlich.",
+"text_orig": "Der Zucker ist männlich.",
+"modell": "eleven_v4"
+},
+"satz/4883ba909c": {
+"text": "Wer oder was freut sich?",
+"text_orig": "Wer oder was freut sich?",
+"modell": "eleven_v4"
+},
+"satz/8d78e8e149": {
+"text": "„sie“.",
+"text_orig": "„sie“.",
+"modell": "eleven_v4"
+},
+"satz/9dfbe99bb2": {
+"text": "Welche Form passt dazu?",
+"text_orig": "Welche Form passt dazu?",
+"modell": "eleven_v4"
+},
+"satz/9b8f7c7b5a": {
+"text": "Nach „hat“ braucht man eine Form, die oft mit „ge“ beginnt.",
+"text_orig": "Nach „hat“ braucht man eine Form, die oft mit „ge“ beginnt.",
+"modell": "eleven_v4"
+},
+"satz/4b3284986b": {
+"text": "Wer oder was schwimmt?",
+"text_orig": "Wer oder was schwimmt?",
+"modell": "eleven_v4"
+},
+"satz/c5c68ceffe": {
+"text": "Das ist der dritte Fall, der „Wem“-Fall.",
+"text_orig": "Das ist der dritte Fall, der „Wem“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/6bd7fc9719": {
+"text": "Es sind viele Kinder.",
+"text_orig": "Es sind viele Kinder.",
+"modell": "eleven_v4"
+},
+"satz/7f23e658e8": {
+"text": "Er hat mich gefunden.",
+"text_orig": "Er hat mich gefunden.",
+"modell": "eleven_v4"
+},
+"satz/22a79cf9a9": {
+"text": "„Mich“ hat vier Buchstaben, also ist es der vierte Fall, der „Wen“-Fall.",
+"text_orig": "„Mich“ hat vier Buchstaben, also ist es der vierte Fall, der „Wen“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/85c6afbe1f": {
+"text": "Der Schlüssel ist männlich.",
+"text_orig": "Der Schlüssel ist männlich.",
+"modell": "eleven_v4"
+},
+"satz/22214c6be7": {
+"text": "Wer oder was baut?",
+"text_orig": "Wer oder was baut?",
+"modell": "eleven_v4"
+},
+"satz/ccf95619df": {
+"text": "Nach „hast“ braucht man eine Form, die oft mit „ge“ beginnt.",
+"text_orig": "Nach „hast“ braucht man eine Form, die oft mit „ge“ beginnt.",
+"modell": "eleven_v4"
+},
+"satz/c8eb686705": {
+"text": "mit mir.",
+"text_orig": "mit mir.",
+"modell": "eleven_v4"
+},
+"satz/297dc96d79": {
+"text": "Nach „mit“ steht immer der „Wem“-Fall.",
+"text_orig": "Nach „mit“ steht immer der „Wem“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/49d286557c": {
+"text": "Sie gibt mir ein Geschenk.",
+"text_orig": "Sie gibt mir ein Geschenk.",
+"modell": "eleven_v4"
+},
+"satz/ec0dda42d6": {
+"text": "Wer oder was liest?",
+"text_orig": "Wer oder was liest?",
+"modell": "eleven_v4"
+},
+"satz/86266f74c7": {
+"text": "Welche Form passt zu „du“?",
+"text_orig": "Welche Form passt zu „du“?",
+"modell": "eleven_v4"
+},
+"satz/e6c0025a28": {
+"text": "Achte auf die Endung.",
+"text_orig": "Achte auf die Endung.",
+"modell": "eleven_v4"
+},
+"satz/0a40e9702f": {
+"text": "Wer oder was kommt?",
+"text_orig": "Wer oder was kommt?",
+"modell": "eleven_v4"
+},
+"satz/ca98fb2df0": {
+"text": "Welche Form passt zu „ihr“?",
+"text_orig": "Welche Form passt zu „ihr“?",
+"modell": "eleven_v4"
+},
+"satz/aaf7ea1c11": {
+"text": "Wer oder was malt?",
+"text_orig": "Wer oder was malt?",
+"modell": "eleven_v4"
+},
+"satz/b692d00cad": {
+"text": "Welche Form passt zu „ich“?",
+"text_orig": "Welche Form passt zu „ich“?",
+"modell": "eleven_v4"
+},
+"satz/13b227cbf5": {
+"text": "Der Hund ist männlich.",
+"text_orig": "Der Hund ist männlich.",
+"modell": "eleven_v4"
+},
+"satz/7b3f111d26": {
+"text": "Welches Wort passt?",
+"text_orig": "Welches Wort passt?",
+"modell": "eleven_v4"
+},
+"satz/3d9d78b56c": {
+"text": "Bei der Frage „Wo?",
+"text_orig": "Bei der Frage „Wo?",
+"modell": "eleven_v4"
+},
+"satz/3be6e9a62a": {
+"text": "“ steht der dritte Fall, der „Wem“-Fall.",
+"text_orig": "“ steht der dritte Fall, der „Wem“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/5e8bbe98c2": {
+"text": "Die Bank ist weiblich.",
+"text_orig": "Die Bank ist weiblich.",
+"modell": "eleven_v4"
+},
+"satz/de44963dd7": {
+"text": "Wer oder was läuft?",
+"text_orig": "Wer oder was läuft?",
+"modell": "eleven_v4"
+},
+"satz/6d2f743a3b": {
+"text": "Welche Form passt zu „er“?",
+"text_orig": "Welche Form passt zu „er“?",
+"modell": "eleven_v4"
+},
+"satz/4317f0b339": {
+"text": "Ich gebe mir einen Knochen.",
+"text_orig": "Ich gebe mir einen Knochen.",
+"modell": "eleven_v4"
+},
+"satz/a6e46ae30f": {
+"text": "Wer oder was hat gespielt?",
+"text_orig": "Wer oder was hat gespielt?",
+"modell": "eleven_v4"
+},
+"satz/73b0c9ab35": {
+"text": "Eselsbrücke:",
+"text_orig": "Eselsbrücke:",
+"modell": "eleven_v4"
+},
+"satz/e8c207ed59": {
+"text": "„mir“ hat drei Buchstaben wie der dritte Fall, „mich“ hat vier Buchstaben wie der vierte Fall.",
+"text_orig": "„mir“ hat drei Buchstaben wie der dritte Fall, „mich“ hat vier Buchstaben wie der vierte Fall.",
+"modell": "eleven_v4"
+},
+"satz/cdf383345d": {
+"text": "Nach „haben“ braucht man eine Form, die oft mit „ge“ beginnt.",
+"text_orig": "Nach „haben“ braucht man eine Form, die oft mit „ge“ beginnt.",
+"modell": "eleven_v4"
+},
+"satz/220668c872": {
+"text": "Er gibt mir ein Stück.",
+"text_orig": "Er gibt mir ein Stück.",
+"modell": "eleven_v4"
+},
+"satz/6c98a85a1d": {
+"text": "Wer oder was schläft?",
+"text_orig": "Wer oder was schläft?",
+"modell": "eleven_v4"
+},
+"satz/5f661e8e85": {
+"text": "Welches Wort leitet einen Grund ein?",
+"text_orig": "Welches Wort leitet einen Grund ein?",
+"modell": "eleven_v4"
+},
+"satz/d760e5f9fc": {
+"text": "Welches Wort passt zu so einem Trotzdem?",
+"text_orig": "Welches Wort passt zu so einem Trotzdem?",
+"modell": "eleven_v4"
+},
+"satz/835217c3b8": {
+"text": "Welches Wort sagt, dass etwas schon vorher passiert ist?",
+"text_orig": "Welches Wort sagt, dass etwas schon vorher passiert ist?",
+"modell": "eleven_v4"
+},
+"satz/ac783f5f1a": {
+"text": "Leon weiß die Antwort noch nicht:",
+"text_orig": "Leon weiß die Antwort noch nicht:",
+"modell": "eleven_v4"
+},
+"satz/e8326b7426": {
+"text": "Welches Wort passt zu so einer Frage?",
+"text_orig": "Welches Wort passt zu so einer Frage?",
+"modell": "eleven_v4"
+},
+"satz/a085e2c0e5": {
+"text": "Das war früher, in der Vergangenheit.",
+"text_orig": "Das war früher, in der Vergangenheit.",
+"modell": "eleven_v4"
+},
+"satz/f72ebf2a48": {
+"text": "Welches Wort passt für so eine Zeit?",
+"text_orig": "Welches Wort passt für so eine Zeit?",
+"modell": "eleven_v4"
+},
+"satz/ae3fdffbfa": {
+"text": "Was folgt daraus?",
+"text_orig": "Was folgt daraus?",
+"modell": "eleven_v4"
+},
+"satz/4783b1e531": {
+"text": "Gesucht ist ein Wort, das „darum“ bedeutet.",
+"text_orig": "Gesucht ist ein Wort, das „darum“ bedeutet.",
+"modell": "eleven_v4"
+},
+"satz/a8bb505a29": {
+"text": "Das war letzten Sommer, also ist es vorbei.",
+"text_orig": "Das war letzten Sommer, also ist es vorbei.",
+"modell": "eleven_v4"
+},
+"satz/521dae66e7": {
+"text": "Wer oder was?",
+"text_orig": "Wer oder was?",
+"modell": "eleven_v4"
+},
+"satz/54b9b6431b": {
+"text": "Welche Vergangenheitsform passt zu „wir“?",
+"text_orig": "Welche Vergangenheitsform passt zu „wir“?",
+"modell": "eleven_v4"
+},
+"satz/18da5bcf67": {
+"text": "Das Wort gehört zum Jungen vor dem Komma.",
+"text_orig": "Das Wort gehört zum Jungen vor dem Komma.",
+"modell": "eleven_v4"
+},
+"satz/42014dda16": {
+"text": "Welcher Artikel passt zu „Junge“?",
+"text_orig": "Welcher Artikel passt zu „Junge“?",
+"modell": "eleven_v4"
+},
+"satz/eaa2e2ff60": {
+"text": "„ein“.",
+"text_orig": "„ein“.",
+"modell": "eleven_v4"
+},
+"satz/27aef64ac4": {
+"text": "Das Fahrrad ist sächlich.",
+"text_orig": "Das Fahrrad ist sächlich.",
+"modell": "eleven_v4"
+},
+"satz/54a7626400": {
+"text": "Welche Endung passt?",
+"text_orig": "Welche Endung passt?",
+"modell": "eleven_v4"
+},
+"satz/a5b8c783f5": {
+"text": "Vielleicht schneit es morgen, vielleicht nicht.",
+"text_orig": "Vielleicht schneit es morgen, vielleicht nicht.",
+"modell": "eleven_v4"
+},
+"satz/b064d62c2d": {
+"text": "Welches Wort passt für so eine Bedingung?",
+"text_orig": "Welches Wort passt für so eine Bedingung?",
+"modell": "eleven_v4"
+},
+"satz/6190d5b145": {
+"text": "Schau auf die Wörter davor:",
+"text_orig": "Schau auf die Wörter davor:",
+"modell": "eleven_v4"
+},
+"satz/c000a1318d": {
+"text": "„mit dem“.",
+"text_orig": "„mit dem“.",
+"modell": "eleven_v4"
+},
+"satz/8864457cd0": {
+"text": "Welche Endung passt danach?",
+"text_orig": "Welche Endung passt danach?",
+"modell": "eleven_v4"
+},
+"satz/4ecc4d1342": {
+"text": "Welches Wort leitet ein Ziel ein?",
+"text_orig": "Welches Wort leitet ein Ziel ein?",
+"modell": "eleven_v4"
+},
+"satz/356e4c2770": {
+"text": "Welches Wort zeigt so einen Gegensatz?",
+"text_orig": "Welches Wort zeigt so einen Gegensatz?",
+"modell": "eleven_v4"
+},
+"satz/6cfa8f9f56": {
+"text": "Du sollst zwischen zwei Dingen wählen.",
+"text_orig": "Du sollst zwischen zwei Dingen wählen.",
+"modell": "eleven_v4"
+},
+"satz/7b041b8a46": {
+"text": "Welches Wort passt für eine Wahl?",
+"text_orig": "Welches Wort passt für eine Wahl?",
+"modell": "eleven_v4"
+},
+"satz/e096bcf1ad": {
+"text": "Mama kocht, und Tim deckt den Tisch, beides zur gleichen Zeit.",
+"text_orig": "Mama kocht, und Tim deckt den Tisch, beides zur gleichen Zeit.",
+"modell": "eleven_v4"
+},
+"satz/fc71f346df": {
+"text": "Welches Wort sagt das?",
+"text_orig": "Welches Wort sagt das?",
+"modell": "eleven_v4"
+},
+"satz/b7c96e31e3": {
+"text": "Nach „habe“ braucht man eine Form, die oft mit „ge“ beginnt.",
+"text_orig": "Nach „habe“ braucht man eine Form, die oft mit „ge“ beginnt.",
+"modell": "eleven_v4"
+},
+"satz/d919356854": {
+"text": "Das war letzte Woche, also ist es vorbei.",
+"text_orig": "Das war letzte Woche, also ist es vorbei.",
+"modell": "eleven_v4"
+},
+"satz/5050589322": {
+"text": "Das passiert erst morgen, also in der Zukunft.",
+"text_orig": "Das passiert erst morgen, also in der Zukunft.",
+"modell": "eleven_v4"
+},
+"satz/e43edafcb0": {
+"text": "Das Wort gehört zum Buch vor dem Komma.",
+"text_orig": "Das Wort gehört zum Buch vor dem Komma.",
+"modell": "eleven_v4"
+},
+"satz/dc7ee89e23": {
+"text": "Welcher Artikel passt zu „Buch“?",
+"text_orig": "Welcher Artikel passt zu „Buch“?",
+"modell": "eleven_v4"
+},
+"satz/122628109d": {
+"text": "„dem“.",
+"text_orig": "„dem“.",
+"modell": "eleven_v4"
+},
+"satz/7e6cc64a04": {
+"text": "Wessen Fahrrad ist rot?",
+"text_orig": "Wessen Fahrrad ist rot?",
+"modell": "eleven_v4"
+},
+"satz/4bcfcb256f": {
+"text": "Das ist der zweite Fall, der „Wessen“-Fall.",
+"text_orig": "Das ist der zweite Fall, der „Wessen“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/cdf77a31a3": {
+"text": "Der Bruder ist männlich.",
+"text_orig": "Der Bruder ist männlich.",
+"modell": "eleven_v4"
+},
+"satz/6db1836bbf": {
+"text": "Kannst du hier „dieses“ oder „welches“ einsetzen?",
+"text_orig": "Kannst du hier „dieses“ oder „welches“ einsetzen?",
+"modell": "eleven_v4"
+},
+"satz/d57d9a09b8": {
+"text": "Dann schreibt man das Wort mit einem s.",
+"text_orig": "Dann schreibt man das Wort mit einem s.",
+"modell": "eleven_v4"
+},
+"satz/864cf3a300": {
+"text": "Geht das nicht, schreibt man es mit Doppel-s.",
+"text_orig": "Geht das nicht, schreibt man es mit Doppel-s.",
+"modell": "eleven_v4"
+},
+"satz/8f595011a3": {
+"text": "„die“.",
+"text_orig": "„die“.",
+"modell": "eleven_v4"
+},
+"satz/aaa0fb5d88": {
+"text": "Im Winter schlafe ich unter einem Laubhaufen.",
+"text_orig": "Im Winter schlafe ich unter einem Laubhaufen.",
+"modell": "eleven_v4"
+},
+"satz/bc648a73ab": {
+"text": "Ich fresse Schnecken und Käfer.",
+"text_orig": "Ich fresse Schnecken und Käfer.",
+"modell": "eleven_v4"
+},
+"satz/cea047f4fe": {
+"text": "In der Nacht bin ich unterwegs und schnaufe laut.",
+"text_orig": "In der Nacht bin ich unterwegs und schnaufe laut.",
+"modell": "eleven_v4"
+},
+"satz/c42305a056": {
+"text": "Ich bin kein Kaktus, obwohl ich pikse.",
+"text_orig": "Ich bin kein Kaktus, obwohl ich pikse.",
+"modell": "eleven_v4"
+},
+"satz/119ed3352b": {
+"text": "Ich bin klein und braun und habe eine spitze Nase.",
+"text_orig": "Ich bin klein und braun und habe eine spitze Nase.",
+"modell": "eleven_v4"
+},
+"satz/d7318af327": {
+"text": "Wenn ich Angst habe, sieht man nur noch Stacheln.",
+"text_orig": "Wenn ich Angst habe, sieht man nur noch Stacheln.",
+"modell": "eleven_v4"
+},
+"satz/9bbd7f6835": {
+"text": "Ich bin der Igel.",
+"text_orig": "Ich bin der Igel.",
+"modell": "eleven_v4"
+},
+"satz/7ee4a4bf0a": {
+"text": "Eine Ameise, mehrere …?",
+"text_orig": "Eine Ameise, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/f0559c26e9": {
+"text": "Mehrere Ameisen.",
+"text_orig": "Mehrere Ameisen.",
+"modell": "eleven_v4"
+},
+"satz/341378f3e8": {
+"text": "Eine Ameise.",
+"text_orig": "Eine Ameise.",
+"modell": "eleven_v4"
+},
+"satz/17ab24f8ae": {
+"text": "Eine Ampel, mehrere …?",
+"text_orig": "Eine Ampel, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/02cd790379": {
+"text": "Mehrere Ampeln.",
+"text_orig": "Mehrere Ampeln.",
+"modell": "eleven_v4"
+},
+"satz/d4a3f96061": {
+"text": "Eine Ampel.",
+"text_orig": "Eine Ampel.",
+"modell": "eleven_v4"
+},
+"satz/f8ddd065d4": {
+"text": "Eine Banane, mehrere …?",
+"text_orig": "Eine Banane, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/1179f010d1": {
+"text": "Mehrere Bananen.",
+"text_orig": "Mehrere Bananen.",
+"modell": "eleven_v4"
+},
+"satz/bac5b37502": {
+"text": "Eine Banane.",
+"text_orig": "Eine Banane.",
+"modell": "eleven_v4"
+},
+"satz/800e7583ee": {
+"text": "Eine Biene, mehrere …?",
+"text_orig": "Eine Biene, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/a69e61ab10": {
+"text": "Mehrere Bienen.",
+"text_orig": "Mehrere Bienen.",
+"modell": "eleven_v4"
+},
+"satz/a2fc29dc34": {
+"text": "Eine Biene.",
+"text_orig": "Eine Biene.",
+"modell": "eleven_v4"
+},
+"satz/b8265ff241": {
+"text": "Eine Blume, mehrere …?",
+"text_orig": "Eine Blume, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/f9e3b94e7c": {
+"text": "Mehrere Blumen.",
+"text_orig": "Mehrere Blumen.",
+"modell": "eleven_v4"
+},
+"satz/f30df3c392": {
+"text": "Eine Blume.",
+"text_orig": "Eine Blume.",
+"modell": "eleven_v4"
+},
+"satz/a98259e2fd": {
+"text": "Eine Brille, mehrere …?",
+"text_orig": "Eine Brille, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/83c847de68": {
+"text": "Mehrere Brillen.",
+"text_orig": "Mehrere Brillen.",
+"modell": "eleven_v4"
+},
+"satz/57eb5dfc87": {
+"text": "Eine Brille.",
+"text_orig": "Eine Brille.",
+"modell": "eleven_v4"
+},
+"satz/06047c8d3c": {
+"text": "Eine Dose, mehrere …?",
+"text_orig": "Eine Dose, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/1861396e10": {
+"text": "Mehrere Dosen.",
+"text_orig": "Mehrere Dosen.",
+"modell": "eleven_v4"
+},
+"satz/8b9dae8928": {
+"text": "Eine Dose.",
+"text_orig": "Eine Dose.",
+"modell": "eleven_v4"
+},
+"satz/daf05ec514": {
+"text": "Eine Ente, mehrere …?",
+"text_orig": "Eine Ente, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/57a774b16b": {
+"text": "Mehrere Enten.",
+"text_orig": "Mehrere Enten.",
+"modell": "eleven_v4"
+},
+"satz/256afbe07b": {
+"text": "Eine Ente.",
+"text_orig": "Eine Ente.",
+"modell": "eleven_v4"
+},
+"satz/616108613b": {
+"text": "Eine Erdbeere, mehrere …?",
+"text_orig": "Eine Erdbeere, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/2e8e8c7570": {
+"text": "Mehrere Erdbeeren.",
+"text_orig": "Mehrere Erdbeeren.",
+"modell": "eleven_v4"
+},
+"satz/d0a175a48f": {
+"text": "Eine Erdbeere.",
+"text_orig": "Eine Erdbeere.",
+"modell": "eleven_v4"
+},
+"satz/f2dfbc61b4": {
+"text": "Eine Fee, mehrere …?",
+"text_orig": "Eine Fee, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/bdf70d2d9b": {
+"text": "Mehrere Feen.",
+"text_orig": "Mehrere Feen.",
+"modell": "eleven_v4"
+},
+"satz/74c8cc83a4": {
+"text": "Eine Fee.",
+"text_orig": "Eine Fee.",
+"modell": "eleven_v4"
+},
+"satz/1eae6b16db": {
+"text": "Eine Flasche, mehrere …?",
+"text_orig": "Eine Flasche, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/fd870e432e": {
+"text": "Mehrere Flaschen.",
+"text_orig": "Mehrere Flaschen.",
+"modell": "eleven_v4"
+},
+"satz/12f088f526": {
+"text": "Eine Flasche.",
+"text_orig": "Eine Flasche.",
+"modell": "eleven_v4"
+},
+"satz/9c3216451c": {
+"text": "Eine Gurke, mehrere …?",
+"text_orig": "Eine Gurke, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/b1e1138a15": {
+"text": "Mehrere Gurken.",
+"text_orig": "Mehrere Gurken.",
+"modell": "eleven_v4"
+},
+"satz/e2ad82ed6d": {
+"text": "Eine Gurke.",
+"text_orig": "Eine Gurke.",
+"modell": "eleven_v4"
+},
+"satz/2aa48bb083": {
+"text": "Eine Gabel, mehrere …?",
+"text_orig": "Eine Gabel, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/ddf90edd82": {
+"text": "Mehrere Gabeln.",
+"text_orig": "Mehrere Gabeln.",
+"modell": "eleven_v4"
+},
+"satz/0737ead957": {
+"text": "Eine Gabel.",
+"text_orig": "Eine Gabel.",
+"modell": "eleven_v4"
+},
+"satz/acf429a667": {
+"text": "Eine Hand, mehrere …?",
+"text_orig": "Eine Hand, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/57231dcb9d": {
+"text": "Mehrere Hände.",
+"text_orig": "Mehrere Hände.",
+"modell": "eleven_v4"
+},
+"satz/109bc7c8a9": {
+"text": "Eine Hand.",
+"text_orig": "Eine Hand.",
+"modell": "eleven_v4"
+},
+"satz/2af1a37719": {
+"text": "Eine Insel, mehrere …?",
+"text_orig": "Eine Insel, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/4b2e865270": {
+"text": "Mehrere Inseln.",
+"text_orig": "Mehrere Inseln.",
+"modell": "eleven_v4"
+},
+"satz/b506a8386e": {
+"text": "Eine Insel.",
+"text_orig": "Eine Insel.",
+"modell": "eleven_v4"
+},
+"satz/dcaab13d42": {
+"text": "Eine Jacke, mehrere …?",
+"text_orig": "Eine Jacke, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/98089b4bae": {
+"text": "Mehrere Jacken.",
+"text_orig": "Mehrere Jacken.",
+"modell": "eleven_v4"
+},
+"satz/98cd15e90e": {
+"text": "Eine Jacke.",
+"text_orig": "Eine Jacke.",
+"modell": "eleven_v4"
+},
+"satz/57a9346e7d": {
+"text": "Eine Katze, mehrere …?",
+"text_orig": "Eine Katze, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/852457d8d1": {
+"text": "Mehrere Katzen.",
+"text_orig": "Mehrere Katzen.",
+"modell": "eleven_v4"
+},
+"satz/0f9a7f4a22": {
+"text": "Eine Katze.",
+"text_orig": "Eine Katze.",
+"modell": "eleven_v4"
+},
+"satz/f394abc020": {
+"text": "Eine Kuh, mehrere …?",
+"text_orig": "Eine Kuh, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/dd65dddb23": {
+"text": "Mehrere Kühe.",
+"text_orig": "Mehrere Kühe.",
+"modell": "eleven_v4"
+},
+"satz/c29ce69b70": {
+"text": "Eine Kuh.",
+"text_orig": "Eine Kuh.",
+"modell": "eleven_v4"
+},
+"satz/835bf46c44": {
+"text": "Eine Krone, mehrere …?",
+"text_orig": "Eine Krone, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/54ed792f69": {
+"text": "Mehrere Kronen.",
+"text_orig": "Mehrere Kronen.",
+"modell": "eleven_v4"
+},
+"satz/1298492226": {
+"text": "Eine Krone.",
+"text_orig": "Eine Krone.",
+"modell": "eleven_v4"
+},
+"satz/f091872890": {
+"text": "Eine Kerze, mehrere …?",
+"text_orig": "Eine Kerze, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/04455e0347": {
+"text": "Mehrere Kerzen.",
+"text_orig": "Mehrere Kerzen.",
+"modell": "eleven_v4"
+},
+"satz/0ba4052714": {
+"text": "Eine Kerze.",
+"text_orig": "Eine Kerze.",
+"modell": "eleven_v4"
+},
+"satz/16afa485e1": {
+"text": "Eine Kirsche, mehrere …?",
+"text_orig": "Eine Kirsche, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/39aa341807": {
+"text": "Mehrere Kirschen.",
+"text_orig": "Mehrere Kirschen.",
+"modell": "eleven_v4"
+},
+"satz/604ad72520": {
+"text": "Eine Kirsche.",
+"text_orig": "Eine Kirsche.",
+"modell": "eleven_v4"
+},
+"satz/35141acdf1": {
+"text": "Eine Lampe, mehrere …?",
+"text_orig": "Eine Lampe, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/6c28971ecf": {
+"text": "Mehrere Lampen.",
+"text_orig": "Mehrere Lampen.",
+"modell": "eleven_v4"
+},
+"satz/a9b58c6030": {
+"text": "Eine Lampe.",
+"text_orig": "Eine Lampe.",
+"modell": "eleven_v4"
+},
+"satz/a455860d38": {
+"text": "Eine Maus, mehrere …?",
+"text_orig": "Eine Maus, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/3ac02fe7d0": {
+"text": "Mehrere Mäuse.",
+"text_orig": "Mehrere Mäuse.",
+"modell": "eleven_v4"
+},
+"satz/3af7de78ad": {
+"text": "Eine Maus.",
+"text_orig": "Eine Maus.",
+"modell": "eleven_v4"
+},
+"satz/4f930357fc": {
+"text": "Eine Melone, mehrere …?",
+"text_orig": "Eine Melone, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/e264b25e75": {
+"text": "Mehrere Melonen.",
+"text_orig": "Mehrere Melonen.",
+"modell": "eleven_v4"
+},
+"satz/ec631e15d7": {
+"text": "Eine Melone.",
+"text_orig": "Eine Melone.",
+"modell": "eleven_v4"
+},
+"satz/add4b52c93": {
+"text": "Eine Nase, mehrere …?",
+"text_orig": "Eine Nase, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/b2b6d50640": {
+"text": "Mehrere Nasen.",
+"text_orig": "Mehrere Nasen.",
+"modell": "eleven_v4"
+},
+"satz/718392a274": {
+"text": "Eine Nase.",
+"text_orig": "Eine Nase.",
+"modell": "eleven_v4"
+},
+"satz/96a5ddf37d": {
+"text": "Eine Nuss, mehrere …?",
+"text_orig": "Eine Nuss, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/99e9e23023": {
+"text": "Mehrere Nüsse.",
+"text_orig": "Mehrere Nüsse.",
+"modell": "eleven_v4"
+},
+"satz/8c377d817e": {
+"text": "Eine Nuss.",
+"text_orig": "Eine Nuss.",
+"modell": "eleven_v4"
+},
+"satz/b64cdfdb56": {
+"text": "Eine <phoneme alphabet=\"ipa\" ph=\"ˈʁoːzə\">Rose</phoneme>, mehrere …?",
+"text_orig": "Eine Rose, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/9a8577bd6e": {
+"text": "Mehrere Rosen.",
+"text_orig": "Mehrere Rosen.",
+"modell": "eleven_v4"
+},
+"satz/269a01f754": {
+"text": "Eine <phoneme alphabet=\"ipa\" ph=\"ˈʁoːzə\">Rose</phoneme>.",
+"text_orig": "Eine Rose.",
+"modell": "eleven_v4"
+},
+"satz/2650a75de7": {
+"text": "Eine Rakete, mehrere …?",
+"text_orig": "Eine Rakete, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/ad40695f3d": {
+"text": "Mehrere Raketen.",
+"text_orig": "Mehrere Raketen.",
+"modell": "eleven_v4"
+},
+"satz/96e49aae86": {
+"text": "Eine Rakete.",
+"text_orig": "Eine Rakete.",
+"modell": "eleven_v4"
+},
+"satz/ebd919fb8a": {
+"text": "Eine Sonne, mehrere …?",
+"text_orig": "Eine Sonne, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/17b4b92328": {
+"text": "Mehrere Sonnen.",
+"text_orig": "Mehrere Sonnen.",
+"modell": "eleven_v4"
+},
+"satz/81d51e3a94": {
+"text": "Eine Sonne.",
+"text_orig": "Eine Sonne.",
+"modell": "eleven_v4"
+},
+"satz/f37e2f5410": {
+"text": "Eine Socke, mehrere …?",
+"text_orig": "Eine Socke, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/d57a3c0a91": {
+"text": "Mehrere Socken.",
+"text_orig": "Mehrere Socken.",
+"modell": "eleven_v4"
+},
+"satz/d584cb83d6": {
+"text": "Eine Socke.",
+"text_orig": "Eine Socke.",
+"modell": "eleven_v4"
+},
+"satz/de01b55485": {
+"text": "Eine Tomate, mehrere …?",
+"text_orig": "Eine Tomate, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/c524f93f5d": {
+"text": "Mehrere Tomaten.",
+"text_orig": "Mehrere Tomaten.",
+"modell": "eleven_v4"
+},
+"satz/8a7ad89908": {
+"text": "Eine Tomate.",
+"text_orig": "Eine Tomate.",
+"modell": "eleven_v4"
+},
+"satz/1d2faa354c": {
+"text": "Eine Tür, mehrere …?",
+"text_orig": "Eine Tür, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/7c76e559a6": {
+"text": "Mehrere Türen.",
+"text_orig": "Mehrere Türen.",
+"modell": "eleven_v4"
+},
+"satz/8274b31748": {
+"text": "Eine Tür.",
+"text_orig": "Eine Tür.",
+"modell": "eleven_v4"
+},
+"satz/014f8b91bb": {
+"text": "Eine Uhr, mehrere …?",
+"text_orig": "Eine Uhr, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/06b7e4d6ee": {
+"text": "Mehrere Uhren.",
+"text_orig": "Mehrere Uhren.",
+"modell": "eleven_v4"
+},
+"satz/bd0badb48c": {
+"text": "Eine Uhr.",
+"text_orig": "Eine Uhr.",
+"modell": "eleven_v4"
+},
+"satz/974383bc09": {
+"text": "Eine Wolke, mehrere …?",
+"text_orig": "Eine Wolke, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/ee3542f52f": {
+"text": "Mehrere Wolken.",
+"text_orig": "Mehrere Wolken.",
+"modell": "eleven_v4"
+},
+"satz/603eb2ae0f": {
+"text": "Eine Wolke.",
+"text_orig": "Eine Wolke.",
+"modell": "eleven_v4"
+},
+"satz/bc28160abf": {
+"text": "Eine Zitrone, mehrere …?",
+"text_orig": "Eine Zitrone, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/5047655ce4": {
+"text": "Mehrere Zitronen.",
+"text_orig": "Mehrere Zitronen.",
+"modell": "eleven_v4"
+},
+"satz/352e6e89e6": {
+"text": "Eine Zitrone.",
+"text_orig": "Eine Zitrone.",
+"modell": "eleven_v4"
+},
+"satz/d0a3951fcf": {
+"text": "Eine Ziege, mehrere …?",
+"text_orig": "Eine Ziege, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/913b396302": {
+"text": "Mehrere Ziegen.",
+"text_orig": "Mehrere Ziegen.",
+"modell": "eleven_v4"
+},
+"satz/4b30d98c98": {
+"text": "Eine Ziege.",
+"text_orig": "Eine Ziege.",
+"modell": "eleven_v4"
+},
+"satz/b6e314db73": {
+"text": "Eine Mutter, mehrere …?",
+"text_orig": "Eine Mutter, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/47ac90f4e1": {
+"text": "Mehrere Mütter.",
+"text_orig": "Mehrere Mütter.",
+"modell": "eleven_v4"
+},
+"satz/18e3055857": {
+"text": "Eine Mutter.",
+"text_orig": "Eine Mutter.",
+"modell": "eleven_v4"
+},
+"satz/2f7418c42e": {
+"text": "Eine Tochter, mehrere …?",
+"text_orig": "Eine Tochter, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/99e0c7fcf6": {
+"text": "Mehrere Töchter.",
+"text_orig": "Mehrere Töchter.",
+"modell": "eleven_v4"
+},
+"satz/5e5fd864a8": {
+"text": "Eine Tochter.",
+"text_orig": "Eine Tochter.",
+"modell": "eleven_v4"
+},
+"satz/a6b531c61d": {
+"text": "Eine Stadt, mehrere …?",
+"text_orig": "Eine Stadt, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/d306e1e324": {
+"text": "Mehrere Städte.",
+"text_orig": "Mehrere Städte.",
+"modell": "eleven_v4"
+},
+"satz/841d82ca90": {
+"text": "Eine Stadt.",
+"text_orig": "Eine Stadt.",
+"modell": "eleven_v4"
+},
+"satz/9179f770e7": {
+"text": "Eine Nacht, mehrere …?",
+"text_orig": "Eine Nacht, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/214027e882": {
+"text": "Mehrere Nächte.",
+"text_orig": "Mehrere Nächte.",
+"modell": "eleven_v4"
+},
+"satz/e4ffb7cb3e": {
+"text": "Eine Nacht.",
+"text_orig": "Eine Nacht.",
+"modell": "eleven_v4"
+},
+"satz/0fcbfd86c9": {
+"text": "Eine Wurst, mehrere …?",
+"text_orig": "Eine Wurst, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/e5aa85803c": {
+"text": "Mehrere Würste.",
+"text_orig": "Mehrere Würste.",
+"modell": "eleven_v4"
+},
+"satz/7f22ee4981": {
+"text": "Eine Wurst.",
+"text_orig": "Eine Wurst.",
+"modell": "eleven_v4"
+},
+"satz/3e0db89e84": {
+"text": "Eine Lehrerin, mehrere …?",
+"text_orig": "Eine Lehrerin, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/ccf46542ea": {
+"text": "Mehrere Lehrerinnen.",
+"text_orig": "Mehrere Lehrerinnen.",
+"modell": "eleven_v4"
+},
+"satz/cdbd43d253": {
+"text": "Eine Lehrerin.",
+"text_orig": "Eine Lehrerin.",
+"modell": "eleven_v4"
+},
+"satz/96bd875320": {
+"text": "Eine Wand, mehrere …?",
+"text_orig": "Eine Wand, mehrere …?",
+"modell": "eleven_v4"
+},
+"satz/06f21ce836": {
+"text": "Mehrere Wände.",
+"text_orig": "Mehrere Wände.",
+"modell": "eleven_v4"
+},
+"satz/9b6e71f2a9": {
+"text": "Eine Wand.",
+"text_orig": "Eine Wand.",
 "modell": "eleven_v4"
 }
 }

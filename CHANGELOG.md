@@ -3,6 +3,28 @@
 Alle wichtigen Änderungen, die neueste Version steht oben.
 
 
+## 4.8 – 04.12.2026
+
+**Verbessert**
+- Sticker-Rätsel: Jede Stufe hat 40 Rätsel (neu: der Igel). Unter dem Pokal steht, wie viele schon gelöst sind.
+  Nach einer Runde „➡️ Weiter“ (nächste Rätsel) oder „🏆 Rätsel-Stufen“; die nächste Stufe gibt es erst, wenn alle
+  Rätsel der Stufe gelöst sind. Die Eule ruft jetzt „Schuhu!“ wie eine Eule.
+- Lernstand zurücksetzen löscht auch die Sterne (freigeschaltete Stufen) des aktiven Bereichs.
+- der, die, das: dezent „männlich, weiblich, sächlich“ über den Artikeln; verständlichere Erklärung ohne
+  Wortwiederholung und mit Pausen („Bei mehreren sagt man: die Häuschen.“).
+- Wortarten: In Stufe 1 liest Emil das Wort vor.
+- Einzahl – Mehrzahl: Beim ersten Wort jeder Runde nennt Emil die Aufgabe; bei weiblichen Nomen
+  „Eine Biene, mehrere …?“.
+- Groß oder klein, Stufe 3: Hinweis, auch auf den Anfang jedes Satzes zu achten.
+- Diktat: Punkt und Fragezeichen kommen immer ans Satzende; fehlt das Satzzeichen, springt die Schreibmarke
+  ans Ende. Keine Lupe mehr; „Da stimmt etwas noch nicht ganz.“
+- Hinweise: Das Beispielwort ist nie das Wort der Aufgabe (bei „schwimmen“ z. B. „Teller“). Langes i:
+  „Dann schreibt man fast immer noch ein e dahinter.“ Kein Hinweis mehr auf die Schweiz.
+- Satz bauen: „Das ist auch ein Artikel, aber hier passt ein anderer Artikel.“ (grammatisch richtig);
+  „Dieses Wort passt nicht in den Satz.“
+- Lückensatz: neue Tipps, die die Lösung nicht verraten – mit „Wer oder was?“, „Wem?“, „Wen oder was?“,
+  „Wessen?“ und der Eselsbrücke „mir“ (drei Buchstaben, dritter Fall) / „mich“ (vier Buchstaben, vierter Fall).
+
 ## 4.7 – 29.11.2026
 
 **Verbessert**

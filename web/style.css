@@ -812,9 +812,18 @@ body:not(.modus-profi) #settings .profionly { display: none; }
   background: #e53935; color: #fff; border-radius: calc(1 * var(--u)); padding: 0 calc(.6 * var(--u)); line-height: 1.35; z-index: 3; pointer-events: none; }
 #btnConfirm.off .caus { display: block; }
 #btnConfirm { overflow: visible; }
-.pfield.plupe .pbad { display: inline-block; transform: scale(1.25); margin: 0 .25em; padding: 0 .1em; border-radius: calc(.8 * var(--u));
-  background: #ffe3e2; transition: transform .2s; cursor: pointer; }
-.pfield.plupe .pbad.looking, .pfield.plupe .pbad:hover { transform: scale(1.6); z-index: 5; position: relative; }
+.pfield.plupe .pbad { cursor: pointer; border-radius: calc(.6 * var(--u)); }
+.pfield.plupe .pbad.looking, .pfield.plupe .pbad:hover { background: #ffe3e2; }
 .pfield.plupe .pbad.pedit { background: #fff3d6; }
 .pfield { overflow: visible; }
 #stage:has(.pkb) .pfield { overflow: visible; }
+/* Sticker-Rätsel: zurück zu den Rätsel-Stufen (statt „Nächste Stufe“, solange nicht alle Rätsel gelöst sind) */
+#rewRaetsel { display: none !important; }
+#rewRaetsel.show { display: flex !important; background: #e3f1ff; }
+/* der, die, das: dezent männlich / weiblich / sächlich über dem Artikel (als ::before, damit die Größe des Artikels gleich bleibt) */
+.opt.pgen-der, .opt.pgen-die, .opt.pgen-das { position: relative; }
+.opt.pgen-der::before, .opt.pgen-die::before, .opt.pgen-das::before { position: absolute; top: calc(2 * var(--u)); left: 0; right: 0; text-align: center;
+  font-size: calc(2.8 * var(--u)); font-weight: 400; letter-spacing: 0; color: var(--soft); pointer-events: none; }
+.opt.pgen-der::before { content: "männlich"; }
+.opt.pgen-die::before { content: "weiblich"; }
+.opt.pgen-das::before { content: "sächlich"; }

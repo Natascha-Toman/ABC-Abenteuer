@@ -97,7 +97,7 @@ fit();
 //  Speicher & Einstellungen
 // ---------------------------------------------------------------------
 // Programmversion – bei größeren Änderungen erhöhen (erscheint auf dem Startbildschirm, in den Einstellungen und in der Anleitung)
-const APP_VERSION = "4.7", APP_DATE = "29.11.2026";
+const APP_VERSION = "4.8", APP_DATE = "04.12.2026";
 // Farben für die Blick-/Verweil-Markierung: gut sichtbar, aber nicht grell (Werte als R, G, B)
 const LOOK_COLORS = { blau: "77, 150, 255", tuerkis: "38, 166, 154", gruen: "67, 160, 71", orange: "245, 140, 40", lila: "142, 108, 200", rosa: "224, 104, 150" };
 const SETTINGS_VERSION = 8;
@@ -436,7 +436,9 @@ function maxLevel(id) {
   if (id === "p_raetsel") {                              // Sticker-Rätsel: die Stufen hängen an der Zahl der gesammelten Sticker
     if (S.allLevels) return 3;
     const n = stickersProfi.length;
-    return [3, 2, 1].find(l => n >= PROFI_STICKER_STUFE[l]) || 0;
+    let max = 0;
+    for (const l of [1, 2, 3]) { if (n < PROFI_STICKER_STUFE[l] || (l > 1 && pRaetselStand(l - 1).n < PROFI_STICKER.length)) break; max = l; }
+    return max;
   }
   return S.allLevels ? 3 : ((levels[id] && levels[id].max) || 1);
 }
@@ -1243,10 +1245,10 @@ function showLevelSelect(id) {
     const d = document.createElement("div");
     d.className = "gaze" + (l > max ? " locked" : "");
     const rae = id === "p_raetsel", ab = rae ? PROFI_STICKER_STUFE[l] : 0;
-    d.innerHTML = `<div class="st">${stars(l)}${l > max ? "<br>🔒" : ""}</div><div>Stufe ${l}</div><div style="font-size:${u(3)}">${rae ? (l > max ? `ab ${ab} Stickern` : (r => `${r.n} von ${r.m} Rätseln gelöst`)(pRaetselStand(l))) : LEVEL_TEXT[l]}</div>`;
+    d.innerHTML = `<div class="st">${stars(l)}${l > max ? "<br>🔒" : ""}</div><div>Stufe ${l}</div><div style="font-size:${u(3)}">${rae ? (l > max ? (stickersProfi.length < ab ? `ab ${ab} Stickern` : `erst alle Rätsel von Stufe ${l - 1} lösen`) : (r => `${r.n} von ${r.m} Rätseln gelöst`)(pRaetselStand(l))) : LEVEL_TEXT[l]}</div>`;
     d.dataset.say = l > max ? `Stufe ${l} ist noch gesperrt` : `Stufe ${l}, ${LEVEL_TEXT[l]}`;
     onSelect(d, () => l > max
-      ? say(rae ? P_MSG.raetsel["ab" + ab] : "Diese Stufe ist noch gesperrt. Schaffe erst die Stufe davor.")
+      ? say(rae ? (stickersProfi.length < ab ? P_MSG.raetsel["ab" + ab] : P_MSG.raetsel.erstAlle) : "Diese Stufe ist noch gesperrt. Schaffe erst die Stufe davor.")
       : startGame(id, l));
     $("#lv").appendChild(d);
   });
@@ -2232,15 +2234,18 @@ async function finishRound(t) {
   $("#rewardMsg").textContent = rst ? `${rst.n} von ${rst.m} Rätseln gelöst` : unlocked
     ? `Neue Stufe freigeschaltet! ${stars(lvl + 1)}`
     : "Super gemacht! Ein neuer Sticker für dich!";
-  const canNext = LV[id] && lvl < maxLevel(id);
+  const canNext = LV[id] && lvl < maxLevel(id) && (!rst || rst.n >= rst.m);
   $("#rewNext").classList.toggle("show", !!canNext);
+  $("#rewRaetsel").classList.toggle("show", !!rst && !canNext);       // Sticker-Rätsel: zurück zu den Rätsel-Stufen
+  $("#rewAgain").innerHTML = rst ? `<span class="ico">➡️</span>Weiter` : `<span class="ico">🔁</span>Nochmal`;
+  $("#rewAgain").dataset.say = rst ? P_MSG.rae2.weiter : "Nochmal spielen";
   $("#rewNextStars").textContent = stars(Math.min(3, lvl + 1));
   $("#reward").classList.add("show");
   SFX.fanfare();
   confetti();
   await sleep(900);
   if (t !== G.token) return;
-  say(rst ? (rst.n < rst.m ? P_MSG.raetsel.fertig : rst.m >= PROFI_STICKER.length ? P_MSG.raetsel.alleAlle : P_MSG.raetsel.alle) : unlocked
+  say(rst ? (rst.n < rst.m ? P_MSG.raetsel.fertig : lvl >= 3 ? P_MSG.raetsel.alleAlle : canNext ? P_MSG.raetsel.naechste : P_MSG.raetsel.sticker) : unlocked
     ? "Wow! Du hast einen Sticker bekommen und eine neue Stufe freigeschaltet!"
     : "Super gemacht! Du hast einen neuen Sticker bekommen! Möchtest du nochmal spielen?");
 }
@@ -3085,8 +3090,12 @@ function bindSettings() {
   $("#btnTalkReset").onclick = () => { ta.value = DEFAULT_TALK; S.talk = DEFAULT_TALK; saveS(); };
 
   $("#btnResetLevels").onclick = () => { if (confirm("Alle Stufen wieder sperren?")) { levels = {}; save("levels", levels); renderStats(); } };
-  $("#btnResetStats").onclick = () => { if (confirm(S.mode === "profi" ? "Lernstand des Lese-Profis wirklich löschen?" : "Lernstand wirklich löschen?")) {
-    if (S.mode === "profi") { statsProfi = {}; save("statsProfi", statsProfi); } else { stats = {}; save("stats", stats); } renderStats(); } };
+  $("#btnResetStats").onclick = () => { const pr = S.mode === "profi";
+    if (!confirm(pr ? "Lernstand des Lese-Profis wirklich löschen? Auch alle Sterne (freigeschaltete Stufen) und gelösten Rätsel werden gelöscht."
+      : "Lernstand wirklich löschen? Auch alle Sterne (freigeschaltete Stufen) des ABC-Abenteuers werden gelöscht.")) return;
+    if (pr) { statsProfi = {}; save("statsProfi", statsProfi); raetselGeloest = {}; save("raetsel", raetselGeloest); } else { stats = {}; save("stats", stats); }
+    Object.keys(levels).forEach(k => { if (k.startsWith("p_") === pr) delete levels[k]; });
+    save("levels", levels); renderStats(); if (typeof buildMenu === "function") buildMenu(); };
   $("#btnResetStickers").onclick = () => { if (confirm("Alle Sticker löschen (ABC-Abenteuer und Lese-Profi)?")) { stickers = []; stickersProfi = []; save("stickers", stickers); save("stickersProfi", stickersProfi); renderStats(); } };
   $("#btnSettings").onclick = () => {
     renderStats(); fillVoiceSelect();
@@ -3225,6 +3234,7 @@ function init() {
   onSelect($("#btnConfirm"), toggleConfirm);
   onSelect($("#rewAgain"), () => startGame(G.game, G.level));
   onSelect($("#rewNext"), () => startGame(G.game, Math.min(3, G.level + 1)));
+  onSelect($("#rewRaetsel"), () => showLevelSelect("p_raetsel"));
   onSelect($("#rewMenu"), () => goMenu());
   onSelect($("#exAgain"), () => { const w = EX.words[EX.i % EX.words.length]; say(`${LN(EX.L)} wie ${w.w}.`, "talk", 1, { noName: true }); });
   onSelect($("#exNext"), () => { EX.i++; showExplore(); });

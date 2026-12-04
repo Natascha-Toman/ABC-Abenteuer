@@ -210,6 +210,13 @@
       PROFI_WORTART_SAETZE.forEach(s => { const w = pWaWarum(s); if (w) add(1, w); if (s.f) add(1, s.f); });
       // Rückmeldung 29.11.: Mehrzahl-Tipps, Lückensatz-Tipps, schwerere Rätsel, der/die/das mit gleicher Mehrzahl, Wortart-Begründungen
       pMzAlleTipps().forEach(x => add(1, x));
+      // 04.12.: Hinweise mit anderem Beispielwort (wenn das Beispiel das Aufgabenwort wäre)
+      { const alle2 = o => typeof o === "string" ? (pBspAlt(o) !== o && add(1, pBspAlt(o))) : Object.values(o).forEach(alle2); alle2(P_MSG);
+        PROFI_LAUTE.forEach(g => { if (pBspAlt(g.tipp) !== g.tipp) add(1, pBspAlt(g.tipp)); }); }
+      // 29.11. (2): weibliche Nomen – „Eine Biene, mehrere …?“ / „Mehrere Bienen.“ / „Eine Maus.“; Stufe 1 Wortarten: das Wort allein
+      WORDS.filter(x => PROFI_MEHRZAHL[x.w]).map(x => ({ w: x.w, g: x.g, m: PROFI_MEHRZAHL[x.w] })).concat(PROFI_MEHRZAHL_SCHWER).filter(x => x.g === "die")
+        .forEach(x => { add(4, `Eine ${x.w}, mehrere …?`); add(4, `Mehrere ${x.m}.`); add(4, `Eine ${x.w}.`); });
+      WORDS.filter(x => !x.pl && !/[- ]/.test(x.w)).concat(PROFI_ARTIKEL).forEach(x => add(4, `${x.g} ${x.w}.`));
       PROFI_LUECKEN.forEach(x => { if (x.h) add(3, x.h); });
       PROFI_STICKER.forEach(x => (x.r2 || []).concat(x.r3 || []).forEach(r => add(3, r)));
       Object.keys(PROFI_WA_INFO).forEach(k => { const a = pWaAnders(k); if (a) add(1, a); });
