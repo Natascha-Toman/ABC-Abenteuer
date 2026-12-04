@@ -1399,6 +1399,15 @@ function choiceTask(t, cfg) {
     const stage = $("#stage");
     stage.innerHTML = promptHTML(cfg.content, cfg.bubble) + `<div class="options"></div>`;
     const box = stage.querySelector(".options");
+    // Lese-Profi: die richtige Antwort steht nicht immer an derselben Stelle wie bei der letzten Aufgabe
+    if (String(G.game).startsWith("p_") && !cfg.fest && cfg.options.length > 1) {
+      const o = cfg.options = cfg.options.slice(), ri = o.findIndex(x => x.correct);
+      const alt = G.pPos && G.pPos.game === G.game ? G.pPos.i : -1;
+      if (ri >= 0 && ri === alt && o.filter(x => x.correct).length === 1) {
+        const j = pick(o.map((_, k) => k).filter(k => k !== ri)); [o[ri], o[j]] = [o[j], o[ri]];
+      }
+      G.pPos = { game: G.game, i: o.findIndex(x => x.correct) };
+    }
     let busy = false, errors = 0;
     const els = cfg.options.map(o => {
       const d = document.createElement("div");

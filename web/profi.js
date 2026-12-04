@@ -801,7 +801,8 @@ function pMzGleich(w) {
 function taskArtikel(t, used) {
   const c = G.cfg;
   const pool = c.pool === "bild" ? WORDS.filter(x => !x.pl && !/[- ]/.test(x.w) && !PROFI_ARTIKEL_NICHT.includes(x.w)) : PROFI_ARTIKEL;
-  const w = pickFresh(pool, used);
+  const w = pickFresh(pNachArt(pool, x => x.g), used);
+  pAntwMerken(w.g);
   // gezielte Hilfe: die Regel, die zum Wort passt
   const AR = P_MSG.artikel;
   const regel = /(ung|heit|keit|schaft)$/.test(w.w) ? AR.regelDie : /(chen|lein)$/.test(w.w) ? AR.regelDas
@@ -810,7 +811,7 @@ function taskArtikel(t, used) {
   return choiceTask(t, {
     content: `<div class="prow">${c.pic ? pPic(w.e) : ""}<div class="bigword"><span class="pgap" id="pgap">&nbsp;?&nbsp;</span> ${esc(pCase(w.w))}</div></div>`,
     bubble: "Welcher Artikel passt?", letter: null, hintAt: 4,
-    options: ["der", "die", "das"].map(a => ({ html: esc(pCase(a)), say: a, cls: "word pgen-" + a, correct: a === w.g || (zwei && a === "die") })),
+    fest: true, options: ["der", "die", "das"].map(a => ({ html: esc(pCase(a)), say: a, cls: "word pgen-" + a, correct: a === w.g || (zwei && a === "die") })),
     speak: () => say("Welcher Artikel passt?"),
     onWrong: (o, n) => n >= 2 ? regel : P_MSG.passtNicht,
     onRight: async d => {
@@ -827,8 +828,12 @@ function taskArtikel(t, used) {
 //  9) Einzahl – Mehrzahl – Stufe 1 mit Bild und Ansage, Stufe 2 ohne, Stufe 3 schwierige Formen
 // ---------------------------------------------------------------------
 function pUmlaut(x) {
-  if (/au/.test(x)) return x.replace(/au(?=[^au]*$)/, "äu");
-  return x.replace(/([aouAOU])(?=[^aouAOU]*$)/, m => ({ a: "ä", o: "ö", u: "ü", A: "Ä", O: "Ö", U: "Ü" }[m]));
+  const end = (x.match(/(chen|lein|el|er|en|e)$/) || [""])[0], st = x.slice(0, x.length - end.length);
+  const m = st.match(/([aeiouyäöü]+)[^aeiouyäöü]*$/i);
+  if (!m) return x;
+  const v = m[1], i = m.index, map = { a: "ä", o: "ö", u: "ü", A: "Ä", O: "Ö", U: "Ü", au: "äu", Au: "Äu" };
+  if (!map[v]) return x;                                  // eu, ei, ie, oo … bekommen keinen Umlaut
+  return st.slice(0, i) + map[v] + st.slice(i + v.length) + end;
 }
 // Art der Mehrzahlbildung: regel (-n, -en, -e, -s), umlaut (Umlaut oder -er), besonders (gleich bleibend …)
 function pMzArt(sg, pl) {
@@ -839,13 +844,18 @@ function pMzArt(sg, pl) {
 }
 // Falsche Mehrzahl-Formen möglichst verschieden: andere Endungen, mit und ohne Umlaut gemischt
 // (nicht „Häuse, Häusen, Häuser“ – höchstens eine weitere Form mit Umlaut, wenn die Lösung einen hat)
+const P_MZ_ECHT = ["busen", "ringer", "schlosser", "glaser", "fischer", "bauer", "manner", "kinde", "bucher", "hasen", "rosen"];
 function pMzFalsch(b, richtig, n) {
   // Umlaut nur, wenn der Selbstlaut nicht am Wortende steht (nicht „Autö“)
   const umlz = x => (x.match(/[äöüÄÖÜ]/g) || []).length, rU = umlz(richtig) > umlz(b);
-  const U = rU || /[aou][^aeiouäöü]+$/i.test(b) ? pUmlaut(b) : b, hatU = U !== b;
-  const sufs = /e$/.test(b) ? ["n", "s", "r", "", "ns"] : /(el|er|en)$/.test(b) ? ["n", "s", "e", "", "en"]
+  // erfundener Umlaut nur bei kurzen Wörtern (nicht „Elefänten“)
+  const silben = (b.match(/[aeiouyäöü]+/gi) || []).length;
+  const U = rU || silben <= 2 && /[aou][^aeiouäöü]+$/i.test(b) ? pUmlaut(b) : b, hatU = U !== b;
+  const sufs = /e$/.test(b) ? ["n", "s", "r", "", "ns"] : /en$/.test(b) ? ["s", "e", ""] : /(el|er)$/.test(b) ? ["n", "s", "e", "", "en"]
     : /[aiouy]$/.test(b) ? ["s", "n", "en", ""] : ["e", "en", "er", "s", ""];
-  const lex = pLexikon(), stamm = rU ? U : b;
+  const lex0 = pLexikon(), stamm = rU ? U : b;
+  // keine echten anderen Wörter (Busen, Ringer, Schlosser …) und kein „Kekss“
+  const lex = { has: x => lex0.has(x) || P_MZ_ECHT.includes(x) || /(s|ß|x|z|sch)s$/.test(x) };
   const rSuf = richtig.toLowerCase().startsWith(stamm.toLowerCase()) ? richtig.slice(stamm.length) : null;
   const gut = x => x !== richtig && (x === b || !lex.has(x.toLowerCase()));
   // gleiche Endung wie die Lösung, aber Umlaut anders (Hauser / Hünde) – dann verschiedene Endungen ohne Umlaut
@@ -902,7 +912,9 @@ function taskMehrzahl(t, used) {
   let pool = alle.filter(x => pMzArt(x.w, x.m) === c.art);
   if (c.art !== "regel" && Math.random() < 0.3) pool = alle.filter(x => pMzArt(x.w, x.m) === (c.art === "umlaut" ? "regel" : "umlaut"));   // Abwechslung
   if (c.art === "besonders") pool = pool.concat(PROFI_MEHRZAHL_SCHWER.filter(x => !pool.some(p => p.w === x.w)));
-  const w = pickFresh(pool, used);
+  const mzArt = x => { const b = pMzBildung(x.w, x.m); return b.gleich ? "gleich" : (b.u ? "U" : "") + (b.dop ? "d" : "") + (b.suf == null ? "?" : b.suf); };
+  const w = pickFresh(pNachArt(pool, mzArt), used);
+  pAntwMerken(mzArt(w));
   const umgekehrt = c.art === "besonders" && Math.random() < 0.4;       // Stufe 3: die Mäuse – eine …?
   const richtig = umgekehrt ? w.w : w.m;
   let falsch;
@@ -957,6 +969,27 @@ const P_SV = { sein: "sein", bin: "sein", bist: "sein", ist: "sein", sind: "sein
 // Das Wort steht in einem ruhigen Satz – allein gesprochen klingt „traurig“ traurig und „müde“ müde
 const pWaWortSatz = (artId, w) => artId === "adj" ? `Das Wort „${w}“ sagt, wie jemand oder etwas ist.` : `Das Wort „${w}“ sagt, was jemand tut.`;
 const pWaNennen = w => `Das Wort heißt „${w}“.`;
+// Abwechslung: Welche Art von Antwort ist diesmal richtig? Nie dreimal hintereinander dieselbe,
+// und was in dieser Runde seltener dran war, kommt eher (der/die/das, Wortarten, Mehrzahl-Endungen)
+function pAbwechslung(kats) {
+  kats = [...new Set(kats)];
+  const h = G.pAntw && G.pAntw.game === G.game && G.taskNo > 0 ? G.pAntw.h : [];
+  G.pAntw = { game: G.game, h };
+  let ok = kats.filter(k => !(h.length >= 2 && h[h.length - 1] === k && h[h.length - 2] === k));
+  if (!ok.length) ok = kats;
+  const n = k => h.filter(x => x === k).length, min = Math.min(...ok.map(n));
+  const gew = ok.map(k => 1 / (1 + 3 * (n(k) - min)) * (h[h.length - 1] === k ? 0.5 : 1));
+  let r = Math.random() * gew.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < ok.length; i++) { r -= gew[i]; if (r <= 0) return ok[i]; }
+  return ok[ok.length - 1];
+}
+const pAntwMerken = k => { if (G.pAntw) G.pAntw.h.push(k); };
+// Pool nach Antwort-Art filtern (leer -> alles)
+function pNachArt(pool, artVon) {
+  const k = pAbwechslung(pool.map(artVon));
+  const f = pool.filter(x => artVon(x) === k);
+  return f.length ? f : pool;
+}
 // mehrere Sätze nacheinander, mit kurzer Pause dazwischen (gut verständlich)
 async function pSagFolge(t, teile, pause = 450) {
   for (let i = 0; i < teile.length; i++) {
@@ -970,14 +1003,14 @@ function taskWortart(t, used) {
   const c = G.cfg;
   let wort, artId, inhalt, frage, warum = "", satz = null;
   if (c.satz) {
-    const s = pickFresh(pMitW(PROFI_WORTART_SAETZE), used);
+    const s = pickFresh(pNachArt(pMitW(PROFI_WORTART_SAETZE), x => x.a), used);
     wort = s.w; artId = s.a; warum = pWaWarum(s); satz = s;
     let gesetzt = false;
     inhalt = `<div class="pcol"><div class="sentence">${s.t.split(" ").map(tok => { const k = tok.replace(/[.,!?]/g, "");
       if (!gesetzt && k === s.w) { gesetzt = true; return `<span class="pmark">${esc(k)}</span>${esc(tok.slice(k.length))}`; } return esc(tok); }).join(" ")}</div></div>`;
     frage = "Welche Wortart hat das markierte Wort?";
   } else {
-    artId = pick(["nomen", "verb", "adj"]);
+    artId = pAbwechslung(["nomen", "verb", "adj"]);
     const nomen = WORDS.filter(x => !/[- ]/.test(x.w)).map(x => ({ w: x.w })).concat(c.gross ? PROFI_NOMEN_BEGRIFFE.map(x => ({ w: x })) : []);
     wort = artId === "nomen" ? pickFresh(nomen, used).w
       : pickFresh((artId === "verb" ? PROFI_VERBEN : PROFI_ADJEKTIVE).map(x => ({ w: x })), used).w;
@@ -985,9 +1018,10 @@ function taskWortart(t, used) {
     frage = "Ist das ein Namenwort, ein Tunwort oder ein Wiewort?";
   }
   const art_ = PROFI_WORTARTEN.find(a => a.id === artId);
+  pAntwMerken(artId);
   return choiceTask(t, {
     content: inhalt,
-    bubble: esc(frage), letter: null, hintAt: 4,
+    bubble: esc(frage), letter: null, hintAt: 4, fest: true,
     options: PROFI_WORTARTEN.map(a => ({ html: `<div class="pico">${a.ico}</div><div>${a.name}</div><div class="pfach">${a.fach}</div><div class="pinfo">${a.info}</div>`,
       say: `${a.name}, ${a.fach}`, cls: "pwa", correct: a === art_ })),
     speak: () => !c.satz && !c.gross ? pSagFolge(t, [artId === "nomen" ? `${capFirst(wort)}.` : pWaNennen(wort), frage]) : say(frage),

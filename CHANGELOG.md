@@ -39,6 +39,13 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   - Einzahl – Mehrzahl: abwechslungsreichere falsche Formen, gemischte Wörter in Stufe 2 und 3.
   - Satz bauen: Symbole in manchen Lücken (Stufe 1 und 2).
   - Lückensatz: „Wir suchen hier den vierten Fall, den „Wen“-Fall.“
+- Vierte Rückmeldung (04.12.):
+  - Bestätigungs-Knopf ☑️ im ausgeschalteten Zustand wieder gut sichtbar.
+  - Satz bauen: unpassende Symbole bei „Bäcker“ und „Semmeln“ entfernt.
+  - Einzahl – Mehrzahl: keine erfundenen Umlaute mehr („Flugzeüge“), keine Formen wie „Kekss“ oder „Gartenn“,
+    keine echten anderen Wörter als falsche Antworten.
+  - Mehr Abwechslung: Bei der/die/das, Wortarten und Mehrzahl wechselt die richtige Antwort ab (nie dreimal
+    hintereinander gleich); in allen Lese-Profi-Übungen steht die Lösung nicht zweimal hintereinander an derselben Stelle.
 
 ## 4.7 – 29.11.2026
 
