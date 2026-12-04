@@ -218,6 +218,10 @@
         .forEach(x => { add(4, `Eine ${x.w}, mehrere …?`); add(4, `Mehrere ${x.m}.`); add(4, `Eine ${x.w}.`); });
       WORDS.filter(x => !x.pl && !/[- ]/.test(x.w)).concat(PROFI_ARTIKEL).forEach(x => add(4, `${x.g} ${x.w}.`));
       PROFI_LUECKEN.forEach(x => { if (x.h) add(3, x.h); if (x.h2) add(3, x.h2); });
+      // 04.12. (3): Wortarten – Wörter in ruhigen Sätzen, Erklärungen zu sein/werden
+      PROFI_VERBEN.forEach(w => { add(1, pWaNennen(w)); add(1, pWaErkl("verb", w, null)); });
+      PROFI_ADJEKTIVE.forEach(w => { add(1, pWaNennen(w)); add(1, pWaErkl("adj", w, null)); });
+      PROFI_WORTART_SAETZE.forEach(s => { const e = pWaErkl(s.a, s.w, s); if (e) add(1, e); });
       // 04.12. (2): Mehrzahl als Hilfe mit Artikel („die Hunde“)
       Object.values(PROFI_MEHRZAHL).concat(PROFI_MEHRZAHL_SCHWER.map(x => x.m)).forEach(m => add(4, `die ${m}.`));
       PROFI_STICKER.forEach(x => (x.r2 || []).concat(x.r3 || []).forEach(r => add(3, r)));

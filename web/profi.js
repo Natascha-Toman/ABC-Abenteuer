@@ -133,7 +133,15 @@ const P_MSG = {
   wortart: { tipp: "Tipp: Vor ein Nomen passt „der“, „die“ oder „das“. Ein Verb sagt, was man tut. Ein Adjektiv sagt, wie etwas ist.",
     davor: "Tipp: Schau, welches Wort davor steht. Steht ein Artikel davor, ist es ein Nomen.",
     nomen: "Du kannst einen Artikel davor setzen:", adj: "Du kannst fragen: Wie ist jemand oder etwas?", verb: "Du kannst fragen: Was tut jemand?",
-    frag: "Frag:", sein: "Auch „sein“ und „werden“ sind Verben. Sie sagen, wie oder was jemand ist oder wird." },
+    frag: "Frag:", sein: "Auch „sein“ und „werden“ sind Verben. Sie sagen, wie oder was jemand ist oder wird.",
+    // besondere Verben: man „tut“ dabei nichts – Probe: Man kann sie verändern wie jedes Verb
+    sv: {
+      sein: "„sein“ ist ein besonderes Verb. Man tut dabei nichts, aber es sagt, wie oder was jemand ist. Man kann es verändern wie jedes Verb: ich bin, du bist, er ist.",
+      werden: "„werden“ ist ein besonderes Verb. Es sagt, dass sich etwas verändert, zum Beispiel: Es wird dunkel. Man kann es verändern wie jedes Verb: ich werde, du wirst, er wird.",
+      bleiben: "„bleiben“ ist ein Verb. Es sagt, dass sich etwas nicht verändert, zum Beispiel: Ich bleibe zu Hause. Man kann es verändern: ich bleibe, du bleibst.",
+      heißen: "„heißen“ ist ein Verb. Man kann es verändern wie jedes Verb: ich heiße, du heißt, er heißt.",
+    },
+    kommtVon: { sein: "kommt von „sein“.", werden: "kommt von „werden“." } },
   // der, die, das: Wörter, deren Mehrzahl gleich aussieht (das Bärchen, die Bärchen)
   artikel: { auch: "Auch richtig, wenn du mehrere meinst:", einer: "Bei nur einem sagt man:", mehrere: "Bei mehreren sagt man:",
     regelDie: "Wörter auf „ung“, „heit“, „keit“ und „schaft“ haben immer den Artikel „die“.",
@@ -268,6 +276,15 @@ function taskLuecke(t, used) {
 // ---------------------------------------------------------------------
 const P_KLEIN = new Set(("der die das ein eine einen einem dem den ich du er sie es wir ihr im am in ins nach mit heute morgen gestern " +
   "jeden gerne gern auf vor unser unsere unserer meine mein meiner seiner seinen ihre ihrem zum zur bei aus von für über unter mir uns gemeinsam").split(" "));
+// Symbol zu einem Nomen im Satz (Hund 🐕, Kekse 🍪) – nur Wörter mit Bild; Namen und kleine Wörter bekommen keins
+function pSymbol(w, i) {
+  if (PROFI_SYMBOLE[w]) return PROFI_SYMBOLE[w];
+  if (!/^[A-ZÄÖÜ]/.test(w) || i === 0 && !WORDS.some(x => x.w === w)) return "";
+  const pl = Object.entries(PROFI_MEHRZAHL).find(([a, b]) => b === w);
+  const kand = [w, pl && pl[0], w.replace(/(en|n|e|s)$/, "")].filter(Boolean);
+  for (const k of kand) { const x = WORDS.find(y => y.w === k && y.e) || PROFI_STICKER.find(y => y.w === k); if (x) return x.e; }
+  return "";
+}
 function taskSatzbau(t, used) {
   return new Promise(resolve => {
     const c = G.cfg;
@@ -299,9 +316,12 @@ function taskSatzbau(t, used) {
     };
     const zeichne = () => {
       const n = vTok[0].length, art = naechsteArt();
+      const vz = passt(gelegt.map(x => x.k))[0], vt = vz ? vTok[vKey.indexOf(vz)] : vTok[0];
+      const sym = i => c.stufe < 3 ? pSymbol(String(vt[i] || "").replace(/[.,!?]/g, ""), i) : "";
       $("#pslots").innerHTML = Array.from({ length: n }, (_, i) => {
+        const bild = sym(i) ? `<span class="psym">${sym(i)}</span>` : "";
         if (i < gelegt.length) { let x = gelegt[i].shown; if (i === 0) x = capFirst(x); if (i === n - 1) x += ende; return `<div class="pslot filled">${esc(pCase(x))}</div>`; }
-        return i === gelegt.length ? `<div class="pslot next">${art ? `<span class="pwahint">${esc(pWaName(art))}</span>` : ""}</div>` : `<div class="pslot"></div>`;
+        return i === gelegt.length ? `<div class="pslot next">${bild}${art ? `<span class="pwahint">${esc(pWaName(art))}</span>` : ""}</div>` : `<div class="pslot">${bild}</div>`;
       }).join("");
       pPassend(stage);
     };
@@ -808,7 +828,7 @@ function taskArtikel(t, used) {
 // ---------------------------------------------------------------------
 function pUmlaut(x) {
   if (/au/.test(x)) return x.replace(/au(?=[^au]*$)/, "äu");
-  return x.replace(/([aou])(?=[^aou]*$)/, m => ({ a: "ä", o: "ö", u: "ü" }[m]));
+  return x.replace(/([aouAOU])(?=[^aouAOU]*$)/, m => ({ a: "ä", o: "ö", u: "ü", A: "Ä", O: "Ö", U: "Ü" }[m]));
 }
 // Art der Mehrzahlbildung: regel (-n, -en, -e, -s), umlaut (Umlaut oder -er), besonders (gleich bleibend …)
 function pMzArt(sg, pl) {
@@ -817,11 +837,23 @@ function pMzArt(sg, pl) {
   if (pl.startsWith(sg) && /^(n|en|e|s)$/.test(pl.slice(sg.length))) return "regel";
   return "besonders";
 }
+// Falsche Mehrzahl-Formen möglichst verschieden: andere Endungen, mit und ohne Umlaut gemischt
+// (nicht „Häuse, Häusen, Häuser“ – höchstens eine weitere Form mit Umlaut, wenn die Lösung einen hat)
 function pMzFalsch(b, richtig, n) {
-  const kand = /e$/.test(b) ? [b + "s", b + "r", b, pUmlaut(b) + "n", b + "ns"]
-    : /(el|er|en)$/.test(b) ? [b + "n", b + "s", b + "e", pUmlaut(b), b + "en"]
-    : [b + "e", b + "en", b + "n", b + "s", b + "er", pUmlaut(b) + "e", pUmlaut(b) + "er", b];
-  return shuffle([...new Set(kand)].filter(x => x !== richtig)).slice(0, n);
+  // Umlaut nur, wenn der Selbstlaut nicht am Wortende steht (nicht „Autö“)
+  const umlz = x => (x.match(/[äöüÄÖÜ]/g) || []).length, rU = umlz(richtig) > umlz(b);
+  const U = rU || /[aou][^aeiouäöü]+$/i.test(b) ? pUmlaut(b) : b, hatU = U !== b;
+  const sufs = /e$/.test(b) ? ["n", "s", "r", "", "ns"] : /(el|er|en)$/.test(b) ? ["n", "s", "e", "", "en"]
+    : /[aiouy]$/.test(b) ? ["s", "n", "en", ""] : ["e", "en", "er", "s", ""];
+  const lex = pLexikon(), stamm = rU ? U : b;
+  const rSuf = richtig.toLowerCase().startsWith(stamm.toLowerCase()) ? richtig.slice(stamm.length) : null;
+  const gut = x => x !== richtig && (x === b || !lex.has(x.toLowerCase()));
+  // gleiche Endung wie die Lösung, aber Umlaut anders (Hauser / Hünde) – dann verschiedene Endungen ohne Umlaut
+  const plain = [...new Set((rU && rSuf != null ? [b + rSuf] : []).concat(shuffle(sufs).map(x => b + x)))].filter(gut);
+  const uml = !hatU ? [] : [...new Set((!rU && rSuf != null ? [U + rSuf] : []).concat(shuffle(sufs).map(x => U + x)))].filter(gut);
+  const out = uml.slice(0, 1);                         // höchstens eine (weitere) Form mit Umlaut
+  for (const x of plain.concat(uml.slice(1))) { if (out.length >= n) break; if (!out.includes(x)) out.push(x); }
+  return shuffle(out);
 }
 // Tipp: Wie wird die Mehrzahl gebildet? (Endung, Umlaut) – einz: umgekehrt (Einzahl gesucht)
 const P_UML = [["äu", "au"], ["ä", "a"], ["ö", "o"], ["ü", "u"]];
@@ -868,6 +900,7 @@ function taskMehrzahl(t, used) {
   const c = G.cfg;
   const alle = WORDS.filter(x => PROFI_MEHRZAHL[x.w]).map(x => ({ w: x.w, g: x.g, e: x.e, m: PROFI_MEHRZAHL[x.w] }));
   let pool = alle.filter(x => pMzArt(x.w, x.m) === c.art);
+  if (c.art !== "regel" && Math.random() < 0.3) pool = alle.filter(x => pMzArt(x.w, x.m) === (c.art === "umlaut" ? "regel" : "umlaut"));   // Abwechslung
   if (c.art === "besonders") pool = pool.concat(PROFI_MEHRZAHL_SCHWER.filter(x => !pool.some(p => p.w === x.w)));
   const w = pickFresh(pool, used);
   const umgekehrt = c.art === "besonders" && Math.random() < 0.4;       // Stufe 3: die Mäuse – eine …?
@@ -912,9 +945,18 @@ function pWaErkl(artId, wort, s) {
     const g = PROFI_NOMEN_ARTIKEL[wort] || (WORDS.find(x => x.w === wort) || {}).g;
     return g ? `${M.nomen} ${g} ${wort}.` : "";
   }
-  if (s) return /^(sind|wird|ist|bin)$/.test(wort) ? M.sein : s.f ? `${M.frag} ${s.f}` : "";
-  return `${artId === "adj" ? M.adj : M.verb} ${capFirst(wort)}.`;
+  const sv = P_SV[wort.toLowerCase()];
+  if (s && sv && wort.toLowerCase() !== sv) return `„${wort}“ ${M.kommtVon[sv]} ${M.sv[sv]}`;   // „sind“ kommt von „sein“ …
+  if (sv) return M.sv[sv];
+  if (s) return s.f ? `${M.frag} ${s.f}` : "";
+  return pWaWortSatz(artId, wort);
 }
+// sein, werden, bleiben, heißen (auch gebeugt im Satz)
+const P_SV = { sein: "sein", bin: "sein", bist: "sein", ist: "sein", sind: "sein", seid: "sein", war: "sein", waren: "sein",
+  werden: "werden", werde: "werden", wirst: "werden", wird: "werden", wurde: "werden", bleiben: "bleiben", heißen: "heißen" };
+// Das Wort steht in einem ruhigen Satz – allein gesprochen klingt „traurig“ traurig und „müde“ müde
+const pWaWortSatz = (artId, w) => artId === "adj" ? `Das Wort „${w}“ sagt, wie jemand oder etwas ist.` : `Das Wort „${w}“ sagt, was jemand tut.`;
+const pWaNennen = w => `Das Wort heißt „${w}“.`;
 // mehrere Sätze nacheinander, mit kurzer Pause dazwischen (gut verständlich)
 async function pSagFolge(t, teile, pause = 450) {
   for (let i = 0; i < teile.length; i++) {
@@ -948,7 +990,7 @@ function taskWortart(t, used) {
     bubble: esc(frage), letter: null, hintAt: 4,
     options: PROFI_WORTARTEN.map(a => ({ html: `<div class="pico">${a.ico}</div><div>${a.name}</div><div class="pfach">${a.fach}</div><div class="pinfo">${a.info}</div>`,
       say: `${a.name}, ${a.fach}`, cls: "pwa", correct: a === art_ })),
-    speak: () => !c.satz && !c.gross ? pSagFolge(t, [`${capFirst(wort)}.`, frage]) : say(frage),
+    speak: () => !c.satz && !c.gross ? pSagFolge(t, [artId === "nomen" ? `${capFirst(wort)}.` : pWaNennen(wort), frage]) : say(frage),
     onWrong: (o, n) => n >= 2 ? (warum ? P_MSG.wortart.davor : P_MSG.wortart.tipp) : "Das stimmt nicht. Überleg noch einmal.",
     onRight: async () => { if (warum) { const m = $("#stage .prompt .pcol"); if (m) m.insertAdjacentHTML("beforeend", `<div class="pwarum">${esc(warum)}</div>`); }
       await say(`${pick(PRAISE)} Das ist ein ${art_.name}, also ein ${art_.fach}. ${pWaErkl(artId, wort, satz)}`); },

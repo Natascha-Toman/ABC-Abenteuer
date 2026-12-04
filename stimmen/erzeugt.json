@@ -33889,11 +33889,6 @@
 "text_orig": "Wen oder was soll ich dir geben?",
 "modell": "eleven_v4"
 },
-"satz/9c51b796bb": {
-"text": "Das ist der vierte Fall, der „Wen“-Fall.",
-"text_orig": "Das ist der vierte Fall, der „Wen“-Fall.",
-"modell": "eleven_v4"
-},
 "satz/4dc9285b02": {
 "text": "Der Zucker ist männlich.",
 "text_orig": "Der Zucker ist männlich.",
@@ -33917,11 +33912,6 @@
 "satz/4b3284986b": {
 "text": "Wer oder was schwimmt?",
 "text_orig": "Wer oder was schwimmt?",
-"modell": "eleven_v4"
-},
-"satz/c5c68ceffe": {
-"text": "Das ist der dritte Fall, der „Wem“-Fall.",
-"text_orig": "Das ist der dritte Fall, der „Wem“-Fall.",
 "modell": "eleven_v4"
 },
 "satz/6bd7fc9719": {
@@ -34192,11 +34182,6 @@
 "satz/7e6cc64a04": {
 "text": "Wessen Fahrrad ist rot?",
 "text_orig": "Wessen Fahrrad ist rot?",
-"modell": "eleven_v4"
-},
-"satz/4bcfcb256f": {
-"text": "Das ist der zweite Fall, der „Wessen“-Fall.",
-"text_orig": "Das ist der zweite Fall, der „Wessen“-Fall.",
 "modell": "eleven_v4"
 },
 "satz/cdf77a31a3": {
@@ -34970,13 +34955,8 @@
 "modell": "eleven_v4"
 },
 "satz/c50c374181": {
-"text": "„Mir“ hat drei Buchstaben:",
-"text_orig": "„Mir“ hat drei Buchstaben:",
-"modell": "eleven_v4"
-},
-"satz/259f23e9b9": {
-"text": "der dritte Fall, der „Wem“-Fall.",
-"text_orig": "der dritte Fall, der „Wem“-Fall.",
+"text": "„Mir“ hat drei Buchstaben.",
+"text_orig": "„Mir“ hat drei Buchstaben.",
 "modell": "eleven_v4"
 },
 "satz/1c3c46588d": {
@@ -35005,13 +34985,8 @@
 "modell": "eleven_v4"
 },
 "satz/41d2026590": {
-"text": "„Mich“ hat vier Buchstaben:",
-"text_orig": "„Mich“ hat vier Buchstaben:",
-"modell": "eleven_v4"
-},
-"satz/4b3a2d4454": {
-"text": "der vierte Fall, der „Wen“-Fall.",
-"text_orig": "der vierte Fall, der „Wen“-Fall.",
+"text": "„Mich“ hat vier Buchstaben.",
+"text_orig": "„Mich“ hat vier Buchstaben.",
 "modell": "eleven_v4"
 },
 "satz/11c105a4d0": {
@@ -35077,6 +35052,976 @@
 "satz/759cb8870f": {
 "text": "die Körbe.",
 "text_orig": "die Körbe.",
+"modell": "eleven_v4"
+},
+"satz/054a5ce887": {
+"text": "„sein“ ist ein besonderes Verb.",
+"text_orig": "„sein“ ist ein besonderes Verb.",
+"modell": "eleven_v4"
+},
+"satz/bf13810573": {
+"text": "Man tut dabei nichts, aber es sagt, wie oder was jemand ist.",
+"text_orig": "Man tut dabei nichts, aber es sagt, wie oder was jemand ist.",
+"modell": "eleven_v4"
+},
+"satz/146f32f5fa": {
+"text": "Man kann es verändern wie jedes Verb:",
+"text_orig": "Man kann es verändern wie jedes Verb:",
+"modell": "eleven_v4"
+},
+"satz/b73e007293": {
+"text": "ich bin, du bist, er ist.",
+"text_orig": "ich bin, du bist, er ist.",
+"modell": "eleven_v4"
+},
+"satz/f5a107baa5": {
+"text": "„werden“ ist ein besonderes Verb.",
+"text_orig": "„werden“ ist ein besonderes Verb.",
+"modell": "eleven_v4"
+},
+"satz/0604e969b5": {
+"text": "Es sagt, dass sich etwas verändert, zum Beispiel:",
+"text_orig": "Es sagt, dass sich etwas verändert, zum Beispiel:",
+"modell": "eleven_v4"
+},
+"satz/9f00ae4475": {
+"text": "Es wird dunkel.",
+"text_orig": "Es wird dunkel.",
+"modell": "eleven_v4"
+},
+"satz/d02cd9b7a6": {
+"text": "ich werde, du wirst, er wird.",
+"text_orig": "ich werde, du wirst, er wird.",
+"modell": "eleven_v4"
+},
+"satz/6e65ab6631": {
+"text": "„bleiben“ ist ein Verb.",
+"text_orig": "„bleiben“ ist ein Verb.",
+"modell": "eleven_v4"
+},
+"satz/342df2292f": {
+"text": "Es sagt, dass sich etwas nicht verändert, zum Beispiel:",
+"text_orig": "Es sagt, dass sich etwas nicht verändert, zum Beispiel:",
+"modell": "eleven_v4"
+},
+"satz/7e3a64626f": {
+"text": "Ich bleibe zu Hause.",
+"text_orig": "Ich bleibe zu Hause.",
+"modell": "eleven_v4"
+},
+"satz/e81d265c8d": {
+"text": "Man kann es verändern:",
+"text_orig": "Man kann es verändern:",
+"modell": "eleven_v4"
+},
+"satz/796242d443": {
+"text": "ich bleibe, du bleibst.",
+"text_orig": "ich bleibe, du bleibst.",
+"modell": "eleven_v4"
+},
+"satz/902a7854da": {
+"text": "„heißen“ ist ein Verb.",
+"text_orig": "„heißen“ ist ein Verb.",
+"modell": "eleven_v4"
+},
+"satz/04c59cb2d8": {
+"text": "ich heiße, du heißt, er heißt.",
+"text_orig": "ich heiße, du heißt, er heißt.",
+"modell": "eleven_v4"
+},
+"satz/202142aaa2": {
+"text": "kommt von „sein“.",
+"text_orig": "kommt von „sein“.",
+"modell": "eleven_v4"
+},
+"satz/382d133c5c": {
+"text": "kommt von „werden“.",
+"text_orig": "kommt von „werden“.",
+"modell": "eleven_v4"
+},
+"satz/e0e9c09988": {
+"text": "Das Wort heißt „laufen“.",
+"text_orig": "Das Wort heißt „laufen“.",
+"modell": "eleven_v4"
+},
+"satz/b7296897cc": {
+"text": "Das Wort „laufen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „laufen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/ab307f8e3f": {
+"text": "Das Wort heißt „springen“.",
+"text_orig": "Das Wort heißt „springen“.",
+"modell": "eleven_v4"
+},
+"satz/587f0f40b2": {
+"text": "Das Wort „springen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „springen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/2aeb9af698": {
+"text": "Das Wort heißt „lesen“.",
+"text_orig": "Das Wort heißt „lesen“.",
+"modell": "eleven_v4"
+},
+"satz/714b59f834": {
+"text": "Das Wort „lesen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „lesen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/4f10a5865c": {
+"text": "Das Wort heißt „schreiben“.",
+"text_orig": "Das Wort heißt „schreiben“.",
+"modell": "eleven_v4"
+},
+"satz/6b6e003a8b": {
+"text": "Das Wort „schreiben“ sagt, was jemand tut.",
+"text_orig": "Das Wort „schreiben“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/936f58a88b": {
+"text": "Das Wort heißt „malen“.",
+"text_orig": "Das Wort heißt „malen“.",
+"modell": "eleven_v4"
+},
+"satz/fd7ac369a0": {
+"text": "Das Wort „malen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „malen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/442505d23f": {
+"text": "Das Wort heißt „singen“.",
+"text_orig": "Das Wort heißt „singen“.",
+"modell": "eleven_v4"
+},
+"satz/9b8f5c5e2b": {
+"text": "Das Wort „singen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „singen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/b3cdda9583": {
+"text": "Das Wort heißt „tanzen“.",
+"text_orig": "Das Wort heißt „tanzen“.",
+"modell": "eleven_v4"
+},
+"satz/5eed3379e3": {
+"text": "Das Wort „tanzen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „tanzen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/ab05bb57ad": {
+"text": "Das Wort heißt „schwimmen“.",
+"text_orig": "Das Wort heißt „schwimmen“.",
+"modell": "eleven_v4"
+},
+"satz/38870b55d9": {
+"text": "Das Wort „schwimmen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „schwimmen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/846298b4f3": {
+"text": "Das Wort heißt „schlafen“.",
+"text_orig": "Das Wort heißt „schlafen“.",
+"modell": "eleven_v4"
+},
+"satz/be4499bc1e": {
+"text": "Das Wort „schlafen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „schlafen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/b4e91b40eb": {
+"text": "Das Wort heißt „essen“.",
+"text_orig": "Das Wort heißt „essen“.",
+"modell": "eleven_v4"
+},
+"satz/4bd160046b": {
+"text": "Das Wort „essen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „essen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/af0a030b86": {
+"text": "Das Wort heißt „trinken“.",
+"text_orig": "Das Wort heißt „trinken“.",
+"modell": "eleven_v4"
+},
+"satz/fdb52effa0": {
+"text": "Das Wort „trinken“ sagt, was jemand tut.",
+"text_orig": "Das Wort „trinken“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/827eebfd6f": {
+"text": "Das Wort heißt „spielen“.",
+"text_orig": "Das Wort heißt „spielen“.",
+"modell": "eleven_v4"
+},
+"satz/a5b546949b": {
+"text": "Das Wort „spielen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „spielen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/47fa85be77": {
+"text": "Das Wort heißt „lachen“.",
+"text_orig": "Das Wort heißt „lachen“.",
+"modell": "eleven_v4"
+},
+"satz/c0b12c7327": {
+"text": "Das Wort „lachen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „lachen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/86bfb279e0": {
+"text": "Das Wort heißt „weinen“.",
+"text_orig": "Das Wort heißt „weinen“.",
+"modell": "eleven_v4"
+},
+"satz/e21423afe1": {
+"text": "Das Wort „weinen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „weinen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/a79d21801f": {
+"text": "Das Wort heißt „rennen“.",
+"text_orig": "Das Wort heißt „rennen“.",
+"modell": "eleven_v4"
+},
+"satz/df808326a2": {
+"text": "Das Wort „rennen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „rennen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/34153d0916": {
+"text": "Das Wort heißt „kochen“.",
+"text_orig": "Das Wort heißt „kochen“.",
+"modell": "eleven_v4"
+},
+"satz/1103d98b8a": {
+"text": "Das Wort „kochen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „kochen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/a9e87b9bcc": {
+"text": "Das Wort heißt „backen“.",
+"text_orig": "Das Wort heißt „backen“.",
+"modell": "eleven_v4"
+},
+"satz/a97c930db6": {
+"text": "Das Wort „backen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „backen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/b138a2021d": {
+"text": "Das Wort heißt „bauen“.",
+"text_orig": "Das Wort heißt „bauen“.",
+"modell": "eleven_v4"
+},
+"satz/62d7afd2ef": {
+"text": "Das Wort „bauen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „bauen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/28ff8d0222": {
+"text": "Das Wort heißt „fahren“.",
+"text_orig": "Das Wort heißt „fahren“.",
+"modell": "eleven_v4"
+},
+"satz/20f2a8db87": {
+"text": "Das Wort „fahren“ sagt, was jemand tut.",
+"text_orig": "Das Wort „fahren“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/f62f6ca09f": {
+"text": "Das Wort heißt „fliegen“.",
+"text_orig": "Das Wort heißt „fliegen“.",
+"modell": "eleven_v4"
+},
+"satz/f4ff79b272": {
+"text": "Das Wort „fliegen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „fliegen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/68ae21915a": {
+"text": "Das Wort heißt „klettern“.",
+"text_orig": "Das Wort heißt „klettern“.",
+"modell": "eleven_v4"
+},
+"satz/7a954fe3dc": {
+"text": "Das Wort „klettern“ sagt, was jemand tut.",
+"text_orig": "Das Wort „klettern“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/de8649ad1f": {
+"text": "Das Wort heißt „rechnen“.",
+"text_orig": "Das Wort heißt „rechnen“.",
+"modell": "eleven_v4"
+},
+"satz/e03e868efb": {
+"text": "Das Wort „rechnen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „rechnen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/3616c537ae": {
+"text": "Das Wort heißt „turnen“.",
+"text_orig": "Das Wort heißt „turnen“.",
+"modell": "eleven_v4"
+},
+"satz/2324d11aaa": {
+"text": "Das Wort „turnen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „turnen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/a582451b5e": {
+"text": "Das Wort heißt „hüpfen“.",
+"text_orig": "Das Wort heißt „hüpfen“.",
+"modell": "eleven_v4"
+},
+"satz/f70e308b6f": {
+"text": "Das Wort „hüpfen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „hüpfen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/f59995839c": {
+"text": "Das Wort heißt „werfen“.",
+"text_orig": "Das Wort heißt „werfen“.",
+"modell": "eleven_v4"
+},
+"satz/84de7d0401": {
+"text": "Das Wort „werfen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „werfen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/1954d0b213": {
+"text": "Das Wort heißt „fangen“.",
+"text_orig": "Das Wort heißt „fangen“.",
+"modell": "eleven_v4"
+},
+"satz/483b01cf9d": {
+"text": "Das Wort „fangen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „fangen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/701ba7e098": {
+"text": "Das Wort heißt „waschen“.",
+"text_orig": "Das Wort heißt „waschen“.",
+"modell": "eleven_v4"
+},
+"satz/796db5ec51": {
+"text": "Das Wort „waschen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „waschen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/abcbc6f28d": {
+"text": "Das Wort heißt „putzen“.",
+"text_orig": "Das Wort heißt „putzen“.",
+"modell": "eleven_v4"
+},
+"satz/a11870e118": {
+"text": "Das Wort „putzen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „putzen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/6585f31191": {
+"text": "Das Wort heißt „rufen“.",
+"text_orig": "Das Wort heißt „rufen“.",
+"modell": "eleven_v4"
+},
+"satz/51c9c2a025": {
+"text": "Das Wort „rufen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „rufen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/f12067d06a": {
+"text": "Das Wort heißt „hören“.",
+"text_orig": "Das Wort heißt „hören“.",
+"modell": "eleven_v4"
+},
+"satz/282a222451": {
+"text": "Das Wort „hören“ sagt, was jemand tut.",
+"text_orig": "Das Wort „hören“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/95fa2bbdaf": {
+"text": "Das Wort heißt „sehen“.",
+"text_orig": "Das Wort heißt „sehen“.",
+"modell": "eleven_v4"
+},
+"satz/d2a3675fc9": {
+"text": "Das Wort „sehen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „sehen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/149708f715": {
+"text": "Das Wort heißt „riechen“.",
+"text_orig": "Das Wort heißt „riechen“.",
+"modell": "eleven_v4"
+},
+"satz/4aeb909c0d": {
+"text": "Das Wort „riechen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „riechen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/22ff339fa1": {
+"text": "Das Wort heißt „helfen“.",
+"text_orig": "Das Wort heißt „helfen“.",
+"modell": "eleven_v4"
+},
+"satz/309db964fc": {
+"text": "Das Wort „helfen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „helfen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/02cb5338d1": {
+"text": "Das Wort heißt „sitzen“.",
+"text_orig": "Das Wort heißt „sitzen“.",
+"modell": "eleven_v4"
+},
+"satz/cffe28be8c": {
+"text": "Das Wort „sitzen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „sitzen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/99a2f9d0c0": {
+"text": "Das Wort heißt „stehen“.",
+"text_orig": "Das Wort heißt „stehen“.",
+"modell": "eleven_v4"
+},
+"satz/a6ae25a6b1": {
+"text": "Das Wort „stehen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „stehen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/13c2ed8f40": {
+"text": "Das Wort heißt „liegen“.",
+"text_orig": "Das Wort heißt „liegen“.",
+"modell": "eleven_v4"
+},
+"satz/be071c8aac": {
+"text": "Das Wort „liegen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „liegen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/d0fd23c3b4": {
+"text": "Das Wort heißt „kaufen“.",
+"text_orig": "Das Wort heißt „kaufen“.",
+"modell": "eleven_v4"
+},
+"satz/f64d300d81": {
+"text": "Das Wort „kaufen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „kaufen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/83705477e5": {
+"text": "Das Wort heißt „lernen“.",
+"text_orig": "Das Wort heißt „lernen“.",
+"modell": "eleven_v4"
+},
+"satz/baa7fd5c47": {
+"text": "Das Wort „lernen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „lernen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/1c6b2610f8": {
+"text": "Das Wort heißt „träumen“.",
+"text_orig": "Das Wort heißt „träumen“.",
+"modell": "eleven_v4"
+},
+"satz/673bd738e6": {
+"text": "Das Wort „träumen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „träumen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/8610a38334": {
+"text": "Das Wort heißt „sein“.",
+"text_orig": "Das Wort heißt „sein“.",
+"modell": "eleven_v4"
+},
+"satz/6d4f8faf2f": {
+"text": "Das Wort heißt „werden“.",
+"text_orig": "Das Wort heißt „werden“.",
+"modell": "eleven_v4"
+},
+"satz/32e1f3ff23": {
+"text": "Das Wort heißt „bleiben“.",
+"text_orig": "Das Wort heißt „bleiben“.",
+"modell": "eleven_v4"
+},
+"satz/1bac034c34": {
+"text": "Das Wort heißt „heißen“.",
+"text_orig": "Das Wort heißt „heißen“.",
+"modell": "eleven_v4"
+},
+"satz/52b70f571a": {
+"text": "Das Wort heißt „wachsen“.",
+"text_orig": "Das Wort heißt „wachsen“.",
+"modell": "eleven_v4"
+},
+"satz/97c97049d0": {
+"text": "Das Wort „wachsen“ sagt, was jemand tut.",
+"text_orig": "Das Wort „wachsen“ sagt, was jemand tut.",
+"modell": "eleven_v4"
+},
+"satz/cd601c2271": {
+"text": "Das Wort heißt „groß“.",
+"text_orig": "Das Wort heißt „groß“.",
+"modell": "eleven_v4"
+},
+"satz/2724edce63": {
+"text": "Das Wort „groß“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „groß“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/cdedf815b5": {
+"text": "Das Wort heißt „klein“.",
+"text_orig": "Das Wort heißt „klein“.",
+"modell": "eleven_v4"
+},
+"satz/27d51f2be7": {
+"text": "Das Wort „klein“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „klein“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/095adec2e9": {
+"text": "Das Wort heißt „rot“.",
+"text_orig": "Das Wort heißt „rot“.",
+"modell": "eleven_v4"
+},
+"satz/6a17500889": {
+"text": "Das Wort „rot“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „rot“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/fe9cf3937d": {
+"text": "Das Wort heißt „blau“.",
+"text_orig": "Das Wort heißt „blau“.",
+"modell": "eleven_v4"
+},
+"satz/2e5d9b256c": {
+"text": "Das Wort „blau“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „blau“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/093968baca": {
+"text": "Das Wort heißt „grün“.",
+"text_orig": "Das Wort heißt „grün“.",
+"modell": "eleven_v4"
+},
+"satz/1d9159e27e": {
+"text": "Das Wort „grün“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „grün“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/0533b9422c": {
+"text": "Das Wort heißt „gelb“.",
+"text_orig": "Das Wort heißt „gelb“.",
+"modell": "eleven_v4"
+},
+"satz/c0c6daacee": {
+"text": "Das Wort „gelb“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „gelb“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/d32b07c9c2": {
+"text": "Das Wort heißt „schnell“.",
+"text_orig": "Das Wort heißt „schnell“.",
+"modell": "eleven_v4"
+},
+"satz/0dbf5c39e8": {
+"text": "Das Wort „schnell“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „schnell“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/c40e854f6a": {
+"text": "Das Wort heißt „langsam“.",
+"text_orig": "Das Wort heißt „langsam“.",
+"modell": "eleven_v4"
+},
+"satz/64430a4413": {
+"text": "Das Wort „langsam“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „langsam“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/d228e9b19c": {
+"text": "Das Wort heißt „laut“.",
+"text_orig": "Das Wort heißt „laut“.",
+"modell": "eleven_v4"
+},
+"satz/b5c870d511": {
+"text": "Das Wort „laut“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „laut“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/7360d7f2b0": {
+"text": "Das Wort heißt „leise“.",
+"text_orig": "Das Wort heißt „leise“.",
+"modell": "eleven_v4"
+},
+"satz/f497a10885": {
+"text": "Das Wort „leise“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „leise“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/4cbf854fdc": {
+"text": "Das Wort heißt „warm“.",
+"text_orig": "Das Wort heißt „warm“.",
+"modell": "eleven_v4"
+},
+"satz/cd6e992dc1": {
+"text": "Das Wort „warm“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „warm“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/3c530d8b9e": {
+"text": "Das Wort heißt „kalt“.",
+"text_orig": "Das Wort heißt „kalt“.",
+"modell": "eleven_v4"
+},
+"satz/b07ba02a26": {
+"text": "Das Wort „kalt“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „kalt“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/2b18a1e89e": {
+"text": "Das Wort heißt „heiß“.",
+"text_orig": "Das Wort heißt „heiß“.",
+"modell": "eleven_v4"
+},
+"satz/fcbfc77106": {
+"text": "Das Wort „heiß“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „heiß“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/551eb405ee": {
+"text": "Das Wort heißt „nass“.",
+"text_orig": "Das Wort heißt „nass“.",
+"modell": "eleven_v4"
+},
+"satz/1000fcf678": {
+"text": "Das Wort „nass“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „nass“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/5f3b54ac84": {
+"text": "Das Wort heißt „trocken“.",
+"text_orig": "Das Wort heißt „trocken“.",
+"modell": "eleven_v4"
+},
+"satz/4716588856": {
+"text": "Das Wort „trocken“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „trocken“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/6d15cd003e": {
+"text": "Das Wort heißt „dick“.",
+"text_orig": "Das Wort heißt „dick“.",
+"modell": "eleven_v4"
+},
+"satz/7389b1ced9": {
+"text": "Das Wort „dick“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „dick“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/45a7db3ba2": {
+"text": "Das Wort heißt „dünn“.",
+"text_orig": "Das Wort heißt „dünn“.",
+"modell": "eleven_v4"
+},
+"satz/d68bfb3cd4": {
+"text": "Das Wort „dünn“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „dünn“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/3ac8befd5c": {
+"text": "Das Wort heißt „lang“.",
+"text_orig": "Das Wort heißt „lang“.",
+"modell": "eleven_v4"
+},
+"satz/86634ebf8f": {
+"text": "Das Wort „lang“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „lang“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/613be9475c": {
+"text": "Das Wort heißt „kurz“.",
+"text_orig": "Das Wort heißt „kurz“.",
+"modell": "eleven_v4"
+},
+"satz/d0027b5000": {
+"text": "Das Wort „kurz“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „kurz“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/f19f3e1f43": {
+"text": "Das Wort heißt „hell“.",
+"text_orig": "Das Wort heißt „hell“.",
+"modell": "eleven_v4"
+},
+"satz/8a0e53f80f": {
+"text": "Das Wort „hell“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „hell“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/d67dac3a2b": {
+"text": "Das Wort heißt „dunkel“.",
+"text_orig": "Das Wort heißt „dunkel“.",
+"modell": "eleven_v4"
+},
+"satz/844a0ee5c7": {
+"text": "Das Wort „dunkel“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „dunkel“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/3a09d8756c": {
+"text": "Das Wort heißt „weich“.",
+"text_orig": "Das Wort heißt „weich“.",
+"modell": "eleven_v4"
+},
+"satz/2542278a8c": {
+"text": "Das Wort „weich“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „weich“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/1fcf6d5bdc": {
+"text": "Das Wort heißt „hart“.",
+"text_orig": "Das Wort heißt „hart“.",
+"modell": "eleven_v4"
+},
+"satz/f6d0ab3fd1": {
+"text": "Das Wort „hart“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „hart“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/9a9e27ce09": {
+"text": "Das Wort heißt „süß“.",
+"text_orig": "Das Wort heißt „süß“.",
+"modell": "eleven_v4"
+},
+"satz/113bffa5c8": {
+"text": "Das Wort „süß“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „süß“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/dc94900ba0": {
+"text": "Das Wort heißt „sauer“.",
+"text_orig": "Das Wort heißt „sauer“.",
+"modell": "eleven_v4"
+},
+"satz/38fa8f2bdd": {
+"text": "Das Wort „sauer“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „sauer“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/ac72781969": {
+"text": "Das Wort heißt „alt“.",
+"text_orig": "Das Wort heißt „alt“.",
+"modell": "eleven_v4"
+},
+"satz/485a7613b1": {
+"text": "Das Wort „alt“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „alt“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/4e11eb74e2": {
+"text": "Das Wort heißt „neu“.",
+"text_orig": "Das Wort heißt „neu“.",
+"modell": "eleven_v4"
+},
+"satz/36174e532b": {
+"text": "Das Wort „neu“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „neu“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/2cdde3d65d": {
+"text": "Das Wort heißt „jung“.",
+"text_orig": "Das Wort heißt „jung“.",
+"modell": "eleven_v4"
+},
+"satz/bc385730b5": {
+"text": "Das Wort „jung“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „jung“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/66ae4be648": {
+"text": "Das Wort heißt „müde“.",
+"text_orig": "Das Wort heißt „müde“.",
+"modell": "eleven_v4"
+},
+"satz/d28a6f1892": {
+"text": "Das Wort „müde“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „müde“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/2f28d883c8": {
+"text": "Das Wort heißt „lustig“.",
+"text_orig": "Das Wort heißt „lustig“.",
+"modell": "eleven_v4"
+},
+"satz/2c3abb1391": {
+"text": "Das Wort „lustig“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „lustig“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/26a92c5f5b": {
+"text": "Das Wort heißt „traurig“.",
+"text_orig": "Das Wort heißt „traurig“.",
+"modell": "eleven_v4"
+},
+"satz/b7c8cbc026": {
+"text": "Das Wort „traurig“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „traurig“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/89b8547b66": {
+"text": "Das Wort heißt „fröhlich“.",
+"text_orig": "Das Wort heißt „fröhlich“.",
+"modell": "eleven_v4"
+},
+"satz/2a1ef3d118": {
+"text": "Das Wort „fröhlich“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „fröhlich“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/0a271fe4d1": {
+"text": "Das Wort heißt „schön“.",
+"text_orig": "Das Wort heißt „schön“.",
+"modell": "eleven_v4"
+},
+"satz/c42deed077": {
+"text": "Das Wort „schön“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „schön“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/3ca785bad9": {
+"text": "Das Wort heißt „leicht“.",
+"text_orig": "Das Wort heißt „leicht“.",
+"modell": "eleven_v4"
+},
+"satz/a3d9c94ee6": {
+"text": "Das Wort „leicht“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „leicht“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/8e91445112": {
+"text": "Das Wort heißt „schwer“.",
+"text_orig": "Das Wort heißt „schwer“.",
+"modell": "eleven_v4"
+},
+"satz/8cc49b9ad8": {
+"text": "Das Wort „schwer“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „schwer“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/20fc56e0fc": {
+"text": "Das Wort heißt „rund“.",
+"text_orig": "Das Wort heißt „rund“.",
+"modell": "eleven_v4"
+},
+"satz/29dfcb3c75": {
+"text": "Das Wort „rund“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „rund“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/d5d3f577f0": {
+"text": "Das Wort heißt „spitz“.",
+"text_orig": "Das Wort heißt „spitz“.",
+"modell": "eleven_v4"
+},
+"satz/4d84a19dd4": {
+"text": "Das Wort „spitz“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „spitz“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/cc9e0fd359": {
+"text": "Das Wort heißt „sauber“.",
+"text_orig": "Das Wort heißt „sauber“.",
+"modell": "eleven_v4"
+},
+"satz/042d4fac7b": {
+"text": "Das Wort „sauber“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „sauber“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/a9681bca58": {
+"text": "Das Wort heißt „frisch“.",
+"text_orig": "Das Wort heißt „frisch“.",
+"modell": "eleven_v4"
+},
+"satz/17a66c8ddf": {
+"text": "Das Wort „frisch“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „frisch“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/3fb3fb6f8d": {
+"text": "Das Wort heißt „stark“.",
+"text_orig": "Das Wort heißt „stark“.",
+"modell": "eleven_v4"
+},
+"satz/a72516033e": {
+"text": "Das Wort „stark“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „stark“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/23eac9f303": {
+"text": "Das Wort heißt „mutig“.",
+"text_orig": "Das Wort heißt „mutig“.",
+"modell": "eleven_v4"
+},
+"satz/df49dd85a2": {
+"text": "Das Wort „mutig“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „mutig“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/c41080c17a": {
+"text": "Das Wort heißt „freundlich“.",
+"text_orig": "Das Wort heißt „freundlich“.",
+"modell": "eleven_v4"
+},
+"satz/11ed8be0b3": {
+"text": "Das Wort „freundlich“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „freundlich“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/30a03c6454": {
+"text": "Das Wort heißt „ängstlich“.",
+"text_orig": "Das Wort heißt „ängstlich“.",
+"modell": "eleven_v4"
+},
+"satz/32b22870c0": {
+"text": "Das Wort „ängstlich“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „ängstlich“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/a17ea7cfe1": {
+"text": "Das Wort heißt „wütend“.",
+"text_orig": "Das Wort heißt „wütend“.",
+"modell": "eleven_v4"
+},
+"satz/fb7df99f3e": {
+"text": "Das Wort „wütend“ sagt, wie jemand oder etwas ist.",
+"text_orig": "Das Wort „wütend“ sagt, wie jemand oder etwas ist.",
+"modell": "eleven_v4"
+},
+"satz/911fc72e5c": {
+"text": "„sind“ kommt von „sein“.",
+"text_orig": "„sind“ kommt von „sein“.",
+"modell": "eleven_v4"
+},
+"satz/ebdc85fbf6": {
+"text": "„wird“ kommt von „werden“.",
+"text_orig": "„wird“ kommt von „werden“.",
+"modell": "eleven_v4"
+},
+"satz/f1049ba648": {
+"text": "Wir suchen hier den dritten Fall, den „Wem“-Fall.",
+"text_orig": "Wir suchen hier den dritten Fall, den „Wem“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/3ffd068c3b": {
+"text": "Wir suchen hier den vierten Fall, den „Wen“-Fall.",
+"text_orig": "Wir suchen hier den vierten Fall, den „Wen“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/2c9c80e88a": {
+"text": "Wir suchen hier den zweiten Fall, den „Wessen“-Fall.",
+"text_orig": "Wir suchen hier den zweiten Fall, den „Wessen“-Fall.",
 "modell": "eleven_v4"
 }
 }

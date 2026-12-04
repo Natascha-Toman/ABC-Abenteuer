@@ -33,6 +33,12 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   - Richtig geschrieben?: Emil erklärt die Regel zur gewählten falschen Schreibweise.
   - Diktat: Stufe 1–2 ohne Markierung; Stufe 3 zeigt und nennt alle Fehler auf einmal.
   - Lückensatz: erst eine kurze Frage, beim nächsten Fehler kurz der Fall; „ge“-Tipps, die wirklich helfen.
+- Dritte Rückmeldung (04.12.):
+  - Wortarten: Verben und Adjektive in ruhigen Sätzen (nicht mehr „traurig“ traurig gesprochen); „sein“, „werden“,
+    „bleiben“, „heißen“ ausführlicher erklärt.
+  - Einzahl – Mehrzahl: abwechslungsreichere falsche Formen, gemischte Wörter in Stufe 2 und 3.
+  - Satz bauen: Symbole in manchen Lücken (Stufe 1 und 2).
+  - Lückensatz: „Wir suchen hier den vierten Fall, den „Wen“-Fall.“
 
 ## 4.7 – 29.11.2026
 
