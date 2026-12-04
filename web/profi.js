@@ -319,7 +319,7 @@ function taskSatzbau(t, used) {
       const vz = passt(gelegt.map(x => x.k))[0], vt = vz ? vTok[vKey.indexOf(vz)] : vTok[0];
       const sym = i => c.stufe < 3 ? pSymbol(String(vt[i] || "").replace(/[.,!?]/g, ""), i) : "";
       $("#pslots").innerHTML = Array.from({ length: n }, (_, i) => {
-        const bild = sym(i) ? `<span class="psym">${sym(i)}</span>` : "";
+        const bild = sym(i) ? `<span class="psym${/\p{Extended_Pictographic}.*\p{Extended_Pictographic}/u.test(sym(i).replace(/‍\p{Extended_Pictographic}/gu, "")) ? " zwei" : ""}">${sym(i)}</span>` : "";   // Zoo 🦒🦓: zwei Bilder kleiner
         if (i < gelegt.length) { let x = gelegt[i].shown; if (i === 0) x = capFirst(x); if (i === n - 1) x += ende; return `<div class="pslot filled">${esc(pCase(x))}</div>`; }
         return i === gelegt.length ? `<div class="pslot next">${bild}${art ? `<span class="pwahint">${esc(pWaName(art))}</span>` : ""}</div>` : `<div class="pslot">${bild}</div>`;
       }).join("");

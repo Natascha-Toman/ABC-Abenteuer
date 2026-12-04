@@ -546,7 +546,7 @@ const PROFI_NOMEN_ARTIKEL = { Freude: "die", Angst: "die", Liebe: "die", Mut: "d
 // Satz bauen: Symbole für Nomen in den Lücken (Stufe 1 und 2) – zusätzlich zu den Wörtern mit Bild
 const PROFI_SYMBOLE = { Ball: "⚽", Baby: "👶", Bild: "🖼️", Garten: "🏡", Geschichte: "📖", Kakao: "☕", Kekse: "🍪",
   Kinder: "🧒", Mama: "👩", Papa: "👨", Obst: "🍇", Schal: "🧣", Schneemann: "⛄", Schule: "🏫", Schwester: "👧", Schwimmbad: "🏊",
-  Sofa: "🛋️", Stadt: "🏙️", Supermarkt: "🛒", Suppe: "🍲", Winter: "❄️", Zeitung: "📰", Zoo: "🦁", Abend: "🌙",
+  Sofa: "🛋️", Stadt: "🏙️", Supermarkt: "🛒", Suppe: "🍲", Winter: "❄️", Zeitung: "📰", Zoo: "🦒🦓", Abend: "🌙", Morgen: "🌅", Freund: "🧑‍🤝‍🧑", tanzt: "💃",
   Oma: "👵", Opa: "👴" };
 const PROFI_WORTARTEN = [
   { id: "nomen", name: "Namenwort", fach: "Nomen", info: "Menschen, Tiere, Dinge – mit Artikel: der, die, das", ico: "🏷️" },

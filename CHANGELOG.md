@@ -41,7 +41,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   - Lückensatz: „Wir suchen hier den vierten Fall, den „Wen“-Fall.“
 - Vierte Rückmeldung (04.12.):
   - Bestätigungs-Knopf ☑️ im ausgeschalteten Zustand wieder gut sichtbar.
-  - Satz bauen: unpassende Symbole bei „Bäcker“ und „Semmeln“ entfernt.
+  - Satz bauen: unpassende Symbole bei „Bäcker“ und „Semmeln“ entfernt; in Stufe 1 und 2 hat jeder Satz mindestens ein
+    Symbol (z. B. 💃 bei „tanzt“, 🌅 bei „Morgen“); Zoo als 🦒🦓 statt Löwe.
   - Einzahl – Mehrzahl: keine erfundenen Umlaute mehr („Flugzeüge“), keine Formen wie „Kekss“ oder „Gartenn“,
     keine echten anderen Wörter als falsche Antworten.
   - Mehr Abwechslung: Bei der/die/das, Wortarten und Mehrzahl wechselt die richtige Antwort ab (nie dreimal
