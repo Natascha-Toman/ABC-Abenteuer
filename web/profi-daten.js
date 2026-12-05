@@ -695,7 +695,7 @@ const PROFI_STICKER = [
   { e: "🦊", w: "Fuchs", g: "der", r: ["Ich lebe im Wald.", "Mein Fell ist rot und mein Schwanz ist buschig.", "In Geschichten bin ich oft sehr schlau."],
     k: "tier", r2: ["Ich wohne in einem Bau unter der Erde.", "Ich schleiche nachts zum Hühnerstall.", "Meine Ohren sind spitz."],
     r3: ["Ich sehe ein bisschen aus wie ein Hund, aber ich lebe wild.", "Die Hühner mögen mich gar nicht.", "Man sagt, ich bin schlau und listig."] },
-  { e: "🦉", w: "Eule", g: "die", r: ["Ich bin ein Vogel.", "Ich bin vor allem in der Nacht wach.", "Ich habe große runde Augen und rufe nachts: Schu-huu!"],
+  { e: "🦉", w: "Eule", g: "die", r: ["Ich bin ein Vogel.", "Ich bin vor allem in der Nacht wach.", "Ich habe große runde Augen und weiche Federn."],
     k: "vogel", r2: ["Ich kann meinen Kopf fast ganz herumdrehen.", "Ich fliege ganz leise.", "Am Tag schlafe ich in einem Baum."],
     r3: ["Man sagt, ich bin sehr klug.", "Ich jage Mäuse, aber ich bin keine Katze.", "Emil ist einer von uns."] },
   { e: "🐝", w: "Biene", g: "die", r: ["Ich habe Flügel und sechs Beine.", "Ich fliege von Blüte zu Blüte.", "Ich mache Honig."],

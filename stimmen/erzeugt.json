@@ -33814,11 +33814,6 @@
 "text_orig": "Das ist auch ein Zahlwort, aber hier passt ein anderes Zahlwort.",
 "modell": "eleven_v4"
 },
-"satz/2f74ee4f73": {
-"text": "Ich habe große runde Augen und rufe nachts:",
-"text_orig": "Ich habe große runde Augen und rufe nachts:",
-"modell": "eleven_v4"
-},
 "satz/48699e0290": {
 "text": "Ich lebe im Garten und im Wald.",
 "text_orig": "Ich lebe im Garten und im Wald.",
@@ -36009,11 +36004,6 @@
 "text_orig": "Wir suchen hier den zweiten Fall, den „Wessen“-Fall.",
 "modell": "eleven_v4"
 },
-"satz/552be566b8": {
-"text": "Schu-huu!",
-"text_orig": "Schu-huu!",
-"modell": "eleven_v4"
-},
 "satz/a96e74e4fc": {
 "text": "Ich habe Flügel und sechs Beine.",
 "text_orig": "Ich habe Flügel und sechs Beine.",
@@ -36022,6 +36012,11 @@
 "satz/d412e45c9c": {
 "text": "Manchmal rutsche ich auf dem Bauch.",
 "text_orig": "Manchmal rutsche ich auf dem Bauch.",
+"modell": "eleven_v4"
+},
+"satz/4dd9239c60": {
+"text": "Ich habe große runde Augen und weiche Federn.",
+"text_orig": "Ich habe große runde Augen und weiche Federn.",
 "modell": "eleven_v4"
 }
 }

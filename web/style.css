@@ -850,3 +850,6 @@ body.unten.lens.eye-paused .screen.active .topbar, body.unten.lens.eye-paused #t
 body.unten .gaze.okbtn { bottom: calc(18 * var(--u)); }
 body.unten #stickerView { inset: 0 0 calc(16 * var(--u)) 0; }
 body.unten .badge, body.unten #badgeOff { bottom: auto; top: calc(.6 * var(--u)); }
+/* Knopfleiste unten: Emil (mit Frage) steht unter den Antworten, nahe der Leiste */
+body.unten #game .stage > .prompt { order: 99; }
+body.unten #stage.mitok > .prompt { padding-right: calc(16 * var(--w)); }   /* Platz für ✔️ OK rechts neben Emil */

@@ -6,15 +6,17 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 4.9 – 05.12.2026
 
 **Neu**
-- Einstellung „Knöpfe unten statt oben“ (Darstellung): Die Knopfleiste steht unten – in beiden Spielbereichen und in
-  der Mitteil-Tafel, mit Lupe (Knöpfe vergrößern sich nach oben) und im dunklen Modus.
+- Einstellung „Knopfleiste unten“ (Darstellung): Die Knopfleiste steht unten – in beiden Spielbereichen und in
+  der Mitteil-Tafel, mit Lupe (Knöpfe vergrößern sich nach oben) und im dunklen Modus. In den Spielen stehen die
+  Antworten dann oben und Emil mit der Frage darunter.
+- Die Einstellung „Lupe für die Knopfleiste“ gilt für die Leiste oben wie unten.
   Oben bleibt ein schmaler Streifen frei: Dort stehen im Menü „ABC-Abenteuer / Lese-Profi“ und die Einstellungen,
   und der Pause-Hinweis verdeckt nichts.
 
 **Verbessert**
 - Beim Start ist der Ton immer an, auch wenn er beim letzten Mal ausgeschaltet wurde.
-- Sticker-Rätsel: Emil liest die Rätsel in allen drei Stufen vor. Die Eule ruft „Schu-huu!“ (vorher klang es wie
-  „Schuh“). Biene: „Ich habe Flügel und sechs Beine.“ Pinguin (Stufe 2) ohne „Paddel“: „Ich watschle über das Eis.
+- Sticker-Rätsel: Emil liest die Rätsel in allen drei Stufen vor. Eulen-Rätsel ohne Ruf (er klang wie
+  „Schuh“): „Ich habe große runde Augen und weiche Federn.“ Biene: „Ich habe Flügel und sechs Beine.“ Pinguin (Stufe 2) ohne „Paddel“: „Ich watschle über das Eis.
   Manchmal rutsche ich auf dem Bauch.“
 
 ## 4.8 – 04.12.2026
