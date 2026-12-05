@@ -31184,11 +31184,6 @@
 "text_orig": "Ich gehe jeden Tag mit meiner Familie spazieren.",
 "modell": "eleven_v4"
 },
-"satz/32bc79080d": {
-"text": "Wenn ich mich freue, wedle ich.",
-"text_orig": "Wenn ich mich freue, wedle ich.",
-"modell": "eleven_v4"
-},
 "satz/df776f945a": {
 "text": "Ich bin keine Katze, aber ich lebe auch oft bei Menschen.",
 "text_orig": "Ich bin keine Katze, aber ich lebe auch oft bei Menschen.",
@@ -36017,6 +36012,11 @@
 "satz/4dd9239c60": {
 "text": "Ich habe große runde Augen und weiche Federn.",
 "text_orig": "Ich habe große runde Augen und weiche Federn.",
+"modell": "eleven_v4"
+},
+"satz/4161f28440": {
+"text": "Wenn ich mich freue, wedle ich mit dem Schwanz.",
+"text_orig": "Wenn ich mich freue, wedle ich mit dem Schwanz.",
 "modell": "eleven_v4"
 }
 }

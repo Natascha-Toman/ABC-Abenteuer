@@ -666,7 +666,7 @@ const PROFI_LAUTE = [
 // ---------------------------------------------------------------------
 const PROFI_STICKER = [
   { e: "🐶", w: "Hund", g: "der", r: ["Ich bin ein Haustier.", "Ich habe vier Beine und einen Schwanz.", "Ich belle, wenn jemand an der Tür läutet."],
-    k: "tier", r2: ["Ich bin der beste Freund vieler Menschen.", "Ich gehe jeden Tag mit meiner Familie spazieren.", "Wenn ich mich freue, wedle ich."],
+    k: "tier", r2: ["Ich bin der beste Freund vieler Menschen.", "Ich gehe jeden Tag mit meiner Familie spazieren.", "Wenn ich mich freue, wedle ich mit dem Schwanz."],
     r3: ["Ich bin keine Katze, aber ich lebe auch oft bei Menschen.", "Ich passe auf das Haus auf.", "Manche von uns führen blinde Menschen über die Straße."] },
   { e: "🐱", w: "Katze", g: "die", r: ["Ich lebe gern bei Menschen.", "Ich habe ein weiches Fell und lange Schnurrhaare.", "Ich fange Mäuse und sage miau."],
     k: "tier", r2: ["Ich putze mich mit meiner Zunge.", "Ich klettere gern auf Bäume.", "Wenn ich zufrieden bin, schnurre ich."],
