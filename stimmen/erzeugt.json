@@ -29464,11 +29464,6 @@
 "text_orig": "Ich bin vor allem in der Nacht wach.",
 "modell": "eleven_v4"
 },
-"satz/682ae7d851": {
-"text": "Ich habe sechs Beine und Flügel.",
-"text_orig": "Ich habe sechs Beine und Flügel.",
-"modell": "eleven_v4"
-},
 "satz/08a7e22ffc": {
 "text": "Ich fliege von Blüte zu Blüte.",
 "text_orig": "Ich fliege von Blüte zu Blüte.",
@@ -31362,11 +31357,6 @@
 "satz/dd509dd100": {
 "text": "Ich sehe aus, als ob ich einen Anzug trage.",
 "text_orig": "Ich sehe aus, als ob ich einen Anzug trage.",
-"modell": "eleven_v4"
-},
-"satz/02e02aac21": {
-"text": "Meine Flügel sind wie Paddel.",
-"text_orig": "Meine Flügel sind wie Paddel.",
 "modell": "eleven_v4"
 },
 "satz/1d51d0e484": {
@@ -33829,11 +33819,6 @@
 "text_orig": "Ich habe große runde Augen und rufe nachts:",
 "modell": "eleven_v4"
 },
-"satz/a0c40437ae": {
-"text": "Schuhu!",
-"text_orig": "Schuhu!",
-"modell": "eleven_v4"
-},
 "satz/48699e0290": {
 "text": "Ich lebe im Garten und im Wald.",
 "text_orig": "Ich lebe im Garten und im Wald.",
@@ -36022,6 +36007,21 @@
 "satz/2c9c80e88a": {
 "text": "Wir suchen hier den zweiten Fall, den „Wessen“-Fall.",
 "text_orig": "Wir suchen hier den zweiten Fall, den „Wessen“-Fall.",
+"modell": "eleven_v4"
+},
+"satz/552be566b8": {
+"text": "Schu-huu!",
+"text_orig": "Schu-huu!",
+"modell": "eleven_v4"
+},
+"satz/a96e74e4fc": {
+"text": "Ich habe Flügel und sechs Beine.",
+"text_orig": "Ich habe Flügel und sechs Beine.",
+"modell": "eleven_v4"
+},
+"satz/d412e45c9c": {
+"text": "Manchmal rutsche ich auf dem Bauch.",
+"text_orig": "Manchmal rutsche ich auf dem Bauch.",
 "modell": "eleven_v4"
 }
 }

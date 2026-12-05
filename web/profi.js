@@ -41,7 +41,7 @@ const PROFI_LV = {
   p_artikel:   [null, { pool: "bild", pic: true }, { pool: "bild" }, { pool: "schwer" }],
   p_mehrzahl:  [null, { n: 3, art: "regel", pic: true, sagen: true }, { n: 4, art: "umlaut", pic: true }, { n: 4, art: "besonders" }],
   p_wortart:   [null, { }, { gross: true }, { satz: true }],
-  p_raetsel:   [null, { n: 3, lesen: true }, { n: 4 }, { n: 4, woerter: true }],
+  p_raetsel:   [null, { n: 3, lesen: true }, { n: 4, lesen: true }, { n: 4, woerter: true, lesen: true }],
 };
 
 // Alle festen Ansagen (werden als Tondateien erzeugt)

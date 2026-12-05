@@ -831,3 +831,17 @@ body:not(.modus-profi) #settings .profionly { display: none; }
 .opt.pgen-der::before { content: "männlich"; }
 .opt.pgen-die::before { content: "weiblich"; }
 .opt.pgen-das::before { content: "sächlich"; }
+
+/* Knopfleiste unten (Einstellung „Knöpfe unten statt oben“) – mit Lupe und im dunklen Modus */
+body.unten .screen .topbar, body.unten #talk .topbar { order: 99; }
+body.unten #game .stage { padding-top: calc(3 * var(--u)); padding-bottom: calc(1 * var(--u)); }
+body.unten.lens .screen.active .topbar, body.unten.lens #talk.show .topbar { border-radius: calc(3 * var(--u)) calc(3 * var(--u)) 0 0; }
+body.unten.lens .screen.active .topbar .topbtn, body.unten.lens #talk.show .topbar .topbtn { transform-origin: 50% 100%; }
+body.unten.lens:not(.dark):not(.eye-paused) .screen.active .topbar, body.unten.lens:not(.dark):not(.eye-paused) #talk.show .topbar {
+  box-shadow: 0 calc(-1 * var(--u)) calc(3 * var(--u)) rgba(0,0,0,.18), inset 0 calc(.3 * var(--u)) 0 rgba(0,0,0,.08); }
+body.unten.dark.lens:not(.eye-paused) .screen.active .topbar, body.unten.dark.lens:not(.eye-paused) #talk.show .topbar {
+  box-shadow: 0 calc(-1 * var(--u)) calc(3 * var(--u)) rgba(0,0,0,.45), inset 0 calc(.3 * var(--u)) 0 rgba(255,255,255,.18); }
+body.unten.lens.eye-paused .screen.active .topbar, body.unten.lens.eye-paused #talk.show .topbar { box-shadow: none; }
+body.unten .gaze.okbtn { bottom: calc(18 * var(--u)); }
+body.unten #stickerView { inset: 0 0 calc(16 * var(--u)) 0; }
+body.unten .badge, body.unten #badgeOff { bottom: auto; top: calc(.4 * var(--u)); }

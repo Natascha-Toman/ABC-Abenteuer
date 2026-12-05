@@ -97,7 +97,7 @@ fit();
 //  Speicher & Einstellungen
 // ---------------------------------------------------------------------
 // Programmversion – bei größeren Änderungen erhöhen (erscheint auf dem Startbildschirm, in den Einstellungen und in der Anleitung)
-const APP_VERSION = "4.8", APP_DATE = "04.12.2026";
+const APP_VERSION = "4.9", APP_DATE = "05.12.2026";
 // Farben für die Blick-/Verweil-Markierung: gut sichtbar, aber nicht grell (Werte als R, G, B)
 const LOOK_COLORS = { blau: "77, 150, 255", tuerkis: "38, 166, 154", gruen: "67, 160, 71", orange: "245, 140, 40", lila: "142, 108, 200", rosa: "224, 104, 150" };
 const SETTINGS_VERSION = 8;
@@ -105,7 +105,7 @@ const DEFAULTS = {
   v: SETTINGS_VERSION,
   dwell: false,   // Auswahl nur per Klick – das Verweilen übernimmt die Tobii-Software (Linksklick)
   dwellMs: 1200, dwellBigMs: 1800, dot: false, hideCursor: false, mouseGuard: true,
-  voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false,
+  voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false, knopfUnten: false,
   round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", mode: "abc", diktatMax: 0, allLevels: false,
   manualNext: false, balloonSpeed: 1, autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
   volume: 100, unlockRounds: 3, confirm: true,
@@ -220,6 +220,8 @@ if ((SAVED.v || 1) < 7 && typeof S.talk === "string")
 // v8: neuer Standard „Groß und klein“ – wer noch die alte Voreinstellung (GROSS) hatte, bekommt sie
 if ((SAVED.v || 1) < 8 && S.letterCase === "upper") S.letterCase = "mixed";
 sanitizeSettings(S);
+// Beim Start ist der Ton immer an – auch wenn er beim letzten Mal ausgeschaltet wurde
+if (S.muted) { S.muted = false; save("settings", S); }
 if ((SAVED.v || 1) < SETTINGS_VERSION) { S.v = SETTINGS_VERSION; save("settings", S); }
 let stats = cleanStats(load("stats", {}));
 let statsProfi = cleanStatsProfi(load("statsProfi", {}));   // Lese-Profi: Lernstand je Übung
@@ -238,7 +240,7 @@ function sanitizeSettings(o) {
   oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
   oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi"]);
-  ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm"]
+  ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm", "knopfUnten"]
     .forEach(k => { o[k] = typeof o[k] === "boolean" ? o[k] : DEFAULTS[k]; });
   o.voice = typeof o.voice === "string" ? o.voice.slice(0, 200) : "";
   const L = Array.isArray(o.letters) ? [...new Set(o.letters.filter(x => typeof x === "string" && ALPHABET.includes(x)))] : [];
@@ -913,9 +915,9 @@ function updateLens(pt, now) {
   const tb = S.lens === false || !dwellOn() ? null : activeTopbar();
   if (!tb || pt.x < 0) { Lens.since = 0; if (!tb) setLens(false); return; }
   const r = tb.getBoundingClientRect();
-  // an: Blick im oberen Streifen (Leiste + ein kleines Stück darunter) – aus: deutlich darunter
-  const zone = r.bottom + r.height * (Lens.on ? 0.55 : 0.12);
-  if (pt.y < zone) {
+  // an: Blick im Streifen der Leiste (+ ein kleines Stück daneben) – aus: deutlich davon weg. Leiste oben oder unten.
+  const rand = r.height * (Lens.on ? 0.55 : 0.12);
+  if (S.knopfUnten ? pt.y > r.top - rand : pt.y < r.bottom + rand) {
     Lens.out = 0;
     if (!Lens.on) { if (!Lens.since) Lens.since = now; if (now - Lens.since > 220) setLens(true); }
   } else {
@@ -2706,6 +2708,7 @@ function saveS() { save("settings", S); applyS(); }
 function applyS() {
   document.body.classList.toggle("hide-cursor", !!S.hideCursor);
   document.body.classList.toggle("dark", !!S.dark);          // dunkler Hintergrund (dunkelblau)
+  document.body.classList.toggle("unten", !!S.knopfUnten);   // Knopfleiste unten statt oben
   document.documentElement.style.setProperty("--look", LOOK_COLORS[S.lookColor] || LOOK_COLORS.blau);   // Farbe der Blick-Markierung
   document.body.classList.toggle("no-dwell", !dwellOn());
   $("#gazeDot").style.display = S.dot ? "block" : "none";
@@ -3000,7 +3003,7 @@ function bindSettings() {
       : performance.now() - Native.lastEye < 500 ? "aktiv – Augen erkannt ✔" : "aktiv – gerade keine Augen erkannt")
       + ` (Klicks gesperrt: ${Native.blocked || 0}, durchgelassen: ${Native.allowed || 0})`;
   }, 500);
-  chk("#setConfirm", "confirm", updateConfirmBtn); chk("#setHoverSay", "hoverSay"); chk("#setSfx", "sfx"); chk("#setSylColor", "sylColor"); chk("#setSylHelp", "sylHelp"); chk("#setDark", "dark"); chk("#setMuted", "muted");
+  chk("#setConfirm", "confirm", updateConfirmBtn); chk("#setHoverSay", "hoverSay"); chk("#setSfx", "sfx"); chk("#setSylColor", "sylColor"); chk("#setSylHelp", "sylHelp"); chk("#setDark", "dark"); chk("#setKnopfUnten", "knopfUnten"); chk("#setMuted", "muted");
   chk("#setAllLevels", "allLevels", renderStats);
 
   const vo = $("#setVolume"), vv = $("#valVolume");
