@@ -834,7 +834,12 @@ body:not(.modus-profi) #settings .profionly { display: none; }
 
 /* Knopfleiste unten (Einstellung „Knöpfe unten statt oben“) – mit Lupe und im dunklen Modus */
 body.unten .screen .topbar, body.unten #talk .topbar { order: 99; }
-body.unten #game .stage { padding-top: calc(3 * var(--u)); padding-bottom: calc(1 * var(--u)); }
+body.unten #game .stage { padding-top: calc(1 * var(--u)); padding-bottom: calc(1 * var(--u)); }
+/* oben ein freier Streifen: dort steht der Pause-Hinweis, ohne etwas zu verdecken; im Menü stehen dort
+   „ABC-Abenteuer / Lese-Profi“ und die Einstellungen */
+body.unten .screen:not(#menu):not(#start), body.unten #talk { padding-top: calc(4.6 * var(--u)); }
+body.unten #menu .adminbar { order: -1; padding: calc(1 * var(--u)) calc(4 * var(--w)) 0; }
+body.unten #menu .grid { padding-top: calc(1 * var(--u)); }
 body.unten.lens .screen.active .topbar, body.unten.lens #talk.show .topbar { border-radius: calc(3 * var(--u)) calc(3 * var(--u)) 0 0; }
 body.unten.lens .screen.active .topbar .topbtn, body.unten.lens #talk.show .topbar .topbtn { transform-origin: 50% 100%; }
 body.unten.lens:not(.dark):not(.eye-paused) .screen.active .topbar, body.unten.lens:not(.dark):not(.eye-paused) #talk.show .topbar {
@@ -844,4 +849,4 @@ body.unten.dark.lens:not(.eye-paused) .screen.active .topbar, body.unten.dark.le
 body.unten.lens.eye-paused .screen.active .topbar, body.unten.lens.eye-paused #talk.show .topbar { box-shadow: none; }
 body.unten .gaze.okbtn { bottom: calc(18 * var(--u)); }
 body.unten #stickerView { inset: 0 0 calc(16 * var(--u)) 0; }
-body.unten .badge, body.unten #badgeOff { bottom: auto; top: calc(.4 * var(--u)); }
+body.unten .badge, body.unten #badgeOff { bottom: auto; top: calc(.6 * var(--u)); }

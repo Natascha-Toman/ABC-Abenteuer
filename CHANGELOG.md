@@ -8,6 +8,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 **Neu**
 - Einstellung „Knöpfe unten statt oben“ (Darstellung): Die Knopfleiste steht unten – in beiden Spielbereichen und in
   der Mitteil-Tafel, mit Lupe (Knöpfe vergrößern sich nach oben) und im dunklen Modus.
+  Oben bleibt ein schmaler Streifen frei: Dort stehen im Menü „ABC-Abenteuer / Lese-Profi“ und die Einstellungen,
+  und der Pause-Hinweis verdeckt nichts.
 
 **Verbessert**
 - Beim Start ist der Ton immer an, auch wenn er beim letzten Mal ausgeschaltet wurde.
