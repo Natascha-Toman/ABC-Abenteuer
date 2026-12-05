@@ -108,7 +108,7 @@ const DEFAULTS = {
   voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false, knopfUnten: false,
   round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", mode: "abc", diktatMax: 0, allLevels: false,
   manualNext: false, balloonSpeed: 1, autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
-  volume: 100, unlockRounds: 3, confirm: true,
+  volume: 100, unlockRounds: 3, confirm: true, lautStufe: 1, lautLaenge: "auto",
   letters: DEFAULT_LETTERS.slice(), talk: DEFAULT_TALK, talkKb: "abc", talkKbOpen: false, kbSpeak: "both", letterVoice: "laut",
 };
 // Gerätweite Werte (Profil-Liste, aktuelles Profil)
@@ -239,7 +239,7 @@ function sanitizeSettings(o) {
   num("rate", 0.5, 1.3); num("volume", 10, 100, true); num("unlockRounds", 1, 5, true);
   oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
-  oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi"]);
+  oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi", "reise"]); num("lautStufe", 1, 5, true); oneOf("lautLaenge", ["auto", "3", "4", "5", "6"]);
   ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm", "knopfUnten"]
     .forEach(k => { o[k] = typeof o[k] === "boolean" ? o[k] : DEFAULTS[k]; });
   o.voice = typeof o.voice === "string" ? o.voice.slice(0, 200) : "";
@@ -432,7 +432,8 @@ const LV = {
                   { n: 3, colors: 10, readAloud: false, modes: ["paint", "pick", "word"] },
                   { n: 4, colors: 10, readAloud: false, similar: true, modes: ["mix", "mix", "paint", "word", "pick"] }],
 };
-Object.assign(LV, typeof PROFI_LV === "object" ? PROFI_LV : {});      // Lese-Profi (profi.js)
+Object.assign(LV, typeof PROFI_LV === "object" ? PROFI_LV : {});
+Object.assign(LV, typeof R_LV === "object" ? R_LV : {});              // Entdeckungsreise, Laut für Laut, Ja oder Nein? (reise.js)      // Lese-Profi (profi.js)
 const LEVEL_TEXT = ["", "leicht", "mittel", "schwer"];
 function maxLevel(id) {
   if (id === "p_raetsel") {                              // Sticker-Rätsel: die Stufen hängen an der Zahl der gesammelten Sticker
@@ -1196,23 +1197,31 @@ const ICON_ANLAUT = ((b) => `<svg viewBox="0 17 100 63" width="1.2em" height="0.
   <rect x="73" y="22" width="24" height="32" rx="6" fill="#ff8c42"/><text x="85" y="47" font-size="24" font-weight="700" text-anchor="middle" fill="#fff" font-family="Andika, sans-serif">E</text>
   <path d="M15 62 Q15 74 27 74 H73 Q85 74 85 66" fill="none" stroke="#4d96ff" stroke-width="4" stroke-linecap="round"/><path d="M79 68 L85 61 L91 68" fill="none" stroke="#4d96ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`);
 const GAMES = [
-  { id: "explore", ico: ICON_ABC, name: "Buchstaben entdecken" },
   { id: "anlaut",  ico: ICON_ANLAUT, name: "Anfang und Ende" },
   { id: "hear",    ico: "👂", name: "Hör genau!" },
   { id: "read",    ico: "📖", name: "Wörter lesen" },
   { id: "sent",    ico: "📜", name: "Sätze lesen" },
+  R_ABC_SPIELE.jn,
   { id: "write",   ico: "✏️", name: "Wörter schreiben" },
+  R_ABC_SPIELE.laut,
   { id: "syll",    ico: "👏", name: "Silben klatschen" },
   { id: "puzzle",  ico: "🧩", name: "Silben-Puzzle" },
   { id: "memory",  ico: ICON_MEMORY, name: "Memory" },
   { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },
+  { id: "album",   ico: "🏆", name: "Meine Sticker" },
+];
+// Entdeckungsreise (für den Anfang): neue Spiele aus reise.js + „Buchstaben entdecken“ und „Farben malen“
+const REISE_GAMES = [
+  ...R_SPIELE.slice(0, 4),
+  { id: "explore", ico: ICON_ABC, name: "Buchstaben entdecken" },
+  ...R_SPIELE.slice(4),
   { id: "color",   ico: "🎨", name: "Farben malen" },
   { id: "album",   ico: "🏆", name: "Meine Sticker" },
 ];
-// Zwei Modi: ABC-Abenteuer (GAMES) und Lese-Profi (PROFI_GAMES aus profi.js) – gleicher Aufbau, andere Spiele
-const MODES = { abc: "ABC-Abenteuer", profi: "Lese-Profi" };
-const currentGames = () => S.mode === "profi" && typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : GAMES;
-const gameName = id => (GAMES.concat(typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : []).find(g => g.id === id) || {}).name || "";
+// Drei Modi: ABC-Abenteuer (GAMES), Lese-Profi (PROFI_GAMES aus profi.js), Entdeckungsreise (REISE_GAMES) – gleicher Aufbau, andere Spiele
+const MODES = { reise: "Entdeckungsreise", abc: "ABC-Abenteuer", profi: "Lese-Profi" };
+const currentGames = () => S.mode === "profi" && typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : S.mode === "reise" ? REISE_GAMES : GAMES;
+const gameName = id => (GAMES.concat(REISE_GAMES, typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : []).find(g => g.id === id) || {}).name || "";
 function buildMenu() {
   const grid = $("#menuGrid");
   grid.innerHTML = "";
@@ -1220,7 +1229,7 @@ function buildMenu() {
     const d = document.createElement("div");
     d.className = "gaze tile";
     d.dataset.say = g.name;
-    d.innerHTML = `<div class="ico">${g.ico}</div><div>${g.name}</div><div class="stars">${LV[g.id] ? stars(maxLevel(g.id)) : ""}</div>`;
+    d.innerHTML = `<div class="ico">${g.ico}</div><div>${g.zeige || g.name}</div><div class="stars">${LV[g.id] ? stars(maxLevel(g.id)) : ""}</div>`;
     onSelect(d, () => g.id === "album" ? openAlbum() : openGame(g.id));
     grid.appendChild(d);
   });
@@ -1230,7 +1239,7 @@ function buildMenu() {
 //  Spielablauf
 // ---------------------------------------------------------------------
 const TASKS = { anlaut: taskAnlaut, hear: taskHear, read: taskRead, write: taskWrite, syll: taskSyll, color: taskColor, puzzle: taskPuzzle, sent: taskSent };
-Object.assign(TASKS, typeof PROFI_TASKS === "object" ? PROFI_TASKS : {});
+Object.assign(TASKS, typeof PROFI_TASKS === "object" ? PROFI_TASKS : {}, typeof R_TASKS === "object" ? R_TASKS : {});
 
 function openGame(id) {
   if (LV[id] && (maxLevel(id) > 1 || id === "p_raetsel")) showLevelSelect(id);   // Sticker-Rätsel: immer zeigen, ab wie vielen Stickern die Stufen frei werden
@@ -1284,6 +1293,7 @@ async function startGame(id, level = 1) {
   if (id === "explore") return runExplore(t);
   if (id === "memory") return runMemory(t);
   if (id === "balloon") return runBalloon(t);
+  if (typeof R_RUN === "object" && R_RUN[id]) return R_RUN[id](t);
   const used = new Set();
   setProgress(0, S.round);
   for (let i = 0; i < S.round; i++) {
@@ -2854,7 +2864,7 @@ function renderProfiles() {
   });
 }
 // alle gespeicherten Daten eines Profils entfernen ("default" nutzt die Speicherplätze ohne Vorsilbe)
-const PROFILE_KEYS = ["settings", "stats", "statsProfi", "stickers", "stickersProfi", "raetsel", "levels", "recent", "talklearn"];
+const PROFILE_KEYS = ["settings", "stats", "statsProfi", "stickers", "stickersProfi", "raetsel", "levels", "recent", "talklearn", "lautStand"];
 function removeProfileData(id) {
   PROFILE_KEYS.forEach(k => { try { localStorage.removeItem("abc_" + (id === "default" ? k : "p_" + id + "_" + k)); } catch (e) { storageProblem(e, k); } });
 }
@@ -2980,10 +2990,10 @@ function renderStats() {
   }).join("");
   $("#stats").innerHTML = rows
     ? `<table><tr><th>Buchstabe</th><th>auf Anhieb richtig</th><th>mit Fehler</th><th>Quote</th></tr>${rows}</table>
-       <div class="note">Buchstaben mit niedriger Quote werden in den Spielen automatisch etwas häufiger geübt. Gesammelte Sticker: ${stickers.length} (ABC-Abenteuer), ${stickersProfi.length} (Lese-Profi)</div>`
+       <div class="note">Buchstaben mit niedriger Quote werden in den Spielen automatisch etwas häufiger geübt. Gesammelte Sticker: ${stickers.length} (ABC-Abenteuer und Entdeckungsreise), ${stickersProfi.length} (Lese-Profi)</div>`
     : `<div class="note">Noch keine Daten.</div>`;
   $("#levelInfo").innerHTML = `<table><tr><th>Spiel</th><th>freigeschaltet</th></tr>` +
-    GAMES.filter(g => LV[g.id]).map(g => `<tr><td>${g.ico} ${g.name}</td><td>${stars(maxLevel(g.id))}</td></tr>`).join("") + `</table>`;
+    GAMES.concat(REISE_GAMES).filter(g => LV[g.id]).map(g => `<tr><td>${g.ico} ${g.name}</td><td>${stars(maxLevel(g.id))}</td></tr>`).join("") + `</table>`;
 }
 function bindSettings() {
   const sel = (id, key, num) => { const el = $(id); el.value = String(S[key]); el.onchange = () => { S[key] = num ? +el.value : el.value; saveS(); }; };
@@ -3024,6 +3034,8 @@ function bindSettings() {
   rt.oninput = () => { S.rate = +rt.value; vr.textContent = S.rate.toFixed(2); saveS(); };
 
   sel("#setRound", "round", true); sel("#setCase", "letterCase", false); sel("#setBalloonSpeed", "balloonSpeed", true);
+  sel("#setLautStufe", "lautStufe", true); sel("#setLautLaenge", "lautLaenge", false);
+  $("#btnLautReset").onclick = () => { save("lautStand", { len: 3, ok: 0 }); toast("Laut für Laut beginnt wieder mit 3 Buchstaben."); };
   sel("#setTalkKb", "talkKb", false); sel("#setKbSpeak", "kbSpeak", false); sel("#setLetterVoice", "letterVoice", false); sel("#setLookColor", "lookColor", false); sel("#setDiktatMax", "diktatMax", true);
   $("#btnLearnReset").onclick = () => { if (confirm("Alle gelernten Wörter der Mitteil-Tafel vergessen?")) { Learn.w = {}; Learn.b = {}; save("talklearn", Learn); toast("Gelernte Wörter gelöscht"); } };
   const mn = $("#setManualNext");
@@ -3160,21 +3172,21 @@ async function startApp() {
   show("menu");
   // immer dieselbe Begrüßung (ohne Namen – so gibt es sie als fertige Tondatei)
   await say(S.mode === "profi" ? "Hallo! Ich bin Emil, die Eule. Willkommen beim Lese-Profi! Such dir eine Übung aus."
+    : S.mode === "reise" ? R_MSG.gruss
     : "Hallo! Ich bin Emil, die Eule. Lass uns zusammen lesen und schreiben lernen! Such dir ein Spiel aus.");
 }
 // Modus wählen (Startseite) oder wechseln (Einstellungen): Menü, Titel und Begrüßung passen sich an
 function setMode(m, start = true) {
-  S.mode = m === "profi" ? "profi" : "abc"; saveS();
+  S.mode = MODES[m] ? m : "abc"; saveS();
   buildMenu(); buildMenuTitle(); updateModeSetting();
   if (start) startApp();
 }
 function updateModeSetting() {
   document.body.classList.toggle("modus-profi", S.mode === "profi");
+  document.body.classList.toggle("modus-reise", S.mode === "reise");
   const h = $("#modeHint"); if (h) h.textContent = MODES[S.mode];
   if ($("#stats")) renderStats();
-  const a = $("#modeNow"), b = $("#btnModeSwitch");
-  if (a) a.textContent = MODES[S.mode];
-  if (b) b.textContent = S.mode === "profi" ? "🔤 Zum ABC-Abenteuer wechseln" : "📚 Zum Lese-Profi wechseln";
+  const a = $("#setMode"); if (a) a.value = S.mode;
 }
 // Startseite: zwei große Kacheln (ABC-Abenteuer / Lese-Profi); mit Profilen erst „Wer spielt?“, dann die Kacheln
 function showModeChoice(on) {
@@ -3188,7 +3200,8 @@ function init() {
   applyS();
   onSelect($("#btnModeAbc"), () => setMode("abc"));
   onSelect($("#btnModeProfi"), () => setMode("profi"));
-  $("#btnModeSwitch").onclick = () => { setMode(S.mode === "profi" ? "abc" : "profi", false); toast("Jetzt: " + MODES[S.mode]); };
+  onSelect($("#btnModeReise"), () => setMode("reise"));
+  $("#setMode").onchange = e => { setMode(e.target.value, false); toast("Jetzt: " + MODES[S.mode]); };
   updateModeSetting();
   onSelect($("#stkUp"), () => albumScroll(-1));
   onSelect($("#stkDown"), () => albumScroll(1));

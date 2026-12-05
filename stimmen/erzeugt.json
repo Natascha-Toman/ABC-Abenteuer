@@ -36018,5 +36018,1485 @@
 "text": "Wenn ich mich freue, wedle ich mit dem Schwanz.",
 "text_orig": "Wenn ich mich freue, wedle ich mit dem Schwanz.",
 "modell": "eleven_v4"
+},
+"laut/sch": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"ʃː\">sch</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ʃː\">sch</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/au": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"aʊ̯\">au</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"aʊ̯\">au</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/eu": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"ɔʏ̯\">eu</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ɔʏ̯\">eu</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/aeu": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"ɔʏ̯\">äu</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ɔʏ̯\">äu</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/ei": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"aɪ̯\">ei</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"aɪ̯\">ei</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/ie": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"iː\">ie</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"iː\">ie</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/ch": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"çː\">ch</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"çː\">ch</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/ck": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"kə\">ck</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"kə\">ck</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/qu": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"kv\">qu</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"kv\">qu</phoneme>.",
+"modell": "eleven_v4"
+},
+"wort/uno": {
+"text": "Uno.",
+"text_orig": "Uno.",
+"modell": "eleven_v4"
+},
+"wort/tor": {
+"text": "Tor.",
+"text_orig": "Tor.",
+"modell": "eleven_v4"
+},
+"wort/kino": {
+"text": "Kino.",
+"text_orig": "Kino.",
+"modell": "eleven_v4"
+},
+"wort/note": {
+"text": "Note.",
+"text_orig": "Note.",
+"modell": "eleven_v4"
+},
+"wort/rabe": {
+"text": "Rabe.",
+"text_orig": "Rabe.",
+"modell": "eleven_v4"
+},
+"wort/kanu": {
+"text": "Kanu.",
+"text_orig": "Kanu.",
+"modell": "eleven_v4"
+},
+"wort/puma": {
+"text": "Puma.",
+"text_orig": "Puma.",
+"modell": "eleven_v4"
+},
+"wort/limo": {
+"text": "Limo.",
+"text_orig": "Limo.",
+"modell": "eleven_v4"
+},
+"wort/mofa": {
+"text": "Mofa.",
+"text_orig": "Mofa.",
+"modell": "eleven_v4"
+},
+"wort/saege": {
+"text": "Säge.",
+"text_orig": "Säge.",
+"modell": "eleven_v4"
+},
+"wort/nudel": {
+"text": "Nudel.",
+"text_orig": "Nudel.",
+"modell": "eleven_v4"
+},
+"wort/pudel": {
+"text": "Pudel.",
+"text_orig": "Pudel.",
+"modell": "eleven_v4"
+},
+"wort/pilot": {
+"text": "Pilot.",
+"text_orig": "Pilot.",
+"modell": "eleven_v4"
+},
+"wort/pirat": {
+"text": "Pirat.",
+"text_orig": "Pirat.",
+"modell": "eleven_v4"
+},
+"wort/biber": {
+"text": "Biber.",
+"text_orig": "Biber.",
+"modell": "eleven_v4"
+},
+"wort/radio": {
+"text": "Radio.",
+"text_orig": "Radio.",
+"modell": "eleven_v4"
+},
+"wort/nebel": {
+"text": "Nebel.",
+"text_orig": "Nebel.",
+"modell": "eleven_v4"
+},
+"wort/kabel": {
+"text": "Kabel.",
+"text_orig": "Kabel.",
+"modell": "eleven_v4"
+},
+"wort/telefon": {
+"text": "Telefon.",
+"text_orig": "Telefon.",
+"modell": "eleven_v4"
+},
+"wort/eule": {
+"text": "Eule.",
+"text_orig": "Eule.",
+"modell": "eleven_v4"
+},
+"wort/reis": {
+"text": "Reis.",
+"text_orig": "Reis.",
+"modell": "eleven_v4"
+},
+"wort/raupe": {
+"text": "Raupe.",
+"text_orig": "Raupe.",
+"modell": "eleven_v4"
+},
+"wort/taube": {
+"text": "Taube.",
+"text_orig": "Taube.",
+"modell": "eleven_v4"
+},
+"wort/eimer": {
+"text": "Eimer.",
+"text_orig": "Eimer.",
+"modell": "eleven_v4"
+},
+"wort/daumen": {
+"text": "Daumen.",
+"text_orig": "Daumen.",
+"modell": "eleven_v4"
+},
+"wort/schaf": {
+"text": "Schaf.",
+"text_orig": "Schaf.",
+"modell": "eleven_v4"
+},
+"wort/koch": {
+"text": "Koch.",
+"text_orig": "Koch.",
+"modell": "eleven_v4"
+},
+"wort/schal": {
+"text": "Schal.",
+"text_orig": "Schal.",
+"modell": "eleven_v4"
+},
+"wort/kuchen": {
+"text": "Kuchen.",
+"text_orig": "Kuchen.",
+"modell": "eleven_v4"
+},
+"wort/schere": {
+"text": "Schere.",
+"text_orig": "Schere.",
+"modell": "eleven_v4"
+},
+"wort/schule": {
+"text": "Schule.",
+"text_orig": "Schule.",
+"modell": "eleven_v4"
+},
+"wort/kran": {
+"text": "Kran.",
+"text_orig": "Kran.",
+"modell": "eleven_v4"
+},
+"wort/wurst": {
+"text": "Wurst.",
+"text_orig": "Wurst.",
+"modell": "eleven_v4"
+},
+"wort/torte": {
+"text": "Torte.",
+"text_orig": "Torte.",
+"modell": "eleven_v4"
+},
+"wort/brezel": {
+"text": "Brezel.",
+"text_orig": "Brezel.",
+"modell": "eleven_v4"
+},
+"wort/prinz": {
+"text": "Prinz.",
+"text_orig": "Prinz.",
+"modell": "eleven_v4"
+},
+"wort/schuh": {
+"text": "Schuh.",
+"text_orig": "Schuh.",
+"modell": "eleven_v4"
+},
+"wort/tasse": {
+"text": "Tasse.",
+"text_orig": "Tasse.",
+"modell": "eleven_v4"
+},
+"wort/schiff": {
+"text": "Schiff.",
+"text_orig": "Schiff.",
+"modell": "eleven_v4"
+},
+"satz/b5010a2980": {
+"text": "Komm mit auf Entdeckungsreise!",
+"text_orig": "Komm mit auf Entdeckungsreise!",
+"modell": "eleven_v4"
+},
+"satz/2253f64e8b": {
+"text": "Entdeckungsreise",
+"text_orig": "Entdeckungsreise",
+"modell": "eleven_v4"
+},
+"satz/97eed3e847": {
+"text": "Finde die gleiche Farbe!",
+"text_orig": "Finde die gleiche Farbe!",
+"modell": "eleven_v4"
+},
+"satz/ed02113cdb": {
+"text": "Finde die gleiche Form!",
+"text_orig": "Finde die gleiche Form!",
+"modell": "eleven_v4"
+},
+"satz/a51af8e10f": {
+"text": "Finde das gleiche Bild!",
+"text_orig": "Finde das gleiche Bild!",
+"modell": "eleven_v4"
+},
+"satz/ab9d545167": {
+"text": "Finde den gleichen Buchstaben!",
+"text_orig": "Finde den gleichen Buchstaben!",
+"modell": "eleven_v4"
+},
+"satz/2edb9beba0": {
+"text": "Finde den kleinen Buchstaben!",
+"text_orig": "Finde den kleinen Buchstaben!",
+"modell": "eleven_v4"
+},
+"satz/829bfb9ce5": {
+"text": "Schau die Heißluftballone an.",
+"text_orig": "Schau die Heißluftballone an.",
+"modell": "eleven_v4"
+},
+"satz/3e3ad0baa4": {
+"text": "Dann fliegen sie los!",
+"text_orig": "Dann fliegen sie los!",
+"modell": "eleven_v4"
+},
+"satz/bd1d1f4d19": {
+"text": "Alle Heißluftballone sind losgeflogen!",
+"text_orig": "Alle Heißluftballone sind losgeflogen!",
+"modell": "eleven_v4"
+},
+"satz/81e793c773": {
+"text": "Du hast alle gefunden!",
+"text_orig": "Du hast alle gefunden!",
+"modell": "eleven_v4"
+},
+"satz/1625b5d77b": {
+"text": "Fang beim grünen Punkt an und fahr mit den Augen den Weg entlang.",
+"text_orig": "Fang beim grünen Punkt an und fahr mit den Augen den Weg entlang.",
+"modell": "eleven_v4"
+},
+"satz/7b0a6d3c19": {
+"text": "Mal weiter!",
+"text_orig": "Mal weiter!",
+"modell": "eleven_v4"
+},
+"satz/165abc4db6": {
+"text": "Leg das Wort Laut für Laut.",
+"text_orig": "Leg das Wort Laut für Laut.",
+"modell": "eleven_v4"
+},
+"satz/c59639fc1b": {
+"text": "Schreib das Wort Laut für Laut.",
+"text_orig": "Schreib das Wort Laut für Laut.",
+"modell": "eleven_v4"
+},
+"satz/783121521a": {
+"text": "Was hörst du zuerst?",
+"text_orig": "Was hörst du zuerst?",
+"modell": "eleven_v4"
+},
+"satz/536bf557ab": {
+"text": "Was hörst du jetzt?",
+"text_orig": "Was hörst du jetzt?",
+"modell": "eleven_v4"
+},
+"satz/1298679245": {
+"text": "Wir brauchen jetzt",
+"text_orig": "Wir brauchen jetzt",
+"modell": "eleven_v4"
+},
+"satz/05f82cdcef": {
+"text": "Stimmt das?",
+"text_orig": "Stimmt das?",
+"modell": "eleven_v4"
+},
+"satz/c17425e41b": {
+"text": "Farben zuordnen",
+"text_orig": "Farben zuordnen",
+"modell": "eleven_v4"
+},
+"satz/e8330f0673": {
+"text": "Formen zuordnen",
+"text_orig": "Formen zuordnen",
+"modell": "eleven_v4"
+},
+"satz/f01f4ff5d6": {
+"text": "Finde das Gleiche",
+"text_orig": "Finde das Gleiche",
+"modell": "eleven_v4"
+},
+"satz/aca5b0a81d": {
+"text": "Heißluftballone",
+"text_orig": "Heißluftballone",
+"modell": "eleven_v4"
+},
+"satz/500efb45e1": {
+"text": "Buchstaben finden",
+"text_orig": "Buchstaben finden",
+"modell": "eleven_v4"
+},
+"satz/7b3b01ef59": {
+"text": "Buchstaben malen",
+"text_orig": "Buchstaben malen",
+"modell": "eleven_v4"
+},
+"satz/b966b7103a": {
+"text": "Laut für Laut",
+"text_orig": "Laut für Laut",
+"modell": "eleven_v4"
+},
+"satz/d0f4439958": {
+"text": "Wir suchen rot.",
+"text_orig": "Wir suchen rot.",
+"modell": "eleven_v4"
+},
+"satz/d9a6b132b0": {
+"text": "Wir suchen blau.",
+"text_orig": "Wir suchen blau.",
+"modell": "eleven_v4"
+},
+"satz/c563e2bcea": {
+"text": "Wir suchen gelb.",
+"text_orig": "Wir suchen gelb.",
+"modell": "eleven_v4"
+},
+"satz/0d8b54a11c": {
+"text": "Wir suchen grün.",
+"text_orig": "Wir suchen grün.",
+"modell": "eleven_v4"
+},
+"satz/40cf3c288b": {
+"text": "Wir suchen orange.",
+"text_orig": "Wir suchen orange.",
+"modell": "eleven_v4"
+},
+"satz/db18fc6859": {
+"text": "Wir suchen lila.",
+"text_orig": "Wir suchen lila.",
+"modell": "eleven_v4"
+},
+"satz/aa558d635f": {
+"text": "Wir suchen rosa.",
+"text_orig": "Wir suchen rosa.",
+"modell": "eleven_v4"
+},
+"satz/9030da785f": {
+"text": "Wir suchen braun.",
+"text_orig": "Wir suchen braun.",
+"modell": "eleven_v4"
+},
+"satz/b8bcf23412": {
+"text": "Lass alle roten Heißluftballone fliegen!",
+"text_orig": "Lass alle roten Heißluftballone fliegen!",
+"modell": "eleven_v4"
+},
+"satz/775e810938": {
+"text": "Der ist rot.",
+"text_orig": "Der ist rot.",
+"modell": "eleven_v4"
+},
+"satz/a090e576f5": {
+"text": "Wir suchen die roten.",
+"text_orig": "Wir suchen die roten.",
+"modell": "eleven_v4"
+},
+"satz/028e505ba1": {
+"text": "Lass alle blauen Heißluftballone fliegen!",
+"text_orig": "Lass alle blauen Heißluftballone fliegen!",
+"modell": "eleven_v4"
+},
+"satz/e598f89adc": {
+"text": "Der ist blau.",
+"text_orig": "Der ist blau.",
+"modell": "eleven_v4"
+},
+"satz/83eea5e78c": {
+"text": "Wir suchen die blauen.",
+"text_orig": "Wir suchen die blauen.",
+"modell": "eleven_v4"
+},
+"satz/846d7b485a": {
+"text": "Lass alle gelben Heißluftballone fliegen!",
+"text_orig": "Lass alle gelben Heißluftballone fliegen!",
+"modell": "eleven_v4"
+},
+"satz/b5425dd0e8": {
+"text": "Der ist gelb.",
+"text_orig": "Der ist gelb.",
+"modell": "eleven_v4"
+},
+"satz/f329803fae": {
+"text": "Wir suchen die gelben.",
+"text_orig": "Wir suchen die gelben.",
+"modell": "eleven_v4"
+},
+"satz/249a4ce261": {
+"text": "Lass alle grünen Heißluftballone fliegen!",
+"text_orig": "Lass alle grünen Heißluftballone fliegen!",
+"modell": "eleven_v4"
+},
+"satz/68a0d64847": {
+"text": "Der ist grün.",
+"text_orig": "Der ist grün.",
+"modell": "eleven_v4"
+},
+"satz/7f8e7fca5b": {
+"text": "Wir suchen die grünen.",
+"text_orig": "Wir suchen die grünen.",
+"modell": "eleven_v4"
+},
+"satz/b5a3211299": {
+"text": "Das ist ein Kreis.",
+"text_orig": "Das ist ein Kreis.",
+"modell": "eleven_v4"
+},
+"satz/cb8c3aca00": {
+"text": "Wir suchen einen Kreis.",
+"text_orig": "Wir suchen einen Kreis.",
+"modell": "eleven_v4"
+},
+"satz/5b2a687ba7": {
+"text": "Kreis",
+"text_orig": "Kreis",
+"modell": "eleven_v4"
+},
+"satz/53b576a18c": {
+"text": "Das ist ein Dreieck.",
+"text_orig": "Das ist ein Dreieck.",
+"modell": "eleven_v4"
+},
+"satz/a2e495c5c7": {
+"text": "Wir suchen ein Dreieck.",
+"text_orig": "Wir suchen ein Dreieck.",
+"modell": "eleven_v4"
+},
+"satz/7e76bfa4c3": {
+"text": "Dreieck",
+"text_orig": "Dreieck",
+"modell": "eleven_v4"
+},
+"satz/4a35b79a35": {
+"text": "Das ist ein Viereck.",
+"text_orig": "Das ist ein Viereck.",
+"modell": "eleven_v4"
+},
+"satz/8d03439ca1": {
+"text": "Wir suchen ein Viereck.",
+"text_orig": "Wir suchen ein Viereck.",
+"modell": "eleven_v4"
+},
+"satz/7dc77d2fc7": {
+"text": "Viereck",
+"text_orig": "Viereck",
+"modell": "eleven_v4"
+},
+"satz/9850db6eec": {
+"text": "Das ist ein Stern.",
+"text_orig": "Das ist ein Stern.",
+"modell": "eleven_v4"
+},
+"satz/dbaf19521e": {
+"text": "Wir suchen einen Stern.",
+"text_orig": "Wir suchen einen Stern.",
+"modell": "eleven_v4"
+},
+"satz/b92e4ffb36": {
+"text": "Das ist ein Herz.",
+"text_orig": "Das ist ein Herz.",
+"modell": "eleven_v4"
+},
+"satz/5f7f566691": {
+"text": "Wir suchen ein Herz.",
+"text_orig": "Wir suchen ein Herz.",
+"modell": "eleven_v4"
+},
+"satz/e39e4033c3": {
+"text": "Das ist ein Strich.",
+"text_orig": "Das ist ein Strich.",
+"modell": "eleven_v4"
+},
+"satz/4c6ffb2470": {
+"text": "Wir suchen einen Strich.",
+"text_orig": "Wir suchen einen Strich.",
+"modell": "eleven_v4"
+},
+"satz/8e1a58579f": {
+"text": "Strich",
+"text_orig": "Strich",
+"modell": "eleven_v4"
+},
+"satz/e2ba646096": {
+"text": "Den Strich findest du im Buchstaben",
+"text_orig": "Den Strich findest du im Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/7dd8aeed29": {
+"text": "Das ist ein Bogen.",
+"text_orig": "Das ist ein Bogen.",
+"modell": "eleven_v4"
+},
+"satz/fce5c84964": {
+"text": "Wir suchen einen Bogen.",
+"text_orig": "Wir suchen einen Bogen.",
+"modell": "eleven_v4"
+},
+"satz/e0f21812a1": {
+"text": "Bogen",
+"text_orig": "Bogen",
+"modell": "eleven_v4"
+},
+"satz/d491aff48d": {
+"text": "Den Bogen findest du im Buchstaben",
+"text_orig": "Den Bogen findest du im Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/d987bd8847": {
+"text": "Das ist ein Kreuz.",
+"text_orig": "Das ist ein Kreuz.",
+"modell": "eleven_v4"
+},
+"satz/55c5153b28": {
+"text": "Wir suchen ein Kreuz.",
+"text_orig": "Wir suchen ein Kreuz.",
+"modell": "eleven_v4"
+},
+"satz/b6255e7d02": {
+"text": "Kreuz",
+"text_orig": "Kreuz",
+"modell": "eleven_v4"
+},
+"satz/d1f84cc2b2": {
+"text": "Das Kreuz findest du im Buchstaben",
+"text_orig": "Das Kreuz findest du im Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/e87b91609c": {
+"text": "Das ist ein Winkel.",
+"text_orig": "Das ist ein Winkel.",
+"modell": "eleven_v4"
+},
+"satz/3243081f8a": {
+"text": "Wir suchen einen Winkel.",
+"text_orig": "Wir suchen einen Winkel.",
+"modell": "eleven_v4"
+},
+"satz/eac6c1a119": {
+"text": "Winkel",
+"text_orig": "Winkel",
+"modell": "eleven_v4"
+},
+"satz/b461ddac17": {
+"text": "Den Winkel findest du im Buchstaben",
+"text_orig": "Den Winkel findest du im Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/e56136dcd0": {
+"text": "Das ist ein Zickzack.",
+"text_orig": "Das ist ein Zickzack.",
+"modell": "eleven_v4"
+},
+"satz/4493f1c9c6": {
+"text": "Wir suchen einen Zickzack.",
+"text_orig": "Wir suchen einen Zickzack.",
+"modell": "eleven_v4"
+},
+"satz/a8cb7a57e6": {
+"text": "Zickzack",
+"text_orig": "Zickzack",
+"modell": "eleven_v4"
+},
+"satz/ffafb35d40": {
+"text": "Den Zickzack findest du im Buchstaben",
+"text_orig": "Den Zickzack findest du im Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/e6e4f910bc": {
+"text": "Das ist ein Dach.",
+"text_orig": "Das ist ein Dach.",
+"modell": "eleven_v4"
+},
+"satz/c72f35c81f": {
+"text": "Wir suchen ein Dach.",
+"text_orig": "Wir suchen ein Dach.",
+"modell": "eleven_v4"
+},
+"satz/8e33078737": {
+"text": "Das Dach findest du im Buchstaben",
+"text_orig": "Das Dach findest du im Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/a85618c105": {
+"text": "Das ist ein Ring.",
+"text_orig": "Das ist ein Ring.",
+"modell": "eleven_v4"
+},
+"satz/4210993a60": {
+"text": "Wir suchen einen Ring.",
+"text_orig": "Wir suchen einen Ring.",
+"modell": "eleven_v4"
+},
+"satz/119b3d968c": {
+"text": "Den Ring findest du im Buchstaben",
+"text_orig": "Den Ring findest du im Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/2eddb7f1d3": {
+"text": "Finde alle",
+"text_orig": "Finde alle",
+"modell": "eleven_v4"
+},
+"satz/25f24ece64": {
+"text": ", große und kleine!",
+"text_orig": ", große und kleine!",
+"modell": "eleven_v4"
+},
+"satz/6404e19fc5": {
+"text": "Lass alle Heißluftballone mit dem Buchstaben",
+"text_orig": "Lass alle Heißluftballone mit dem Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/d5a2d397da": {
+"text": "Großes",
+"text_orig": "Großes",
+"modell": "eleven_v4"
+},
+"satz/f24e32a3d9": {
+"text": "und kleines",
+"text_orig": "und kleines",
+"modell": "eleven_v4"
+},
+"satz/ff48336e45": {
+"text": "ist gerade wie eine Kerze.",
+"text_orig": "ist gerade wie eine Kerze.",
+"modell": "eleven_v4"
+},
+"satz/787c6b668b": {
+"text": "Mal den Buchstaben",
+"text_orig": "Mal den Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/564ea57a95": {
+"text": "sieht aus wie ein Stiefel.",
+"text_orig": "sieht aus wie ein Stiefel.",
+"modell": "eleven_v4"
+},
+"satz/79f31794e6": {
+"text": "sieht aus wie ein Hammer.",
+"text_orig": "sieht aus wie ein Hammer.",
+"modell": "eleven_v4"
+},
+"satz/1c3f0dbb73": {
+"text": "sieht aus wie eine Fahne.",
+"text_orig": "sieht aus wie eine Fahne.",
+"modell": "eleven_v4"
+},
+"satz/cdb4a6f794": {
+"text": "sieht aus wie eine Leiter.",
+"text_orig": "sieht aus wie eine Leiter.",
+"modell": "eleven_v4"
+},
+"satz/000577f3c9": {
+"text": "sieht aus wie eine Gabel mit drei Zinken.",
+"text_orig": "sieht aus wie eine Gabel mit drei Zinken.",
+"modell": "eleven_v4"
+},
+"satz/274b0130c8": {
+"text": "sieht aus wie eine Eistüte.",
+"text_orig": "sieht aus wie eine Eistüte.",
+"modell": "eleven_v4"
+},
+"satz/d98c56d08d": {
+"text": "sieht aus wie eine offene Schere.",
+"text_orig": "sieht aus wie eine offene Schere.",
+"modell": "eleven_v4"
+},
+"satz/83a965655c": {
+"text": "sieht aus wie ein Blitz.",
+"text_orig": "sieht aus wie ein Blitz.",
+"modell": "eleven_v4"
+},
+"satz/d0ebf9cf7b": {
+"text": "Sag",
+"text_orig": "Sag",
+"modell": "eleven_v4"
+},
+"satz/5472f6816d": {
+"text": "Dein Mund ist dann ganz rund, genau wie das",
+"text_orig": "Dein Mund ist dann ganz rund, genau wie das",
+"modell": "eleven_v4"
+},
+"satz/bc82f0d78b": {
+"text": "ist rund wie der Mond, aber vorne offen.",
+"text_orig": "ist rund wie der Mond, aber vorne offen.",
+"modell": "eleven_v4"
+},
+"satz/50577bb699": {
+"text": "sieht aus wie ein Magnet.",
+"text_orig": "sieht aus wie ein Magnet.",
+"modell": "eleven_v4"
+},
+"satz/e5cf2d5a21": {
+"text": "sieht aus wie zwei Berge.",
+"text_orig": "sieht aus wie zwei Berge.",
+"modell": "eleven_v4"
+},
+"satz/7a0ccbcd27": {
+"text": "ist wellig wie Wasser.",
+"text_orig": "ist wellig wie Wasser.",
+"modell": "eleven_v4"
+},
+"satz/6995f884e9": {
+"text": "sieht aus wie ein Zelt.",
+"text_orig": "sieht aus wie ein Zelt.",
+"modell": "eleven_v4"
+},
+"satz/57c227b9e2": {
+"text": "sieht aus wie der Griff von einem Regenschirm.",
+"text_orig": "sieht aus wie der Griff von einem Regenschirm.",
+"modell": "eleven_v4"
+},
+"satz/826cc3f08d": {
+"text": "sieht aus wie ein Lolli.",
+"text_orig": "sieht aus wie ein Lolli.",
+"modell": "eleven_v4"
+},
+"satz/f51b1c71aa": {
+"text": "schlängelt sich wie eine Schlange.",
+"text_orig": "schlängelt sich wie eine Schlange.",
+"modell": "eleven_v4"
+},
+"satz/facadfdfa4": {
+"text": "Das kleine",
+"text_orig": "Das kleine",
+"modell": "eleven_v4"
+},
+"satz/b238ba8194": {
+"text": "hat einen Punkt, wie eine Kerze mit Flamme.",
+"text_orig": "hat einen Punkt, wie eine Kerze mit Flamme.",
+"modell": "eleven_v4"
+},
+"satz/13f2713c24": {
+"text": "Mal das kleine",
+"text_orig": "Mal das kleine",
+"modell": "eleven_v4"
+},
+"satz/75e98a3d33": {
+"text": "sieht aus wie ein Stuhl.",
+"text_orig": "sieht aus wie ein Stuhl.",
+"modell": "eleven_v4"
+},
+"satz/84389762d8": {
+"text": "sieht aus wie eine Brücke.",
+"text_orig": "sieht aus wie eine Brücke.",
+"modell": "eleven_v4"
+},
+"satz/7c897d5831": {
+"text": "hat zwei Bögen, wie zwei Brücken.",
+"text_orig": "hat zwei Bögen, wie zwei Brücken.",
+"modell": "eleven_v4"
+},
+"satz/545bb15859": {
+"text": "sieht aus wie eine Schüssel.",
+"text_orig": "sieht aus wie eine Schüssel.",
+"modell": "eleven_v4"
+},
+"satz/10f9bc621b": {
+"text": "ist rund wie ein Krapfen.",
+"text_orig": "ist rund wie ein Krapfen.",
+"modell": "eleven_v4"
+},
+"satz/d064de848b": {
+"text": "schlängelt sich wie eine kleine Schlange.",
+"text_orig": "schlängelt sich wie eine kleine Schlange.",
+"modell": "eleven_v4"
+},
+"satz/6a6548c98a": {
+"text": "Ein Fisch kann schwimmen.",
+"text_orig": "Ein Fisch kann schwimmen.",
+"modell": "eleven_v4"
+},
+"satz/9e9d371e13": {
+"text": "Eine Katze hat vier Beine.",
+"text_orig": "Eine Katze hat vier Beine.",
+"modell": "eleven_v4"
+},
+"satz/89afbd624b": {
+"text": "Der Schnee ist kalt.",
+"text_orig": "Der Schnee ist kalt.",
+"modell": "eleven_v4"
+},
+"satz/e5d0b86735": {
+"text": "Die Sonne ist gelb.",
+"text_orig": "Die Sonne ist gelb.",
+"modell": "eleven_v4"
+},
+"satz/fbe78a3aa4": {
+"text": "Ein Vogel hat Federn.",
+"text_orig": "Ein Vogel hat Federn.",
+"modell": "eleven_v4"
+},
+"satz/e4f16d85d9": {
+"text": "Ein Hund kann bellen.",
+"text_orig": "Ein Hund kann bellen.",
+"modell": "eleven_v4"
+},
+"satz/181d2f0b8d": {
+"text": "Eine Kuh gibt Milch.",
+"text_orig": "Eine Kuh gibt Milch.",
+"modell": "eleven_v4"
+},
+"satz/8d501fe2d2": {
+"text": "Der Ball ist rund.",
+"text_orig": "Der Ball ist rund.",
+"modell": "eleven_v4"
+},
+"satz/cc3e38fe7b": {
+"text": "Das Gras ist grün.",
+"text_orig": "Das Gras ist grün.",
+"modell": "eleven_v4"
+},
+"satz/7470beced0": {
+"text": "Ein Auto hat Räder.",
+"text_orig": "Ein Auto hat Räder.",
+"modell": "eleven_v4"
+},
+"satz/0662e182f5": {
+"text": "Eine Maus ist klein.",
+"text_orig": "Eine Maus ist klein.",
+"modell": "eleven_v4"
+},
+"satz/775659cbfa": {
+"text": "Ein Elefant ist groß.",
+"text_orig": "Ein Elefant ist groß.",
+"modell": "eleven_v4"
+},
+"satz/b724859694": {
+"text": "Eine Biene kann fliegen.",
+"text_orig": "Eine Biene kann fliegen.",
+"modell": "eleven_v4"
+},
+"satz/7744d786c7": {
+"text": "Die Nacht ist dunkel.",
+"text_orig": "Die Nacht ist dunkel.",
+"modell": "eleven_v4"
+},
+"satz/faa051fd8c": {
+"text": "Ein Hase hat lange Ohren.",
+"text_orig": "Ein Hase hat lange Ohren.",
+"modell": "eleven_v4"
+},
+"satz/bb2e13edb5": {
+"text": "Feuer ist heiß.",
+"text_orig": "Feuer ist heiß.",
+"modell": "eleven_v4"
+},
+"satz/47b0b81f1f": {
+"text": "Eine Banane ist gelb.",
+"text_orig": "Eine Banane ist gelb.",
+"modell": "eleven_v4"
+},
+"satz/c28a0ea477": {
+"text": "Ein Baby ist klein.",
+"text_orig": "Ein Baby ist klein.",
+"modell": "eleven_v4"
+},
+"satz/f2a726d7a2": {
+"text": "Ein Fisch kann fliegen.",
+"text_orig": "Ein Fisch kann fliegen.",
+"modell": "eleven_v4"
+},
+"satz/bfb531a9fa": {
+"text": "Eine Kuh kann fliegen.",
+"text_orig": "Eine Kuh kann fliegen.",
+"modell": "eleven_v4"
+},
+"satz/e75d61b445": {
+"text": "Eine Kuh kann nicht fliegen.",
+"text_orig": "Eine Kuh kann nicht fliegen.",
+"modell": "eleven_v4"
+},
+"satz/11030787b3": {
+"text": "Der Schnee ist heiß.",
+"text_orig": "Der Schnee ist heiß.",
+"modell": "eleven_v4"
+},
+"satz/05751e8723": {
+"text": "Ein Hund kann sprechen.",
+"text_orig": "Ein Hund kann sprechen.",
+"modell": "eleven_v4"
+},
+"satz/f899140d1d": {
+"text": "Ein Elefant ist klein.",
+"text_orig": "Ein Elefant ist klein.",
+"modell": "eleven_v4"
+},
+"satz/90f247c4d4": {
+"text": "Eis ist warm.",
+"text_orig": "Eis ist warm.",
+"modell": "eleven_v4"
+},
+"satz/befc31f579": {
+"text": "Eis ist kalt.",
+"text_orig": "Eis ist kalt.",
+"modell": "eleven_v4"
+},
+"satz/e49c4efc09": {
+"text": "Eine Banane ist blau.",
+"text_orig": "Eine Banane ist blau.",
+"modell": "eleven_v4"
+},
+"satz/faa817631b": {
+"text": "Eine Maus ist riesig.",
+"text_orig": "Eine Maus ist riesig.",
+"modell": "eleven_v4"
+},
+"satz/e143053388": {
+"text": "Das Gras ist rot.",
+"text_orig": "Das Gras ist rot.",
+"modell": "eleven_v4"
+},
+"satz/cd2460c6fa": {
+"text": "Der Ball ist eckig.",
+"text_orig": "Der Ball ist eckig.",
+"modell": "eleven_v4"
+},
+"satz/4c8f92ead0": {
+"text": "Ein Vogel hat ein Fell.",
+"text_orig": "Ein Vogel hat ein Fell.",
+"modell": "eleven_v4"
+},
+"satz/42532d64ca": {
+"text": "Die Sonne ist schwarz.",
+"text_orig": "Die Sonne ist schwarz.",
+"modell": "eleven_v4"
+},
+"satz/f415d5dad8": {
+"text": "Eine Katze hat zwei Beine.",
+"text_orig": "Eine Katze hat zwei Beine.",
+"modell": "eleven_v4"
+},
+"satz/2cc9d9e9e9": {
+"text": "Ein Baum kann laufen.",
+"text_orig": "Ein Baum kann laufen.",
+"modell": "eleven_v4"
+},
+"satz/6d890c161a": {
+"text": "Ein Baum kann nicht laufen.",
+"text_orig": "Ein Baum kann nicht laufen.",
+"modell": "eleven_v4"
+},
+"satz/25e1fc8d7c": {
+"text": "Feuer ist kalt.",
+"text_orig": "Feuer ist kalt.",
+"modell": "eleven_v4"
+},
+"satz/c9522d2d8b": {
+"text": "Die Nacht ist hell.",
+"text_orig": "Die Nacht ist hell.",
+"modell": "eleven_v4"
+},
+"satz/459b3e0e4b": {
+"text": "Ein Hase hat kurze Ohren.",
+"text_orig": "Ein Hase hat kurze Ohren.",
+"modell": "eleven_v4"
+},
+"satz/0dbff3d283": {
+"text": "Ein Auto kann schwimmen.",
+"text_orig": "Ein Auto kann schwimmen.",
+"modell": "eleven_v4"
+},
+"satz/d27dca4a30": {
+"text": "Ein Auto fährt auf der Straße.",
+"text_orig": "Ein Auto fährt auf der Straße.",
+"modell": "eleven_v4"
+},
+"satz/cd1ff92fed": {
+"text": "Im Winter ist es kalt, und manchmal schneit es.",
+"text_orig": "Im Winter ist es kalt, und manchmal schneit es.",
+"modell": "eleven_v4"
+},
+"satz/0e32dc91f7": {
+"text": "Mit einer Schere kann man Papier schneiden.",
+"text_orig": "Mit einer Schere kann man Papier schneiden.",
+"modell": "eleven_v4"
+},
+"satz/376b66678c": {
+"text": "Wenn es regnet, braucht man einen Regenschirm.",
+"text_orig": "Wenn es regnet, braucht man einen Regenschirm.",
+"modell": "eleven_v4"
+},
+"satz/6af1531b6c": {
+"text": "Ein Igel hat Stacheln auf dem Rücken.",
+"text_orig": "Ein Igel hat Stacheln auf dem Rücken.",
+"modell": "eleven_v4"
+},
+"satz/6ae9484aa6": {
+"text": "Am Morgen geht die Sonne auf.",
+"text_orig": "Am Morgen geht die Sonne auf.",
+"modell": "eleven_v4"
+},
+"satz/bc43447e9d": {
+"text": "Mit der Zahnbürste putzt man die Zähne.",
+"text_orig": "Mit der Zahnbürste putzt man die Zähne.",
+"modell": "eleven_v4"
+},
+"satz/2bfb7f8053": {
+"text": "Ein Frosch kann gut springen und schwimmen.",
+"text_orig": "Ein Frosch kann gut springen und schwimmen.",
+"modell": "eleven_v4"
+},
+"satz/02e7a0ac66": {
+"text": "Eine Woche hat sieben Tage.",
+"text_orig": "Eine Woche hat sieben Tage.",
+"modell": "eleven_v4"
+},
+"satz/ec7ebf06b3": {
+"text": "Im Sommer ist es meistens warm.",
+"text_orig": "Im Sommer ist es meistens warm.",
+"modell": "eleven_v4"
+},
+"satz/0be3166950": {
+"text": "Kühe fressen gern Gras auf der Wiese.",
+"text_orig": "Kühe fressen gern Gras auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/ed2628d538": {
+"text": "Mit einem Löffel isst man Suppe.",
+"text_orig": "Mit einem Löffel isst man Suppe.",
+"modell": "eleven_v4"
+},
+"satz/91332a6ae9": {
+"text": "Wenn man Durst hat, trinkt man etwas.",
+"text_orig": "Wenn man Durst hat, trinkt man etwas.",
+"modell": "eleven_v4"
+},
+"satz/b295bb8a7a": {
+"text": "Ein Pinguin kann nicht fliegen, aber gut schwimmen.",
+"text_orig": "Ein Pinguin kann nicht fliegen, aber gut schwimmen.",
+"modell": "eleven_v4"
+},
+"satz/d81ebe187e": {
+"text": "In der Nacht leuchten am Himmel die Sterne.",
+"text_orig": "In der Nacht leuchten am Himmel die Sterne.",
+"modell": "eleven_v4"
+},
+"satz/c86e793820": {
+"text": "Mit Handschuhen bleiben die Hände warm.",
+"text_orig": "Mit Handschuhen bleiben die Hände warm.",
+"modell": "eleven_v4"
+},
+"satz/7a738a74b1": {
+"text": "Hühner legen Eier.",
+"text_orig": "Hühner legen Eier.",
+"modell": "eleven_v4"
+},
+"satz/4407213fae": {
+"text": "Mit einem Löffel schneidet man Brot.",
+"text_orig": "Mit einem Löffel schneidet man Brot.",
+"modell": "eleven_v4"
+},
+"satz/3e8a3690c1": {
+"text": "Mit einem Messer schneidet man Brot.",
+"text_orig": "Mit einem Messer schneidet man Brot.",
+"modell": "eleven_v4"
+},
+"satz/f1b5b9ee3e": {
+"text": "Im Sommer schneit es jeden Tag.",
+"text_orig": "Im Sommer schneit es jeden Tag.",
+"modell": "eleven_v4"
+},
+"satz/a1b0de2695": {
+"text": "Ein Fisch wohnt auf einem Baum.",
+"text_orig": "Ein Fisch wohnt auf einem Baum.",
+"modell": "eleven_v4"
+},
+"satz/56ddaf4139": {
+"text": "Ein Fisch wohnt im Wasser.",
+"text_orig": "Ein Fisch wohnt im Wasser.",
+"modell": "eleven_v4"
+},
+"satz/44a2570c5b": {
+"text": "Am Abend geht die Sonne auf.",
+"text_orig": "Am Abend geht die Sonne auf.",
+"modell": "eleven_v4"
+},
+"satz/06dbdb7638": {
+"text": "Am Abend geht die Sonne unter.",
+"text_orig": "Am Abend geht die Sonne unter.",
+"modell": "eleven_v4"
+},
+"satz/952de9188e": {
+"text": "Wenn es regnet, bleibt die Straße trocken.",
+"text_orig": "Wenn es regnet, bleibt die Straße trocken.",
+"modell": "eleven_v4"
+},
+"satz/649a28d87f": {
+"text": "Wenn es regnet, wird die Straße nass.",
+"text_orig": "Wenn es regnet, wird die Straße nass.",
+"modell": "eleven_v4"
+},
+"satz/cedd4e3c12": {
+"text": "Eine Woche hat zehn Tage.",
+"text_orig": "Eine Woche hat zehn Tage.",
+"modell": "eleven_v4"
+},
+"satz/ebc54d7435": {
+"text": "Ein Elefant passt in eine Hosentasche.",
+"text_orig": "Ein Elefant passt in eine Hosentasche.",
+"modell": "eleven_v4"
+},
+"satz/fa431f3e02": {
+"text": "Ein Elefant ist viel zu groß für eine Hosentasche.",
+"text_orig": "Ein Elefant ist viel zu groß für eine Hosentasche.",
+"modell": "eleven_v4"
+},
+"satz/488605b8ad": {
+"text": "Kühe legen Eier.",
+"text_orig": "Kühe legen Eier.",
+"modell": "eleven_v4"
+},
+"satz/493b420bbc": {
+"text": "In der Nacht scheint immer die Sonne.",
+"text_orig": "In der Nacht scheint immer die Sonne.",
+"modell": "eleven_v4"
+},
+"satz/664323f389": {
+"text": "In der Nacht leuchten der Mond und die Sterne.",
+"text_orig": "In der Nacht leuchten der Mond und die Sterne.",
+"modell": "eleven_v4"
+},
+"satz/2086819005": {
+"text": "Mit Handschuhen bleiben die Füße warm.",
+"text_orig": "Mit Handschuhen bleiben die Füße warm.",
+"modell": "eleven_v4"
+},
+"satz/fc5af0757f": {
+"text": "Ein Pinguin fliegt hoch über die Wolken.",
+"text_orig": "Ein Pinguin fliegt hoch über die Wolken.",
+"modell": "eleven_v4"
+},
+"satz/ed4211c3a4": {
+"text": "Ein Pinguin kann nicht fliegen.",
+"text_orig": "Ein Pinguin kann nicht fliegen.",
+"modell": "eleven_v4"
+},
+"satz/4428e76139": {
+"text": "Mit der Zahnbürste kämmt man die Haare.",
+"text_orig": "Mit der Zahnbürste kämmt man die Haare.",
+"modell": "eleven_v4"
+},
+"satz/3e161b4531": {
+"text": "Schnee ist warm und grün.",
+"text_orig": "Schnee ist warm und grün.",
+"modell": "eleven_v4"
+},
+"satz/d1e3fdf581": {
+"text": "Schnee ist kalt und weiß.",
+"text_orig": "Schnee ist kalt und weiß.",
+"modell": "eleven_v4"
+},
+"satz/8395498127": {
+"text": "Ein Igel ist weich wie ein Kissen.",
+"text_orig": "Ein Igel ist weich wie ein Kissen.",
+"modell": "eleven_v4"
+},
+"satz/cb7249c0a1": {
+"text": "Ein Igel hat Stacheln.",
+"text_orig": "Ein Igel hat Stacheln.",
+"modell": "eleven_v4"
+},
+"satz/1b4aab84ca": {
+"text": "Eine Schnecke ist schneller als ein Auto.",
+"text_orig": "Eine Schnecke ist schneller als ein Auto.",
+"modell": "eleven_v4"
+},
+"satz/f87192e50f": {
+"text": "Eine Schnecke ist sehr langsam.",
+"text_orig": "Eine Schnecke ist sehr langsam.",
+"modell": "eleven_v4"
+},
+"satz/de6eb00423": {
+"text": "Wenn man Hunger hat, geht man schlafen.",
+"text_orig": "Wenn man Hunger hat, geht man schlafen.",
+"modell": "eleven_v4"
+},
+"satz/2f45e0472b": {
+"text": "Wenn man Hunger hat, isst man etwas.",
+"text_orig": "Wenn man Hunger hat, isst man etwas.",
+"modell": "eleven_v4"
+},
+"satz/81432d89e6": {
+"text": "Das ist ein Affe.",
+"text_orig": "Das ist ein Affe.",
+"modell": "eleven_v4"
+},
+"satz/f99d5731dd": {
+"text": "Das ist ein Apfel.",
+"text_orig": "Das ist ein Apfel.",
+"modell": "eleven_v4"
+},
+"satz/d083e49f84": {
+"text": "Das ist eine Ameise.",
+"text_orig": "Das ist eine Ameise.",
+"modell": "eleven_v4"
+},
+"satz/d7fcf87502": {
+"text": "Das ist eine Ananas.",
+"text_orig": "Das ist eine Ananas.",
+"modell": "eleven_v4"
+},
+"satz/d328803563": {
+"text": "Das ist ein Auto.",
+"text_orig": "Das ist ein Auto.",
+"modell": "eleven_v4"
+},
+"satz/05bceb212d": {
+"text": "Das ist eine Banane.",
+"text_orig": "Das ist eine Banane.",
+"modell": "eleven_v4"
+},
+"satz/74ce135469": {
+"text": "Das ist ein Baum.",
+"text_orig": "Das ist ein Baum.",
+"modell": "eleven_v4"
+},
+"satz/4d06717686": {
+"text": "Das ist ein Bär.",
+"text_orig": "Das ist ein Bär.",
+"modell": "eleven_v4"
+},
+"satz/98258bf9e0": {
+"text": "Das ist eine Biene.",
+"text_orig": "Das ist eine Biene.",
+"modell": "eleven_v4"
+},
+"satz/97c4289698": {
+"text": "Das ist ein Buch.",
+"text_orig": "Das ist ein Buch.",
+"modell": "eleven_v4"
+},
+"satz/dc94240bf6": {
+"text": "Das ist eine Blume.",
+"text_orig": "Das ist eine Blume.",
+"modell": "eleven_v4"
+},
+"satz/56d5693af7": {
+"text": "Das ist ein Brot.",
+"text_orig": "Das ist ein Brot.",
+"modell": "eleven_v4"
+},
+"satz/5191873546": {
+"text": "Das ist ein Bus.",
+"text_orig": "Das ist ein Bus.",
+"modell": "eleven_v4"
+},
+"satz/49d4355ef0": {
+"text": "Das ist eine Ente.",
+"text_orig": "Das ist eine Ente.",
+"modell": "eleven_v4"
+},
+"satz/5dd7030958": {
+"text": "Das ist ein Elefant.",
+"text_orig": "Das ist ein Elefant.",
+"modell": "eleven_v4"
+},
+"satz/b6381501e4": {
+"text": "Das ist ein Esel.",
+"text_orig": "Das ist ein Esel.",
+"modell": "eleven_v4"
+},
+"satz/4af284337f": {
+"text": "Das ist ein Eis.",
+"text_orig": "Das ist ein Eis.",
+"modell": "eleven_v4"
+},
+"satz/0a9996fef1": {
+"text": "Das ist ein Fisch.",
+"text_orig": "Das ist ein Fisch.",
+"modell": "eleven_v4"
+},
+"satz/89f417f55d": {
+"text": "Das ist ein Frosch.",
+"text_orig": "Das ist ein Frosch.",
+"modell": "eleven_v4"
+},
+"satz/e603097ab9": {
+"text": "Das ist eine Gabel.",
+"text_orig": "Das ist eine Gabel.",
+"modell": "eleven_v4"
+},
+"satz/36083e5d7a": {
+"text": "Das ist ein Hund.",
+"text_orig": "Das ist ein Hund.",
+"modell": "eleven_v4"
+},
+"satz/0a9b95a81e": {
+"text": "Das ist ein Haus.",
+"text_orig": "Das ist ein Haus.",
+"modell": "eleven_v4"
+},
+"satz/4bac2a2aad": {
+"text": "Das ist ein Hase.",
+"text_orig": "Das ist ein Hase.",
+"modell": "eleven_v4"
+},
+"satz/2e346943f7": {
+"text": "Das ist ein Hut.",
+"text_orig": "Das ist ein Hut.",
+"modell": "eleven_v4"
+},
+"satz/bfd7a5d46d": {
+"text": "Das ist ein Igel.",
+"text_orig": "Das ist ein Igel.",
+"modell": "eleven_v4"
+},
+"satz/d63e773695": {
+"text": "Das ist eine Katze.",
+"text_orig": "Das ist eine Katze.",
+"modell": "eleven_v4"
+},
+"satz/fb31422425": {
+"text": "Das ist eine Kuh.",
+"text_orig": "Das ist eine Kuh.",
+"modell": "eleven_v4"
+},
+"satz/9105891f9f": {
+"text": "Das ist ein Käse.",
+"text_orig": "Das ist ein Käse.",
+"modell": "eleven_v4"
+},
+"satz/21a790203e": {
+"text": "Das ist eine Krone.",
+"text_orig": "Das ist eine Krone.",
+"modell": "eleven_v4"
+},
+"satz/c67135e133": {
+"text": "Das ist eine Kerze.",
+"text_orig": "Das ist eine Kerze.",
+"modell": "eleven_v4"
+},
+"satz/63a4871cd4": {
+"text": "Das ist ein <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>.",
+"text_orig": "Das ist ein Kamel.",
+"modell": "eleven_v4"
+},
+"satz/08c16bc2f8": {
+"text": "Das ist ein Löwe.",
+"text_orig": "Das ist ein Löwe.",
+"modell": "eleven_v4"
+},
+"satz/33ee104841": {
+"text": "Das ist eine Maus.",
+"text_orig": "Das ist eine Maus.",
+"modell": "eleven_v4"
+},
+"satz/c55cf2973f": {
+"text": "Das ist ein Mond.",
+"text_orig": "Das ist ein Mond.",
+"modell": "eleven_v4"
+},
+"satz/57733a6671": {
+"text": "Das ist eine Nase.",
+"text_orig": "Das ist eine Nase.",
+"modell": "eleven_v4"
+},
+"satz/5d6a596638": {
+"text": "Das ist ein Pilz.",
+"text_orig": "Das ist ein Pilz.",
+"modell": "eleven_v4"
+},
+"satz/59995b0304": {
+"text": "Das ist ein Pferd.",
+"text_orig": "Das ist ein Pferd.",
+"modell": "eleven_v4"
+},
+"satz/e954abc5b5": {
+"text": "Das ist eine Rakete.",
+"text_orig": "Das ist eine Rakete.",
+"modell": "eleven_v4"
+},
+"satz/f4999d8c78": {
+"text": "Das ist eine Sonne.",
+"text_orig": "Das ist eine Sonne.",
+"modell": "eleven_v4"
+},
+"satz/2855fa6abd": {
+"text": "Das ist eine Tomate.",
+"text_orig": "Das ist eine Tomate.",
+"modell": "eleven_v4"
+},
+"satz/0e43e9efb5": {
+"text": "Das ist ein Tiger.",
+"text_orig": "Das ist ein Tiger.",
+"modell": "eleven_v4"
+},
+"satz/ab2c7326a1": {
+"text": "Das ist eine Uhr.",
+"text_orig": "Das ist eine Uhr.",
+"modell": "eleven_v4"
+},
+"satz/ce47f24b0f": {
+"text": "Das ist ein Vogel.",
+"text_orig": "Das ist ein Vogel.",
+"modell": "eleven_v4"
+},
+"satz/656b86b3d3": {
+"text": "Das ist ein Wal.",
+"text_orig": "Das ist ein Wal.",
+"modell": "eleven_v4"
+},
+"satz/93f8f03b61": {
+"text": "Das ist ein Zebra.",
+"text_orig": "Das ist ein Zebra.",
+"modell": "eleven_v4"
+},
+"satz/a30afe4bc5": {
+"text": "Das ist ein Zug.",
+"text_orig": "Das ist ein Zug.",
+"modell": "eleven_v4"
 }
 }

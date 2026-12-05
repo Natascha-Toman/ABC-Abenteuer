@@ -19,6 +19,7 @@
   <h1><span>A</span><span>B</span><span>C</span>-Abenteuer</h1>
   <!-- Wahl des Modus: ABC-Abenteuer (erste Schritte) oder Lese-Profi (komplexere Lese- und Schreibübungen) -->
   <div id="startModes">
+    <div class="gaze modetile reise" id="btnModeReise" data-say="Entdeckungsreise"><div class="mico">🧭</div><div class="mname">Entdeckungsreise</div><div class="minfo">Farben, Formen, erste Buchstaben</div></div>
     <div class="gaze modetile abc" id="btnModeAbc" data-say="ABC-Abenteuer"><div class="mico"><svg viewBox="0 0 100 100" width="1em" height="1em"><text x="50" y="68" font-size="44" font-weight="700" text-anchor="middle" font-family="Andika, sans-serif"><tspan fill="#ef6f6c">A</tspan><tspan fill="#4d96ff">B</tspan><tspan fill="#3cb371">C</tspan></text></svg></div><div class="mname">ABC-Abenteuer</div><div class="minfo">Buchstaben, Silben, erste Wörter</div></div>
     <div class="gaze modetile profi" id="btnModeProfi" data-say="Lese-Profi"><div class="mico">📚</div><div class="mname">Lese-Profi</div><div class="minfo">Sätze lesen und schreiben</div></div>
   </div>
@@ -198,8 +199,8 @@
     <div class="note">Diese Seite ist für Lehrkräfte / Eltern gedacht und wird mit Maus oder Touch bedient. Alles wird automatisch auf diesem Gerät gespeichert.</div>
 
     <h3>🎓 Spielbereich</h3>
-    <label><span>Gerade aktiv: <b id="modeNow"></b></span><button id="btnModeSwitch" type="button"></button></label>
-    <div class="note"><b>ABC-Abenteuer</b>: Buchstaben, Laute, Silben und erste Wörter. <b>Lese-Profi</b>: komplexere Lese- und Schreibübungen für etwas ältere Kinder (Sätze verstehen, Lückensätze, Diktat, Rechtschreibung, Wortarten). Gewählt wird auch auf der Startseite. Mitteil-Tafel und Einstellungen gelten für beide; Sticker und Lernstand hat jeder Bereich für sich. Einstellungen, die nur einen Bereich betreffen, werden nur dort angezeigt.</div>
+    <label><span>Gerade aktiv</span><select id="setMode"><option value="reise">🧭 Entdeckungsreise</option><option value="abc">🔤 ABC-Abenteuer</option><option value="profi">📚 Lese-Profi</option></select></label>
+    <div class="note"><b>Entdeckungsreise</b>: für den Anfang – Farben und Formen zuordnen, Gleiches finden, Heißluftballone, Buchstaben finden, malen und entdecken. <b>ABC-Abenteuer</b>: Buchstaben, Laute, Silben und erste Wörter. <b>Lese-Profi</b>: komplexere Lese- und Schreibübungen für etwas ältere Kinder (Sätze verstehen, Lückensätze, Diktat, Rechtschreibung, Wortarten). Gewählt wird auch auf der Startseite. Mitteil-Tafel und Einstellungen gelten für beide; Entdeckungsreise und ABC-Abenteuer teilen sich die Sticker, der Lese-Profi hat eigene. Einstellungen, die nur einen Bereich betreffen, werden nur dort angezeigt.</div>
 
     <h3>👤 Profile (optional)</h3>
     <label><span>Profile für mehrere Kinder verwenden</span><input type="checkbox" id="setProfilesOn"></label>
@@ -265,6 +266,10 @@
     <div class="note abconly">Ausgeschaltet fragt Emil nur „Wie viele Silben hat …?“ – das Kind spricht und klatscht selbst (gilt für alle Stufen). Umschalten auch im Spiel mit dem kleinen 👏-Knopf in der Knopfleiste. Nach der richtigen Antwort werden die Silben weiterhin gezeigt und geklatscht.</div>
     <label class="profionly"><span>Lese-Profi, Diktat: höchstens</span><select id="setDiktatMax"><option value="0">so lang wie die Stufe vorsieht</option><option value="8">8 Zeichen</option><option value="15">15 Zeichen</option><option value="25">25 Zeichen</option><option value="40">40 Zeichen</option></select></label>
     <div class="note profionly">Für Kinder, die mit Augensteuerung oder Kopfmaus länger zum Schreiben brauchen: Die sprachliche Schwierigkeit (Stufe) bleibt, aber die Wörter und Sätze werden nicht länger als eingestellt.</div>
+    <label class="abconly"><span>Laut für Laut: welche Laute</span><select id="setLautStufe"><option value="1">1 – nur lautgetreue Wörter (Kino, Rabe, Tomate)</option><option value="2">2 – dazu au, ei, eu (Maus, Eule)</option><option value="3">3 – dazu sch, ch, ck (Schaf, Buch, Socke)</option><option value="4">4 – dazu br, gr, st … (Brot, Stern, Frosch)</option><option value="5">5 – alle Wörter (auch Sonne, Biene, Zahn, Hund)</option></select></label>
+    <label class="abconly"><span>Laut für Laut: Wortlänge</span><select id="setLautLaenge"><option value="auto">automatisch (3 Buchstaben, nach 5 fehlerfreien Wörtern länger)</option><option value="3">3 Buchstaben</option><option value="4">4 Buchstaben</option><option value="5">5 Buchstaben</option><option value="6">6 und mehr Buchstaben</option></select></label>
+    <label class="abconly"><span>Laut für Laut: automatische Wortlänge</span><button id="btnLautReset" type="button">↺ wieder mit 3 Buchstaben beginnen</button></label>
+    <div class="note abconly">Emil sagt ein Wort, das Kind legt es Laut für Laut. Stufe 1: nur die passenden Buchstaben ordnen, Stufe 2: Buchstabensalat mit falschen Buchstaben, Stufe 3: ganze Tastatur. Laute wie „sch“ oder „au“ liegen in Stufe 1 und 2 als ein Stein. Bei einem Fehler sagt Emil das Wort noch einmal, dann die schon gelegten Laute und fragt „Was hörst du jetzt?“.</div>
     <label class="abconly"><span>Ballon-Tempo</span><select id="setBalloonSpeed"><option value="0.4">sehr langsam</option><option value="0.65">langsam</option><option value="1">normal</option><option value="1.4">schnell</option></select></label>
 
     <div class="abconly">
@@ -314,6 +319,7 @@
 <script src="data.js"></script>
 <script src="profi-daten.js"></script>
 <script src="profi.js"></script>
+<script src="reise.js"></script>
 <script src="audio/audio.js"></script>
 <script src="app.js"></script>
 </body>

@@ -1,0 +1,748 @@
+"use strict";
+// =====================================================================
+//  Entdeckungsreise (dritter Spielbereich, für den Anfang) und zwei neue Spiele im ABC-Abenteuer
+//  („Laut für Laut“ und „Ja oder Nein?“). Wird VOR app.js geladen; app.js übernimmt
+//  R_SPIELE, R_LV, R_TASKS und R_RUN. Funktionen von app.js (say, choiceTask …) erst beim Spielen benutzen.
+//  Alle gesprochenen Texte stehen in reiseTexte() – stimmen/sammeln.js erzeugt daraus die Tondateien.
+// =====================================================================
+
+// ---- kleine Helfer (ohne app.js, damit auch stimmen/sammeln.html sie benutzen kann) ----
+const R_CAP = s => s.charAt(0).toUpperCase() + s.slice(1);
+const R_EIN = { der: "ein", die: "eine", das: "ein" };
+// wie speechParts in app.js: an Satzzeichen und an einzelnen Großbuchstaben (A, B …) zerlegen
+const R_LETTER_RE = /(^|[\s„"(])([A-ZÄÖÜ])(?=$|[\s.,!?:;“")])/g;
+function rTeile(t) {
+  const out = [];
+  for (const sent of String(t).match(/[^.!?:]+[.!?:]*|[.!?:]+/g) || []) {
+    let pos = 0, m;
+    R_LETTER_RE.lastIndex = 0;
+    while ((m = R_LETTER_RE.exec(sent))) { const at = m.index + m[1].length; out.push(sent.slice(pos, at)); pos = at + 1; }
+    out.push(sent.slice(pos));
+  }
+  return out.map(x => x.trim()).filter(x => /[A-Za-zÄÖÜäöüß0-9]/.test(x));
+}
+
+// ---- Symbole für die Kacheln ----
+const R_ICON_FARBE = `<svg viewBox="0 0 100 100" width="1em" height="1em"><circle cx="32" cy="38" r="22" fill="#e53935"/><circle cx="68" cy="38" r="22" fill="#1e6fd9"/><circle cx="50" cy="70" r="22" fill="#ffd600"/></svg>`;
+const R_ICON_FORM = `<svg viewBox="0 0 100 100" width="1em" height="1em"><circle cx="28" cy="30" r="20" fill="#3cb371"/><path d="M72 8 L94 48 L50 48 Z" fill="#ff9f43"/><rect x="34" y="58" width="34" height="34" rx="3" fill="#9b72cf"/></svg>`;
+const R_BALLON = (col, txt = "") => `<svg viewBox="0 0 100 132" width="100%" height="100%">
+  <path d="M50 4 C22 4 6 24 6 46 C6 68 30 82 38 96 L62 96 C70 82 94 68 94 46 C94 24 78 4 50 4 Z" fill="${col}"/>
+  <path d="M50 4 C36 20 34 70 42 96 L58 96 C66 70 64 20 50 4 Z" fill="rgba(255,255,255,.32)"/>
+  <path d="M8 40 Q50 52 92 40" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="3"/>
+  <path d="M39 96 L42 111 M61 96 L58 111" stroke="#6b4b2a" stroke-width="2.4"/>
+  <rect x="37" y="110" width="26" height="17" rx="3" fill="#a0522d"/><path d="M37 116 H63" stroke="#7a3d1e" stroke-width="2"/>${txt}</svg>`;
+const R_ICON_HEISS = R_BALLON("#ef6f6c").replace('width="100%" height="100%"', 'width="0.8em" height="1.05em"');
+const R_ICON_JN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="30" y="70" font-size="58" text-anchor="middle">👍</text><text x="90" y="70" font-size="58" text-anchor="middle">👎</text></svg>`;
+
+// Spiele der Entdeckungsreise (dazu kommen in app.js „Buchstaben entdecken“, „Farben malen“ und „Meine Sticker“)
+const R_SPIELE = [
+  { id: "r_farbe",  ico: R_ICON_FARBE, name: "Farben zuordnen" },
+  { id: "r_form",   ico: R_ICON_FORM,  name: "Formen zuordnen" },
+  { id: "r_gleich", ico: "🔍", name: "Finde das Gleiche" },
+  { id: "r_heiss",  ico: R_ICON_HEISS, name: "Heißluftballone", zeige: "Heißluft&shy;ballone" },
+  { id: "r_finden", ico: "🔤", name: "Buchstaben finden" },
+  { id: "r_malen",  ico: "🖍️", name: "Buchstaben malen" },
+];
+// neue Spiele im ABC-Abenteuer
+const R_ABC_SPIELE = {
+  laut: { id: "laut", ico: "🔡", name: "Laut für Laut" },
+  jn:   { id: "jn", ico: R_ICON_JN, name: "Ja oder Nein?" },
+};
+
+const R_LV = {
+  // Farben: Stufe 1 zwei Grundfarben, Stufe 2 drei Farben, Stufe 3 vier Farben auf verschiedenen Formen (nur die Farbe zählt)
+  r_farbe:  [null, { n: 2 }, { n: 3 }, { n: 4, formen: true }],
+  // Formen: Stufe 1 alles gleiche Farbe, Stufe 2 bunt (nur die Form zählt), Stufe 3 Formen, die in Buchstaben stecken
+  r_form:   [null, { n: 2, einfarbig: true }, { n: 3 }, { n: 4, buchst: true }],
+  // Finde das Gleiche (offenes Memory): links eine Karte, rechts die passende finden
+  r_gleich: [null, { n: 2, art: "bild" }, { n: 3, art: "gleich" }, { n: 3, art: "klein" }],
+  // Heißluftballone stehen still: Stufe 1 alle, Stufe 2 nur eine Farbe, Stufe 3 nur ein Buchstabe
+  r_heiss:  [null, { n: 4, art: "alle" }, { n: 6, art: "farbe" }, { n: 6, art: "buchst" }],
+  // Buchstaben finden: im Feld alle gleichen Buchstaben suchen
+  r_finden: [null, { n: 6, z: 2 }, { n: 9, z: 3 }, { n: 12, z: 4, gemischt: true }],
+  r_malen:  [null, { set: 1 }, { set: 2 }, { set: 3 }],
+  // Laut für Laut: Stufe 1 Buchstaben ordnen, Stufe 2 Buchstabensalat (mit falschen), Stufe 3 Tastatur
+  laut:     [null, { art: "ordnen" }, { art: "salat" }, { art: "tasten" }],
+  // Ja oder Nein?: Stufe 1 Bild + kurzer Satz, Stufe 2 kurze Sätze, Stufe 3 längere Sätze
+  jn:       [null, { bild: true }, {}, {}],
+};
+
+// ---- feste Ansagen ----
+const R_MSG = {
+  gruss: "Hallo! Ich bin Emil, die Eule. Komm mit auf Entdeckungsreise! Such dir ein Spiel aus.",
+  name: "Entdeckungsreise",
+  farbe: { frage: "Finde die gleiche Farbe!" },
+  form: { frage: "Finde die gleiche Form!" },
+  gleich: { bild: "Finde das gleiche Bild!", gleich: "Finde den gleichen Buchstaben!", klein: "Finde den kleinen Buchstaben!",
+    nochmal: "Schau noch einmal genau." },
+  heiss: { alle: "Schau die Heißluftballone an. Dann fliegen sie los!", weg: "Alle Heißluftballone sind losgeflogen!" },
+  finden: { alle: "Du hast alle gefunden!" },
+  malen: { tipp: "Fang beim grünen Punkt an und fahr mit den Augen den Weg entlang.", weiter: "Mal weiter!" },
+  laut: { ordnen: "Leg das Wort Laut für Laut.", tasten: "Schreib das Wort Laut für Laut.", zuerst: "Was hörst du zuerst?",
+    jetzt: "Was hörst du jetzt?", brauchen: "Wir brauchen jetzt" },
+  jn: { frage: "Stimmt das?", lies: "Lies den Satz. Stimmt das?", nochmal: "Lies den Satz noch einmal genau." },
+};
+
+// ---- Farben und Formen ----
+const R_FARB_POOL = [null, ["rot", "blau", "gelb", "grün"], ["rot", "blau", "gelb", "grün", "orange", "lila"],
+  ["rot", "blau", "gelb", "grün", "orange", "lila", "rosa", "braun"]];
+const R_FARBE_HEX = { rot: "#e53935", blau: "#1e6fd9", gelb: "#ffd600", grün: "#2e9e44", orange: "#fb8c00", lila: "#8e44ad", rosa: "#f48fb1", braun: "#8d5524" };
+const R_BALLON_FARBEN = { rot: "roten", blau: "blauen", gelb: "gelben", grün: "grünen" };
+const R_STERN = (() => { let d = ""; for (let i = 0; i < 10; i++) { const r = i % 2 ? 19 : 44, a = Math.PI / 5 * i - Math.PI / 2; d += (i ? "L" : "M") + (50 + r * Math.cos(a)).toFixed(1) + " " + (54 + r * Math.sin(a)).toFixed(1) + " "; } return d + "Z"; })();
+const R_FORMEN = [
+  { id: "kreis",   n: "ein Kreis",   a: "einen Kreis",   d: `<circle cx="50" cy="50" r="42"/>` },
+  { id: "dreieck", n: "ein Dreieck", a: "ein Dreieck",   d: `<path d="M50 6 L94 90 L6 90 Z"/>` },
+  { id: "viereck", n: "ein Viereck", a: "ein Viereck",   d: `<rect x="10" y="10" width="80" height="80" rx="3"/>` },
+  { id: "stern",   n: "ein Stern",   a: "einen Stern",   d: `<path d="${R_STERN}"/>` },
+  { id: "herz",    n: "ein Herz",    a: "ein Herz",      d: `<path d="M50 90 C20 68 5 50 5 32 C5 15 18 7 30 7 C40 7 47 13 50 21 C53 13 60 7 70 7 C82 7 95 15 95 32 C95 50 80 68 50 90 Z"/>` },
+];
+// Formen, die in Buchstaben stecken (Stufe 3): als dicke Linie gezeichnet
+const R_LINIEN = [
+  { id: "strich",   n: "ein Strich",   a: "einen Strich",   da: "Den Strich",   L: "I", s: "M50 8 L50 92" },
+  { id: "bogen",    n: "ein Bogen",    a: "einen Bogen",    da: "Den Bogen",    L: "C", s: "M78 20 A38 40 0 1 0 78 80" },
+  { id: "kreuz",    n: "ein Kreuz",    a: "ein Kreuz",      da: "Das Kreuz",    L: "X", s: "M14 14 L86 86 M86 14 L14 86" },
+  { id: "winkel",   n: "ein Winkel",   a: "einen Winkel",   da: "Den Winkel",   L: "L", s: "M26 8 L26 88 L82 88" },
+  { id: "zickzack", n: "ein Zickzack", a: "einen Zickzack", da: "Den Zickzack", L: "Z", s: "M16 14 L84 14 L16 86 L84 86" },
+  { id: "dach",     n: "ein Dach",     a: "ein Dach",       da: "Das Dach",     L: "A", s: "M10 88 L50 10 L90 88" },
+  { id: "ring",     n: "ein Ring",     a: "einen Ring",     da: "Den Ring",     L: "O", s: "M50 8 A36 42 0 1 0 50.1 8" },
+];
+function rFormSVG(f, col) {
+  return f.s ? `<svg viewBox="-6 -6 112 112" width="1em" height="1em"><path d="${f.s}" fill="none" stroke="${col}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>`
+    : `<svg viewBox="0 0 100 100" width="1em" height="1em"><g fill="${col}">${f.d}</g></svg>`;
+}
+
+// ---- Buchstaben malen: Striche (Koordinaten 0–100 breit, 0–120 hoch; Großbuchstaben von 10 bis 110) ----
+// e = Bild, s = Satz (# = der Buchstabe). Die Bilder zeigen, warum der Buchstabe so aussieht.
+const R_MAL = {
+  I: { st: ["M50 10 L50 110"], e: "🕯️", s: "Das # ist gerade wie eine Kerze." },
+  L: { st: ["M32 10 L32 110 L76 110"], e: "👢", s: "Das # sieht aus wie ein Stiefel." },
+  T: { st: ["M18 10 L82 10", "M50 10 L50 110"], e: "🔨", s: "Das # sieht aus wie ein Hammer." },
+  F: { st: ["M30 10 L30 110", "M30 10 L76 10", "M30 58 L66 58"], e: "🚩", s: "Das # sieht aus wie eine Fahne." },
+  H: { st: ["M24 10 L24 110", "M76 10 L76 110", "M24 60 L76 60"], e: "🪜", s: "Das # sieht aus wie eine Leiter." },
+  E: { st: ["M30 10 L30 110", "M30 10 L76 10", "M30 60 L68 60", "M30 110 L76 110"], e: "🔱", s: "Das # sieht aus wie eine Gabel mit drei Zinken." },
+  V: { st: ["M18 10 L50 110 L82 10"], e: "🍦", s: "Das # sieht aus wie eine Eistüte." },
+  X: { st: ["M20 10 L80 110", "M80 10 L20 110"], e: "✂️", s: "Das # sieht aus wie eine offene Schere." },
+  Z: { st: ["M22 10 L78 10 L22 110 L78 110"], e: "⚡", s: "Das # sieht aus wie ein Blitz." },
+  O: { st: ["M50 10 A32 50 0 0 0 50 110 A32 50 0 0 0 50 10"], e: "😮", s: "Sag #. Dein Mund ist dann ganz rund, genau wie das #." },
+  C: { st: ["M80 26 A34 48 0 1 0 80 94"], e: "🌙", s: "Das # ist rund wie der Mond, aber vorne offen." },
+  U: { st: ["M26 10 L26 76 Q26 110 50 110 Q74 110 74 76 L74 10"], e: "🧲", s: "Das # sieht aus wie ein Magnet." },
+  M: { st: ["M18 110 L18 10 L50 72 L82 10 L82 110"], e: "⛰️", s: "Das # sieht aus wie zwei Berge." },
+  W: { st: ["M10 10 L30 110 L50 40 L70 110 L90 10"], e: "🌊", s: "Das # ist wellig wie Wasser." },
+  A: { st: ["M18 110 L50 10 L82 110", "M32 72 L68 72"], e: "⛺", s: "Das # sieht aus wie ein Zelt." },
+  J: { st: ["M66 10 L66 84 Q66 110 44 110 Q26 110 22 92"], e: "☂️", s: "Das # sieht aus wie der Griff von einem Regenschirm." },
+  P: { st: ["M30 110 L30 10", "M30 10 L54 10 Q78 10 78 35 Q78 60 54 60 L30 60"], e: "🍭", s: "Das # sieht aus wie ein Lolli." },
+  S: { st: ["M76 24 Q66 10 50 10 Q24 10 24 34 Q24 56 50 60 Q76 64 76 87 Q76 110 50 110 Q32 110 22 96"], e: "🐍", s: "Das # schlängelt sich wie eine Schlange." },
+  // Kleinbuchstaben (x-Höhe von 50 bis 110)
+  i: { st: ["M50 50 L50 110", "M50 26 L50 29"], e: "🕯️", s: "Das kleine # hat einen Punkt, wie eine Kerze mit Flamme." },
+  h: { st: ["M30 10 L30 110", "M30 74 Q30 50 52 50 Q72 50 72 72 L72 110"], e: "🪑", s: "Das kleine # sieht aus wie ein Stuhl." },
+  n: { st: ["M30 50 L30 110", "M30 74 Q30 50 52 50 Q72 50 72 72 L72 110"], e: "🌉", s: "Das kleine # sieht aus wie eine Brücke." },
+  m: { st: ["M16 50 L16 110", "M16 72 Q16 50 33 50 Q50 50 50 70 L50 110", "M50 72 Q50 50 67 50 Q84 50 84 70 L84 110"], e: "🌉", s: "Das kleine # hat zwei Bögen, wie zwei Brücken." },
+  u: { st: ["M30 50 L30 88 Q30 110 51 110 Q72 110 72 88", "M72 50 L72 110"], e: "🥣", s: "Das kleine # sieht aus wie eine Schüssel." },
+  o: { st: ["M50 50 A24 30 0 0 0 50 110 A24 30 0 0 0 50 50"], e: "🍩", s: "Das kleine # ist rund wie ein Krapfen." },
+  c: { st: ["M74 60 A27 31 0 1 0 74 100"], e: "🌙", s: "Das kleine # ist rund wie der Mond, aber vorne offen." },
+  s: { st: ["M70 58 Q63 50 50 50 Q32 50 32 64 Q32 77 50 80 Q68 83 68 96 Q68 110 50 110 Q36 110 30 102"], e: "🐍", s: "Das kleine # schlängelt sich wie eine kleine Schlange." },
+  v: { st: ["M26 50 L50 110 L74 50"], e: "🍦", s: "Das kleine # sieht aus wie eine Eistüte." },
+  w: { st: ["M14 50 L30 110 L50 66 L70 110 L86 50"], e: "🌊", s: "Das kleine # ist wellig wie Wasser." },
+};
+const R_MAL_STUFE = [null, ["I", "L", "T", "F", "H", "E", "V", "X", "Z"], ["O", "C", "U", "M", "W", "A", "J", "P", "S"],
+  ["i", "h", "n", "m", "u", "o", "c", "s", "v", "w"]];
+const R_MAL_FARBEN = ["#ef6f6c", "#4d96ff", "#3cb371", "#ff9f43", "#9b72cf", "#ff7eb6", "#20b2aa"];
+const rMalSatz = (k, sprechen) => R_MAL[k].s.replace(/#/g, sprechen ? k.toUpperCase() : k);
+const rMalAuftrag = (k, sprechen) => k === k.toLowerCase() ? `Mal das kleine ${sprechen ? k.toUpperCase() : k} an!` : `Mal den Buchstaben ${k} an!`;
+
+// ---- Laut für Laut: Wörter (Wort, Bild). Schwierigkeit wird aus dem Wort bestimmt (rLautKat). ----
+const R_LAUT_LISTE = [
+  // lautgetreu, ohne Mitlaut-Verbindungen
+  ["Oma", "👵"], ["Opa", "👴"], ["Uno", "🃏"], ["Hut", "👒"], ["Bus", "🚌"], ["rot", "🔴"], ["Tor", "🥅"], ["Ufo", "🛸"], ["Wal", "🐋"],
+  ["Kino", "🎬"], ["Note", "🎵"], ["Rabe", "🐦‍⬛"], ["Sofa", "🛋️"], ["Hose", "👖"], ["Rose", "🌹"], ["Nase", "👃"], ["Dose", "🥫"],
+  ["Lupe", "🔍"], ["Igel", "🦔"], ["Esel", "🫏"], ["Mama", "👩"], ["Papa", "👨"], ["Lama", "🦙"], ["Dino", "🦕"], ["Kanu", "🛶"],
+  ["Puma", "🐆"], ["Limo", "🥤"], ["Hase", "🐰"], ["Mofa", "🛵"], ["Säge", "🪚"], ["Löwe", "🦁"],
+  ["Gabel", "🍴"], ["Nudel", "🍝"], ["Pudel", "🐩"], ["Kamel", "🐫"], ["Salat", "🥗"], ["Tiger", "🐯"], ["Pilot", "🧑‍✈️"],
+  ["Pirat", "🏴‍☠️"], ["Biber", "🦫"], ["Radio", "📻"], ["Koala", "🐨"], ["Paket", "📦"], ["Nebel", "🌫️"], ["Kabel", "🔌"],
+  ["Tomate", "🍅"], ["Banane", "🍌"], ["Melone", "🍈"], ["Rakete", "🚀"], ["Kamera", "📷"], ["Ananas", "🍍"], ["Telefon", "☎️"],
+  // au, ei, eu
+  ["Eis", "🍦"], ["Maus", "🐭"], ["Haus", "🏠"], ["Baum", "🌳"], ["Auto", "🚗"], ["Auge", "👁️"], ["Eule", "🦉"], ["Bein", "🦵"],
+  ["Reis", "🍚"], ["Seife", "🧼"], ["Feuer", "🔥"], ["Raupe", "🐛"], ["Taube", "🕊️"], ["Eimer", "🪣"], ["Leiter", "🪜"], ["Daumen", "👍"],
+  // sch, ch, ck
+  ["Schaf", "🐑"], ["Fisch", "🐟"], ["Buch", "📖"], ["Koch", "🧑‍🍳"], ["Schal", "🧣"], ["Socke", "🧦"], ["Dusche", "🚿"],
+  ["Kuchen", "🎂"], ["Muschel", "🐚"], ["Tasche", "👜"], ["Schere", "✂️"], ["Schule", "🏫"], ["Wecker", "⏰"], ["Rucksack", "🎒"],
+  // Mitlaut-Verbindungen
+  ["Brot", "🍞"], ["Gras", "🌿"], ["Glas", "🥛"], ["Kran", "🏗️"], ["Ente", "🦆"], ["Zelt", "⛺"], ["Pilz", "🍄"], ["Blume", "🌷"],
+  ["Stern", "⭐"], ["Wolke", "☁️"], ["Kerze", "🕯️"], ["Gurke", "🥒"], ["Krone", "👑"], ["Lampe", "💡"], ["Ampel", "🚦"], ["Apfel", "🍎"],
+  ["Zebra", "🦓"], ["Wurst", "🌭"], ["Torte", "🍰"], ["Frosch", "🐸"], ["Brezel", "🥨"], ["Kirsche", "🍒"], ["Flasche", "🍾"],
+  ["Krokodil", "🐊"], ["Fenster", "🪟"], ["Prinz", "🤴"], ["Katze", "🐈"],
+  // alles (doppelte Buchstaben, ie, Dehnungs-h, d/g/b am Ende …)
+  ["Kuh", "🐄"], ["Uhr", "⌚"], ["Zug", "🚂"], ["Fee", "🧚"], ["Ball", "⚽"], ["Bett", "🛏️"], ["Zahn", "🦷"], ["Hund", "🐕"],
+  ["Kind", "🧒"], ["Mond", "🌙"], ["Schuh", "👟"], ["Sonne", "☀️"], ["Biene", "🐝"], ["Ziege", "🐐"], ["Vogel", "🐦"], ["Puppe", "🪆"],
+  ["Tasse", "☕"], ["Teller", "🍽️"], ["Hammer", "🔨"], ["Brille", "👓"], ["Spinne", "🕷️"], ["Schiff", "🚢"],
+];
+// Lautzeichen aus mehreren Buchstaben (werden als ein Stein gelegt)
+const R_GRAPH = ["sch", "äu", "au", "eu", "ei", "ie", "ch", "ck", "qu"];
+// Aussprache dieser Laute (Lautschrift) für die Tondateien
+const R_GRAPH_IPA = { sch: "ʃː", au: "aʊ̯", eu: "ɔʏ̯", "äu": "ɔʏ̯", ei: "aɪ̯", ie: "iː", ch: "çː", ck: "kə", qu: "kv" };
+function rGrapheme(w) {
+  const out = [], lw = w.toLowerCase();
+  for (let i = 0; i < w.length;) { const g = R_GRAPH.find(x => lw.startsWith(x, i)); const n = g ? g.length : 1; out.push(w.slice(i, i + n)); i += n; }
+  return out;
+}
+// 1 lautgetreu, 2 + au/ei/eu, 3 + sch/ch/ck, 4 + Mitlaut-Verbindungen (br, st …), 5 alles
+function rLautKat(w) {
+  const lw = w.toLowerCase();
+  let k = 1;
+  if (/au|äu|eu|ei/.test(lw)) k = 2;
+  if (/sch|ch|ck/.test(lw)) k = 3;
+  const gs = rGrapheme(lw), kons = g => !/^([aeiouäöüy]|au|äu|eu|ei|ie)$/.test(g);
+  for (let i = 0; i + 1 < gs.length; i++) if (kons(gs[i]) && kons(gs[i + 1])) k = Math.max(k, 4);
+  const ohne = lw.replace(/sch|ch|ck/g, "#");
+  if (/([a-zäöü])\1/.test(ohne) || /ie|ß|v|qu|x|y|c/.test(ohne) || /h(?![aeiouäöü])/.test(ohne) || /[bdg]$/.test(lw)) k = 5;
+  return k;
+}
+const R_LAUT = R_LAUT_LISTE.map(([w, e]) => ({ w, e, k: rLautKat(w), n: w.length }));
+const R_LAUT_STUFEN = ["", "nur lautgetreue Wörter (Kino, Rabe, Tomate)", "dazu au, ei, eu (Maus, Eule)", "dazu sch, ch, ck (Schaf, Buch, Socke)",
+  "dazu br, gr, st … (Brot, Stern, Frosch)", "alle Wörter (auch Sonne, Biene, Zahn, Hund)"];
+
+// ---- Ja oder Nein? (Stufe 2: kurze Sätze, Stufe 3: längere Sätze). j = stimmt; k = so ist es richtig ----
+const R_JN = [null, null, [
+  { t: "Ein Fisch kann schwimmen.", j: true }, { t: "Eine Katze hat vier Beine.", j: true }, { t: "Der Schnee ist kalt.", j: true },
+  { t: "Die Sonne ist gelb.", j: true }, { t: "Ein Vogel hat Federn.", j: true }, { t: "Ein Hund kann bellen.", j: true },
+  { t: "Eine Kuh gibt Milch.", j: true }, { t: "Der Ball ist rund.", j: true }, { t: "Das Gras ist grün.", j: true },
+  { t: "Ein Auto hat Räder.", j: true }, { t: "Eine Maus ist klein.", j: true }, { t: "Ein Elefant ist groß.", j: true },
+  { t: "Eine Biene kann fliegen.", j: true }, { t: "Die Nacht ist dunkel.", j: true }, { t: "Ein Hase hat lange Ohren.", j: true },
+  { t: "Feuer ist heiß.", j: true }, { t: "Eine Banane ist gelb.", j: true }, { t: "Ein Baby ist klein.", j: true },
+  { t: "Ein Fisch kann fliegen.", j: false, k: "Ein Fisch kann schwimmen." },
+  { t: "Eine Kuh kann fliegen.", j: false, k: "Eine Kuh kann nicht fliegen." },
+  { t: "Der Schnee ist heiß.", j: false, k: "Der Schnee ist kalt." },
+  { t: "Ein Hund kann sprechen.", j: false, k: "Ein Hund kann bellen." },
+  { t: "Ein Elefant ist klein.", j: false, k: "Ein Elefant ist groß." },
+  { t: "Eis ist warm.", j: false, k: "Eis ist kalt." },
+  { t: "Eine Banane ist blau.", j: false, k: "Eine Banane ist gelb." },
+  { t: "Eine Maus ist riesig.", j: false, k: "Eine Maus ist klein." },
+  { t: "Das Gras ist rot.", j: false, k: "Das Gras ist grün." },
+  { t: "Der Ball ist eckig.", j: false, k: "Der Ball ist rund." },
+  { t: "Ein Vogel hat ein Fell.", j: false, k: "Ein Vogel hat Federn." },
+  { t: "Die Sonne ist schwarz.", j: false, k: "Die Sonne ist gelb." },
+  { t: "Eine Katze hat zwei Beine.", j: false, k: "Eine Katze hat vier Beine." },
+  { t: "Ein Baum kann laufen.", j: false, k: "Ein Baum kann nicht laufen." },
+  { t: "Feuer ist kalt.", j: false, k: "Feuer ist heiß." },
+  { t: "Die Nacht ist hell.", j: false, k: "Die Nacht ist dunkel." },
+  { t: "Ein Hase hat kurze Ohren.", j: false, k: "Ein Hase hat lange Ohren." },
+  { t: "Ein Auto kann schwimmen.", j: false, k: "Ein Auto fährt auf der Straße." },
+], [
+  { t: "Im Winter ist es kalt, und manchmal schneit es.", j: true },
+  { t: "Mit einer Schere kann man Papier schneiden.", j: true },
+  { t: "Wenn es regnet, braucht man einen Regenschirm.", j: true },
+  { t: "Ein Igel hat Stacheln auf dem Rücken.", j: true },
+  { t: "Am Morgen geht die Sonne auf.", j: true },
+  { t: "Mit der Zahnbürste putzt man die Zähne.", j: true },
+  { t: "Ein Frosch kann gut springen und schwimmen.", j: true },
+  { t: "Eine Woche hat sieben Tage.", j: true },
+  { t: "Im Sommer ist es meistens warm.", j: true },
+  { t: "Kühe fressen gern Gras auf der Wiese.", j: true },
+  { t: "Mit einem Löffel isst man Suppe.", j: true },
+  { t: "Wenn man Durst hat, trinkt man etwas.", j: true },
+  { t: "Ein Pinguin kann nicht fliegen, aber gut schwimmen.", j: true },
+  { t: "In der Nacht leuchten am Himmel die Sterne.", j: true },
+  { t: "Mit Handschuhen bleiben die Hände warm.", j: true },
+  { t: "Hühner legen Eier.", j: true },
+  { t: "Mit einem Löffel schneidet man Brot.", j: false, k: "Mit einem Messer schneidet man Brot." },
+  { t: "Im Sommer schneit es jeden Tag.", j: false, k: "Im Sommer ist es meistens warm." },
+  { t: "Ein Fisch wohnt auf einem Baum.", j: false, k: "Ein Fisch wohnt im Wasser." },
+  { t: "Am Abend geht die Sonne auf.", j: false, k: "Am Abend geht die Sonne unter." },
+  { t: "Wenn es regnet, bleibt die Straße trocken.", j: false, k: "Wenn es regnet, wird die Straße nass." },
+  { t: "Eine Woche hat zehn Tage.", j: false, k: "Eine Woche hat sieben Tage." },
+  { t: "Ein Elefant passt in eine Hosentasche.", j: false, k: "Ein Elefant ist viel zu groß für eine Hosentasche." },
+  { t: "Kühe legen Eier.", j: false, k: "Hühner legen Eier." },
+  { t: "In der Nacht scheint immer die Sonne.", j: false, k: "In der Nacht leuchten der Mond und die Sterne." },
+  { t: "Mit Handschuhen bleiben die Füße warm.", j: false, k: "Mit Handschuhen bleiben die Hände warm." },
+  { t: "Ein Pinguin fliegt hoch über die Wolken.", j: false, k: "Ein Pinguin kann nicht fliegen." },
+  { t: "Mit der Zahnbürste kämmt man die Haare.", j: false, k: "Mit der Zahnbürste putzt man die Zähne." },
+  { t: "Schnee ist warm und grün.", j: false, k: "Schnee ist kalt und weiß." },
+  { t: "Ein Igel ist weich wie ein Kissen.", j: false, k: "Ein Igel hat Stacheln." },
+  { t: "Eine Schnecke ist schneller als ein Auto.", j: false, k: "Eine Schnecke ist sehr langsam." },
+  { t: "Wenn man Hunger hat, geht man schlafen.", j: false, k: "Wenn man Hunger hat, isst man etwas." },
+]];
+// Stufe 1: „Das ist ein Hund.“ – Wörter mit Bild, Einzahl, kurz
+const R_JN_BILD = ["Affe", "Apfel", "Ameise", "Ananas", "Auto", "Banane", "Baum", "Bär", "Biene", "Buch", "Blume", "Brot", "Bus", "Ente", "Esel", "Eis",
+  "Fisch", "Frosch", "Gabel", "Haus", "Hase", "Hund", "Hut", "Igel", "Katze", "Kuh", "Käse", "Kerze", "Krone", "Löwe", "Mond", "Maus", "Nase", "Pilz",
+  "Rakete", "Schaf", "Schuh", "Sonne", "Stern", "Tiger", "Tomate", "Uhr", "Vogel", "Wal", "Zebra", "Zug", "Ball", "Pferd", "Schwein", "Elefant", "Kamel", "Schnecke"];
+const rJnWoerter = () => WORDS.filter(w => !w.pl && w.e && R_EIN[w.g] && R_JN_BILD.includes(w.w));
+
+// ---------------------------------------------------------------------
+//  Alle Ansagen (für stimmen/sammeln.js): { saetze: [...], woerter: [...], laute: { sch: "ʃː", … } }
+// ---------------------------------------------------------------------
+function reiseTexte() {
+  const s = [];
+  const alle = o => typeof o === "string" ? s.push(o) : Object.values(o).forEach(alle);
+  alle(R_MSG);
+  R_SPIELE.forEach(g => s.push(g.name));
+  Object.values(R_ABC_SPIELE).forEach(g => s.push(g.name));
+  s.push("ABC-Abenteuer", "Lese-Profi");
+  // Farben
+  Object.keys(R_FARBE_HEX).forEach(f => { s.push(`Das ist ${f}.`, `Wir suchen ${f}.`, R_CAP(f)); });
+  Object.entries(R_BALLON_FARBEN).forEach(([f, a]) => { s.push(`Lass alle ${a} Heißluftballone fliegen!`, `Der ist ${f}.`, `Wir suchen die ${a}.`); });
+  // Formen
+  R_FORMEN.concat(R_LINIEN).forEach(f => { s.push(`Das ist ${f.n}.`, `Wir suchen ${f.a}.`, R_CAP(f.n.split(" ")[1])); if (f.L) s.push(`${f.da} findest du im Buchstaben ${f.L}.`); });
+  // Buchstaben (Teile um den Buchstaben herum)
+  s.push("Das ist der Buchstabe A.", "Wir suchen den Buchstaben A.", "Finde alle A!", "Finde alle A, große und kleine!",
+    "Lass alle Heißluftballone mit dem Buchstaben A fliegen!", "Großes A und kleines A.");
+  // Buchstaben malen
+  Object.keys(R_MAL).forEach(k => { s.push(rMalSatz(k, true), rMalAuftrag(k, true)); });
+  // Finde das Gleiche (Bilder): „Das ist der Hund!“ gibt es schon für alle Wörter
+  // Laut für Laut
+  R_LAUT.forEach(x => s.push(`Hör genau: ${x.w}.`));
+  // Ja oder Nein?
+  [2, 3].forEach(l => R_JN[l].forEach(x => { s.push(x.t); if (x.k) s.push(x.k); }));
+  if (typeof WORDS !== "undefined") rJnWoerter().forEach(w => s.push(`Das ist ${R_EIN[w.g]} ${w.w}.`));
+  return { saetze: s, woerter: R_LAUT.map(x => x.w), laute: R_GRAPH_IPA };
+}
+
+// =====================================================================
+//  Spiele (benutzen app.js – erst beim Spielen aufgerufen)
+// =====================================================================
+const rCol = f => R_FARBE_HEX[f] || "#999";
+// Laut oder Lautzeichen (sch, au …) als Tondatei sprechen
+// (immer als Laut, auch wenn „Buchstaben sprechen als Name“ eingestellt ist – hier geht es ums Hören der Laute)
+function rLautTeil(g) {
+  const k = slugW(g);
+  return AU_SET.laut.has(k) ? { clip: lautPath(k), text: g } : { tts: g };
+}
+// Buchstabe so, wie er eingestellt ist (groß / klein)
+const rZeig = L => S.letterCase === "lower" ? L.toLowerCase() : L.toUpperCase();
+const rSagTeile = parts => say("…", "talk", 1, { parts });
+
+// ---- 1) Farben zuordnen ----
+function taskRFarbe(t, used) {
+  const c = G.cfg;
+  const pool = R_FARB_POOL[G.level];
+  const ziel = pickFresh(pool.map(w => ({ w })), used).w;
+  const andere = shuffle(pool.filter(x => x !== ziel)).slice(0, c.n - 1);
+  const formen = shuffle(R_FORMEN.slice());
+  const zielForm = c.formen ? formen[0] : R_FORMEN[0];
+  const opts = shuffle([ziel, ...andere]).map((f, i) => ({ f, form: c.formen ? formen[(i + 1) % formen.length] : R_FORMEN[0] }));
+  return choiceTask(t, {
+    content: `<div class="rziel">${rFormSVG(zielForm, rCol(ziel))}</div>`,
+    bubble: R_MSG.farbe.frage, letter: null,
+    options: opts.map(o => ({ html: `<div class="rform">${rFormSVG(o.form, rCol(o.f))}</div>`, cls: "rformopt", say: R_CAP(o.f), correct: o.f === ziel, f: o.f })),
+    speak: () => say(R_MSG.farbe.frage),
+    onWrong: o => `Das ist ${o.f}. Wir suchen ${ziel}.`,
+    onRight: () => say(`${pick(PRAISE)} Das ist ${ziel}.`),
+  });
+}
+
+// ---- 2) Formen zuordnen ----
+function taskRForm(t, used) {
+  const c = G.cfg;
+  const pool = c.buchst ? R_LINIEN : R_FORMEN;
+  const ziel = pickFresh(pool.map(f => ({ w: f.id, f })), used).f;
+  const andere = shuffle(pool.filter(x => x !== ziel)).slice(0, c.n - 1);
+  const farben = shuffle(Object.keys(R_FARBE_HEX).slice(0, 6));
+  const einf = c.einfarbig ? "#4d96ff" : null;
+  const opts = shuffle([ziel, ...andere]).map((f, i) => ({ f, col: einf || rCol(farben[i % farben.length]) }));
+  // Stufe 2 und 3: die Vorlage hat eine andere Farbe als die richtige Antwort – nur die Form zählt
+  const zielCol = einf || rCol(farben.find(x => rCol(x) !== opts.find(o => o.f === ziel).col) || "rot");
+  return choiceTask(t, {
+    content: `<div class="rziel">${rFormSVG(ziel, zielCol)}</div>`,
+    bubble: R_MSG.form.frage, letter: null,
+    options: opts.map(o => ({ html: `<div class="rform">${rFormSVG(o.f, o.col)}</div>`, cls: "rformopt", say: R_CAP(o.f.n.split(" ")[1]), correct: o.f === ziel, fo: o.f })),
+    speak: () => say(R_MSG.form.frage),
+    onWrong: o => `Das ist ${o.fo.n}. Wir suchen ${ziel.a}.`,
+    onRight: async () => {
+      await say(`${pick(PRAISE)} Das ist ${ziel.n}.`);
+      if (ziel.L && t === G.token) await say(`${ziel.da} findest du im Buchstaben ${ziel.L}.`, "talk", 1, { noName: true });
+    },
+  });
+}
+
+// ---- 3) Finde das Gleiche (offenes Memory): links ist eine Karte markiert, rechts die passende finden ----
+function taskRGleich(t, used) {
+  return new Promise(resolve => {
+    const c = G.cfg;
+    let paare = [];
+    if (c.art === "bild") {
+      const pool = WORDS.filter(w => w.e && !/[- ]/.test(w.w));
+      while (paare.length < c.n) {
+        const w = pickFresh(pool, used);
+        if (!paare.some(p => p.w.e === w.e)) paare.push({ key: w.w, w, l: w.e, r: w.e, cls: "pic" });
+      }
+    } else {
+      const Ls = [];
+      for (let k = 0; k < c.n * 4 && Ls.length < c.n; k++) { const L = nextLetter(used); if (!Ls.includes(L)) Ls.push(L); }
+      shuffle(ALPHABET.slice()).forEach(L => { if (Ls.length < c.n && !Ls.includes(L)) Ls.push(L); });
+      // Stufe 3: links groß, rechts klein (bei Großbuchstaben-Einstellung trotzdem – es geht ja um Groß und Klein)
+      paare = Ls.map(L => ({ key: L, L, l: cgHTML(c.art === "klein" ? L : rZeig(L)), r: cgHTML(c.art === "klein" ? L.toLowerCase() : rZeig(L)) }));
+    }
+    const frage = R_MSG.gleich[c.art];
+    const stage = $("#stage");
+    stage.innerHTML = promptHTML("", frage) + `<div class="rgleich"><div class="rlinks" id="rl"></div><div class="rpfeil">➜</div><div class="rrechts" id="rr"></div></div>`;
+    const links = paare.map(p => { const d = document.createElement("div"); d.className = "rkarte " + (p.cls || "rbuch"); d.innerHTML = p.l; $("#rl").appendChild(d); return d; });
+    const rechts = shuffle(paare).map(p => {
+      const d = document.createElement("div"); d.className = "gaze rkarte " + (p.cls || "rbuch"); d.innerHTML = p.r; d._p = p;
+      if (p.w) d.dataset.say = art(p.w); else d.dataset.nosay = "1";
+      $("#rr").appendChild(d); return d;
+    });
+    let i = 0, errs = 0, busy = false;
+    const markiere = () => links.forEach((d, k) => { d.classList.toggle("aktiv", k === i); d.classList.toggle("fertig", k < i); });
+    markiere();
+    fitText(stage);
+    G.repeat = () => say(frage);
+    rechts.forEach(d => onSelect(d, async () => {
+      if (busy || t !== G.token || d.classList.contains("done")) return;
+      const p = paare[i];
+      if (d._p.key === p.key) {
+        busy = true; errs = 0;
+        d.classList.remove("hint"); d.classList.add("correct", "done"); links[i].classList.add("ok");
+        SFX.success();
+        if (p.L) stat(p.L, true);
+        await say(p.w ? `${pick(PRAISE)} Das ist ${art(p.w)}!` : c.art === "klein" ? `${pick(PRAISE)} Großes ${p.L} und kleines ${p.L}.`
+          : `${pick(PRAISE)} Das ist der Buchstabe ${p.L}.`, "talk", 1, { noName: true });
+        if (t !== G.token) return;
+        i++;
+        if (i >= paare.length) { resolve(true); return; }
+        markiere(); busy = false;
+      } else {
+        errs++; G.errors++;
+        d.classList.add("wrong"); SFX.wrong();
+        setTimeout(() => d.classList.remove("wrong"), 500);
+        if (errs >= 2) rechts.find(e => e._p.key === p.key).classList.add("hint");
+        say(p.w ? `Das ist ${art(d._p.w)}. ${R_MSG.gleich.nochmal}` : `Das ist der Buchstabe ${d._p.L}. Wir suchen den Buchstaben ${p.L}.`, "talk", 1, { noName: true });
+      }
+    }));
+    G.repeat();
+  });
+}
+
+// ---- 4) Heißluftballone: stehen still, beim Anschauen fliegen sie los ----
+function taskRHeiss(t, used) {
+  return new Promise(resolve => {
+    const c = G.cfg, n = c.n;
+    const farben = Object.keys(R_BALLON_FARBEN);
+    let zielF = null, L = null, ansage;
+    if (c.art === "farbe") { zielF = pickFresh(farben.map(w => ({ w })), used).w; ansage = `Lass alle ${R_BALLON_FARBEN[zielF]} Heißluftballone fliegen!`; }
+    else if (c.art === "buchst") { L = nextLetter(used); ansage = `Lass alle Heißluftballone mit dem Buchstaben ${L} fliegen!`; }
+    else ansage = R_MSG.heiss.alle;
+    const nZiel = c.art === "alle" ? n : 2 + rnd(2);
+    const andereL = L ? distractLetters(L, 3) : [];
+    const ballone = Array.from({ length: n }, (_, i) => {
+      const ziel = i < nZiel;
+      const f = c.art === "farbe" ? (ziel ? zielF : pick(farben.filter(x => x !== zielF))) : pick(farben);
+      const ch = c.art === "buchst" ? (ziel ? L : pick(andereL)) : null;
+      return { ziel, f, ch };
+    });
+    const stage = $("#stage");
+    stage.innerHTML = promptHTML(L ? `<div class="rkarte rbuch aktiv">${cgHTML(rZeig(L))}</div>` : "", esc(ansage)) +
+      `<div class="rhimmel" id="rh" style="grid-template-columns:repeat(${n > 4 ? 3 : 4},1fr)"></div>`;
+    let rest = nZiel, busy = false;
+    shuffle(ballone).forEach((b, i) => {
+      const d = document.createElement("div");
+      d.className = "gaze rballon";
+      d.dataset.nosay = "1";
+      d.style.setProperty("--dx", (Math.random() * 6 - 3).toFixed(1));
+      d.style.setProperty("--dy", (Math.random() * 4 - 2).toFixed(1));
+      d.style.animationDelay = (-Math.random() * 3).toFixed(2) + "s";
+      const txt = b.ch ? `<text x="50" y="62" font-size="46" font-weight="700" text-anchor="middle" fill="#fff" stroke="rgba(0,0,0,.25)" stroke-width="1.5" font-family="Andika, sans-serif">${esc(rZeig(b.ch))}</text>` : "";
+      d.innerHTML = R_BALLON(rCol(b.f), txt);
+      onSelect(d, async () => {
+        if (busy || t !== G.token || d.classList.contains("done")) return;
+        if (b.ziel) {
+          d.classList.add("done", "fliegt");
+          SFX.pop();
+          if (b.ch) stat(L, true);
+          rest--;
+          if (rest <= 0) {
+            busy = true;
+            await sleep(900);
+            if (t !== G.token) return;
+            await say(`${pick(PRAISE)} ${R_MSG.heiss.weg}`);
+            if (t === G.token) resolve(true);
+          }
+        } else {
+          G.errors++; SFX.wrong();
+          d.classList.add("wrong"); setTimeout(() => d.classList.remove("wrong"), 500);
+          say(c.art === "farbe" ? `Der ist ${b.f}. Wir suchen die ${R_BALLON_FARBEN[zielF]}.`
+            : `Das ist der Buchstabe ${b.ch}. Wir suchen den Buchstaben ${L}.`, "talk", 1, { noName: true });
+        }
+      });
+      $("#rh").appendChild(d);
+    });
+    G.repeat = () => say(ansage, "talk", 1, { noName: true });
+    G.repeat();
+  });
+}
+
+// ---- 5) Buchstaben finden: links der Buchstabe, rechts im Feld alle gleichen finden ----
+function taskRFinden(t, used) {
+  return new Promise(resolve => {
+    const c = G.cfg;
+    const L = nextLetter(used);
+    const andere = distractLetters(L, 5, { similar: !!c.gemischt });
+    const zeig = (x, klein) => cgHTML(klein ? x.toLowerCase() : S.letterCase === "lower" ? x.toLowerCase() : x);
+    const zellen = Array.from({ length: c.n }, (_, i) => {
+      const ziel = i < c.z, ch = ziel ? L : andere[i % andere.length];
+      return { ziel, ch, klein: c.gemischt ? Math.random() < 0.5 : false };
+    });
+    if (c.gemischt) { zellen[0].klein = false; zellen[1].klein = true; }   // Stufe 3: große UND kleine
+    const ansage = c.gemischt ? `Finde alle ${L}, große und kleine!` : `Finde alle ${L}!`;
+    const stage = $("#stage");
+    stage.innerHTML = promptHTML("", esc(c.gemischt ? `Finde alle ${L} und ${L.toLowerCase()}!` : `Finde alle ${S.letterCase === "lower" ? L.toLowerCase() : L}!`)) +
+      `<div class="rgleich"><div class="rlinks"><div class="rkarte rbuch aktiv${c.gemischt ? " zwei" : ""}">${c.gemischt ? zeig(L) + zeig(L, true) : zeig(L)}</div></div><div class="rpfeil">➜</div>
+       <div class="rfeld" id="rf" style="grid-template-columns:repeat(${c.n > 9 ? 4 : 3},1fr)"></div></div>`;
+    let rest = c.z, busy = false, fehler = 0;
+    shuffle(zellen).forEach(z => {
+      const d = document.createElement("div");
+      d.className = "gaze rkarte rbuch klein";
+      d.dataset.nosay = "1";
+      d.innerHTML = zeig(z.ch, z.klein);
+      onSelect(d, async () => {
+        if (busy || t !== G.token || d.classList.contains("done")) return;
+        if (z.ziel) {
+          d.classList.add("done", "correct"); SFX.success();
+          rest--;
+          if (rest <= 0) {
+            busy = true; stat(L, fehler === 0);
+            await say(`${pick(PRAISE)} ${R_MSG.finden.alle}`);
+            if (t === G.token) resolve(true);
+          } else say(L, "talk", 1, { noName: true });
+        } else {
+          fehler++; G.errors++; SFX.wrong();
+          d.classList.add("wrong"); setTimeout(() => d.classList.remove("wrong"), 500);
+          say(`Das ist der Buchstabe ${z.ch}. Wir suchen den Buchstaben ${L}.`, "talk", 1, { noName: true });
+        }
+      });
+      $("#rf").appendChild(d);
+    });
+    fitText(stage);
+    G.repeat = () => say(ansage, "talk", 1, { noName: true });
+    G.repeat();
+  });
+}
+
+// ---- 6) Buchstaben malen: mit den Augen (oder der Maus) den großen Buchstaben anmalen ----
+async function runRMalen(t) {
+  const set = R_MAL_STUFE[G.level] || R_MAL_STUFE[1];
+  const ziel = 3, used = new Set();
+  setProgress(0, ziel);
+  for (let i = 0; i < ziel; i++) {
+    await waitTalkClosed(t);
+    if (t !== G.token) return;
+    G.taskNo = i;
+    const k = pickFresh(set.map(w => ({ w })), used).w;
+    await rMalBuchstabe(t, k, R_MAL_FARBEN[(i + rnd(7)) % R_MAL_FARBEN.length]);
+    if (t !== G.token) return;
+    setProgress(i + 1, ziel);
+    if (S.manualNext) await nextButton(t, i + 1 >= ziel); else await sleep(700);
+    if (t !== G.token) return;
+  }
+  finishRound(t);
+}
+function rMalBuchstabe(t, k, farbe) {
+  return new Promise(resolve => {
+    const def = R_MAL[k], VB = [-6, 0, 112, 120];
+    const stage = $("#stage");
+    stage.innerHTML = promptHTML("", esc(rMalAuftrag(k, false))) +
+      `<div class="rmal"><div class="rmalfeld"><svg id="rmsvg" viewBox="${VB.join(" ")}">
+        <g id="rmspur" fill="none" stroke="#d9dbe5" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">${def.st.map(d => `<path d="${d}"/>`).join("")}</g>
+        <g id="rmfarbe" fill="${farbe}"></g><g id="rmpunkte" fill="#aab0c4"></g><g id="rmnr"></g></svg></div>
+        <div class="rmalbild" id="rmbild"></div></div>`;
+    const svgEl = $("#rmsvg"), spur = [...$("#rmspur").children], NS = "http://www.w3.org/2000/svg";
+    const punkte = [];
+    spur.forEach((p, si) => {
+      const len = p.getTotalLength(), n = Math.max(2, Math.round(len / 3.2));
+      for (let j = 0; j <= n; j++) {
+        const q = p.getPointAtLength(len * j / n);
+        const dot = document.createElementNS(NS, "circle");
+        dot.setAttribute("cx", q.x); dot.setAttribute("cy", q.y); dot.setAttribute("r", j % 3 ? 0 : 1.6);
+        $("#rmpunkte").appendChild(dot);
+        punkte.push({ x: q.x, y: q.y, s: si, ok: false, dot });
+      }
+      // Startpunkt mit Nummer (1 grün)
+      const s0 = p.getPointAtLength(0), g = document.createElementNS(NS, "g");
+      g.innerHTML = `<circle cx="${s0.x}" cy="${s0.y}" r="7" fill="${si ? "#ff9f43" : "#3cb371"}" stroke="#fff" stroke-width="1.5"/>
+        <text x="${s0.x}" y="${s0.y + 3.6}" font-size="10" font-weight="700" text-anchor="middle" fill="#fff" font-family="Andika, sans-serif">${si + 1}</text>`;
+      $("#rmnr").appendChild(g);
+    });
+    let fertig = false, letzt = performance.now(), getippt = false, gemalt = 0;
+    const R = 11;                                           // Pinselgröße (in Buchstaben-Einheiten)
+    const male = pt => {
+      const p0 = pt; punkte.forEach(p => {
+        if (p.ok || Math.hypot(p.x - p0.x, p.y - p0.y) > R) return;
+        p.ok = true; gemalt++;
+        const c = document.createElementNS(NS, "circle");
+        c.setAttribute("cx", p.x); c.setAttribute("cy", p.y); c.setAttribute("r", 9);
+        $("#rmfarbe").appendChild(c);
+        p.dot.remove();
+      });
+    };
+    const abschluss = async () => {
+      fertig = true;
+      punkte.forEach(p => { if (!p.ok) male(p); });
+      $("#rmnr").remove();
+      svgEl.classList.add("fertig");
+      SFX.success();
+      const bild = $("#rmbild"); bild.innerHTML = def.e; bild.classList.add("da");
+      const bub = $("#stage .bubble"); if (bub) bub.textContent = rMalSatz(k, false);
+      await say(`${pick(PRAISE)} ${rMalSatz(k, true)}`, "talk", 1, { noName: true });
+      if (t !== G.token) return;
+      await sleep(900);
+      if (t === G.token) resolve(true);
+    };
+    const loop = () => {
+      const now = performance.now();
+      if (t !== G.token || fertig) { clearInterval(takt); return; }
+      if (!$("#talk").classList.contains("show") && !(typeof Native !== "undefined" && Native.paused)) {
+        const pt = dwellOn() ? smoothPos() : { x: Gaze.x, y: Gaze.y };
+        if (pt.x >= 0) {
+          const m = svgEl.getScreenCTM();               // Bildschirm -> Buchstaben-Koordinaten (auch wenn das Bild eingepasst ist)
+          if (m) {
+            const q = new DOMPoint(pt.x, pt.y).matrixTransform(m.inverse());
+            const vor = gemalt;
+            male({ x: q.x, y: q.y });
+            if (gemalt > vor) letzt = now;
+            if (gemalt >= punkte.length * 0.9) { clearInterval(takt); abschluss(); return; }
+          }
+        }
+        // lange nichts gemalt: Emil hilft einmal
+        if (!getippt && now - letzt > 9000 && !Speech.kind) { getippt = true; say(gemalt ? R_MSG.malen.weiter : R_MSG.malen.tipp); }
+      } else letzt = now;
+    };
+    G.repeat = () => say(`${rMalAuftrag(k, true)} ${R_MSG.malen.tipp}`, "talk", 1, { noName: true });
+    G.repeat();
+    const takt = setInterval(loop, 40);                    // 25-mal pro Sekunde nachsehen, wohin das Kind schaut
+  });
+}
+
+// ---- 7) Laut für Laut (ABC-Abenteuer): ein gehörtes Wort in seine Laute zerlegen ----
+function rLautLaenge() {
+  const st = S.lautLaenge || "auto";
+  if (st !== "auto") return +st;
+  const s = load("lautStand", { len: 3, ok: 0 });
+  return Math.min(6, Math.max(3, +s.len || 3));
+}
+function rLautMerken(fehlerfrei) {
+  if ((S.lautLaenge || "auto") !== "auto") return;
+  const s = load("lautStand", { len: 3, ok: 0 });
+  s.len = Math.min(6, Math.max(3, +s.len || 3)); s.ok = +s.ok || 0;
+  if (fehlerfrei) { s.ok++; if (s.ok >= 5 && s.len < 6) { s.len++; s.ok = 0; } }
+  else s.ok = Math.max(0, s.ok - 1);
+  save("lautStand", s);
+}
+function rLautPool() {
+  const stufe = +S.lautStufe || 1, len = rLautLaenge();
+  const erlaubt = R_LAUT.filter(x => x.k <= stufe);
+  const lenOk = x => len >= 6 ? x.n >= 6 : x.n === len;
+  let pool = erlaubt.filter(lenOk);
+  // die neuen Laute der eingestellten Stufe öfter üben
+  const neu = pool.filter(x => x.k === stufe);
+  if (neu.length >= 3 && Math.random() < 0.6) pool = neu;
+  for (let d = 1; pool.length < 3 && d < 4; d++) pool = erlaubt.filter(x => Math.abs(Math.min(x.n, 6) - len) <= d);
+  return pool.length ? pool : R_LAUT.filter(x => x.k === 1);
+}
+function taskLaut(t, used) {
+  return new Promise(resolve => {
+    const c = G.cfg;
+    const w = pickFresh(rLautPool(), used);
+    const wort = fw(w.w);
+    const tasten = c.art === "tasten";
+    const teile = tasten ? [...wort] : rGrapheme(wort);
+    let steine = [];
+    if (!tasten) {
+      steine = teile.map((g, i) => ({ g, i }));
+      if (c.art === "salat") {
+        const nEx = teile.length <= 4 ? 2 : 3, schon = new Set(teile.map(g => g.toLowerCase()));
+        const kand = shuffle("aeioulmnrstbdgkpfhw".split("")).filter(x => !schon.has(x)).slice(0, nEx);
+        kand.forEach(x => steine.push({ g: S.letterCase === "upper" ? x.toUpperCase() : x, i: -1 }));
+      }
+      for (let k = 0; k < 6; k++) { steine = shuffle(steine); if (steine.map(s => s.g).join("") !== teile.join("")) break; }
+    }
+    const stage = $("#stage");
+    const lautAuftrag = tasten ? R_MSG.laut.tasten : R_MSG.laut.ordnen;
+    stage.innerHTML = promptHTML(`<div class="bigpic" style="font-size:${u(16)}">${w.e}</div><div class="slots" id="slots"></div>`, esc(lautAuftrag)) +
+      (tasten ? `<div class="rtasten" id="rtasten"></div>` : `<div class="tiles" id="tiles"></div>`);
+    let pos = 0, errs = 0, busy = false, firstTry = true;
+    const slots = $("#slots");
+    const draw = () => { slots.innerHTML = teile.map((g, i) => `<div class="slot ${i < pos ? "filled" : ""} ${i === pos ? "next" : ""}${g.length > 1 ? " breit" : ""}">${i < pos ? esc(g) : ""}</div>`).join(""); };
+    draw();
+    let els;
+    if (tasten) {
+      const keys = "abcdefghijklmnopqrstuvwxyzäöü".split("").map(x => S.letterCase === "upper" ? x.toUpperCase() : x);
+      els = keys.map(k => { const d = document.createElement("div"); d.className = "gaze opt rtaste"; d.textContent = k; d.dataset.nosay = "1"; d._g = k; $("#rtasten").appendChild(d); return d; });
+    } else {
+      els = steine.map(s => { const d = document.createElement("div"); d.className = "gaze opt"; d.textContent = s.g; d.dataset.nosay = "1"; d._g = s.g; $("#tiles").appendChild(d); return d; });
+      const nT = els.length, tw = Math.min(13, (94 - (nT - 1) * 2) / nT);
+      $("#tiles").style.gap = `calc(${nT > 6 ? 2 : 3} * var(--w))`;
+      els.forEach(d => { d.style.width = `calc(${tw} * var(--w))`; });
+    }
+    fitText(stage);
+    const gleich = (a, b) => a.toLowerCase() === b.toLowerCase();
+    const sagAuftrag = () => say(`Hör genau: ${w.w}. ${lautAuftrag}`);
+    G.repeat = sagAuftrag;
+    els.forEach(d => onSelect(d, async () => {
+      if (busy || t !== G.token || d.classList.contains("used")) return;
+      const need = teile[pos];
+      if (gleich(d._g, need)) {
+        els.forEach(e => e.classList.remove("hint"));
+        if (!tasten) d.classList.add("used");
+        d.classList.add("correct"); setTimeout(() => d.classList.remove("correct"), 500);
+        pos++; errs = 0; draw();
+        if (pos >= teile.length) {
+          busy = true; G.repeat = null;
+          SFX.success();
+          // alle Laute nacheinander, dann das ganze Wort: „r – o – t … rot“
+          const parts = [];
+          teile.forEach((g, i) => { if (i) parts.push({ pause: 280 }); parts.push(rLautTeil(g)); });
+          parts.push({ pause: 500 }, ...speechParts(`${w.w}.`), { pause: 300 }, ...speechParts(pick(PRAISE)));
+          await rSagTeile(parts);
+          rLautMerken(firstTry);
+          if (t === G.token) resolve(true);
+        } else rSagTeile([rLautTeil(d._g)]);
+      } else {
+        errs++; firstTry = false; G.errors++;
+        d.classList.add("wrong"); SFX.wrong();
+        setTimeout(() => d.classList.remove("wrong"), 500);
+        if (errs >= 3) {
+          const h = els.find(e => !e.classList.contains("used") && gleich(e._g, need)); if (h) h.classList.add("hint");
+          rSagTeile([...speechParts(R_MSG.laut.brauchen), { pause: 200 }, rLautTeil(need)]);
+        } else {
+          // Hilfe zum Zerlegen: das Wort, dann die schon gelegten Laute, dann „Was hörst du jetzt?“
+          const parts = [...speechParts(`Hör genau: ${w.w}.`), { pause: 350 }];
+          teile.slice(0, pos).forEach(g => parts.push(rLautTeil(g), { pause: 260 }));
+          parts.push(...speechParts(pos ? R_MSG.laut.jetzt : R_MSG.laut.zuerst));
+          rSagTeile(parts);
+        }
+      }
+    }));
+    sagAuftrag();
+  });
+}
+
+// ---- 8) Ja oder Nein? (ABC-Abenteuer): einen Satz lesen und entscheiden, ob er stimmt ----
+function taskJN(t, used) {
+  const c = G.cfg;
+  let satz, wahr, bild = null, korrektur;
+  // nicht dreimal hintereinander dieselbe Antwort
+  const h = G.jnHist && G.taskNo > 0 ? G.jnHist : (G.jnHist = []);
+  const sollWahr = h.length >= 2 && h[h.length - 1] === h[h.length - 2] ? !h[h.length - 1] : Math.random() < 0.5;
+  if (c.bild) {
+    const pool = rJnWoerter();
+    const w = pickFresh(pool, used);
+    wahr = sollWahr;
+    const b = wahr ? w : pick(pool.filter(x => x.e !== w.e && x.w !== w.w));
+    satz = `Das ist ${R_EIN[w.g]} ${w.w}.`; bild = b.e;
+    korrektur = wahr ? satz : `Das Bild ist ${art(b)}.`;
+  } else {
+    const liste = R_JN[G.level].filter(x => x.j === sollWahr);
+    const s = pickFresh(liste.map(x => Object.assign({ w: x.t }, x)), used);
+    satz = s.t; wahr = s.j; korrektur = s.j ? s.t : s.k;
+  }
+  h.push(wahr);
+  return choiceTask(t, {
+    content: `<div class="pcol">${bild ? `<div class="bigpic" style="font-size:${u(16)}">${bild}</div>` : ""}<div class="sentence rjnsatz">${esc(sentText(satz))}</div></div>`,
+    bubble: R_MSG.jn.frage, letter: null, fest: true,
+    options: [{ html: `<span class="ico">👍</span>Ja`, say: "Ja", cls: "rjn ja", correct: wahr }, { html: `<span class="ico">👎</span>Nein`, say: "Nein", cls: "rjn nein", correct: !wahr }],
+    speak: () => say(R_MSG.jn.lies),
+    onWrong: () => R_MSG.jn.nochmal,
+    onRight: () => say(`${pick(PRAISE)} ${korrektur}`),
+  });
+}
+
+const R_TASKS = { r_farbe: taskRFarbe, r_form: taskRForm, r_gleich: taskRGleich, r_heiss: taskRHeiss, r_finden: taskRFinden, laut: taskLaut, jn: taskJN };
+const R_RUN = { r_malen: runRMalen };

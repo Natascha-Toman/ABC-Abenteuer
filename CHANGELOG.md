@@ -6,6 +6,19 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 4.9 – 05.12.2026
 
 **Neu**
+- Dritter Spielbereich **„Entdeckungsreise“** 🧭 für den Anfang (Startseite links, Einstellungen „Spielbereich“):
+  Farben zuordnen, Formen zuordnen (Stufe 3: Formen, aus denen Buchstaben bestehen), Finde das Gleiche (Memory mit
+  offenen Karten), Heißluftballone (stehen still, fliegen beim Anschauen los), Buchstaben finden, Buchstaben malen
+  (mit den Augen anmalen, danach ein Bild, warum der Buchstabe so aussieht: „Das A sieht aus wie ein Zelt.“).
+  „Buchstaben entdecken“ und „Farben malen“ sind aus dem ABC-Abenteuer hierher umgezogen. Die Sticker teilt sich die
+  Entdeckungsreise mit dem ABC-Abenteuer.
+- ABC-Abenteuer: neues Spiel **„Laut für Laut“** – Emil sagt ein Wort, das Kind legt es Laut für Laut (Stufe 1
+  Buchstaben ordnen, Stufe 2 Buchstabensalat mit falschen, Stufe 3 Tastatur). Hilfe bei Fehlern: Wort, schon gelegte
+  Laute, „Was hörst du jetzt?“. Einstellungen: welche Laute (5 Schritte bis sch, ch, ck, au, ei, eu,
+  Mitlaut-Verbindungen) und Wortlänge (fest oder automatisch: nach 5 fehlerfreien Wörtern länger).
+- ABC-Abenteuer: neues Spiel **„Ja oder Nein?“** – stimmt der Satz? Stufe 1 mit Bild, Stufe 2 kurze, Stufe 3
+  längere Sätze; Emil liest danach vor, wie es richtig ist.
+- Einstellungen: Der Spielbereich wird jetzt aus einer Liste gewählt (drei Bereiche).
 - Einstellung „Knopfleiste unten“ (Darstellung): Die Knopfleiste steht unten – in beiden Spielbereichen und in
   der Mitteil-Tafel, mit Lupe (Knöpfe vergrößern sich nach oben) und im dunklen Modus. In den Spielen stehen die
   Antworten dann oben und Emil mit der Frage darunter.

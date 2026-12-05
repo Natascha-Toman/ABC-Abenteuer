@@ -233,5 +233,16 @@
     }
   }
 
+  // ---- Entdeckungsreise, Laut für Laut, Ja oder Nein? (web/reise.js) ----
+  // reiseTexte() liefert die ganzen Sätze; zerlegt wird wie im Programm (Satzzeichen UND einzelne Großbuchstaben)
+  if (typeof reiseTexte === "function") {
+    const r = reiseTexte();
+    r.woerter.forEach(w => { if (!out.wort[slug(w)]) out.wort[slug(w)] = (WORD_IPA[w] ? `<phoneme alphabet="ipa" ph="${WORD_IPA[w]}">${w}</phoneme>` : w) + "."; });
+    // einzelne Wörter („Rabe.“) spielt das Programm als Wort-Tondatei – nicht doppelt erzeugen
+    const einWort = x => { const w = x.replace(/[.!?:,]+$/, ""); return /^[A-Za-zÄÖÜäöüß-]+$/.test(w) && !!out.wort[slug(w)]; };
+    r.saetze.forEach(t => rTeile(t).forEach(x => { if (!einWort(x)) add(2, x); }));
+    Object.entries(r.laute).forEach(([g, ipa]) => { if (!out.laut[slug(g)]) out.laut[slug(g)] = ph(ipa, g); });
+  }
+
   document.getElementById("out").textContent = "SAMMLUNG:" + JSON.stringify(out);
 })();

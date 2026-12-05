@@ -672,6 +672,10 @@ body.lens:not(.eye-paused) #talk.show .topbar #talkKbBtn { margin-right: calc(.6
 .modetile .minfo { font-size: calc(2.8 * var(--u)); color: var(--soft); font-weight: 400; }
 .modetile.abc { background: #fff3c4; }
 .modetile.profi { background: #dff3e3; }
+.modetile.reise { background: #e3ecff; }
+/* drei Kacheln: etwas schmaler */
+#startModes .modetile { width: calc(50 * var(--u)); }
+#startModes .modetile .mname { font-size: calc(5 * var(--u)); }
 /* Geschichte, Lücke, Zeilen */
 .pstory { background: #fff; border-radius: var(--radius); padding: calc(2 * var(--u)) calc(3 * var(--w)); font-size: calc(5.6 * var(--u)); font-weight: 700; line-height: 1.45; max-width: calc(62 * var(--w)); }
 .pgap { display: inline-block; min-width: calc(8 * var(--w)); border-bottom: calc(.8 * var(--u)) solid var(--orange); color: var(--orange); text-align: center; }
@@ -853,3 +857,63 @@ body.unten .badge, body.unten #badgeOff { bottom: auto; top: calc(.6 * var(--u))
 /* Knopfleiste unten: Emil (mit Frage) steht unter den Antworten, nahe der Leiste */
 body.unten #game .stage > .prompt { order: 99; }
 body.unten #stage.mitok > .prompt { padding-right: calc(16 * var(--w)); }   /* Platz für ✔️ OK rechts neben Emil */
+
+/* ---------- Entdeckungsreise und neue ABC-Spiele (reise.js) ---------- */
+body.modus-reise #settings .profionly { display: none; }
+/* Farben und Formen zuordnen */
+.rziel { font-size: calc(30 * var(--u)); line-height: 1; display: flex; animation: pop-in .4s; background: #fff; border-radius: var(--radius); padding: calc(2 * var(--u)); }
+.opt.rformopt { flex: 0 1 calc(22 * var(--w)); }
+.rform { font-size: calc(22 * var(--u)); line-height: 1; display: flex; }
+/* Finde das Gleiche, Buchstaben finden: links die Vorlage, rechts die Auswahl */
+.rgleich { flex: 2.2; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; gap: calc(4 * var(--w)); }
+.rlinks, .rrechts { display: flex; flex-direction: column; gap: calc(2 * var(--u)); justify-content: center; height: 100%; }
+.rrechts { flex-direction: row; flex-wrap: wrap; align-content: center; max-width: calc(66 * var(--w)); gap: calc(2.5 * var(--u)) calc(3 * var(--w)); }
+.rpfeil { font-size: calc(9 * var(--u)); color: var(--soft); }
+.rkarte { width: calc(20 * var(--u)); height: calc(20 * var(--u)); font-size: calc(14 * var(--u)); font-weight: 700; line-height: 1; flex: 0 0 auto; }
+.rkarte:not(.gaze) { display: flex; align-items: center; justify-content: center; background: var(--bg2); border-radius: var(--radius); border: calc(.6 * var(--u)) solid rgba(0,0,0,.08); opacity: .45; transition: opacity .3s, transform .3s; }
+.rkarte.aktiv { opacity: 1; border-color: var(--orange); box-shadow: 0 0 0 calc(1 * var(--u)) rgba(255,159,67,.45); transform: scale(1.08); }
+.rkarte.ok { opacity: .9; background: #d9f7e4; border-color: var(--green); transform: none; box-shadow: none; }
+.rkarte.pic { font-size: calc(13 * var(--u)); }
+.rlinks .rkarte { width: calc(17 * var(--u)); height: calc(17 * var(--u)); font-size: calc(12 * var(--u)); }
+.rlinks .rkarte.pic { font-size: calc(11 * var(--u)); }
+.rlinks:has(.rkarte:only-child) .rkarte { width: calc(26 * var(--u)); height: calc(26 * var(--u)); font-size: calc(18 * var(--u)); gap: calc(1 * var(--w)); flex-direction: row; }
+.rgleich .rrechts .rkarte { width: calc(23 * var(--u)); height: calc(23 * var(--u)); }
+.rkarte.done.correct { opacity: 1; }
+.prompt > .rkarte.rbuch { width: calc(18 * var(--u)); height: calc(18 * var(--u)); font-size: calc(13 * var(--u)); opacity: 1; }
+.rlinks .rkarte.zwei { width: calc(34 * var(--u)); font-size: calc(15 * var(--u)); }
+.rfeld { display: grid; gap: calc(2 * var(--u)) calc(2.5 * var(--w)); align-content: center; }
+.rfeld .rkarte { width: calc(17 * var(--u)); height: calc(15 * var(--u)); font-size: calc(10 * var(--u)); }
+.rfeld .rkarte.done { opacity: 1; }
+/* Heißluftballone (stehen still, schaukeln leicht) */
+.rhimmel { flex: 2.4; min-height: 0; width: 100%; display: grid; grid-auto-rows: minmax(0, 1fr); justify-items: center; align-items: center; gap: calc(1 * var(--u)) calc(2 * var(--w));
+  background: linear-gradient(#cfe8ff, #eef7ff); border-radius: var(--radius); padding: calc(1 * var(--u)) calc(2 * var(--w)); }
+body.dark .rhimmel { background: linear-gradient(#3a5a92, #4e6fa8); }
+.gaze.rballon { height: 100%; max-height: calc(34 * var(--u)); aspect-ratio: 100 / 132; width: auto; background: transparent; border-color: transparent; box-shadow: none; overflow: visible;
+  animation: rschaukel 3.2s ease-in-out infinite; transition: transform 1.6s ease-in, opacity 1.6s; }
+.gaze.rballon.looking { border-color: rgb(var(--look)); background: rgba(255,255,255,.35); }
+.gaze.rballon::after { border-radius: var(--radius); }
+.gaze.rballon.fliegt { animation: none; transform: translateY(-120vh) rotate(6deg); opacity: 0; }
+.gaze.rballon.done { pointer-events: none; }
+.gaze.rballon.wrong { background: rgba(255,227,226,.7) !important; }
+@keyframes rschaukel { 0%,100% { transform: translate(0, 0) rotate(0); } 50% { transform: translate(calc(var(--dx) * .3 * var(--u)), calc(var(--dy) * .4 * var(--u) - 1 * var(--u))) rotate(2deg); } }
+/* Buchstaben malen */
+.rmal { flex: 3; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; gap: calc(5 * var(--w)); }
+.rmalfeld { height: 100%; aspect-ratio: 112 / 120; background: #fff; border-radius: var(--radius); box-shadow: 0 calc(.8 * var(--u)) 0 rgba(0,0,0,.12); padding: calc(1.5 * var(--u)); }
+.rmalfeld svg { width: 100%; height: 100%; display: block; }
+.rmalfeld svg.fertig { animation: jump .6s; }
+.rmalbild { font-size: calc(26 * var(--u)); line-height: 1; width: calc(30 * var(--u)); text-align: center; opacity: 0; }
+.rmalbild.da { opacity: 1; animation: pop-in .5s; }
+body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0 #fff) drop-shadow(calc(-1 * var(--o)) 0 0 #fff) drop-shadow(0 var(--o) 0 #fff) drop-shadow(0 calc(-1 * var(--o)) 0 #fff); }
+#stage:has(.rmal) .prompt, #stage:has(.rhimmel) .prompt, #stage:has(.rgleich) .prompt { flex: 0 0 auto; }
+/* Laut für Laut */
+.slot.breit { width: calc(16 * var(--u)); }
+.rtasten { display: grid; grid-template-columns: repeat(10, 1fr); gap: calc(1 * var(--u)) calc(1 * var(--w)); width: 100%; flex-shrink: 0; }
+.rtasten .rtaste { height: calc(12 * var(--u)); font-size: calc(7 * var(--u)); }
+#stage:has(.rtasten) .slot { width: calc(9 * var(--u)); height: calc(11 * var(--u)); font-size: calc(9 * var(--u)); }
+#stage:has(.rtasten) .bigpic { font-size: calc(12 * var(--u)) !important; }
+/* Ja oder Nein? */
+.opt.rjn { flex: 0 1 calc(30 * var(--w)); font-size: calc(9 * var(--u)); gap: calc(1 * var(--u)); }
+.opt.rjn .ico { font-size: calc(13 * var(--u)); line-height: 1; }
+.opt.rjn.ja { background: #e2f6e7; }
+.opt.rjn.nein { background: #ffe6e4; }
+.rjnsatz { max-width: calc(70 * var(--w)); }
