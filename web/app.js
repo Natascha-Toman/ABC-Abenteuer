@@ -1441,14 +1441,17 @@ function choiceTask(t, cfg) {
     const stage = $("#stage");
     stage.innerHTML = promptHTML(cfg.content, cfg.bubble) + `<div class="options"></div>`;
     const box = stage.querySelector(".options");
-    // Lese-Profi: die richtige Antwort steht nicht immer an derselben Stelle wie bei der letzten Aufgabe
-    if (String(G.game).startsWith("p_") && !cfg.fest && cfg.options.length > 1) {
+    // Lese-Profi und Entdeckungsreise: die richtige Antwort steht nicht an derselben Stelle wie bei der letzten Aufgabe
+    if (/^(p|r)_/.test(String(G.game)) && !cfg.fest && cfg.options.length > 1) {
       const o = cfg.options = cfg.options.slice(), ri = o.findIndex(x => x.correct);
-      const alt = G.pPos && G.pPos.game === G.game ? G.pPos.i : -1;
-      if (ri >= 0 && ri === alt && o.filter(x => x.correct).length === 1) {
+      const alt = G.pPos && G.pPos.game === G.game ? G.pPos.i : -1, folge = alt === ri ? (G.pPos.n || 1) : 0;
+      // bei nur zwei Antworten darf dieselbe Stelle zweimal kommen (sonst wäre es ein starres Hin und Her)
+      const erlaubt = o.length === 2 && !String(G.game).startsWith("p_") ? 2 : 1;
+      if (ri >= 0 && folge >= erlaubt && o.filter(x => x.correct).length === 1) {
         const j = pick(o.map((_, k) => k).filter(k => k !== ri)); [o[ri], o[j]] = [o[j], o[ri]];
       }
-      G.pPos = { game: G.game, i: o.findIndex(x => x.correct) };
+      const ni = o.findIndex(x => x.correct);
+      G.pPos = { game: G.game, i: ni, n: ni === alt ? (G.pPos.n || 1) + 1 : 1 };
     }
     let busy = false, errors = 0;
     const els = cfg.options.map(o => {

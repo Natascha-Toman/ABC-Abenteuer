@@ -1010,19 +1010,17 @@ body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0
 .reimerfische.voll .rmini { animation: none; margin: 0 calc(-1.2 * var(--w)); transform: translateY(calc(6 * var(--u))) rotate(-80deg); }
 .reimerzahl { font-size: calc(4.5 * var(--u)); font-weight: 700; color: var(--ink); }
 body.dark .reimerzahl { color: #fff; }
-/* Seesterne und Seepferdchen: nur zum Anschauen (schaukeln sanft) */
+/* Seesterne: nur zum Anschauen */
 .rdeko { position: absolute; pointer-events: none; z-index: 0; animation: rschaukeln 5s ease-in-out infinite; }
 .rdeko svg { width: 100%; height: 100%; display: block; overflow: visible; }
-.rdeko.pferd, .rdeko.pferd2 { aspect-ratio: 84 / 130; }
 .rdeko.stern, .rdeko.stern2 { aspect-ratio: 1; }
 .rdeko.stern { width: calc(11 * var(--u)); left: 3%; bottom: 4%; animation: none; transform: rotate(-12deg); }
 .rdeko.stern2 { width: calc(8 * var(--u)); right: 26%; bottom: 3%; animation: none; transform: rotate(20deg); }
-.rdeko.pferd { height: calc(20 * var(--u)); right: 1.5%; top: 26%; }
-.rdeko.pferd2 { height: calc(15 * var(--u)); left: 45%; top: 6%; animation-delay: -2s; transform: scaleX(-1); }
 .reimer.hops { animation: jump .5s; }
 /* Formen: das hungrige Monster links, das Futter rechts */
 .rmonsterspiel { flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; gap: calc(6 * var(--w)); }
 .rmonster { height: 100%; max-height: calc(62 * var(--u)); aspect-ratio: 200 / 232; }
+.rbauch * { transition: fill .6s, stroke .6s; }
 .rmonster.mjam { animation: rmjam .5s ease-in-out 2; transform-origin: 50% 100%; }
 .rmonster.nein { animation: rnein .5s ease-in-out; }
 @keyframes rmjam { 0%,100% { transform: scale(1); } 50% { transform: scale(1.06, .94); } }
