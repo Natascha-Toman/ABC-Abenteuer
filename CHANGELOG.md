@@ -15,8 +15,16 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Buchstabensuppe: 71 neue Wörter (z. B. Bär, Käse, Komet, Geige, Jacke, Panda, Kaktus, Roboter), Wortlänge jetzt
   bis 7; der Rabe hat ein eigenes Bild.
 - Ja oder Nein?: immer mit „ein / eine“; Emil begründet die Antwort („Genau! Denn ein Elefant ist groß.“).
-- Menü im ABC-Abenteuer: Silben klatschen und Silben-Puzzle stehen vor Buchstabensuppe, Ja oder Nein? und Wörter
-  schreiben.
+- Buchstabensuppe: Emil erklärt nur beim ersten Wort der Runde, danach gleich „Hör genau: …“; mehr Abwechslung
+  bei den Wörtern (immer mindestens 20 Wörter zur Auswahl, bei wenigen Wörtern einer Länge auch etwas längere).
+- Ja oder Nein?: eine falsche Antwort wird nicht mehr ausgegraut.
+- „Buchstaben entdecken“ ist zurück im ABC-Abenteuer (an erster Stelle), dafür ist die **Ballon-Jagd** in die
+  Entdeckungsreise gezogen. Auf jedem Ballon steht nur noch ein Buchstabe (bei „Groß und klein“ mal groß, mal
+  klein). Neue Einstellung „Ballon-Jagd: Ballone“ – steigen oder **drehen sich langsam im Kreis**.
+- Einstellungen passen zum Bereich: Silben und Buchstabensuppe nur im ABC-Abenteuer, Ballon-Jagd nur in der
+  Entdeckungsreise.
+- Menü im ABC-Abenteuer: Buchstaben entdecken, Anfang und Ende, …, Silben klatschen, Silben-Puzzle, Buchstabensuppe,
+  Ja oder Nein?, Wörter schreiben, Memory.
 
 ## 4.9 – 05.12.2026
 

@@ -223,6 +223,7 @@ img.emo[src$="/2b50.svg"] { filter: drop-shadow(0 .05em .045em rgba(0,0,0,.35));
   border: none; box-shadow: inset calc(-1.5 * var(--u)) calc(-2 * var(--u)) 0 rgba(0,0,0,.12); text-shadow: 0 calc(.4 * var(--u)) 0 rgba(0,0,0,.2); overflow: visible; }
 .balloon::before { content: ""; position: absolute; bottom: calc(-6 * var(--u)); left: 50%; width: calc(.3 * var(--u)); height: calc(6 * var(--u)); background: #888; }
 .balloon.popped { animation: popout .35s forwards; }
+.balloon.kreis { width: calc(18 * var(--u)); height: calc(22 * var(--u)); font-size: calc(12.5 * var(--u)); }   /* Ballon-Jagd „im Kreis“ */
 @keyframes popout { to { transform: scale(1.8); opacity: 0; } }
 
 /* Entdecken */
@@ -860,6 +861,8 @@ body.unten #stage.mitok > .prompt { padding-right: calc(16 * var(--w)); }   /* P
 
 /* ---------- Entdeckungsreise und neue ABC-Spiele (reise.js) ---------- */
 body.modus-reise #settings .profionly { display: none; }
+/* Einstellungen nur für einen Bereich: nurabc = nur ABC-Abenteuer, nurreise = nur Entdeckungsreise */
+body.modus-reise #settings .nurabc, body.modus-profi #settings .nurabc, body:not(.modus-reise) #settings .nurreise { display: none; }
 /* Farben und Formen zuordnen */
 .rziel { font-size: calc(30 * var(--u)); line-height: 1; display: flex; animation: pop-in .4s; background: #fff; border-radius: var(--radius); padding: calc(2 * var(--u)); }
 .opt.rformopt { flex: 0 1 calc(22 * var(--w)); }

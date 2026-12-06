@@ -99,7 +99,7 @@ const R_MSG = {
   finden: { alle: "Du hast alle gefunden!" },
   malen: { tipp: "Fang beim grünen Punkt an und fahr mit den Augen den Weg entlang.", weiter: "Mal weiter!" },
   laut: { suppe: "Hol die Buchstaben aus der Suppe!", tasten: "Schreib die Buchstaben, die du hörst.",
-    ansage: "Ich sage dir die Buchstaben nacheinander. Hör gut zu!", hoer: "Hör noch einmal:", brauchen: "Wir brauchen jetzt" },
+    ansage: "Ich sage dir die Buchstaben nacheinander.", hoer: "Hör noch einmal:", brauchen: "Wir brauchen jetzt" },
   jn: { frage: "Stimmt das?", lies: "Lies den Satz. Stimmt das?", nochmal: "Lies den Satz noch einmal genau." },
 };
 
@@ -687,10 +687,12 @@ function rLautPool() {
   const erlaubt = R_LAUT.filter(x => x.k <= stufe);
   const lenOk = x => len >= 7 ? x.n >= 7 : x.n === len;
   let pool = erlaubt.filter(lenOk);
-  // die neuen Laute der eingestellten Stufe öfter üben
+  // genug Abwechslung (mind. 20 Wörter): zu wenige Wörter dieser Länge -> auch etwas kürzere und längere dazu (z. B. bei 3 Buchstaben)
+  for (let d = 1; pool.length < 20 && d < 4; d++) pool = erlaubt.filter(x => x.n >= len - d && Math.min(x.n, 7) <= len + (d > 1 ? 1 : 0) || lenOk(x));
+  if (pool.length < 20) pool = erlaubt.filter(x => Math.abs(Math.min(x.n, 7) - len) <= 2);
+  // die neuen Laute der eingestellten Stufe öfter üben (nur wenn es davon genug gibt)
   const neu = pool.filter(x => x.k === stufe);
-  if (neu.length >= 3 && Math.random() < 0.6) pool = neu;
-  for (let d = 1; pool.length < 3 && d < 4; d++) pool = erlaubt.filter(x => Math.abs(Math.min(x.n, 7) - len) <= d);
+  if (neu.length >= 10 && Math.random() < 0.5) pool = neu;
   return pool.length ? pool : R_LAUT.filter(x => x.k === 1);
 }
 function taskLaut(t, used) {
@@ -714,8 +716,10 @@ function taskLaut(t, used) {
     draw();
     // gesprochen: immer der Laut (auch „sch“, „au“), nie die einzelnen Buchstaben davon
     const sagLaut = (vorher = []) => rSagTeile([...vorher, rLautTeil(teile[step])]);
-    const auftragSagen = () => sagLaut([...speechParts(`Hör genau: ${w.w}.`), { pause: 300 }, ...speechParts(auftrag), { pause: 300 },
-      ...speechParts(R_MSG.laut.ansage), { pause: 600 }]);
+    // Die Erklärung nur beim ersten Wort der Runde, danach gleich das Wort und der erste Laut
+    const erklaeren = !G.taskNo;
+    const auftragSagen = () => sagLaut([...(erklaeren ? [...speechParts(auftrag), { pause: 250 }, ...speechParts(R_MSG.laut.ansage), { pause: 500 }] : []),
+      ...speechParts(`Hör genau: ${w.w}.`), { pause: 500 }]);
     G.repeat = () => sagLaut([...speechParts(`Hör genau: ${w.w}.`), { pause: 450 }]);
     let els = [];
     const richtig = async d => {
@@ -832,7 +836,7 @@ function taskJN(t, used) {
   h.push(wahr);
   return choiceTask(t, {
     content: `<div class="pcol">${bild ? `<div class="bigpic" style="font-size:${u(16)}">${bild}</div>` : ""}<div class="sentence rjnsatz">${esc(sentText(satz))}</div></div>`,
-    bubble: R_MSG.jn.frage, letter: null, fest: true,
+    bubble: R_MSG.jn.frage, letter: null, fest: true, bleibt: true,   // falsche Antwort nicht ausgrauen
     options: [{ html: `<span class="ico">👍</span>Ja`, say: "Ja", cls: "rjn ja", correct: wahr }, { html: `<span class="ico">👎</span>Nein`, say: "Nein", cls: "rjn nein", correct: !wahr }],
     speak: () => say(R_MSG.jn.lies),
     onWrong: () => R_MSG.jn.nochmal,

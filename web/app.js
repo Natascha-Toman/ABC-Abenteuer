@@ -107,7 +107,7 @@ const DEFAULTS = {
   dwellMs: 1200, dwellBigMs: 1800, dot: false, hideCursor: false, mouseGuard: true,
   voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false, knopfUnten: false,
   round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", mode: "abc", diktatMax: 0, allLevels: false,
-  manualNext: false, balloonSpeed: 1, autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
+  manualNext: false, balloonSpeed: 1, balloonMove: "steigen", autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
   volume: 100, unlockRounds: 3, confirm: true, lautStufe: 1, lautLaenge: "auto",
   letters: DEFAULT_LETTERS.slice(), talk: DEFAULT_TALK, talkKb: "abc", talkKbOpen: false, kbSpeak: "both", letterVoice: "laut",
 };
@@ -237,7 +237,7 @@ function sanitizeSettings(o) {
   const oneOf = (k, list) => { if (!list.includes(o[k])) o[k] = DEFAULTS[k]; };
   num("dwellMs", 400, 4000, true); num("dwellBigMs", 400, 4000, true);
   num("rate", 0.5, 1.3); num("volume", 10, 100, true); num("unlockRounds", 1, 5, true);
-  oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]);
+  oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]); oneOf("balloonMove", ["steigen", "kreis"]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
   oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi", "reise"]); num("lautStufe", 1, 5, true); oneOf("lautLaenge", ["auto", "3", "4", "5", "6", "7"]);
   ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm", "knopfUnten"]
@@ -1198,6 +1198,7 @@ const ICON_ANLAUT = ((b) => `<svg viewBox="0 17 100 63" width="1.2em" height="0.
   <rect x="73" y="22" width="24" height="32" rx="6" fill="#ff8c42"/><text x="85" y="47" font-size="24" font-weight="700" text-anchor="middle" fill="#fff" font-family="Andika, sans-serif">E</text>
   <path d="M15 62 Q15 74 27 74 H73 Q85 74 85 66" fill="none" stroke="#4d96ff" stroke-width="4" stroke-linecap="round"/><path d="M79 68 L85 61 L91 68" fill="none" stroke="#4d96ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`);
 const GAMES = [
+  { id: "explore", ico: ICON_ABC, name: "Buchstaben entdecken" },
   { id: "anlaut",  ico: ICON_ANLAUT, name: "Anfang und Ende" },
   { id: "hear",    ico: "👂", name: "Hör genau!" },
   { id: "read",    ico: "📖", name: "Wörter lesen" },
@@ -1208,13 +1209,12 @@ const GAMES = [
   R_ABC_SPIELE.jn,
   { id: "write",   ico: "✏️", name: "Wörter schreiben" },
   { id: "memory",  ico: ICON_MEMORY, name: "Memory" },
-  { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },
   { id: "album",   ico: "🏆", name: "Meine Sticker" },
 ];
-// Entdeckungsreise (für den Anfang): neue Spiele aus reise.js + „Buchstaben entdecken“ und „Farben malen“
+// Entdeckungsreise (für den Anfang): neue Spiele aus reise.js + „Ballon-Jagd“ und „Farben malen“
 const REISE_GAMES = [
   ...R_SPIELE.slice(0, 4),
-  { id: "explore", ico: ICON_ABC, name: "Buchstaben entdecken" },
+  { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },
   ...R_SPIELE.slice(4),
   { id: "color",   ico: "🎨", name: "Farben malen" },
   { id: "album",   ico: "🏆", name: "Meine Sticker" },
@@ -1454,7 +1454,7 @@ function choiceTask(t, cfg) {
         if (cfg.letter && errors === 1) stat(cfg.letter, false);
         await sleep(500);
         d.classList.remove("wrong");
-        if (!String(G.game).startsWith("p_")) d.classList.add("disabled");   // Lese-Profi: bleibt auswählbar
+        if (!String(G.game).startsWith("p_") && !cfg.bleibt) d.classList.add("disabled");   // Lese-Profi, Ja/Nein: bleibt auswählbar
         if (errors >= (cfg.hintAt || 2)) els.find(e => e._opt.correct).classList.add("hint");   // Lese-Profi: später (hintAt)
         busy = false;
         const fb = cfg.onWrong ? cfg.onWrong(o, errors) : pick(ENCOURAGE);
@@ -2140,6 +2140,11 @@ function runBalloon(t) {
   const balloons = [];
   const BW = 22 * 10.8;   // Ballonbreite in Bildflächen-Pixeln
   let lastSpawn = -99999, lastT = 0, sinceTarget = 0;
+  // immer nur EIN Buchstabe auf dem Ballon – bei „Groß und klein“ mal groß, mal klein (beide zählen)
+  const einBuchst = ch => S.letterCase === "upper" ? ch : S.letterCase === "lower" ? ch.toLowerCase() : (Math.random() < 0.5 ? ch : ch.toLowerCase());
+  const kreis = S.balloonMove === "kreis";
+  const NK = 6;                                     // Kreis: 6 Plätze, die sich langsam im Kreis drehen
+  let winkel = 0;
 
   const BH = 27 * 10.8;   // Ballonhöhe
   function spawn() {
@@ -2156,7 +2161,7 @@ function runBalloon(t) {
     }
     const el = document.createElement("div");
     el.className = "gaze balloon notyet";
-    el.innerHTML = flH(ch);
+    el.innerHTML = cgHTML(einBuchst(ch));
     el.style.background = pick(BALLOON_COLORS);
     if (G.level === 1) el.dataset.say = LN(ch); else el.dataset.nosay = "1";   // nur in Stufe 1 verraten die Ballons ihren Buchstaben
     el.dataset.fast = "1";
@@ -2166,6 +2171,36 @@ function runBalloon(t) {
     field.appendChild(el);
     balloons.push(b);
     return true;
+  }
+  // Kreis: Ballon an einem festen Platz des Kreises (Platz k)
+  function spawnKreis(k) {
+    const ziele = balloons.filter(b => b.alive && b.ch === L).length;
+    const isT = ziele < 2 || Math.random() < 0.4;
+    const ch = isT ? L : pick(distract);
+    const el = document.createElement("div");
+    el.className = "gaze balloon kreis";
+    el.innerHTML = cgHTML(einBuchst(ch));
+    el.style.background = pick(BALLOON_COLORS);
+    if (G.level === 1) el.dataset.say = LN(ch); else el.dataset.nosay = "1";
+    el.dataset.fast = "1";
+    const b = { el, ch, k, alive: true };
+    onSelect(el, () => hit(b));
+    field.appendChild(el);
+    balloons.push(b);
+    setzeKreis(b);
+  }
+  function setzeKreis(b) {
+    const fw_ = field.clientWidth, fh = field.clientHeight;
+    const bw = b.el.offsetWidth || BW, bh = b.el.offsetHeight || BH;   // im Kreis etwas kleinere Ballone
+    const rx = Math.max(0, (fw_ - bw) / 2 - 10), ry = Math.max(0, (fh - bh) / 2 - 4);
+    const a = winkel + b.k * 2 * Math.PI / NK;
+    b.el.style.left = (fw_ / 2 + rx * Math.cos(a) - bw / 2) + "px";
+    b.el.style.top = (fh / 2 + ry * Math.sin(a) - bh / 2) + "px";
+  }
+  if (kreis) {
+    // kein Wegfliegen: alle Plätze sofort füllen; ein geplatzter Ballon wird kurz darauf ersetzt
+    const start = shuffle([...Array(NK).keys()]);
+    start.forEach(k => spawnKreis(k));
   }
   function hit(b) {
     if (!b.alive || done || t !== G.token) return;
@@ -2178,6 +2213,7 @@ function runBalloon(t) {
       count++;
       setProgress(count, goal);
       setTimeout(() => b.el.remove(), 400);
+      if (kreis && count < goal) setTimeout(() => { if (t === G.token && !done) spawnKreis(b.k); }, 1300);
       if (count >= goal) {
         done = true;
         setTimeout(() => { if (t === G.token) finishRound(t); }, 800);
@@ -2195,7 +2231,13 @@ function runBalloon(t) {
     const dt = lastT ? Math.min(100, now - lastT) / 1000 : 0;
     lastT = now;
     const paused = $("#talk").classList.contains("show");
-    if (!done && !paused) {
+    if (kreis) {
+      // langsam im Kreis drehen (normal: eine Runde in 45 Sekunden), Buchstaben bleiben aufrecht
+      if (!done && !paused) {
+        winkel += dt * 2 * Math.PI / (45 / (c.speed * (S.balloonSpeed || 1)));
+        balloons.forEach(b => { if (b.alive) setzeKreis(b); });
+      }
+    } else if (!done && !paused) {
       const fh = field.clientHeight;
       const sp = c.speed * (S.balloonSpeed || 1);       // Stufe × eingestelltes Tempo
       const speed = fh / (12 / sp);                     // etwas schneller als zuvor (16 -> 12 s pro Feldhöhe)
@@ -3034,7 +3076,7 @@ function bindSettings() {
   rt.value = S.rate; vr.textContent = S.rate.toFixed(2);
   rt.oninput = () => { S.rate = +rt.value; vr.textContent = S.rate.toFixed(2); saveS(); };
 
-  sel("#setRound", "round", true); sel("#setCase", "letterCase", false); sel("#setBalloonSpeed", "balloonSpeed", true);
+  sel("#setRound", "round", true); sel("#setCase", "letterCase", false); sel("#setBalloonSpeed", "balloonSpeed", true); sel("#setBalloonMove", "balloonMove", false);
   sel("#setLautStufe", "lautStufe", true); sel("#setLautLaenge", "lautLaenge", false);
   $("#btnLautReset").onclick = () => { save("lautStand", { len: 3, ok: 0 }); toast("Die Buchstabensuppe beginnt wieder mit 3 Buchstaben."); };
   sel("#setTalkKb", "talkKb", false); sel("#setKbSpeak", "kbSpeak", false); sel("#setLetterVoice", "letterVoice", false); sel("#setLookColor", "lookColor", false); sel("#setDiktatMax", "diktatMax", true);
