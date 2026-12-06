@@ -22,7 +22,7 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Entdeckungsreise gezogen. Auf jedem Ballon steht nur noch ein Buchstabe (bei „Groß und klein“ mal groß, mal
   klein). Neue Einstellung „Ballon-Jagd: Ballone“ – steigen oder **drehen sich langsam im Kreis**.
 - Buchstabensuppe: neue Wörter Uhu und Rad (Rad absichtlich schon in Stufe 1), Löffel neben dem Teller.
-- Neue Einstellung (alle drei Bereiche): **Knopf 🔀 im Spiele-Menü** – öffnet ein Fenster, in dem das Kind
+- Neue Einstellung (alle drei Bereiche): **Knopf „Spielbereich wechseln“ im Spiele-Menü** (drei kleine Kacheln mit Pfeilen im Kreis) – öffnet ein Fenster, in dem das Kind
   zwischen Entdeckungsreise, ABC-Abenteuer und Lese-Profi wechseln kann.
 - Laut „o“ neu: die Silbe „O“, wie Emil sie in „Oma“ spricht.
 - Einstellungen passen zum Bereich: Silben und Buchstabensuppe nur im ABC-Abenteuer, Ballon-Jagd nur in der

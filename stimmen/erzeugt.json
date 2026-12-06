@@ -980,8 +980,8 @@
 "modell": "eleven_v4"
 },
 "wort/wal": {
-"text": "Wal.",
-"text_orig": "Wal.",
+"text": "<phoneme alphabet=\"ipa\" ph=\"ˈvaːl\">Wal</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ˈvaːl\">Wal</phoneme>.",
 "modell": "eleven_v4"
 },
 "wort/wolke": {
@@ -36080,8 +36080,8 @@
 "modell": "eleven_v4"
 },
 "wort/note": {
-"text": "Note.",
-"text_orig": "Note.",
+"text": "<phoneme alphabet=\"ipa\" ph=\"ˈnoːtə\">Note</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ˈnoːtə\">Note</phoneme>.",
 "modell": "eleven_v4"
 },
 "wort/kanu": {
@@ -37980,8 +37980,8 @@
 "modell": "eleven_v4"
 },
 "wort/uhu": {
-"text": "Uhu.",
-"text_orig": "Uhu.",
+"text": "<phoneme alphabet=\"ipa\" ph=\"ˈuːhu\">Uhu</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ˈuːhu\">Uhu</phoneme>.",
 "modell": "eleven_v4"
 },
 "wort/rad": {

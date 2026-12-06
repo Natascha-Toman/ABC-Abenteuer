@@ -51,3 +51,6 @@ satz/ea23b948dd = Lege das Wort Fee.
 # 28.11.2026: Roller und Quark klangen falsch (Lese-Profi)
 wort/roller = <phoneme alphabet="ipa" ph="ˈʁɔlɐ">Roller</phoneme>.
 wort/quark = <phoneme alphabet="ipa" ph="kvaʁk">Quark</phoneme>.
+wort/uhu = <phoneme alphabet="ipa" ph="ˈuːhu">Uhu</phoneme>.
+wort/note = <phoneme alphabet="ipa" ph="ˈnoːtə">Note</phoneme>.
+wort/wal = <phoneme alphabet="ipa" ph="ˈvaːl">Wal</phoneme>.
