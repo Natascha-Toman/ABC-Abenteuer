@@ -97,7 +97,7 @@ fit();
 //  Speicher & Einstellungen
 // ---------------------------------------------------------------------
 // Programmversion – bei größeren Änderungen erhöhen (erscheint auf dem Startbildschirm, in den Einstellungen und in der Anleitung)
-const APP_VERSION = "4.9", APP_DATE = "05.12.2026";
+const APP_VERSION = "5.0", APP_DATE = "06.12.2026";
 // Farben für die Blick-/Verweil-Markierung: gut sichtbar, aber nicht grell (Werte als R, G, B)
 const LOOK_COLORS = { blau: "77, 150, 255", tuerkis: "38, 166, 154", gruen: "67, 160, 71", orange: "245, 140, 40", lila: "142, 108, 200", rosa: "224, 104, 150" };
 const SETTINGS_VERSION = 8;
@@ -1201,11 +1201,11 @@ const GAMES = [
   { id: "hear",    ico: "👂", name: "Hör genau!" },
   { id: "read",    ico: "📖", name: "Wörter lesen" },
   { id: "sent",    ico: "📜", name: "Sätze lesen" },
-  R_ABC_SPIELE.jn,
-  { id: "write",   ico: "✏️", name: "Wörter schreiben" },
-  R_ABC_SPIELE.laut,
   { id: "syll",    ico: "👏", name: "Silben klatschen" },
   { id: "puzzle",  ico: "🧩", name: "Silben-Puzzle" },
+  R_ABC_SPIELE.laut,
+  R_ABC_SPIELE.jn,
+  { id: "write",   ico: "✏️", name: "Wörter schreiben" },
   { id: "memory",  ico: ICON_MEMORY, name: "Memory" },
   { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },
   { id: "album",   ico: "🏆", name: "Meine Sticker" },

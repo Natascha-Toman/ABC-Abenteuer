@@ -61,8 +61,9 @@ const R_LV = {
   // Buchstaben finden: im Feld alle gleichen Buchstaben suchen
   r_finden: [null, { n: 6, z: 2 }, { n: 9, z: 3 }, { n: 12, z: 4, gemischt: true }],
   r_malen:  [null, { set: 1 }, { set: 2 }, { set: 3 }],
-  // Laut für Laut: Stufe 1 Buchstaben ordnen, Stufe 2 Buchstabensalat (mit falschen), Stufe 3 Tastatur
-  laut:     [null, { art: "ordnen" }, { art: "salat" }, { art: "tasten" }],
+  // Laut für Laut: Emil sagt die Laute einzeln, das Kind findet die Buchstaben – Stufe 1 Buchstabensuppe nur mit den
+  // Lauten des Wortes, Stufe 2 Suppe mit falschen Buchstaben, Stufe 3 Tastatur (ABC oder QWERTZ)
+  laut:     [null, { art: "suppe" }, { art: "salat" }, { art: "tasten" }],
   // Ja oder Nein?: Stufe 1 Bild + kurzer Satz, Stufe 2 kurze Sätze, Stufe 3 längere Sätze
   jn:       [null, { bild: true }, {}, {}],
 };
@@ -78,8 +79,8 @@ const R_MSG = {
   heiss: { alle: "Schau die Heißluftballone an. Dann fliegen sie los!", weg: "Alle Heißluftballone sind losgeflogen!" },
   finden: { alle: "Du hast alle gefunden!" },
   malen: { tipp: "Fang beim grünen Punkt an und fahr mit den Augen den Weg entlang.", weiter: "Mal weiter!" },
-  laut: { ordnen: "Leg das Wort Laut für Laut.", tasten: "Schreib das Wort Laut für Laut.", zuerst: "Was hörst du zuerst?",
-    jetzt: "Was hörst du jetzt?", brauchen: "Wir brauchen jetzt" },
+  laut: { suppe: "Fisch die Laute aus der Suppe!", tasten: "Schreib die Laute, die du hörst.", hoer: "Hör noch einmal:",
+    brauchen: "Wir brauchen jetzt" },
   jn: { frage: "Stimmt das?", lies: "Lies den Satz. Stimmt das?", nochmal: "Lies den Satz noch einmal genau." },
 };
 
@@ -154,7 +155,7 @@ const rMalAuftrag = (k, sprechen) => k === k.toLowerCase() ? `Mal das kleine ${s
 const R_LAUT_LISTE = [
   // lautgetreu, ohne Mitlaut-Verbindungen
   ["Oma", "👵"], ["Opa", "👴"], ["Uno", "🃏"], ["Hut", "👒"], ["Bus", "🚌"], ["rot", "🔴"], ["Tor", "🥅"], ["Ufo", "🛸"], ["Wal", "🐋"],
-  ["Kino", "🎬"], ["Note", "🎵"], ["Rabe", "🐦‍⬛"], ["Sofa", "🛋️"], ["Hose", "👖"], ["Rose", "🌹"], ["Nase", "👃"], ["Dose", "🥫"],
+  ["Kino", "🎬"], ["Note", "🎵"], ["Sofa", "🛋️"], ["Hose", "👖"], ["Rose", "🌹"], ["Nase", "👃"], ["Dose", "🥫"],
   ["Lupe", "🔍"], ["Igel", "🦔"], ["Esel", "🫏"], ["Mama", "👩"], ["Papa", "👨"], ["Lama", "🦙"], ["Dino", "🦕"], ["Kanu", "🛶"],
   ["Puma", "🐆"], ["Limo", "🥤"], ["Hase", "🐰"], ["Mofa", "🛵"], ["Säge", "🪚"], ["Löwe", "🦁"],
   ["Gabel", "🍴"], ["Nudel", "🍝"], ["Pudel", "🐩"], ["Kamel", "🐫"], ["Salat", "🥗"], ["Tiger", "🐯"], ["Pilot", "🧑‍✈️"],
@@ -198,69 +199,71 @@ function rLautKat(w) {
   return k;
 }
 const R_LAUT = R_LAUT_LISTE.map(([w, e]) => ({ w, e, k: rLautKat(w), n: w.length }));
-const R_LAUT_STUFEN = ["", "nur lautgetreue Wörter (Kino, Rabe, Tomate)", "dazu au, ei, eu (Maus, Eule)", "dazu sch, ch, ck (Schaf, Buch, Socke)",
+const R_LAUT_STUFEN = ["", "nur lautgetreue Wörter (Kino, Note, Tomate)", "dazu au, ei, eu (Maus, Eule)", "dazu sch, ch, ck (Schaf, Buch, Socke)",
   "dazu br, gr, st … (Brot, Stern, Frosch)", "alle Wörter (auch Sonne, Biene, Zahn, Hund)"];
 
 // ---- Ja oder Nein? (Stufe 2: kurze Sätze, Stufe 3: längere Sätze). j = stimmt; k = so ist es richtig ----
 const R_JN = [null, null, [
-  { t: "Ein Fisch kann schwimmen.", j: true }, { t: "Eine Katze hat vier Beine.", j: true }, { t: "Der Schnee ist kalt.", j: true },
-  { t: "Die Sonne ist gelb.", j: true }, { t: "Ein Vogel hat Federn.", j: true }, { t: "Ein Hund kann bellen.", j: true },
-  { t: "Eine Kuh gibt Milch.", j: true }, { t: "Der Ball ist rund.", j: true }, { t: "Das Gras ist grün.", j: true },
+  { t: "Ein Fisch kann schwimmen.", j: true }, { t: "Eine Katze hat vier Beine.", j: true }, { t: "Schnee ist kalt.", j: true },
+  { t: "Eine Zitrone ist gelb.", j: true }, { t: "Ein Vogel hat Federn.", j: true }, { t: "Ein Hund kann bellen.", j: true },
+  { t: "Eine Kuh gibt Milch.", j: true }, { t: "Ein Ball ist rund.", j: true }, { t: "Gras ist grün.", j: true },
   { t: "Ein Auto hat Räder.", j: true }, { t: "Eine Maus ist klein.", j: true }, { t: "Ein Elefant ist groß.", j: true },
-  { t: "Eine Biene kann fliegen.", j: true }, { t: "Die Nacht ist dunkel.", j: true }, { t: "Ein Hase hat lange Ohren.", j: true },
+  { t: "Eine Biene kann fliegen.", j: true }, { t: "Nachts ist es dunkel.", j: true }, { t: "Ein Hase hat lange Ohren.", j: true },
   { t: "Feuer ist heiß.", j: true }, { t: "Eine Banane ist gelb.", j: true }, { t: "Ein Baby ist klein.", j: true },
-  { t: "Ein Fisch kann fliegen.", j: false, k: "Ein Fisch kann schwimmen." },
-  { t: "Eine Kuh kann fliegen.", j: false, k: "Eine Kuh kann nicht fliegen." },
-  { t: "Der Schnee ist heiß.", j: false, k: "Der Schnee ist kalt." },
-  { t: "Ein Hund kann sprechen.", j: false, k: "Ein Hund kann bellen." },
-  { t: "Ein Elefant ist klein.", j: false, k: "Ein Elefant ist groß." },
-  { t: "Eis ist warm.", j: false, k: "Eis ist kalt." },
-  { t: "Eine Banane ist blau.", j: false, k: "Eine Banane ist gelb." },
-  { t: "Eine Maus ist riesig.", j: false, k: "Eine Maus ist klein." },
-  { t: "Das Gras ist rot.", j: false, k: "Das Gras ist grün." },
-  { t: "Der Ball ist eckig.", j: false, k: "Der Ball ist rund." },
-  { t: "Ein Vogel hat ein Fell.", j: false, k: "Ein Vogel hat Federn." },
-  { t: "Die Sonne ist schwarz.", j: false, k: "Die Sonne ist gelb." },
-  { t: "Eine Katze hat zwei Beine.", j: false, k: "Eine Katze hat vier Beine." },
-  { t: "Ein Baum kann laufen.", j: false, k: "Ein Baum kann nicht laufen." },
-  { t: "Feuer ist kalt.", j: false, k: "Feuer ist heiß." },
-  { t: "Die Nacht ist hell.", j: false, k: "Die Nacht ist dunkel." },
-  { t: "Ein Hase hat kurze Ohren.", j: false, k: "Ein Hase hat lange Ohren." },
-  { t: "Ein Auto kann schwimmen.", j: false, k: "Ein Auto fährt auf der Straße." },
+  { t: "Ein Fisch kann fliegen.", j: false, k: "Denn ein Fisch kann schwimmen, aber nicht fliegen." },
+  { t: "Eine Kuh kann fliegen.", j: false, k: "Denn eine Kuh hat keine Flügel." },
+  { t: "Schnee ist heiß.", j: false, k: "Denn Schnee ist kalt." },
+  { t: "Ein Hund kann sprechen.", j: false, k: "Denn ein Hund kann bellen, aber nicht sprechen." },
+  { t: "Ein Elefant ist klein.", j: false, k: "Denn ein Elefant ist groß." },
+  { t: "Eis ist warm.", j: false, k: "Denn Eis ist kalt." },
+  { t: "Eine Banane ist blau.", j: false, k: "Denn eine Banane ist gelb." },
+  { t: "Eine Maus ist riesig.", j: false, k: "Denn eine Maus ist klein." },
+  { t: "Gras ist rot.", j: false, k: "Denn Gras ist grün." },
+  { t: "Ein Ball ist eckig.", j: false, k: "Denn ein Ball ist rund." },
+  { t: "Ein Vogel hat ein Fell.", j: false, k: "Denn ein Vogel hat Federn." },
+  { t: "Eine Zitrone ist schwarz.", j: false, k: "Denn eine Zitrone ist gelb." },
+  { t: "Eine Katze hat zwei Beine.", j: false, k: "Denn eine Katze hat vier Beine." },
+  { t: "Ein Baum kann laufen.", j: false, k: "Denn ein Baum hat keine Beine." },
+  { t: "Feuer ist kalt.", j: false, k: "Denn Feuer ist heiß." },
+  { t: "Nachts ist es hell.", j: false, k: "Denn nachts ist es dunkel." },
+  { t: "Ein Hase hat kurze Ohren.", j: false, k: "Denn ein Hase hat lange Ohren." },
+  { t: "Ein Auto kann schwimmen.", j: false, k: "Denn ein Auto fährt auf der Straße." },
 ], [
   { t: "Im Winter ist es kalt, und manchmal schneit es.", j: true },
   { t: "Mit einer Schere kann man Papier schneiden.", j: true },
   { t: "Wenn es regnet, braucht man einen Regenschirm.", j: true },
   { t: "Ein Igel hat Stacheln auf dem Rücken.", j: true },
   { t: "Am Morgen geht die Sonne auf.", j: true },
-  { t: "Mit der Zahnbürste putzt man die Zähne.", j: true },
+  { t: "Mit einer Zahnbürste putzt man die Zähne.", j: true },
   { t: "Ein Frosch kann gut springen und schwimmen.", j: true },
   { t: "Eine Woche hat sieben Tage.", j: true },
   { t: "Im Sommer ist es meistens warm.", j: true },
-  { t: "Kühe fressen gern Gras auf der Wiese.", j: true },
+  { t: "Eine Kuh frisst gern Gras auf der Wiese.", j: true },
   { t: "Mit einem Löffel isst man Suppe.", j: true },
   { t: "Wenn man Durst hat, trinkt man etwas.", j: true },
   { t: "Ein Pinguin kann nicht fliegen, aber gut schwimmen.", j: true },
   { t: "In der Nacht leuchten am Himmel die Sterne.", j: true },
   { t: "Mit Handschuhen bleiben die Hände warm.", j: true },
-  { t: "Hühner legen Eier.", j: true },
-  { t: "Mit einem Löffel schneidet man Brot.", j: false, k: "Mit einem Messer schneidet man Brot." },
-  { t: "Im Sommer schneit es jeden Tag.", j: false, k: "Im Sommer ist es meistens warm." },
-  { t: "Ein Fisch wohnt auf einem Baum.", j: false, k: "Ein Fisch wohnt im Wasser." },
-  { t: "Am Abend geht die Sonne auf.", j: false, k: "Am Abend geht die Sonne unter." },
-  { t: "Wenn es regnet, bleibt die Straße trocken.", j: false, k: "Wenn es regnet, wird die Straße nass." },
-  { t: "Eine Woche hat zehn Tage.", j: false, k: "Eine Woche hat sieben Tage." },
-  { t: "Ein Elefant passt in eine Hosentasche.", j: false, k: "Ein Elefant ist viel zu groß für eine Hosentasche." },
-  { t: "Kühe legen Eier.", j: false, k: "Hühner legen Eier." },
-  { t: "In der Nacht scheint immer die Sonne.", j: false, k: "In der Nacht leuchten der Mond und die Sterne." },
-  { t: "Mit Handschuhen bleiben die Füße warm.", j: false, k: "Mit Handschuhen bleiben die Hände warm." },
-  { t: "Ein Pinguin fliegt hoch über die Wolken.", j: false, k: "Ein Pinguin kann nicht fliegen." },
-  { t: "Mit der Zahnbürste kämmt man die Haare.", j: false, k: "Mit der Zahnbürste putzt man die Zähne." },
-  { t: "Schnee ist warm und grün.", j: false, k: "Schnee ist kalt und weiß." },
-  { t: "Ein Igel ist weich wie ein Kissen.", j: false, k: "Ein Igel hat Stacheln." },
-  { t: "Eine Schnecke ist schneller als ein Auto.", j: false, k: "Eine Schnecke ist sehr langsam." },
-  { t: "Wenn man Hunger hat, geht man schlafen.", j: false, k: "Wenn man Hunger hat, isst man etwas." },
+  { t: "Ein Huhn legt Eier.", j: true },
+  { t: "Mit einem Löffel schneidet man Brot.", j: false, k: "Denn Brot schneidet man mit einem Messer." },
+  { t: "Im Sommer schneit es jeden Tag.", j: false, k: "Denn im Sommer ist es meistens warm." },
+  { t: "Ein Fisch wohnt auf einem Baum.", j: false, k: "Denn ein Fisch wohnt im Wasser." },
+  { t: "Am Abend geht die Sonne auf.", j: false, k: "Denn am Abend geht die Sonne unter." },
+  { t: "Wenn es regnet, bleibt die Straße trocken.", j: false, k: "Denn wenn es regnet, wird die Straße nass." },
+  { t: "Eine Woche hat zehn Tage.", j: false, k: "Denn eine Woche hat sieben Tage." },
+  { t: "Ein Elefant passt in eine Hosentasche.", j: false, k: "Denn ein Elefant ist viel zu groß dafür." },
+  { t: "Eine Kuh legt Eier.", j: false, k: "Denn Eier legt ein Huhn." },
+  { t: "In der Nacht scheint immer die Sonne.", j: false, k: "Denn in der Nacht leuchten der Mond und die Sterne." },
+  { t: "Mit Handschuhen bleiben die Füße warm.", j: false, k: "Denn Handschuhe zieht man an die Hände." },
+  { t: "Ein Pinguin fliegt hoch über die Wolken.", j: false, k: "Denn ein Pinguin kann nicht fliegen." },
+  { t: "Mit einer Zahnbürste kämmt man die Haare.", j: false, k: "Denn mit einer Zahnbürste putzt man die Zähne." },
+  { t: "Schnee ist warm und grün.", j: false, k: "Denn Schnee ist kalt und weiß." },
+  { t: "Ein Igel ist weich wie ein Kissen.", j: false, k: "Denn ein Igel hat Stacheln." },
+  { t: "Eine Schnecke ist schneller als ein Auto.", j: false, k: "Denn eine Schnecke ist sehr langsam." },
+  { t: "Wenn man Hunger hat, geht man schlafen.", j: false, k: "Denn wenn man Hunger hat, isst man etwas." },
 ]];
+// Lob bei „Ja oder Nein?“ – passt vor „Denn …“
+const R_JN_LOB = ["Genau!", "Richtig!"];
 // Stufe 1: „Das ist ein Hund.“ – Wörter mit Bild, Einzahl, kurz
 const R_JN_BILD = ["Affe", "Apfel", "Ameise", "Ananas", "Auto", "Banane", "Baum", "Bär", "Biene", "Buch", "Blume", "Brot", "Bus", "Ente", "Esel", "Eis",
   "Fisch", "Frosch", "Gabel", "Haus", "Hase", "Hund", "Hut", "Igel", "Katze", "Kuh", "Käse", "Kerze", "Krone", "Löwe", "Mond", "Maus", "Nase", "Pilz",
@@ -292,7 +295,8 @@ function reiseTexte() {
   R_LAUT.forEach(x => s.push(`Hör genau: ${x.w}.`));
   // Ja oder Nein?
   [2, 3].forEach(l => R_JN[l].forEach(x => { s.push(x.t); if (x.k) s.push(x.k); }));
-  if (typeof WORDS !== "undefined") rJnWoerter().forEach(w => s.push(`Das ist ${R_EIN[w.g]} ${w.w}.`));
+  if (typeof WORDS !== "undefined") rJnWoerter().forEach(w => s.push(`Das ist ${R_EIN[w.g]} ${w.w}.`, `Denn das ist ${R_EIN[w.g]} ${w.w}.`));
+  s.push(...R_JN_LOB);
   return { saetze: s, woerter: R_LAUT.map(x => x.w), laute: R_GRAPH_IPA };
 }
 
@@ -640,77 +644,99 @@ function taskLaut(t, used) {
   return new Promise(resolve => {
     const c = G.cfg;
     const w = pickFresh(rLautPool(), used);
-    const wort = fw(w.w);
+    const wort = fw(w.w), buchst = [...wort];
+    const teile = rGrapheme(wort);                       // Laute: „sch“, „au“ … zählen als ein Laut
+    const start = []; teile.reduce((p, g) => (start.push(p), p + g.length), 0);
     const tasten = c.art === "tasten";
-    const teile = tasten ? [...wort] : rGrapheme(wort);
-    let steine = [];
-    if (!tasten) {
-      steine = teile.map((g, i) => ({ g, i }));
-      if (c.art === "salat") {
-        const nEx = teile.length <= 4 ? 2 : 3, schon = new Set(teile.map(g => g.toLowerCase()));
-        const kand = shuffle("aeioulmnrstbdgkpfhw".split("")).filter(x => !schon.has(x)).slice(0, nEx);
-        kand.forEach(x => steine.push({ g: S.letterCase === "upper" ? x.toUpperCase() : x, i: -1 }));
-      }
-      for (let k = 0; k < 6; k++) { steine = shuffle(steine); if (steine.map(s => s.g).join("") !== teile.join("")) break; }
-    }
+    const zeig = g => S.letterCase === "upper" ? g.toUpperCase() : g.toLowerCase();
+    const gleich = (a, b) => a.toLowerCase() === b.toLowerCase();
+    const auftrag = tasten ? R_MSG.laut.tasten : R_MSG.laut.suppe;
     const stage = $("#stage");
-    const lautAuftrag = tasten ? R_MSG.laut.tasten : R_MSG.laut.ordnen;
-    stage.innerHTML = promptHTML(`<div class="bigpic" style="font-size:${u(16)}">${w.e}</div><div class="slots" id="slots"></div>`, esc(lautAuftrag)) +
-      (tasten ? `<div class="rtasten" id="rtasten"></div>` : `<div class="tiles" id="tiles"></div>`);
-    let pos = 0, errs = 0, busy = false, firstTry = true;
-    const slots = $("#slots");
-    const draw = () => { slots.innerHTML = teile.map((g, i) => `<div class="slot ${i < pos ? "filled" : ""} ${i === pos ? "next" : ""}${g.length > 1 ? " breit" : ""}">${i < pos ? esc(g) : ""}</div>`).join(""); };
+    stage.innerHTML = promptHTML(`<div class="bigpic" style="font-size:${u(14)}">${w.e}</div><div class="slots" id="slots"></div>` +
+      (tasten ? `<div class="gaze pkbswitch" id="rkbsw" data-nosay="1"></div>` : ""), esc(auftrag)) +
+      (tasten ? `<div class="rtasten" id="rtasten"></div>` : `<div class="rsuppe"><div class="rsuppeinnen" id="rsuppe"></div></div>`);
+    let step = 0, pos = 0, errs = 0, busy = false, firstTry = true;
+    const draw = () => { $("#slots").innerHTML = buchst.map((b, i) => `<div class="slot ${i < pos ? "filled" : ""} ${i === pos ? "next" : ""}">${i < pos ? esc(b) : ""}</div>`).join(""); };
     draw();
-    let els;
+    // gesprochen: immer der Laut (auch „sch“, „au“), nie die einzelnen Buchstaben davon
+    const sagLaut = (vorher = []) => rSagTeile([...vorher, rLautTeil(teile[step])]);
+    const auftragSagen = () => sagLaut([...speechParts(`Hör genau: ${w.w}.`), { pause: 300 }, ...speechParts(auftrag), { pause: 450 }]);
+    G.repeat = () => sagLaut([...speechParts(`Hör genau: ${w.w}.`), { pause: 450 }]);
+    let els = [];
+    const richtig = async d => {
+      els.forEach(e => e.classList.remove("hint"));
+      d.classList.remove("hit"); void d.offsetWidth; d.classList.add("hit");
+      errs = 0;
+      if (pos >= start[step] + teile[step].length) step++;
+      draw();
+      if (step >= teile.length) {
+        busy = true; G.repeat = null;
+        SFX.success();
+        // erst loben, dann die Lösung: alle Laute nacheinander und das ganze Wort („r – o – t … rot“)
+        const parts = [...speechParts(pick(PRAISE)), { pause: 450 }];
+        teile.forEach((g, i) => { if (i) parts.push({ pause: 300 }); parts.push(rLautTeil(g)); });
+        parts.push({ pause: 500 }, ...speechParts(`${w.w}.`));
+        await rSagTeile(parts);
+        rLautMerken(firstTry);
+        if (t === G.token) resolve(true);
+      } else if (pos === start[step]) { SFX.pop(); await sleep(250); if (t === G.token && !busy) sagLaut(); }
+    };
+    const falsch = d => {
+      errs++; firstTry = false; G.errors++;
+      d.classList.add("wrong"); SFX.wrong();
+      setTimeout(() => d.classList.remove("wrong"), 500);
+      const need = tasten ? buchst[pos] : teile[step];
+      if (errs >= 3) {
+        const h = els.find(e => gleich(e._g, need)); if (h) h.classList.add("hint");
+        sagLaut([...speechParts(R_MSG.laut.brauchen), { pause: 200 }]);
+      } else sagLaut([...speechParts(R_MSG.laut.hoer), { pause: 250 }]);
+    };
+    const waehle = d => {
+      if (busy || t !== G.token) return;
+      if (tasten) {                                       // Tastatur: Buchstabe für Buchstabe (bei „sch“ also s, c, h)
+        if (gleich(d._g, buchst[pos])) { pos++; richtig(d); } else falsch(d);
+      } else if (gleich(d._g, teile[step])) { pos += teile[step].length; richtig(d); }
+      else falsch(d);
+    };
     if (tasten) {
-      const keys = "abcdefghijklmnopqrstuvwxyzäöü".split("").map(x => S.letterCase === "upper" ? x.toUpperCase() : x);
-      els = keys.map(k => { const d = document.createElement("div"); d.className = "gaze opt rtaste"; d.textContent = k; d.dataset.nosay = "1"; d._g = k; $("#rtasten").appendChild(d); return d; });
+      const baue = () => {
+        const kb = $("#rtasten"); kb.innerHTML = "";
+        els = [];
+        KB_LAYOUTS[S.talkKb === "qwertz" ? "qwertz" : "abc"].forEach(r => {
+          const row = document.createElement("div"); row.className = "rkrow";
+          [...r.replace(/[,.?]/g, "")].forEach(ch => {
+            const d = document.createElement("div"); d.className = "gaze opt rtaste"; d.dataset.nosay = "1";
+            d._g = ch === "ß" ? ch : ch.toLowerCase(); d.textContent = ch === "ß" ? ch : zeig(ch);
+            onSelect(d, () => waehle(d)); row.appendChild(d); els.push(d);
+          });
+          kb.appendChild(row);
+        });
+        $("#rkbsw").textContent = S.talkKb === "qwertz" ? "ABC" : "QWERTZ";
+      };
+      onSelect($("#rkbsw"), () => { if (busy || t !== G.token) return; S.talkKb = S.talkKb === "qwertz" ? "abc" : "qwertz"; saveS(); baue(); });
+      baue();
     } else {
-      els = steine.map(s => { const d = document.createElement("div"); d.className = "gaze opt"; d.textContent = s.g; d.dataset.nosay = "1"; d._g = s.g; $("#tiles").appendChild(d); return d; });
-      const nT = els.length, tw = Math.min(13, (94 - (nT - 1) * 2) / nT);
-      $("#tiles").style.gap = `calc(${nT > 6 ? 2 : 3} * var(--w))`;
-      els.forEach(d => { d.style.width = `calc(${tw} * var(--w))`; });
+      // Buchstabensuppe: jeder Laut des Wortes schwimmt einmal darin – er bleibt drin und darf wieder gewählt werden
+      const inSuppe = [...new Set(teile.map(g => g.toLowerCase()))];
+      if (c.art === "salat") {
+        const nEx = inSuppe.length <= 4 ? 3 : 4;
+        const ex = shuffle("aeioulmnrstbdgkpfhw".split("")).filter(x => !inSuppe.includes(x)).slice(0, nEx);
+        if (inSuppe.some(g => g.length > 1)) ex.push(pick(["sch", "au", "ei", "eu", "ch", "ie"].filter(x => !inSuppe.includes(x))));
+        inSuppe.push(...ex);
+      }
+      els = shuffle(inSuppe).map(g => {
+        const d = document.createElement("div");
+        d.className = "gaze rnudel" + (g.length > 1 ? " breit" : "");
+        d.dataset.nosay = "1"; d._g = g; d.textContent = zeig(g);
+        d.style.setProperty("--y", `calc(${(Math.random() * 4 - 2).toFixed(1)} * var(--u))`);
+        d.style.setProperty("--r", `${(Math.random() * 16 - 8).toFixed(0)}deg`);
+        d.style.animationDelay = `${(-Math.random() * 4).toFixed(2)}s`;
+        onSelect(d, () => waehle(d));
+        $("#rsuppe").appendChild(d); return d;
+      });
     }
     fitText(stage);
-    const gleich = (a, b) => a.toLowerCase() === b.toLowerCase();
-    const sagAuftrag = () => say(`Hör genau: ${w.w}. ${lautAuftrag}`);
-    G.repeat = sagAuftrag;
-    els.forEach(d => onSelect(d, async () => {
-      if (busy || t !== G.token || d.classList.contains("used")) return;
-      const need = teile[pos];
-      if (gleich(d._g, need)) {
-        els.forEach(e => e.classList.remove("hint"));
-        if (!tasten) d.classList.add("used");
-        d.classList.add("correct"); setTimeout(() => d.classList.remove("correct"), 500);
-        pos++; errs = 0; draw();
-        if (pos >= teile.length) {
-          busy = true; G.repeat = null;
-          SFX.success();
-          // alle Laute nacheinander, dann das ganze Wort: „r – o – t … rot“
-          const parts = [];
-          teile.forEach((g, i) => { if (i) parts.push({ pause: 280 }); parts.push(rLautTeil(g)); });
-          parts.push({ pause: 500 }, ...speechParts(`${w.w}.`), { pause: 300 }, ...speechParts(pick(PRAISE)));
-          await rSagTeile(parts);
-          rLautMerken(firstTry);
-          if (t === G.token) resolve(true);
-        } else rSagTeile([rLautTeil(d._g)]);
-      } else {
-        errs++; firstTry = false; G.errors++;
-        d.classList.add("wrong"); SFX.wrong();
-        setTimeout(() => d.classList.remove("wrong"), 500);
-        if (errs >= 3) {
-          const h = els.find(e => !e.classList.contains("used") && gleich(e._g, need)); if (h) h.classList.add("hint");
-          rSagTeile([...speechParts(R_MSG.laut.brauchen), { pause: 200 }, rLautTeil(need)]);
-        } else {
-          // Hilfe zum Zerlegen: das Wort, dann die schon gelegten Laute, dann „Was hörst du jetzt?“
-          const parts = [...speechParts(`Hör genau: ${w.w}.`), { pause: 350 }];
-          teile.slice(0, pos).forEach(g => parts.push(rLautTeil(g), { pause: 260 }));
-          parts.push(...speechParts(pos ? R_MSG.laut.jetzt : R_MSG.laut.zuerst));
-          rSagTeile(parts);
-        }
-      }
-    }));
-    sagAuftrag();
+    auftragSagen();
   });
 }
 
@@ -727,7 +753,7 @@ function taskJN(t, used) {
     wahr = sollWahr;
     const b = wahr ? w : pick(pool.filter(x => x.e !== w.e && x.w !== w.w));
     satz = `Das ist ${R_EIN[w.g]} ${w.w}.`; bild = b.e;
-    korrektur = wahr ? satz : `Das Bild ist ${art(b)}.`;
+    korrektur = wahr ? satz : `Denn das ist ${R_EIN[b.g]} ${b.w}.`;   // immer mit „ein / eine“
   } else {
     const liste = R_JN[G.level].filter(x => x.j === sollWahr);
     const s = pickFresh(liste.map(x => Object.assign({ w: x.t }, x)), used);
@@ -740,7 +766,7 @@ function taskJN(t, used) {
     options: [{ html: `<span class="ico">👍</span>Ja`, say: "Ja", cls: "rjn ja", correct: wahr }, { html: `<span class="ico">👎</span>Nein`, say: "Nein", cls: "rjn nein", correct: !wahr }],
     speak: () => say(R_MSG.jn.lies),
     onWrong: () => R_MSG.jn.nochmal,
-    onRight: () => say(`${pick(PRAISE)} ${korrektur}`),
+    onRight: () => say(`${pick(R_JN_LOB)} ${korrektur}`),      // „Genau! Denn ein Elefant ist groß.“
   });
 }
 

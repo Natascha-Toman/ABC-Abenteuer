@@ -144,7 +144,7 @@ def datei_zeilen(ids):
         d = datei_ordner(i)
         texte = json.load(open(os.path.join(d, "texte.json"), encoding="utf-8"))
         cells = [f"<td><label><input type='radio' name='{i}' value='0' checked> bisher</label><br>"
-                 f"<button class='all' data-f='../web/audio/{i}.mp3'>▶</button></td>"]
+                 f"<button class='all' data-f='../web/audio/{i}.{'wav' if os.path.exists(os.path.join(se.AUDIO, i + '.wav')) else 'mp3'}'>▶</button></td>"]
         for v, t in sorted(texte.items(), key=lambda x: int(x[0])):
             ext = "wav" if os.path.exists(os.path.join(d, f"{v}.wav")) else "mp3"
             shown = re.sub(r'<phoneme alphabet="ipa" ph="([^"]+)">([^<]*)</phoneme>', r"\2 [\1]", t)
@@ -250,6 +250,8 @@ def main():
             if "/" in slug:                              # Laut/Name/Wort: mp3 + Zeile in texte-anpassen.txt
                 t = json.load(open(os.path.join(datei_ordner(slug), "texte.json"), encoding="utf-8"))[str(v)]
                 shutil.copy(os.path.join(datei_ordner(slug), f"{v}.mp3"), os.path.join(se.AUDIO, slug + ".mp3"))
+                alt_wav = os.path.join(se.AUDIO, slug + ".wav")    # eine alte WAV daneben würde sonst weiter gespielt
+                if os.path.exists(alt_wav): os.remove(alt_wav)
                 ta = os.path.join(se.ST, "texte-anpassen.txt")
                 zeilen = open(ta, encoding="utf-8").read().splitlines() if os.path.exists(ta) else []
                 zeilen = [z for z in zeilen if z.split("=", 1)[0].strip() != slug] + [f"{slug} = {t}"]

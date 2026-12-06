@@ -36084,11 +36084,6 @@
 "text_orig": "Note.",
 "modell": "eleven_v4"
 },
-"wort/rabe": {
-"text": "Rabe.",
-"text_orig": "Rabe.",
-"modell": "eleven_v4"
-},
 "wort/kanu": {
 "text": "Kanu.",
 "text_orig": "Kanu.",
@@ -36322,26 +36317,6 @@
 "satz/7b0a6d3c19": {
 "text": "Mal weiter!",
 "text_orig": "Mal weiter!",
-"modell": "eleven_v4"
-},
-"satz/165abc4db6": {
-"text": "Leg das Wort Laut für Laut.",
-"text_orig": "Leg das Wort Laut für Laut.",
-"modell": "eleven_v4"
-},
-"satz/c59639fc1b": {
-"text": "Schreib das Wort Laut für Laut.",
-"text_orig": "Schreib das Wort Laut für Laut.",
-"modell": "eleven_v4"
-},
-"satz/783121521a": {
-"text": "Was hörst du zuerst?",
-"text_orig": "Was hörst du zuerst?",
-"modell": "eleven_v4"
-},
-"satz/536bf557ab": {
-"text": "Was hörst du jetzt?",
-"text_orig": "Was hörst du jetzt?",
 "modell": "eleven_v4"
 },
 "satz/1298679245": {
@@ -36864,16 +36839,6 @@
 "text_orig": "Eine Katze hat vier Beine.",
 "modell": "eleven_v4"
 },
-"satz/89afbd624b": {
-"text": "Der Schnee ist kalt.",
-"text_orig": "Der Schnee ist kalt.",
-"modell": "eleven_v4"
-},
-"satz/e5d0b86735": {
-"text": "Die Sonne ist gelb.",
-"text_orig": "Die Sonne ist gelb.",
-"modell": "eleven_v4"
-},
 "satz/fbe78a3aa4": {
 "text": "Ein Vogel hat Federn.",
 "text_orig": "Ein Vogel hat Federn.",
@@ -36887,16 +36852,6 @@
 "satz/181d2f0b8d": {
 "text": "Eine Kuh gibt Milch.",
 "text_orig": "Eine Kuh gibt Milch.",
-"modell": "eleven_v4"
-},
-"satz/8d501fe2d2": {
-"text": "Der Ball ist rund.",
-"text_orig": "Der Ball ist rund.",
-"modell": "eleven_v4"
-},
-"satz/cc3e38fe7b": {
-"text": "Das Gras ist grün.",
-"text_orig": "Das Gras ist grün.",
 "modell": "eleven_v4"
 },
 "satz/7470beced0": {
@@ -36917,11 +36872,6 @@
 "satz/b724859694": {
 "text": "Eine Biene kann fliegen.",
 "text_orig": "Eine Biene kann fliegen.",
-"modell": "eleven_v4"
-},
-"satz/7744d786c7": {
-"text": "Die Nacht ist dunkel.",
-"text_orig": "Die Nacht ist dunkel.",
 "modell": "eleven_v4"
 },
 "satz/faa051fd8c": {
@@ -36954,16 +36904,6 @@
 "text_orig": "Eine Kuh kann fliegen.",
 "modell": "eleven_v4"
 },
-"satz/e75d61b445": {
-"text": "Eine Kuh kann nicht fliegen.",
-"text_orig": "Eine Kuh kann nicht fliegen.",
-"modell": "eleven_v4"
-},
-"satz/11030787b3": {
-"text": "Der Schnee ist heiß.",
-"text_orig": "Der Schnee ist heiß.",
-"modell": "eleven_v4"
-},
 "satz/05751e8723": {
 "text": "Ein Hund kann sprechen.",
 "text_orig": "Ein Hund kann sprechen.",
@@ -36979,11 +36919,6 @@
 "text_orig": "Eis ist warm.",
 "modell": "eleven_v4"
 },
-"satz/befc31f579": {
-"text": "Eis ist kalt.",
-"text_orig": "Eis ist kalt.",
-"modell": "eleven_v4"
-},
 "satz/e49c4efc09": {
 "text": "Eine Banane ist blau.",
 "text_orig": "Eine Banane ist blau.",
@@ -36994,24 +36929,9 @@
 "text_orig": "Eine Maus ist riesig.",
 "modell": "eleven_v4"
 },
-"satz/e143053388": {
-"text": "Das Gras ist rot.",
-"text_orig": "Das Gras ist rot.",
-"modell": "eleven_v4"
-},
-"satz/cd2460c6fa": {
-"text": "Der Ball ist eckig.",
-"text_orig": "Der Ball ist eckig.",
-"modell": "eleven_v4"
-},
 "satz/4c8f92ead0": {
 "text": "Ein Vogel hat ein Fell.",
 "text_orig": "Ein Vogel hat ein Fell.",
-"modell": "eleven_v4"
-},
-"satz/42532d64ca": {
-"text": "Die Sonne ist schwarz.",
-"text_orig": "Die Sonne ist schwarz.",
 "modell": "eleven_v4"
 },
 "satz/f415d5dad8": {
@@ -37024,19 +36944,9 @@
 "text_orig": "Ein Baum kann laufen.",
 "modell": "eleven_v4"
 },
-"satz/6d890c161a": {
-"text": "Ein Baum kann nicht laufen.",
-"text_orig": "Ein Baum kann nicht laufen.",
-"modell": "eleven_v4"
-},
 "satz/25e1fc8d7c": {
 "text": "Feuer ist kalt.",
 "text_orig": "Feuer ist kalt.",
-"modell": "eleven_v4"
-},
-"satz/c9522d2d8b": {
-"text": "Die Nacht ist hell.",
-"text_orig": "Die Nacht ist hell.",
 "modell": "eleven_v4"
 },
 "satz/459b3e0e4b": {
@@ -37047,11 +36957,6 @@
 "satz/0dbff3d283": {
 "text": "Ein Auto kann schwimmen.",
 "text_orig": "Ein Auto kann schwimmen.",
-"modell": "eleven_v4"
-},
-"satz/d27dca4a30": {
-"text": "Ein Auto fährt auf der Straße.",
-"text_orig": "Ein Auto fährt auf der Straße.",
 "modell": "eleven_v4"
 },
 "satz/cd1ff92fed": {
@@ -37079,11 +36984,6 @@
 "text_orig": "Am Morgen geht die Sonne auf.",
 "modell": "eleven_v4"
 },
-"satz/bc43447e9d": {
-"text": "Mit der Zahnbürste putzt man die Zähne.",
-"text_orig": "Mit der Zahnbürste putzt man die Zähne.",
-"modell": "eleven_v4"
-},
 "satz/2bfb7f8053": {
 "text": "Ein Frosch kann gut springen und schwimmen.",
 "text_orig": "Ein Frosch kann gut springen und schwimmen.",
@@ -37097,11 +36997,6 @@
 "satz/ec7ebf06b3": {
 "text": "Im Sommer ist es meistens warm.",
 "text_orig": "Im Sommer ist es meistens warm.",
-"modell": "eleven_v4"
-},
-"satz/0be3166950": {
-"text": "Kühe fressen gern Gras auf der Wiese.",
-"text_orig": "Kühe fressen gern Gras auf der Wiese.",
 "modell": "eleven_v4"
 },
 "satz/ed2628d538": {
@@ -37129,19 +37024,9 @@
 "text_orig": "Mit Handschuhen bleiben die Hände warm.",
 "modell": "eleven_v4"
 },
-"satz/7a738a74b1": {
-"text": "Hühner legen Eier.",
-"text_orig": "Hühner legen Eier.",
-"modell": "eleven_v4"
-},
 "satz/4407213fae": {
 "text": "Mit einem Löffel schneidet man Brot.",
 "text_orig": "Mit einem Löffel schneidet man Brot.",
-"modell": "eleven_v4"
-},
-"satz/3e8a3690c1": {
-"text": "Mit einem Messer schneidet man Brot.",
-"text_orig": "Mit einem Messer schneidet man Brot.",
 "modell": "eleven_v4"
 },
 "satz/f1b5b9ee3e": {
@@ -37154,29 +37039,14 @@
 "text_orig": "Ein Fisch wohnt auf einem Baum.",
 "modell": "eleven_v4"
 },
-"satz/56ddaf4139": {
-"text": "Ein Fisch wohnt im Wasser.",
-"text_orig": "Ein Fisch wohnt im Wasser.",
-"modell": "eleven_v4"
-},
 "satz/44a2570c5b": {
 "text": "Am Abend geht die Sonne auf.",
 "text_orig": "Am Abend geht die Sonne auf.",
 "modell": "eleven_v4"
 },
-"satz/06dbdb7638": {
-"text": "Am Abend geht die Sonne unter.",
-"text_orig": "Am Abend geht die Sonne unter.",
-"modell": "eleven_v4"
-},
 "satz/952de9188e": {
 "text": "Wenn es regnet, bleibt die Straße trocken.",
 "text_orig": "Wenn es regnet, bleibt die Straße trocken.",
-"modell": "eleven_v4"
-},
-"satz/649a28d87f": {
-"text": "Wenn es regnet, wird die Straße nass.",
-"text_orig": "Wenn es regnet, wird die Straße nass.",
 "modell": "eleven_v4"
 },
 "satz/cedd4e3c12": {
@@ -37189,24 +37059,9 @@
 "text_orig": "Ein Elefant passt in eine Hosentasche.",
 "modell": "eleven_v4"
 },
-"satz/fa431f3e02": {
-"text": "Ein Elefant ist viel zu groß für eine Hosentasche.",
-"text_orig": "Ein Elefant ist viel zu groß für eine Hosentasche.",
-"modell": "eleven_v4"
-},
-"satz/488605b8ad": {
-"text": "Kühe legen Eier.",
-"text_orig": "Kühe legen Eier.",
-"modell": "eleven_v4"
-},
 "satz/493b420bbc": {
 "text": "In der Nacht scheint immer die Sonne.",
 "text_orig": "In der Nacht scheint immer die Sonne.",
-"modell": "eleven_v4"
-},
-"satz/664323f389": {
-"text": "In der Nacht leuchten der Mond und die Sterne.",
-"text_orig": "In der Nacht leuchten der Mond und die Sterne.",
 "modell": "eleven_v4"
 },
 "satz/2086819005": {
@@ -37219,24 +37074,9 @@
 "text_orig": "Ein Pinguin fliegt hoch über die Wolken.",
 "modell": "eleven_v4"
 },
-"satz/ed4211c3a4": {
-"text": "Ein Pinguin kann nicht fliegen.",
-"text_orig": "Ein Pinguin kann nicht fliegen.",
-"modell": "eleven_v4"
-},
-"satz/4428e76139": {
-"text": "Mit der Zahnbürste kämmt man die Haare.",
-"text_orig": "Mit der Zahnbürste kämmt man die Haare.",
-"modell": "eleven_v4"
-},
 "satz/3e161b4531": {
 "text": "Schnee ist warm und grün.",
 "text_orig": "Schnee ist warm und grün.",
-"modell": "eleven_v4"
-},
-"satz/d1e3fdf581": {
-"text": "Schnee ist kalt und weiß.",
-"text_orig": "Schnee ist kalt und weiß.",
 "modell": "eleven_v4"
 },
 "satz/8395498127": {
@@ -37244,29 +37084,14 @@
 "text_orig": "Ein Igel ist weich wie ein Kissen.",
 "modell": "eleven_v4"
 },
-"satz/cb7249c0a1": {
-"text": "Ein Igel hat Stacheln.",
-"text_orig": "Ein Igel hat Stacheln.",
-"modell": "eleven_v4"
-},
 "satz/1b4aab84ca": {
 "text": "Eine Schnecke ist schneller als ein Auto.",
 "text_orig": "Eine Schnecke ist schneller als ein Auto.",
 "modell": "eleven_v4"
 },
-"satz/f87192e50f": {
-"text": "Eine Schnecke ist sehr langsam.",
-"text_orig": "Eine Schnecke ist sehr langsam.",
-"modell": "eleven_v4"
-},
 "satz/de6eb00423": {
 "text": "Wenn man Hunger hat, geht man schlafen.",
 "text_orig": "Wenn man Hunger hat, geht man schlafen.",
-"modell": "eleven_v4"
-},
-"satz/2f45e0472b": {
-"text": "Wenn man Hunger hat, isst man etwas.",
-"text_orig": "Wenn man Hunger hat, isst man etwas.",
 "modell": "eleven_v4"
 },
 "satz/81432d89e6": {
@@ -37497,6 +37322,491 @@
 "satz/a30afe4bc5": {
 "text": "Das ist ein Zug.",
 "text_orig": "Das ist ein Zug.",
+"modell": "eleven_v4"
+},
+"satz/6ffc4e31d3": {
+"text": "Fisch die Laute aus der Suppe!",
+"text_orig": "Fisch die Laute aus der Suppe!",
+"modell": "eleven_v4"
+},
+"satz/b054fb5418": {
+"text": "Schreib die Laute, die du hörst.",
+"text_orig": "Schreib die Laute, die du hörst.",
+"modell": "eleven_v4"
+},
+"satz/d4c657b414": {
+"text": "Schnee ist kalt.",
+"text_orig": "Schnee ist kalt.",
+"modell": "eleven_v4"
+},
+"satz/8bc1efe4b6": {
+"text": "Eine Zitrone ist gelb.",
+"text_orig": "Eine Zitrone ist gelb.",
+"modell": "eleven_v4"
+},
+"satz/4e0d69c819": {
+"text": "Ein Ball ist rund.",
+"text_orig": "Ein Ball ist rund.",
+"modell": "eleven_v4"
+},
+"satz/1f1032009e": {
+"text": "Gras ist grün.",
+"text_orig": "Gras ist grün.",
+"modell": "eleven_v4"
+},
+"satz/dc67d214b4": {
+"text": "Nachts ist es dunkel.",
+"text_orig": "Nachts ist es dunkel.",
+"modell": "eleven_v4"
+},
+"satz/e5e7b5cb12": {
+"text": "Denn ein Fisch kann schwimmen, aber nicht fliegen.",
+"text_orig": "Denn ein Fisch kann schwimmen, aber nicht fliegen.",
+"modell": "eleven_v4"
+},
+"satz/7f94bb2769": {
+"text": "Denn eine Kuh hat keine Flügel.",
+"text_orig": "Denn eine Kuh hat keine Flügel.",
+"modell": "eleven_v4"
+},
+"satz/064ffb7f18": {
+"text": "Schnee ist heiß.",
+"text_orig": "Schnee ist heiß.",
+"modell": "eleven_v4"
+},
+"satz/7321d9d52a": {
+"text": "Denn Schnee ist kalt.",
+"text_orig": "Denn Schnee ist kalt.",
+"modell": "eleven_v4"
+},
+"satz/015d1b4af4": {
+"text": "Denn ein Hund kann bellen, aber nicht sprechen.",
+"text_orig": "Denn ein Hund kann bellen, aber nicht sprechen.",
+"modell": "eleven_v4"
+},
+"satz/4eeea3eafe": {
+"text": "Denn ein Elefant ist groß.",
+"text_orig": "Denn ein Elefant ist groß.",
+"modell": "eleven_v4"
+},
+"satz/6d749d943e": {
+"text": "Denn Eis ist kalt.",
+"text_orig": "Denn Eis ist kalt.",
+"modell": "eleven_v4"
+},
+"satz/979163e2f9": {
+"text": "Denn eine Banane ist gelb.",
+"text_orig": "Denn eine Banane ist gelb.",
+"modell": "eleven_v4"
+},
+"satz/c11975a4cc": {
+"text": "Denn eine Maus ist klein.",
+"text_orig": "Denn eine Maus ist klein.",
+"modell": "eleven_v4"
+},
+"satz/c56931f322": {
+"text": "Gras ist rot.",
+"text_orig": "Gras ist rot.",
+"modell": "eleven_v4"
+},
+"satz/be758a7206": {
+"text": "Denn Gras ist grün.",
+"text_orig": "Denn Gras ist grün.",
+"modell": "eleven_v4"
+},
+"satz/7fef43d8df": {
+"text": "Ein Ball ist eckig.",
+"text_orig": "Ein Ball ist eckig.",
+"modell": "eleven_v4"
+},
+"satz/72beb5cd52": {
+"text": "Denn ein Ball ist rund.",
+"text_orig": "Denn ein Ball ist rund.",
+"modell": "eleven_v4"
+},
+"satz/889f5896d8": {
+"text": "Denn ein Vogel hat Federn.",
+"text_orig": "Denn ein Vogel hat Federn.",
+"modell": "eleven_v4"
+},
+"satz/3de69fa0df": {
+"text": "Eine Zitrone ist schwarz.",
+"text_orig": "Eine Zitrone ist schwarz.",
+"modell": "eleven_v4"
+},
+"satz/f2b8fe8eb9": {
+"text": "Denn eine Zitrone ist gelb.",
+"text_orig": "Denn eine Zitrone ist gelb.",
+"modell": "eleven_v4"
+},
+"satz/2fe57797f9": {
+"text": "Denn eine Katze hat vier Beine.",
+"text_orig": "Denn eine Katze hat vier Beine.",
+"modell": "eleven_v4"
+},
+"satz/df1bf85a0b": {
+"text": "Denn ein Baum hat keine Beine.",
+"text_orig": "Denn ein Baum hat keine Beine.",
+"modell": "eleven_v4"
+},
+"satz/36b0b34d9e": {
+"text": "Denn Feuer ist heiß.",
+"text_orig": "Denn Feuer ist heiß.",
+"modell": "eleven_v4"
+},
+"satz/88062d3ed5": {
+"text": "Nachts ist es hell.",
+"text_orig": "Nachts ist es hell.",
+"modell": "eleven_v4"
+},
+"satz/d81db663a3": {
+"text": "Denn nachts ist es dunkel.",
+"text_orig": "Denn nachts ist es dunkel.",
+"modell": "eleven_v4"
+},
+"satz/4209a6a34c": {
+"text": "Denn ein Hase hat lange Ohren.",
+"text_orig": "Denn ein Hase hat lange Ohren.",
+"modell": "eleven_v4"
+},
+"satz/a2c43f782a": {
+"text": "Denn ein Auto fährt auf der Straße.",
+"text_orig": "Denn ein Auto fährt auf der Straße.",
+"modell": "eleven_v4"
+},
+"satz/7acc83198d": {
+"text": "Mit einer Zahnbürste putzt man die Zähne.",
+"text_orig": "Mit einer Zahnbürste putzt man die Zähne.",
+"modell": "eleven_v4"
+},
+"satz/6df5162380": {
+"text": "Eine Kuh frisst gern Gras auf der Wiese.",
+"text_orig": "Eine Kuh frisst gern Gras auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/a40e414182": {
+"text": "Ein Huhn legt Eier.",
+"text_orig": "Ein Huhn legt Eier.",
+"modell": "eleven_v4"
+},
+"satz/676c2c825c": {
+"text": "Denn Brot schneidet man mit einem Messer.",
+"text_orig": "Denn Brot schneidet man mit einem Messer.",
+"modell": "eleven_v4"
+},
+"satz/9e39e37c12": {
+"text": "Denn im Sommer ist es meistens warm.",
+"text_orig": "Denn im Sommer ist es meistens warm.",
+"modell": "eleven_v4"
+},
+"satz/7bf8f8a3dc": {
+"text": "Denn ein Fisch wohnt im Wasser.",
+"text_orig": "Denn ein Fisch wohnt im Wasser.",
+"modell": "eleven_v4"
+},
+"satz/d57dff6b2e": {
+"text": "Denn am Abend geht die Sonne unter.",
+"text_orig": "Denn am Abend geht die Sonne unter.",
+"modell": "eleven_v4"
+},
+"satz/9d7b0a3d30": {
+"text": "Denn wenn es regnet, wird die Straße nass.",
+"text_orig": "Denn wenn es regnet, wird die Straße nass.",
+"modell": "eleven_v4"
+},
+"satz/315949afef": {
+"text": "Denn eine Woche hat sieben Tage.",
+"text_orig": "Denn eine Woche hat sieben Tage.",
+"modell": "eleven_v4"
+},
+"satz/1246436136": {
+"text": "Denn ein Elefant ist viel zu groß dafür.",
+"text_orig": "Denn ein Elefant ist viel zu groß dafür.",
+"modell": "eleven_v4"
+},
+"satz/8e3b6c4349": {
+"text": "Eine Kuh legt Eier.",
+"text_orig": "Eine Kuh legt Eier.",
+"modell": "eleven_v4"
+},
+"satz/def5695f56": {
+"text": "Denn Eier legt ein Huhn.",
+"text_orig": "Denn Eier legt ein Huhn.",
+"modell": "eleven_v4"
+},
+"satz/45bc59f151": {
+"text": "Denn in der Nacht leuchten der Mond und die Sterne.",
+"text_orig": "Denn in der Nacht leuchten der Mond und die Sterne.",
+"modell": "eleven_v4"
+},
+"satz/5163364c53": {
+"text": "Denn Handschuhe zieht man an die Hände.",
+"text_orig": "Denn Handschuhe zieht man an die Hände.",
+"modell": "eleven_v4"
+},
+"satz/a8f8214be8": {
+"text": "Denn ein Pinguin kann nicht fliegen.",
+"text_orig": "Denn ein Pinguin kann nicht fliegen.",
+"modell": "eleven_v4"
+},
+"satz/b5559b8b75": {
+"text": "Mit einer Zahnbürste kämmt man die Haare.",
+"text_orig": "Mit einer Zahnbürste kämmt man die Haare.",
+"modell": "eleven_v4"
+},
+"satz/e3421ec5f2": {
+"text": "Denn mit einer Zahnbürste putzt man die Zähne.",
+"text_orig": "Denn mit einer Zahnbürste putzt man die Zähne.",
+"modell": "eleven_v4"
+},
+"satz/6ec3bb4404": {
+"text": "Denn Schnee ist kalt und weiß.",
+"text_orig": "Denn Schnee ist kalt und weiß.",
+"modell": "eleven_v4"
+},
+"satz/fae16e28fc": {
+"text": "Denn ein Igel hat Stacheln.",
+"text_orig": "Denn ein Igel hat Stacheln.",
+"modell": "eleven_v4"
+},
+"satz/ce84fd85e4": {
+"text": "Denn eine Schnecke ist sehr langsam.",
+"text_orig": "Denn eine Schnecke ist sehr langsam.",
+"modell": "eleven_v4"
+},
+"satz/cf9f6ae6db": {
+"text": "Denn wenn man Hunger hat, isst man etwas.",
+"text_orig": "Denn wenn man Hunger hat, isst man etwas.",
+"modell": "eleven_v4"
+},
+"satz/4560a6b797": {
+"text": "Denn das ist ein Affe.",
+"text_orig": "Denn das ist ein Affe.",
+"modell": "eleven_v4"
+},
+"satz/59e0face03": {
+"text": "Denn das ist ein Apfel.",
+"text_orig": "Denn das ist ein Apfel.",
+"modell": "eleven_v4"
+},
+"satz/ead206f2de": {
+"text": "Denn das ist eine Ameise.",
+"text_orig": "Denn das ist eine Ameise.",
+"modell": "eleven_v4"
+},
+"satz/c1063994d9": {
+"text": "Denn das ist eine Ananas.",
+"text_orig": "Denn das ist eine Ananas.",
+"modell": "eleven_v4"
+},
+"satz/1310423a4d": {
+"text": "Denn das ist ein Auto.",
+"text_orig": "Denn das ist ein Auto.",
+"modell": "eleven_v4"
+},
+"satz/41c1eb7987": {
+"text": "Denn das ist eine Banane.",
+"text_orig": "Denn das ist eine Banane.",
+"modell": "eleven_v4"
+},
+"satz/05d921dbc5": {
+"text": "Denn das ist ein Baum.",
+"text_orig": "Denn das ist ein Baum.",
+"modell": "eleven_v4"
+},
+"satz/b64f87e8f7": {
+"text": "Denn das ist ein Bär.",
+"text_orig": "Denn das ist ein Bär.",
+"modell": "eleven_v4"
+},
+"satz/1e1ea41529": {
+"text": "Denn das ist eine Biene.",
+"text_orig": "Denn das ist eine Biene.",
+"modell": "eleven_v4"
+},
+"satz/444cad70e7": {
+"text": "Denn das ist ein Buch.",
+"text_orig": "Denn das ist ein Buch.",
+"modell": "eleven_v4"
+},
+"satz/a3a6b0f90d": {
+"text": "Denn das ist eine Blume.",
+"text_orig": "Denn das ist eine Blume.",
+"modell": "eleven_v4"
+},
+"satz/c274bb36f7": {
+"text": "Denn das ist ein Brot.",
+"text_orig": "Denn das ist ein Brot.",
+"modell": "eleven_v4"
+},
+"satz/26b994a65e": {
+"text": "Denn das ist ein Bus.",
+"text_orig": "Denn das ist ein Bus.",
+"modell": "eleven_v4"
+},
+"satz/163a20b104": {
+"text": "Denn das ist eine Ente.",
+"text_orig": "Denn das ist eine Ente.",
+"modell": "eleven_v4"
+},
+"satz/aadf3122b8": {
+"text": "Denn das ist ein Elefant.",
+"text_orig": "Denn das ist ein Elefant.",
+"modell": "eleven_v4"
+},
+"satz/9764d0ee66": {
+"text": "Denn das ist ein Esel.",
+"text_orig": "Denn das ist ein Esel.",
+"modell": "eleven_v4"
+},
+"satz/5be4a34c6e": {
+"text": "Denn das ist ein Eis.",
+"text_orig": "Denn das ist ein Eis.",
+"modell": "eleven_v4"
+},
+"satz/1ac1b932c3": {
+"text": "Denn das ist ein Fisch.",
+"text_orig": "Denn das ist ein Fisch.",
+"modell": "eleven_v4"
+},
+"satz/6b2af2ee7f": {
+"text": "Denn das ist ein Frosch.",
+"text_orig": "Denn das ist ein Frosch.",
+"modell": "eleven_v4"
+},
+"satz/edc8a0093e": {
+"text": "Denn das ist eine Gabel.",
+"text_orig": "Denn das ist eine Gabel.",
+"modell": "eleven_v4"
+},
+"satz/ac6f5c3770": {
+"text": "Denn das ist ein Hund.",
+"text_orig": "Denn das ist ein Hund.",
+"modell": "eleven_v4"
+},
+"satz/234ce61648": {
+"text": "Denn das ist ein Haus.",
+"text_orig": "Denn das ist ein Haus.",
+"modell": "eleven_v4"
+},
+"satz/497e49d2c5": {
+"text": "Denn das ist ein Hase.",
+"text_orig": "Denn das ist ein Hase.",
+"modell": "eleven_v4"
+},
+"satz/6ba987c0a1": {
+"text": "Denn das ist ein Hut.",
+"text_orig": "Denn das ist ein Hut.",
+"modell": "eleven_v4"
+},
+"satz/a600650b5f": {
+"text": "Denn das ist ein Igel.",
+"text_orig": "Denn das ist ein Igel.",
+"modell": "eleven_v4"
+},
+"satz/d8d8ea599c": {
+"text": "Denn das ist eine Katze.",
+"text_orig": "Denn das ist eine Katze.",
+"modell": "eleven_v4"
+},
+"satz/bfb9d8a12f": {
+"text": "Denn das ist eine Kuh.",
+"text_orig": "Denn das ist eine Kuh.",
+"modell": "eleven_v4"
+},
+"satz/0ee64a324e": {
+"text": "Denn das ist ein Käse.",
+"text_orig": "Denn das ist ein Käse.",
+"modell": "eleven_v4"
+},
+"satz/89160ed887": {
+"text": "Denn das ist eine Krone.",
+"text_orig": "Denn das ist eine Krone.",
+"modell": "eleven_v4"
+},
+"satz/dd3c54d522": {
+"text": "Denn das ist eine Kerze.",
+"text_orig": "Denn das ist eine Kerze.",
+"modell": "eleven_v4"
+},
+"satz/fc8e7e9bdf": {
+"text": "Denn das ist ein <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>.",
+"text_orig": "Denn das ist ein Kamel.",
+"modell": "eleven_v4"
+},
+"satz/a453dc7eb7": {
+"text": "Denn das ist ein Löwe.",
+"text_orig": "Denn das ist ein Löwe.",
+"modell": "eleven_v4"
+},
+"satz/18a48a9d95": {
+"text": "Denn das ist eine Maus.",
+"text_orig": "Denn das ist eine Maus.",
+"modell": "eleven_v4"
+},
+"satz/9c9fa86813": {
+"text": "Denn das ist ein Mond.",
+"text_orig": "Denn das ist ein Mond.",
+"modell": "eleven_v4"
+},
+"satz/556d21aa14": {
+"text": "Denn das ist eine Nase.",
+"text_orig": "Denn das ist eine Nase.",
+"modell": "eleven_v4"
+},
+"satz/10db4a956e": {
+"text": "Denn das ist ein Pilz.",
+"text_orig": "Denn das ist ein Pilz.",
+"modell": "eleven_v4"
+},
+"satz/e0d51b8a8d": {
+"text": "Denn das ist ein Pferd.",
+"text_orig": "Denn das ist ein Pferd.",
+"modell": "eleven_v4"
+},
+"satz/0659e3968a": {
+"text": "Denn das ist eine Rakete.",
+"text_orig": "Denn das ist eine Rakete.",
+"modell": "eleven_v4"
+},
+"satz/82d93a8fd6": {
+"text": "Denn das ist eine Sonne.",
+"text_orig": "Denn das ist eine Sonne.",
+"modell": "eleven_v4"
+},
+"satz/05ecf00efa": {
+"text": "Denn das ist eine Tomate.",
+"text_orig": "Denn das ist eine Tomate.",
+"modell": "eleven_v4"
+},
+"satz/f91f5b3839": {
+"text": "Denn das ist ein Tiger.",
+"text_orig": "Denn das ist ein Tiger.",
+"modell": "eleven_v4"
+},
+"satz/38a9964b06": {
+"text": "Denn das ist eine Uhr.",
+"text_orig": "Denn das ist eine Uhr.",
+"modell": "eleven_v4"
+},
+"satz/4b8aef5bcb": {
+"text": "Denn das ist ein Vogel.",
+"text_orig": "Denn das ist ein Vogel.",
+"modell": "eleven_v4"
+},
+"satz/bc8e8a90d6": {
+"text": "Denn das ist ein Wal.",
+"text_orig": "Denn das ist ein Wal.",
+"modell": "eleven_v4"
+},
+"satz/0fa4eb509c": {
+"text": "Denn das ist ein Zebra.",
+"text_orig": "Denn das ist ein Zebra.",
+"modell": "eleven_v4"
+},
+"satz/273d6c4bd8": {
+"text": "Denn das ist ein Zug.",
+"text_orig": "Denn das ist ein Zug.",
 "modell": "eleven_v4"
 }
 }
