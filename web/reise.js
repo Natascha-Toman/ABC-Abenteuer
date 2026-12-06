@@ -35,6 +35,10 @@ const R_ICON_HEISS = R_BALLON("#ef6f6c").replace('width="100%" height="100%"', '
 // Buchstabensuppe: Schüssel mit Brühe, Buchstaben-Nudeln und Löffel
 const R_ICON_SUPPE = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><path d="M88 34 L112 6" stroke="#9aa3b5" stroke-width="7" stroke-linecap="round"/><ellipse cx="113" cy="6" rx="7" ry="5" fill="#9aa3b5"/><path d="M4 38 Q60 50 116 38 Q112 92 60 94 Q8 92 4 38 Z" fill="#4d96ff"/><path d="M14 74 Q60 86 106 74" stroke="#fff" stroke-width="4" fill="none" opacity=".55"/><ellipse cx="60" cy="38" rx="56" ry="16" fill="#3b7fe0"/><ellipse cx="60" cy="39" rx="50" ry="12.5" fill="#f2a23c"/>` +
   [["A", 34, 46, -10], ["b", 60, 44, 6], ["c", 84, 47, -4]].map(([b, x, y, r]) => `<text x="${x}" y="${y}" font-size="21" font-weight="700" text-anchor="middle" fill="#fff6d6" stroke="#8a5a14" stroke-width="1.6" paint-order="stroke" transform="rotate(${r} ${x} ${y})" font-family="Andika, sans-serif">${b}</text>`).join("") + `</svg>`;
+// Löffel, der rechts neben dem Suppenteller liegt
+const R_LOEFFEL = `<svg class="rloeffel" viewBox="0 0 40 160" aria-hidden="true"><defs><linearGradient id="rlg" x1="0" x2="1"><stop offset="0" stop-color="#eef1f6"/><stop offset=".5" stop-color="#c5ccd8"/><stop offset="1" stop-color="#9aa3b5"/></linearGradient></defs>
+  <ellipse cx="20" cy="26" rx="17" ry="24" fill="url(#rlg)" stroke="#8a93a6" stroke-width="2"/><ellipse cx="17" cy="22" rx="7" ry="11" fill="#fff" opacity=".55"/>
+  <path d="M17 48 Q15 100 14 150 Q14 157 20 157 Q26 157 26 150 Q25 100 23 48 Z" fill="url(#rlg)" stroke="#8a93a6" stroke-width="2"/></svg>`;
 // Rabe (eigenes Bild – das Noto-Bild war nicht gut als Rabe zu erkennen)
 const R_BILD_RABE = `<svg viewBox="0 4 120 112" width="1.18em" height="1.1em" style="vertical-align:-0.18em">
   <path d="M6 101 Q60 95 114 103" stroke="#8d5524" stroke-width="7" stroke-linecap="round" fill="none"/>
@@ -173,7 +177,7 @@ const rMalAuftrag = (k, sprechen) => k === k.toLowerCase() ? `Mal das kleine ${s
 // ---- Buchstabensuppe: Wörter (Wort, Bild). Schwierigkeit wird aus dem Wort bestimmt (rLautKat). ----
 const R_LAUT_LISTE = [
   // lautgetreu, ohne Mitlaut-Verbindungen
-  ["Oma", "👵"], ["Opa", "👴"], ["Uno", "🃏"], ["Hut", "👒"], ["Bus", "🚌"], ["rot", "🔴"], ["Tor", "🥅"], ["Ufo", "🛸"], ["Wal", "🐋"],
+  ["Oma", "👵"], ["Opa", "👴"], ["Uno", "🃏"], ["Uhu", "🦉"], ["Rad", "🚲"], ["Hut", "👒"], ["Bus", "🚌"], ["rot", "🔴"], ["Tor", "🥅"], ["Ufo", "🛸"], ["Wal", "🐋"],
   ["Kino", "🎬"], ["Note", "🎵"], ["Rabe", R_BILD_RABE], ["Sofa", "🛋️"], ["Hose", "👖"], ["Rose", "🌹"], ["Nase", "👃"], ["Dose", "🥫"],
   ["Lupe", "🔍"], ["Igel", "🦔"], ["Esel", "🫏"], ["Mama", "👩"], ["Papa", "👨"], ["Lama", "🦙"], ["Dino", "🦕"], ["Kanu", "🛶"],
   ["Puma", "🐆"], ["Limo", "🥤"], ["Hase", "🐰"], ["Mofa", "🛵"], ["Säge", "🪚"], ["Löwe", "🦁"],
@@ -228,7 +232,9 @@ function rLautKat(w) {
   if (/([a-zäöü])\1/.test(ohne) || /ie|ß|v|qu|x|y|c/.test(ohne) || /h(?![aeiouäöü])/.test(ohne) || /[bdg]$/.test(lw)) k = 5;
   return k;
 }
-const R_LAUT = R_LAUT_LISTE.map(([w, e]) => ({ w, e, k: rLautKat(w), n: w.length }));
+// Ausnahmen: diese Wörter gehören trotzdem in Stufe 1 (Wunsch: ganz einfache, bekannte Wörter)
+const R_LAUT_STUFE1 = ["Rad"];
+const R_LAUT = R_LAUT_LISTE.map(([w, e]) => ({ w, e, k: R_LAUT_STUFE1.includes(w) ? 1 : rLautKat(w), n: w.length }));
 const R_LAUT_STUFEN = ["", "nur lautgetreue Wörter (Kino, Note, Tomate)", "dazu au, ei, eu (Maus, Eule)", "dazu sch, ch, ck (Schaf, Buch, Socke)",
   "dazu br, gr, st … (Brot, Stern, Frosch)", "alle Wörter (auch Sonne, Biene, Zahn, Hund)"];
 
@@ -710,7 +716,7 @@ function taskLaut(t, used) {
     const stage = $("#stage");
     stage.innerHTML = promptHTML(`<div class="bigpic" style="font-size:${u(14)}">${w.e}</div><div class="slots" id="slots"></div>` +
       (tasten ? `<div class="gaze pkbswitch" id="rkbsw" data-nosay="1"></div>` : ""), esc(auftrag)) +
-      (tasten ? `<div class="rtasten" id="rtasten"></div>` : `<div class="rsuppe"><div class="rsuppeinnen" id="rsuppe"></div></div>`);
+      (tasten ? `<div class="rtasten" id="rtasten"></div>` : `<div class="rsuppe"><div class="rsuppeinnen" id="rsuppe"></div>${R_LOEFFEL}</div>`);
     let step = 0, pos = 0, errs = 0, busy = false, firstTry = true;
     const draw = () => { $("#slots").innerHTML = buchst.map((b, i) => `<div class="slot ${i < pos ? "filled" : ""} ${i === pos ? "next" : ""}">${i < pos ? esc(b) : ""}</div>`).join(""); };
     draw();

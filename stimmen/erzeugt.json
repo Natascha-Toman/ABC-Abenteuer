@@ -37978,5 +37978,30 @@
 "text": "Buchstabensuppe",
 "text_orig": "Buchstabensuppe",
 "modell": "eleven_v4"
+},
+"wort/uhu": {
+"text": "Uhu.",
+"text_orig": "Uhu.",
+"modell": "eleven_v4"
+},
+"wort/rad": {
+"text": "Rad.",
+"text_orig": "Rad.",
+"modell": "eleven_v4"
+},
+"satz/a26831bbaa": {
+"text": "Wohin möchtest du?",
+"text_orig": "Wohin möchtest du?",
+"modell": "eleven_v4"
+},
+"satz/6c7455ad2b": {
+"text": "Spielbereich wechseln",
+"text_orig": "Spielbereich wechseln",
+"modell": "eleven_v4"
+},
+"satz/fbc028e585": {
+"text": "Schließen",
+"text_orig": "Schließen",
+"modell": "eleven_v4"
 }
 }

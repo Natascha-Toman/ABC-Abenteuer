@@ -35,6 +35,7 @@
     <div class="title">Was möchtest du spielen? 🦉</div>
     <div class="topbtn gaze mutebtn" data-say="Ton" title="Ton an/aus">🔊</div>
     <div class="topbtn gaze saybtn" id="btnMenuSay" data-nosay="1" title="Noch einmal vorlesen">🦉</div>
+    <div class="topbtn gaze" id="btnBereich" data-say="Spielbereich wechseln" title="Spielbereich wechseln" style="display:none">🔀</div>
     <div class="topbtn gaze" id="btnQuit" data-nosay="1" title="Programm beenden (zweimal auswählen)">🚪</div>
   </div>
   <div class="grid" id="menuGrid"></div>
@@ -113,6 +114,8 @@
 </div>
 
 <!-- Belohnung -->
+<!-- Spielbereich wechseln (Knopf 🔀 im Menü, Einstellung „Knopf zum Wechseln“) -->
+<div id="bereichPop"><div class="msg">Wohin möchtest du?</div><div class="btns" id="bereichBtns"></div></div>
 <div id="reward">
   <div class="sticker" id="rewardSticker">⭐</div>
   <div class="msg" id="rewardMsg"></div>
@@ -201,6 +204,9 @@
     <h3>🎓 Spielbereich</h3>
     <label><span>Gerade aktiv</span><select id="setMode"><option value="reise">🧭 Entdeckungsreise</option><option value="abc">🔤 ABC-Abenteuer</option><option value="profi">📚 Lese-Profi</option></select></label>
     <div class="note"><b>Entdeckungsreise</b>: für den Anfang – Farben und Formen zuordnen, Gleiches finden, Heißluftballone, Buchstaben finden, malen und entdecken. <b>ABC-Abenteuer</b>: Buchstaben, Laute, Silben und erste Wörter. <b>Lese-Profi</b>: komplexere Lese- und Schreibübungen für etwas ältere Kinder (Sätze verstehen, Lückensätze, Diktat, Rechtschreibung, Wortarten). Gewählt wird auch auf der Startseite. Mitteil-Tafel und Einstellungen gelten für beide; Entdeckungsreise und ABC-Abenteuer teilen sich die Sticker, der Lese-Profi hat eigene. Einstellungen, die nur einen Bereich betreffen, werden nur dort angezeigt.</div>
+
+    <label><span>Knopf 🔀 im Spiele-Menü: Spielbereich wechseln</span><input type="checkbox" id="setModeBtn"></label>
+    <div class="note">Gilt für alle drei Bereiche. Im Menü „Was möchtest du spielen?“ erscheint oben der Knopf 🔀. Er öffnet ein Fenster mit den drei Bereichen (Entdeckungsreise, ABC-Abenteuer, Lese-Profi) – das Kind kann selbst wechseln, ohne die Einstellungen zu öffnen. ✖ schließt das Fenster wieder.</div>
 
     <h3>👤 Profile (optional)</h3>
     <label><span>Profile für mehrere Kinder verwenden</span><input type="checkbox" id="setProfilesOn"></label>

@@ -240,6 +240,13 @@ img.emo[src$="/2b50.svg"] { filter: drop-shadow(0 .05em .045em rgba(0,0,0,.35));
 /* Belohnung */
 #reward { position: absolute; inset: 0; background: rgba(43,45,66,.78); display: none; align-items: center; justify-content: center; flex-direction: column; z-index: 300; color: #fff; gap: calc(3 * var(--u)); }
 #reward.show { display: flex; }
+#bereichPop { position: absolute; inset: 0; background: rgba(43,45,66,.78); display: none; align-items: center; justify-content: center; flex-direction: column; z-index: 300; color: #fff; gap: calc(4 * var(--u)); }
+#bereichPop.show { display: flex; }
+#bereichPop .msg { font-size: calc(6.5 * var(--u)); font-weight: 700; }
+#bereichPop .btns { display: flex; gap: calc(2.5 * var(--w)); align-items: center; flex-wrap: wrap; justify-content: center; }
+#bereichPop .modetile { width: calc(52 * var(--u)); height: calc(34 * var(--u)); }
+#bereichPop .modetile.aktiv { box-shadow: 0 0 0 calc(1 * var(--u)) #ffd93d, 0 calc(0.8 * var(--u)) 0 rgba(0,0,0,.12); }
+#bereichPop .bereichzu { width: calc(18 * var(--u)); height: calc(18 * var(--u)); font-size: calc(8 * var(--u)); border-radius: 50%; }
 #reward .sticker { font-size: calc(30 * var(--u)); animation: pop-in .6s; line-height: 1; }
 #reward .msg { font-size: calc(6.5 * var(--u)); font-weight: 700; text-align: center; }
 #reward .btns { display: flex; gap: calc(4 * var(--w)); }
@@ -923,6 +930,9 @@ body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0
 .rsuppe { flex: 2.4; min-height: 0; width: calc(80 * var(--w)); flex-shrink: 0; display: flex; padding: calc(2.2 * var(--u)) calc(2.6 * var(--w));
   border-radius: 50%; background: radial-gradient(ellipse at 50% 45%, #ffffff 70%, #dfe7f2 100%);
   border: calc(0.9 * var(--u)) solid #8fb0dc; box-shadow: 0 calc(1.2 * var(--u)) 0 rgba(0,0,0,.14); }
+.rsuppe { position: relative; }
+.rloeffel { position: absolute; right: calc(-8.5 * var(--w)); top: 8%; height: 84%; width: auto; transform: rotate(14deg); pointer-events: none;
+  filter: drop-shadow(0 calc(.6 * var(--u)) calc(.4 * var(--u)) rgba(0,0,0,.2)); }
 .rsuppeinnen { flex: 1; min-height: 0; border-radius: 50%; display: flex; flex-wrap: wrap; justify-content: center; align-content: center;
   gap: calc(1 * var(--u)) calc(2.5 * var(--w)); padding: calc(2 * var(--u)) calc(8 * var(--w));
   background:

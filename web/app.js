@@ -105,7 +105,7 @@ const DEFAULTS = {
   v: SETTINGS_VERSION,
   dwell: false,   // Auswahl nur per Klick – das Verweilen übernimmt die Tobii-Software (Linksklick)
   dwellMs: 1200, dwellBigMs: 1800, dot: false, hideCursor: false, mouseGuard: true,
-  voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false, knopfUnten: false,
+  voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false, knopfUnten: false, modeBtn: false,
   round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", mode: "abc", diktatMax: 0, allLevels: false,
   manualNext: false, balloonSpeed: 1, balloonMove: "steigen", autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
   volume: 100, unlockRounds: 3, confirm: true, lautStufe: 1, lautLaenge: "auto",
@@ -240,7 +240,7 @@ function sanitizeSettings(o) {
   oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]); oneOf("balloonMove", ["steigen", "kreis"]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
   oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi", "reise"]); num("lautStufe", 1, 5, true); oneOf("lautLaenge", ["auto", "3", "4", "5", "6", "7"]);
-  ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm", "knopfUnten"]
+  ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm", "knopfUnten", "modeBtn"]
     .forEach(k => { o[k] = typeof o[k] === "boolean" ? o[k] : DEFAULTS[k]; });
   o.voice = typeof o.voice === "string" ? o.voice.slice(0, 200) : "";
   const L = Array.isArray(o.letters) ? [...new Set(o.letters.filter(x => typeof x === "string" && ALPHABET.includes(x)))] : [];
@@ -1174,6 +1174,7 @@ function setTitle(text) {
 }
 function hideOverlays() {
   $("#reward").classList.remove("show");
+  $("#bereichPop").classList.remove("show");
   $("#explore").classList.remove("show");
   if (svOpen()) closeSticker();
   document.querySelectorAll(".nextbtn, #okbtn").forEach(b => b.remove());
@@ -3056,7 +3057,7 @@ function bindSettings() {
       : performance.now() - Native.lastEye < 500 ? "aktiv – Augen erkannt ✔" : "aktiv – gerade keine Augen erkannt")
       + ` (Klicks gesperrt: ${Native.blocked || 0}, durchgelassen: ${Native.allowed || 0})`;
   }, 500);
-  chk("#setConfirm", "confirm", updateConfirmBtn); chk("#setHoverSay", "hoverSay"); chk("#setSfx", "sfx"); chk("#setSylColor", "sylColor"); chk("#setSylHelp", "sylHelp"); chk("#setDark", "dark"); chk("#setKnopfUnten", "knopfUnten"); chk("#setMuted", "muted");
+  chk("#setConfirm", "confirm", updateConfirmBtn); chk("#setHoverSay", "hoverSay"); chk("#setSfx", "sfx"); chk("#setSylColor", "sylColor"); chk("#setSylHelp", "sylHelp"); chk("#setDark", "dark"); chk("#setKnopfUnten", "knopfUnten"); chk("#setModeBtn", "modeBtn", updateModeSetting); chk("#setMuted", "muted");
   chk("#setAllLevels", "allLevels", renderStats);
 
   const vo = $("#setVolume"), vv = $("#valVolume");
@@ -3230,6 +3231,31 @@ function updateModeSetting() {
   const h = $("#modeHint"); if (h) h.textContent = MODES[S.mode];
   if ($("#stats")) renderStats();
   const a = $("#setMode"); if (a) a.value = S.mode;
+  const b = $("#btnBereich"); if (b) b.style.display = S.modeBtn ? "" : "none";
+}
+// Fenster „Spielbereich wechseln“: die drei Bereiche als große Kacheln (wie auf der Startseite), dazu ✖
+function bereichPop(on) {
+  const p = $("#bereichPop");
+  if (!on) { p.classList.remove("show"); return; }
+  stopSpeech();
+  const box = $("#bereichBtns"); box.innerHTML = "";
+  ["reise", "abc", "profi"].forEach(m => {
+    const d = $("#startModes ." + m).cloneNode(true);
+    d.removeAttribute("id"); d.classList.toggle("aktiv", m === S.mode);
+    onSelect(d, () => {
+      bereichPop(false);
+      if (m !== S.mode) { setMode(m, false); }
+      goMenu(false);
+      say("…", "talk", 1, { parts: [...speechParts(MODES[m]), { pause: 300 }, ...speechParts("Was möchtest du spielen?")] });
+    });
+    box.appendChild(d);
+  });
+  const x = document.createElement("div");
+  x.className = "gaze bereichzu"; x.dataset.say = "Schließen"; x.textContent = "✖";
+  onSelect(x, () => { bereichPop(false); say("Was möchtest du spielen?"); });
+  box.appendChild(x);
+  p.classList.add("show");
+  say("Wohin möchtest du?");
 }
 // Startseite: zwei große Kacheln (ABC-Abenteuer / Lese-Profi); mit Profilen erst „Wer spielt?“, dann die Kacheln
 function showModeChoice(on) {
@@ -3244,6 +3270,7 @@ function init() {
   onSelect($("#btnModeAbc"), () => setMode("abc"));
   onSelect($("#btnModeProfi"), () => setMode("profi"));
   onSelect($("#btnModeReise"), () => setMode("reise"));
+  onSelect($("#btnBereich"), () => bereichPop(true));
   $("#setMode").onchange = e => { setMode(e.target.value, false); toast("Jetzt: " + MODES[S.mode]); };
   updateModeSetting();
   onSelect($("#stkUp"), () => albumScroll(-1));
