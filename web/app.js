@@ -1249,7 +1249,7 @@ const SPIEL_EINST = {
   explore: "#setLetters", anlaut: "#setLetters", hear: "#setLetters", memory: "#setLetters",
   r_finden: "#setLetters", r_gleich: "#setLetters", r_angeln: "#setLetters", p_diktat: "#setDiktatMax",
 };
-const spielEinst = id => SPIEL_EINST[id] || (/^p_/.test(id) && id !== "p_raetsel" ? "#setConfirm" : null);
+const spielEinst = id => SPIEL_EINST[id] || null;
 function updateSpielEinst() { $("#btnSpielEinst").style.display = spielEinst(G.game) ? "" : "none"; }
 function oeffneSpielEinst() {
   const ziel = spielEinst(G.game); if (!ziel) return;
