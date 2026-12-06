@@ -36269,11 +36269,6 @@
 "text_orig": "Finde die gleiche Farbe!",
 "modell": "eleven_v4"
 },
-"satz/ed02113cdb": {
-"text": "Finde die gleiche Form!",
-"text_orig": "Finde die gleiche Form!",
-"modell": "eleven_v4"
-},
 "satz/a51af8e10f": {
 "text": "Finde das gleiche Bild!",
 "text_orig": "Finde das gleiche Bild!",
@@ -36287,21 +36282,6 @@
 "satz/2edb9beba0": {
 "text": "Finde den kleinen Buchstaben!",
 "text_orig": "Finde den kleinen Buchstaben!",
-"modell": "eleven_v4"
-},
-"satz/829bfb9ce5": {
-"text": "Schau die Heißluftballone an.",
-"text_orig": "Schau die Heißluftballone an.",
-"modell": "eleven_v4"
-},
-"satz/3e3ad0baa4": {
-"text": "Dann fliegen sie los!",
-"text_orig": "Dann fliegen sie los!",
-"modell": "eleven_v4"
-},
-"satz/bd1d1f4d19": {
-"text": "Alle Heißluftballone sind losgeflogen!",
-"text_orig": "Alle Heißluftballone sind losgeflogen!",
 "modell": "eleven_v4"
 },
 "satz/81e793c773": {
@@ -36342,11 +36322,6 @@
 "satz/f01f4ff5d6": {
 "text": "Finde das Gleiche",
 "text_orig": "Finde das Gleiche",
-"modell": "eleven_v4"
-},
-"satz/aca5b0a81d": {
-"text": "Heißluftballone",
-"text_orig": "Heißluftballone",
 "modell": "eleven_v4"
 },
 "satz/500efb45e1": {
@@ -36399,11 +36374,6 @@
 "text_orig": "Wir suchen braun.",
 "modell": "eleven_v4"
 },
-"satz/b8bcf23412": {
-"text": "Lass alle roten Heißluftballone fliegen!",
-"text_orig": "Lass alle roten Heißluftballone fliegen!",
-"modell": "eleven_v4"
-},
 "satz/775e810938": {
 "text": "Der ist rot.",
 "text_orig": "Der ist rot.",
@@ -36412,11 +36382,6 @@
 "satz/a090e576f5": {
 "text": "Wir suchen die roten.",
 "text_orig": "Wir suchen die roten.",
-"modell": "eleven_v4"
-},
-"satz/028e505ba1": {
-"text": "Lass alle blauen Heißluftballone fliegen!",
-"text_orig": "Lass alle blauen Heißluftballone fliegen!",
 "modell": "eleven_v4"
 },
 "satz/e598f89adc": {
@@ -36429,11 +36394,6 @@
 "text_orig": "Wir suchen die blauen.",
 "modell": "eleven_v4"
 },
-"satz/846d7b485a": {
-"text": "Lass alle gelben Heißluftballone fliegen!",
-"text_orig": "Lass alle gelben Heißluftballone fliegen!",
-"modell": "eleven_v4"
-},
 "satz/b5425dd0e8": {
 "text": "Der ist gelb.",
 "text_orig": "Der ist gelb.",
@@ -36442,11 +36402,6 @@
 "satz/f329803fae": {
 "text": "Wir suchen die gelben.",
 "text_orig": "Wir suchen die gelben.",
-"modell": "eleven_v4"
-},
-"satz/249a4ce261": {
-"text": "Lass alle grünen Heißluftballone fliegen!",
-"text_orig": "Lass alle grünen Heißluftballone fliegen!",
 "modell": "eleven_v4"
 },
 "satz/68a0d64847": {
@@ -36662,11 +36617,6 @@
 "satz/25f24ece64": {
 "text": ", große und kleine!",
 "text_orig": ", große und kleine!",
-"modell": "eleven_v4"
-},
-"satz/6404e19fc5": {
-"text": "Lass alle Heißluftballone mit dem Buchstaben",
-"text_orig": "Lass alle Heißluftballone mit dem Buchstaben",
 "modell": "eleven_v4"
 },
 "satz/d5a2d397da": {
@@ -38002,6 +37952,61 @@
 "satz/fbc028e585": {
 "text": "Schließen",
 "text_orig": "Schließen",
+"modell": "eleven_v4"
+},
+"satz/923fa901da": {
+"text": "Das Monster hat Hunger!",
+"text_orig": "Das Monster hat Hunger!",
+"modell": "eleven_v4"
+},
+"satz/8fe8eccf86": {
+"text": "Gib ihm die passende Form.",
+"text_orig": "Gib ihm die passende Form.",
+"modell": "eleven_v4"
+},
+"satz/31d050382b": {
+"text": "Mjam, lecker!",
+"text_orig": "Mjam, lecker!",
+"modell": "eleven_v4"
+},
+"satz/75551819ab": {
+"text": "Die passt nicht in den Bauch.",
+"text_orig": "Die passt nicht in den Bauch.",
+"modell": "eleven_v4"
+},
+"satz/6b87d376eb": {
+"text": "Du hast alle Fische geangelt!",
+"text_orig": "Du hast alle Fische geangelt!",
+"modell": "eleven_v4"
+},
+"satz/3c6b2371e3": {
+"text": "Fische angeln",
+"text_orig": "Fische angeln",
+"modell": "eleven_v4"
+},
+"satz/59b9215a73": {
+"text": "Angle alle roten Fische!",
+"text_orig": "Angle alle roten Fische!",
+"modell": "eleven_v4"
+},
+"satz/dc79f174d0": {
+"text": "Angle alle blauen Fische!",
+"text_orig": "Angle alle blauen Fische!",
+"modell": "eleven_v4"
+},
+"satz/486ca7b463": {
+"text": "Angle alle gelben Fische!",
+"text_orig": "Angle alle gelben Fische!",
+"modell": "eleven_v4"
+},
+"satz/63b65899ee": {
+"text": "Angle alle grünen Fische!",
+"text_orig": "Angle alle grünen Fische!",
+"modell": "eleven_v4"
+},
+"satz/6e32c9ba5b": {
+"text": "Angle alle Fische mit dem Buchstaben",
+"text_orig": "Angle alle Fische mit dem Buchstaben",
 "modell": "eleven_v4"
 }
 }

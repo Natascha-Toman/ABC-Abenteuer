@@ -25,13 +25,15 @@ function rTeile(t) {
 // ---- Symbole für die Kacheln ----
 const R_ICON_FARBE = `<svg viewBox="0 0 100 100" width="1em" height="1em"><circle cx="32" cy="38" r="22" fill="#e53935"/><circle cx="68" cy="38" r="22" fill="#1e6fd9"/><circle cx="50" cy="70" r="22" fill="#ffd600"/></svg>`;
 const R_ICON_FORM = `<svg viewBox="0 0 100 100" width="1em" height="1em"><circle cx="28" cy="30" r="20" fill="#3cb371"/><path d="M72 8 L94 48 L50 48 Z" fill="#ff9f43"/><rect x="34" y="58" width="34" height="34" rx="3" fill="#9b72cf"/></svg>`;
-const R_BALLON = (col, txt = "") => `<svg viewBox="0 0 100 132" width="100%" height="100%">
-  <path d="M50 4 C22 4 6 24 6 46 C6 68 30 82 38 96 L62 96 C70 82 94 68 94 46 C94 24 78 4 50 4 Z" fill="${col}"/>
-  <path d="M50 4 C36 20 34 70 42 96 L58 96 C66 70 64 20 50 4 Z" fill="rgba(255,255,255,.32)"/>
-  <path d="M8 40 Q50 52 92 40" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="3"/>
-  <path d="M39 96 L42 111 M61 96 L58 111" stroke="#6b4b2a" stroke-width="2.4"/>
-  <rect x="37" y="110" width="26" height="17" rx="3" fill="#a0522d"/><path d="M37 116 H63" stroke="#7a3d1e" stroke-width="2"/>${txt}</svg>`;
-const R_ICON_HEISS = R_BALLON("#ef6f6c").replace('width="100%" height="100%"', 'width="0.8em" height="1.05em"');
+// Fisch für das Angel-Spiel (Buchstabe in die Mitte)
+const R_FISCH = (col, txt = "") => `<svg viewBox="0 0 150 96" width="100%" height="100%">
+  <path d="M38 48 L6 18 Q2 48 6 78 Z" fill="${col}" stroke="rgba(0,0,0,.25)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M70 18 Q86 0 104 14 Z" fill="${col}" stroke="rgba(0,0,0,.25)" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="84" cy="50" rx="58" ry="36" fill="${col}" stroke="rgba(0,0,0,.25)" stroke-width="3"/>
+  <ellipse cx="80" cy="66" rx="40" ry="16" fill="rgba(255,255,255,.22)"/>
+  <circle cx="122" cy="40" r="8" fill="#fff"/><circle cx="124" cy="40" r="4.5" fill="#1b1b2f"/>
+  <path d="M128 60 Q134 64 140 58" fill="none" stroke="rgba(0,0,0,.45)" stroke-width="3" stroke-linecap="round"/>${txt}</svg>`;
+const R_ICON_ANGEL = "🎣";
 // Buchstabensuppe: Schüssel mit Brühe, Buchstaben-Nudeln und Löffel
 const R_ICON_SUPPE = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><path d="M88 34 L112 6" stroke="#9aa3b5" stroke-width="7" stroke-linecap="round"/><ellipse cx="113" cy="6" rx="7" ry="5" fill="#9aa3b5"/><path d="M4 38 Q60 50 116 38 Q112 92 60 94 Q8 92 4 38 Z" fill="#4d96ff"/><path d="M14 74 Q60 86 106 74" stroke="#fff" stroke-width="4" fill="none" opacity=".55"/><ellipse cx="60" cy="38" rx="56" ry="16" fill="#3b7fe0"/><ellipse cx="60" cy="39" rx="50" ry="12.5" fill="#f2a23c"/>` +
   [["A", 34, 46, -10], ["b", 60, 44, 6], ["c", 84, 47, -4]].map(([b, x, y, r]) => `<text x="${x}" y="${y}" font-size="21" font-weight="700" text-anchor="middle" fill="#fff6d6" stroke="#8a5a14" stroke-width="1.6" paint-order="stroke" transform="rotate(${r} ${x} ${y})" font-family="Andika, sans-serif">${b}</text>`).join("") + `</svg>`;
@@ -62,7 +64,7 @@ const R_SPIELE = [
   { id: "r_farbe",  ico: R_ICON_FARBE, name: "Farben zuordnen" },
   { id: "r_form",   ico: R_ICON_FORM,  name: "Formen zuordnen" },
   { id: "r_gleich", ico: "🔍", name: "Finde das Gleiche" },
-  { id: "r_heiss",  ico: R_ICON_HEISS, name: "Heißluftballone", zeige: "Heißluft&shy;ballone" },
+  { id: "r_angeln", ico: R_ICON_ANGEL, name: "Fische angeln" },
   { id: "r_finden", ico: "🔤", name: "Buchstaben finden" },
   { id: "r_malen",  ico: "🖍️", name: "Buchstaben malen" },
 ];
@@ -79,8 +81,8 @@ const R_LV = {
   r_form:   [null, { n: 2, einfarbig: true }, { n: 3 }, { n: 4, buchst: true }],
   // Finde das Gleiche (offenes Memory): links eine Karte, rechts die passende finden
   r_gleich: [null, { n: 2, art: "bild" }, { n: 3, art: "gleich" }, { n: 3, art: "klein" }],
-  // Heißluftballone stehen still: Stufe 1 alle, Stufe 2 nur eine Farbe, Stufe 3 nur ein Buchstabe
-  r_heiss:  [null, { n: 4, art: "alle" }, { n: 6, art: "farbe" }, { n: 6, art: "buchst" }],
+  // Fische angeln: Stufe 1 zwei Farben (4 Fische), Stufe 2 vier Farben (6 Fische), Stufe 3 Buchstaben (6 Fische)
+  r_angeln: [null, { n: 4, art: "farbe", farben: 2 }, { n: 6, art: "farbe", farben: 4 }, { n: 6, art: "buchst" }],
   // Buchstaben finden: im Feld alle gleichen Buchstaben suchen
   r_finden: [null, { n: 6, z: 2 }, { n: 9, z: 3 }, { n: 12, z: 4, gemischt: true }],
   r_malen:  [null, { set: 1 }, { set: 2 }, { set: 3 }],
@@ -96,10 +98,10 @@ const R_MSG = {
   gruss: "Hallo! Ich bin Emil, die Eule. Komm mit auf Entdeckungsreise! Such dir ein Spiel aus.",
   name: "Entdeckungsreise",
   farbe: { frage: "Finde die gleiche Farbe!" },
-  form: { frage: "Finde die gleiche Form!" },
+  form: { frage: "Das Monster hat Hunger! Gib ihm die passende Form.", mjam: "Mjam, lecker!", baeh: "Die passt nicht in den Bauch." },
   gleich: { bild: "Finde das gleiche Bild!", gleich: "Finde den gleichen Buchstaben!", klein: "Finde den kleinen Buchstaben!",
     nochmal: "Schau noch einmal genau." },
-  heiss: { alle: "Schau die Heißluftballone an. Dann fliegen sie los!", weg: "Alle Heißluftballone sind losgeflogen!" },
+  angeln: { alle: "Du hast alle Fische geangelt!" },
   finden: { alle: "Du hast alle gefunden!" },
   malen: { tipp: "Fang beim grünen Punkt an und fahr mit den Augen den Weg entlang.", weiter: "Mal weiter!" },
   laut: { suppe: "Hol die Buchstaben aus der Suppe!", tasten: "Schreib die Buchstaben, die du hörst.",
@@ -318,12 +320,12 @@ function reiseTexte() {
   s.push("ABC-Abenteuer", "Lese-Profi");
   // Farben
   Object.keys(R_FARBE_HEX).forEach(f => { s.push(`Das ist ${f}.`, `Wir suchen ${f}.`, R_CAP(f)); });
-  Object.entries(R_BALLON_FARBEN).forEach(([f, a]) => { s.push(`Lass alle ${a} Heißluftballone fliegen!`, `Der ist ${f}.`, `Wir suchen die ${a}.`); });
+  Object.entries(R_BALLON_FARBEN).forEach(([f, a]) => { s.push(`Angle alle ${a} Fische!`, `Der ist ${f}.`, `Wir suchen die ${a}.`); });
   // Formen
   R_FORMEN.concat(R_LINIEN).forEach(f => { s.push(`Das ist ${f.n}.`, `Wir suchen ${f.a}.`, R_CAP(f.n.split(" ")[1])); if (f.L) s.push(`${f.da} findest du im Buchstaben ${f.L}.`); });
   // Buchstaben (Teile um den Buchstaben herum)
   s.push("Das ist der Buchstabe A.", "Wir suchen den Buchstaben A.", "Finde alle A!", "Finde alle A, große und kleine!",
-    "Lass alle Heißluftballone mit dem Buchstaben A fliegen!", "Großes A und kleines A.");
+    "Angle alle Fische mit dem Buchstaben A!", "Großes A und kleines A.");
   // Buchstaben malen
   Object.keys(R_MAL).forEach(k => { s.push(rMalSatz(k, true), rMalAuftrag(k, true)); });
   // Finde das Gleiche (Bilder): „Das ist der Hund!“ gibt es schon für alle Wörter
@@ -392,27 +394,69 @@ function taskRFarbe(t, used) {
   });
 }
 
-// ---- 2) Formen zuordnen ----
+// ---- 2) Formen: das Monster hat Hunger – auf seinem Bauch steht (schwarz) die Form, die es essen möchte ----
+const R_MONSTER_FARBEN = [["#7bc96f", "#4e9a43"], ["#b48ee0", "#7f5bb0"], ["#ffb35c", "#d98420"], ["#6fc3e8", "#3b8fb8"]];
+const R_MONSTER = (k, bauch) => `<svg viewBox="0 0 200 230" width="100%" height="100%">
+  <path d="M46 40 L34 8 L64 30 Z M154 40 L166 8 L136 30 Z" fill="${k[1]}"/>
+  <path d="M30 120 Q22 40 100 32 Q178 40 170 120 L172 196 Q172 214 152 214 L48 214 Q28 214 28 196 Z" fill="${k[0]}" stroke="${k[1]}" stroke-width="5"/>
+  <path d="M26 128 Q4 140 12 168 M174 128 Q196 140 188 168" fill="none" stroke="${k[1]}" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="70" cy="226" rx="20" ry="6" fill="${k[1]}"/><ellipse cx="130" cy="226" rx="20" ry="6" fill="${k[1]}"/>
+  <g class="raugen"><circle cx="74" cy="66" r="17" fill="#fff"/><circle cx="126" cy="66" r="17" fill="#fff"/>
+  <circle cx="78" cy="70" r="8" fill="#1b1b2f"/><circle cx="122" cy="70" r="8" fill="#1b1b2f"/><circle cx="81" cy="66" r="2.6" fill="#fff"/><circle cx="125" cy="66" r="2.6" fill="#fff"/></g>
+  <path class="rmaul" d="M68 96 Q100 126 132 96 Q100 108 68 96 Z" fill="#7a1f2b" stroke="${k[1]}" stroke-width="3"/>
+  <path d="M84 100 L88 108 L92 101 M108 101 L112 108 L116 100" fill="#fff"/>
+  <circle cx="100" cy="166" r="40" fill="#fff" stroke="${k[1]}" stroke-width="4"/>
+  <svg x="70" y="136" width="60" height="60">${bauch}</svg></svg>`;
 function taskRForm(t, used) {
-  const c = G.cfg;
-  const pool = c.buchst ? R_LINIEN : R_FORMEN;
-  const ziel = pickFresh(pool.map(f => ({ w: f.id, f })), used).f;
-  const andere = shuffle(pool.filter(x => x !== ziel)).slice(0, c.n - 1);
-  const farben = shuffle(Object.keys(R_FARBE_HEX).slice(0, 6));
-  const einf = c.einfarbig ? "#4d96ff" : null;
-  const opts = shuffle([ziel, ...andere]).map((f, i) => ({ f, col: einf || rCol(farben[i % farben.length]) }));
-  // Stufe 2 und 3: die Vorlage hat eine andere Farbe als die richtige Antwort – nur die Form zählt
-  const zielCol = einf || rCol(farben.find(x => rCol(x) !== opts.find(o => o.f === ziel).col) || "rot");
-  return choiceTask(t, {
-    content: `<div class="rziel">${rFormSVG(ziel, zielCol)}</div>`,
-    bubble: R_MSG.form.frage, letter: null,
-    options: opts.map(o => ({ html: `<div class="rform">${rFormSVG(o.f, o.col)}</div>`, cls: "rformopt", say: R_CAP(o.f.n.split(" ")[1]), correct: o.f === ziel, fo: o.f })),
-    speak: () => say(R_MSG.form.frage),
-    onWrong: o => `Das ist ${o.fo.n}. Wir suchen ${ziel.a}.`,
-    onRight: async () => {
-      await say(`${pick(PRAISE)} Das ist ${ziel.n}.`);
-      if (ziel.L && t === G.token) await say(`${ziel.da} findest du im Buchstaben ${ziel.L}.`, "talk", 1, { noName: true });
-    },
+  return new Promise(resolve => {
+    const c = G.cfg;
+    const pool = c.buchst ? R_LINIEN : R_FORMEN;
+    const ziel = pickFresh(pool.map(f => ({ w: f.id, f })), used).f;
+    const andere = shuffle(pool.filter(x => x !== ziel)).slice(0, c.n - 1);
+    const farben = shuffle(Object.keys(R_FARBE_HEX).slice(0, 6));
+    const einf = c.einfarbig ? "#4d96ff" : null;
+    const opts = shuffle([ziel, ...andere]).map((f, i) => ({ f, col: einf || rCol(farben[i % farben.length]) }));
+    const farbe = pick(R_MONSTER_FARBEN);
+    const stage = $("#stage");
+    stage.innerHTML = promptHTML("", esc(R_MSG.form.frage)) +
+      `<div class="rmonsterspiel"><div class="rmonster" id="rmon">${R_MONSTER(farbe, rFormSVG(ziel, "#1b1b2f").replace('width="1em" height="1em"', 'width="100%" height="100%"'))}</div>
+       <div class="rfutter n${opts.length}" id="rfu"></div></div>`;
+    let busy = false, errs = 0;
+    const els = opts.map(o => {
+      const d = document.createElement("div");
+      d.className = "gaze rfutterstk";
+      d.dataset.say = R_CAP(o.f.n.split(" ")[1]);
+      d.innerHTML = `<div class="rform">${rFormSVG(o.f, o.col)}</div>`;
+      onSelect(d, async () => {
+        if (busy || t !== G.token || d.classList.contains("done")) return;
+        const mon = $("#rmon");
+        if (o.f === ziel) {
+          busy = true; d.classList.remove("hint");
+          // die Form fliegt dem Monster in den Mund
+          const a = d.getBoundingClientRect(), m = mon.querySelector(".rmaul").getBoundingClientRect();
+          d.style.setProperty("--fx", `${m.left + m.width / 2 - (a.left + a.width / 2)}px`);
+          d.style.setProperty("--fy", `${m.top + m.height / 2 - (a.top + a.height / 2)}px`);
+          d.classList.add("done", "gefuttert");
+          await sleep(650);
+          if (t !== G.token) return;
+          mon.classList.add("mjam"); SFX.success();
+          await say(`${R_MSG.form.mjam} ${pick(PRAISE)} Das ist ${ziel.n}.`);
+          if (ziel.L && t === G.token) await say(`${ziel.da} findest du im Buchstaben ${ziel.L}.`, "talk", 1, { noName: true });
+          if (t === G.token) resolve(true);
+        } else {
+          errs++; G.errors++; SFX.wrong();
+          d.classList.add("wrong"); mon.classList.remove("nein"); void mon.offsetWidth; mon.classList.add("nein");
+          setTimeout(() => d.classList.remove("wrong"), 500);
+          if (errs >= 2) els.find(e => e._f === ziel).classList.add("hint");
+          say(`${R_MSG.form.baeh} Das ist ${o.f.n}. Wir suchen ${ziel.a}.`);
+        }
+      });
+      d._f = o.f;
+      $("#rfu").appendChild(d); return d;
+    });
+    fitText(stage);
+    G.repeat = () => say(R_MSG.form.frage);
+    G.repeat();
   });
 }
 
@@ -474,48 +518,49 @@ function taskRGleich(t, used) {
   });
 }
 
-// ---- 4) Heißluftballone: stehen still, beim Anschauen fliegen sie los ----
-function taskRHeiss(t, used) {
+// ---- 4) Fische angeln: im Teich schwimmen Fische (stehen still); die richtigen werden herausgeangelt ----
+function taskRAngeln(t, used) {
   return new Promise(resolve => {
     const c = G.cfg, n = c.n;
-    const farben = Object.keys(R_BALLON_FARBEN);
-    let zielF = null, L = null, ansage;
-    if (c.art === "farbe") { zielF = pickFresh(farben.map(w => ({ w })), used).w; ansage = `Lass alle ${R_BALLON_FARBEN[zielF]} Heißluftballone fliegen!`; }
-    else if (c.art === "buchst") { L = nextLetter(used); ansage = `Lass alle Heißluftballone mit dem Buchstaben ${L} fliegen!`; }
-    else ansage = R_MSG.heiss.alle;
-    const nZiel = c.art === "alle" ? n : 2 + rnd(2);
+    const alleF = Object.keys(R_BALLON_FARBEN);
+    let zielF = null, L = null, ansage, farben = alleF;
+    if (c.art === "farbe") {
+      zielF = pickFresh(alleF.map(w => ({ w })), used).w;
+      farben = [zielF, ...shuffle(alleF.filter(x => x !== zielF)).slice(0, c.farben - 1)];
+      ansage = `Angle alle ${R_BALLON_FARBEN[zielF]} Fische!`;
+    } else { L = nextLetter(used); ansage = `Angle alle Fische mit dem Buchstaben ${L}!`; }
+    const nZiel = c.art === "farbe" && c.farben === 2 ? 2 : 2 + rnd(2);
     const andereL = L ? distractLetters(L, 3) : [];
-    const ballone = Array.from({ length: n }, (_, i) => {
+    const fische = Array.from({ length: n }, (_, i) => {
       const ziel = i < nZiel;
-      const f = c.art === "farbe" ? (ziel ? zielF : pick(farben.filter(x => x !== zielF))) : pick(farben);
+      const f = c.art === "farbe" ? (ziel ? zielF : pick(farben.filter(x => x !== zielF))) : pick(alleF);
       const ch = c.art === "buchst" ? (ziel ? L : pick(andereL)) : null;
       return { ziel, f, ch };
     });
+    const vorlage = L ? `<div class="rkarte rbuch aktiv">${cgHTML(rZeig(L))}</div>` : `<div class="rfischvorlage">${R_FISCH(rCol(zielF))}</div>`;
     const stage = $("#stage");
-    stage.innerHTML = promptHTML(L ? `<div class="rkarte rbuch aktiv">${cgHTML(rZeig(L))}</div>` : "", esc(ansage)) +
-      `<div class="rhimmel" id="rh" style="grid-template-columns:repeat(${n > 4 ? 3 : 4},1fr)"></div>`;
+    stage.innerHTML = promptHTML(vorlage, esc(ansage)) +
+      `<div class="rteich"><div class="rrute">🎣</div><div class="rteichinnen" id="rt" style="grid-template-columns:repeat(${n > 4 ? 3 : 2},1fr)"></div></div>`;
     let rest = nZiel, busy = false;
-    shuffle(ballone).forEach((b, i) => {
+    shuffle(fische).forEach(b => {
       const d = document.createElement("div");
-      d.className = "gaze rballon";
+      d.className = "gaze rfisch" + (Math.random() < 0.5 ? " links" : "");
       d.dataset.nosay = "1";
-      d.style.setProperty("--dx", (Math.random() * 6 - 3).toFixed(1));
-      d.style.setProperty("--dy", (Math.random() * 4 - 2).toFixed(1));
-      d.style.animationDelay = (-Math.random() * 3).toFixed(2) + "s";
-      const txt = b.ch ? `<text x="50" y="62" font-size="46" font-weight="700" text-anchor="middle" fill="#fff" stroke="rgba(0,0,0,.25)" stroke-width="1.5" font-family="Andika, sans-serif">${esc(rZeig(b.ch))}</text>` : "";
-      d.innerHTML = R_BALLON(rCol(b.f), txt);
+      const txt = b.ch ? `<text x="78" y="66" font-size="44" font-weight="700" text-anchor="middle" fill="#fff" stroke="rgba(0,0,0,.35)" stroke-width="2" paint-order="stroke" font-family="Andika, sans-serif">${esc(rZeig(b.ch))}</text>` : "";
+      d.innerHTML = `<div class="rschnur"></div>${R_FISCH(rCol(b.f), txt)}`;
+      if (d.classList.contains("links") && b.ch) d.querySelector("text").setAttribute("transform", "translate(156 0) scale(-1 1)");
       onSelect(d, async () => {
         if (busy || t !== G.token || d.classList.contains("done")) return;
         if (b.ziel) {
-          d.classList.add("done", "fliegt");
-          SFX.pop();
+          d.classList.add("done", "gefangen");
+          rPlatsch();
           if (b.ch) stat(L, true);
           rest--;
           if (rest <= 0) {
             busy = true;
-            await sleep(900);
+            await sleep(1100);
             if (t !== G.token) return;
-            await say(`${pick(PRAISE)} ${R_MSG.heiss.weg}`);
+            await say(`${pick(PRAISE)} ${R_MSG.angeln.alle}`);
             if (t === G.token) resolve(true);
           }
         } else {
@@ -525,7 +570,7 @@ function taskRHeiss(t, used) {
             : `Das ist der Buchstabe ${b.ch}. Wir suchen den Buchstaben ${L}.`, "talk", 1, { noName: true });
         }
       });
-      $("#rh").appendChild(d);
+      $("#rt").appendChild(d);
     });
     G.repeat = () => say(ansage, "talk", 1, { noName: true });
     G.repeat();
@@ -850,5 +895,5 @@ function taskJN(t, used) {
   });
 }
 
-const R_TASKS = { r_farbe: taskRFarbe, r_form: taskRForm, r_gleich: taskRGleich, r_heiss: taskRHeiss, r_finden: taskRFinden, laut: taskLaut, jn: taskJN };
+const R_TASKS = { r_farbe: taskRFarbe, r_form: taskRForm, r_gleich: taskRGleich, r_angeln: taskRAngeln, r_finden: taskRFinden, laut: taskLaut, jn: taskJN };
 const R_RUN = { r_malen: runRMalen };

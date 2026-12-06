@@ -25,6 +25,12 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Neue Einstellung (alle drei Bereiche): **Knopf „Spielbereich wechseln“ im Spiele-Menü** (drei kleine Kacheln mit Pfeilen im Kreis) – öffnet ein Fenster, in dem das Kind
   zwischen Entdeckungsreise, ABC-Abenteuer und Lese-Profi wechseln kann.
 - Laut „o“ neu: die Silbe „O“, wie Emil sie in „Oma“ spricht.
+- Entdeckungsreise: **Fische angeln** 🎣 ersetzt die Heißluftballone – schon Stufe 1 hat eine Aufgabe („Angle alle
+  roten Fische!“, zwei Farben), Stufe 2 vier Farben, Stufe 3 Buchstaben. Ein richtiger Fisch wird an der Schnur
+  herausgezogen.
+- Formen zuordnen: ein hungriges **Monster** zeigt die gesuchte Form schwarz auf dem Bauch; die richtige Form fliegt
+  ihm in den Mund („Mjam, lecker!“). Anderer Aufbau als bei den Farben.
+- Ballon-Jagd im Kreis: viel langsamer (eine Runde in 4 Minuten, in allen Stufen gleich).
 - Einstellungen passen zum Bereich: Silben und Buchstabensuppe nur im ABC-Abenteuer, Ballon-Jagd nur in der
   Entdeckungsreise.
 - Menü im ABC-Abenteuer: Buchstaben entdecken, Anfang und Ende, …, Silben klatschen, Silben-Puzzle, Buchstabensuppe,

@@ -2233,9 +2233,9 @@ function runBalloon(t) {
     lastT = now;
     const paused = $("#talk").classList.contains("show");
     if (kreis) {
-      // langsam im Kreis drehen (normal: eine Runde in 45 Sekunden), Buchstaben bleiben aufrecht
+      // sehr langsam im Kreis drehen (normal: eine Runde in 4 Minuten, „sehr langsam“: 10 Minuten), Buchstaben bleiben aufrecht
       if (!done && !paused) {
-        winkel += dt * 2 * Math.PI / (45 / (c.speed * (S.balloonSpeed || 1)));
+        winkel += dt * 2 * Math.PI / (240 / (S.balloonSpeed || 1));   // sehr langsam, in allen Stufen gleich
         balloons.forEach(b => { if (b.alive) setzeKreis(b); });
       }
     } else if (!done && !paused) {

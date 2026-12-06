@@ -894,18 +894,6 @@ body.modus-reise #settings .nurabc, body.modus-profi #settings .nurabc, body:not
 .rfeld { display: grid; gap: calc(2 * var(--u)) calc(2.5 * var(--w)); align-content: center; }
 .rfeld .rkarte { width: calc(17 * var(--u)); height: calc(15 * var(--u)); font-size: calc(10 * var(--u)); }
 .rfeld .rkarte.done { opacity: 1; }
-/* Heißluftballone (stehen still, schaukeln leicht) */
-.rhimmel { flex: 2.4; min-height: 0; width: 100%; display: grid; grid-auto-rows: minmax(0, 1fr); justify-items: center; align-items: center; gap: calc(1 * var(--u)) calc(2 * var(--w));
-  background: linear-gradient(#cfe8ff, #eef7ff); border-radius: var(--radius); padding: calc(1 * var(--u)) calc(2 * var(--w)); }
-body.dark .rhimmel { background: linear-gradient(#3a5a92, #4e6fa8); }
-.gaze.rballon { height: 100%; max-height: calc(34 * var(--u)); aspect-ratio: 100 / 132; width: auto; background: transparent; border-color: transparent; box-shadow: none; overflow: visible;
-  animation: rschaukel 3.2s ease-in-out infinite; transition: transform 1.6s ease-in, opacity 1.6s; }
-.gaze.rballon.looking { border-color: rgb(var(--look)); background: rgba(255,255,255,.35); }
-.gaze.rballon::after { border-radius: var(--radius); }
-.gaze.rballon.fliegt { animation: none; transform: translateY(-120vh) rotate(6deg); opacity: 0; }
-.gaze.rballon.done { pointer-events: none; }
-.gaze.rballon.wrong { background: rgba(255,227,226,.7) !important; }
-@keyframes rschaukel { 0%,100% { transform: translate(0, 0) rotate(0); } 50% { transform: translate(calc(var(--dx) * .3 * var(--u)), calc(var(--dy) * .4 * var(--u) - 1 * var(--u))) rotate(2deg); } }
 /* Buchstaben malen */
 .rmal { flex: 3; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; gap: calc(5 * var(--w)); }
 .rmalfeld { height: 100%; aspect-ratio: 112 / 120; background: #fff; border-radius: var(--radius); box-shadow: 0 calc(.8 * var(--u)) 0 rgba(0,0,0,.12); padding: calc(1.5 * var(--u)); }
@@ -914,7 +902,7 @@ body.dark .rhimmel { background: linear-gradient(#3a5a92, #4e6fa8); }
 .rmalbild { font-size: calc(26 * var(--u)); line-height: 1; width: calc(30 * var(--u)); text-align: center; opacity: 0; }
 .rmalbild.da { opacity: 1; animation: pop-in .5s; }
 body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0 #fff) drop-shadow(calc(-1 * var(--o)) 0 0 #fff) drop-shadow(0 var(--o) 0 #fff) drop-shadow(0 calc(-1 * var(--o)) 0 #fff); }
-#stage:has(.rmal) .prompt, #stage:has(.rhimmel) .prompt, #stage:has(.rgleich) .prompt { flex: 0 0 auto; }
+#stage:has(.rmal) .prompt, #stage:has(.rteich) .prompt, #stage:has(.rgleich) .prompt, #stage:has(.rmonsterspiel) .prompt { flex: 0 0 auto; }
 /* Laut für Laut */
 .slot.breit { width: calc(16 * var(--u)); }
 .rtasten .rtaste { height: calc(12 * var(--u)); font-size: calc(7 * var(--u)); }
@@ -972,3 +960,34 @@ body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0
 .rkrow { display: flex; justify-content: center; gap: calc(1 * var(--w)); }
 .rkrow .rtaste { flex: 0 0 calc(7.6 * var(--w)); }
 #stage:has(.rsuppe) .prompt { flex: 0 0 auto; }
+
+/* Fische angeln: Teich mit Wellen, die Fische stehen still; ein richtiger wird an der Schnur herausgezogen */
+.rteich { position: relative; flex: 2.4; min-height: 0; width: calc(92 * var(--w)); border-radius: calc(4 * var(--u)); overflow: hidden;
+  background: linear-gradient(#8fd3f4 0%, #4aa3df 45%, #2a76b8 100%); box-shadow: inset 0 calc(1.5 * var(--u)) 0 rgba(255,255,255,.45); }
+.rteich::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: calc(3 * var(--u));
+  background: radial-gradient(ellipse at 50% 0, rgba(255,255,255,.7) 0 40%, transparent 42%) 0 0 / calc(10 * var(--u)) 100% repeat-x; }
+.rrute { position: absolute; left: calc(1 * var(--w)); top: calc(.5 * var(--u)); font-size: calc(9 * var(--u)); z-index: 2; pointer-events: none; }
+.rteichinnen { position: absolute; inset: calc(4 * var(--u)) calc(3 * var(--w)) calc(2 * var(--u)); display: grid; grid-auto-rows: minmax(0, 1fr); justify-items: center; align-items: center; gap: calc(1 * var(--u)) calc(3 * var(--w)); }
+.gaze.rfisch { height: 100%; max-height: calc(24 * var(--u)); aspect-ratio: 150 / 96; width: auto; background: transparent; border-color: transparent; box-shadow: none; overflow: visible; border-radius: 40%; }
+.gaze.rfisch > svg { display: block; }
+.gaze.rfisch.links > svg { transform: scaleX(-1); }
+.gaze.rfisch.looking { background: rgba(255,255,255,.25); }
+.gaze.rfisch.wrong { background: rgba(255,227,226,.6) !important; }
+.rschnur { position: absolute; left: 50%; bottom: 60%; width: calc(.35 * var(--u)); height: 300%; background: #333; transform: scaleY(0); transform-origin: top; opacity: 0; }
+.gaze.rfisch.gefangen { pointer-events: none; animation: rhochziehen 1.1s ease-in forwards; }
+.gaze.rfisch.gefangen .rschnur { opacity: 1; animation: rschnur .35s ease-out forwards; }
+@keyframes rschnur { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes rhochziehen { 0%, 32% { transform: translateY(0) rotate(0); } 45% { transform: translateY(calc(-2 * var(--u))) rotate(-12deg); } 100% { transform: translateY(-140%) rotate(-25deg); opacity: 0; } }
+.rfischvorlage { height: calc(14 * var(--u)); aspect-ratio: 150 / 96; }
+/* Formen: das hungrige Monster links, das Futter rechts */
+.rmonsterspiel { flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; gap: calc(6 * var(--w)); }
+.rmonster { height: 100%; max-height: calc(62 * var(--u)); aspect-ratio: 200 / 232; }
+.rmonster.mjam { animation: rmjam .5s ease-in-out 2; transform-origin: 50% 100%; }
+.rmonster.nein { animation: rnein .5s ease-in-out; }
+@keyframes rmjam { 0%,100% { transform: scale(1); } 50% { transform: scale(1.06, .94); } }
+@keyframes rnein { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-5deg); } 75% { transform: rotate(5deg); } }
+.rfutter { display: grid; grid-template-columns: repeat(2, auto); gap: calc(2.5 * var(--u)) calc(2.5 * var(--w)); }
+.rfutter.n3 { grid-template-columns: repeat(3, auto); }
+.gaze.rfutterstk { width: calc(26 * var(--u)); height: calc(26 * var(--u)); }
+.gaze.rfutterstk .rform { font-size: calc(18 * var(--u)); }
+.gaze.rfutterstk.gefuttert { pointer-events: none; transition: transform .6s ease-in, opacity .6s ease-in; transform: translate(var(--fx), var(--fy)) scale(.2); opacity: 0; background: transparent; border-color: transparent; box-shadow: none; }
