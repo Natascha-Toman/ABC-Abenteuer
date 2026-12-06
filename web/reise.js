@@ -532,11 +532,17 @@ const R_STIEFEL = `<svg viewBox="0 0 150 96" width="100%" height="100%">
 // Deko im Teich: Seestern und Seepferdchen (nur zum Anschauen)
 const R_SEESTERN = `<svg viewBox="0 0 100 100"><path d="M50 4 Q56 30 62 36 Q88 34 96 38 Q78 52 72 60 Q82 86 80 94 Q62 78 50 74 Q38 78 20 94 Q18 86 28 60 Q22 52 4 38 Q12 34 38 36 Q44 30 50 4 Z" fill="#ff8a65" stroke="#e5603a" stroke-width="3" stroke-linejoin="round"/>
   <g fill="#ffd2c2"><circle cx="50" cy="24" r="3"/><circle cx="50" cy="52" r="4"/><circle cx="76" cy="44" r="3"/><circle cx="24" cy="44" r="3"/><circle cx="66" cy="74" r="3"/><circle cx="34" cy="74" r="3"/></g></svg>`;
-const R_SEEPFERD = `<svg viewBox="0 0 64 110"><path d="M30 8 Q44 4 48 16 L62 18 Q64 26 56 27 L46 28 Q48 42 40 52 Q32 62 38 74 Q42 88 32 98 Q22 104 18 94 Q16 86 24 86 Q30 86 28 80 Q30 72 24 64 Q14 52 20 38 Q14 30 18 18 Q22 9 30 8 Z" fill="#ffb74d" stroke="#e08a1e" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M20 40 Q8 44 12 56 Q18 52 22 50" fill="#ffd180" stroke="#e08a1e" stroke-width="2.5"/>
-  <path d="M30 36 L40 38 M28 46 L38 48 M28 56 L36 60" stroke="#e08a1e" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="38" cy="17" r="4" fill="#fff"/><circle cx="39" cy="17" r="2.2" fill="#1b1b2f"/>
-  <path d="M28 8 L24 0 L32 6 L34 -1 L36 7" fill="#ffb74d" stroke="#e08a1e" stroke-width="2" stroke-linejoin="round"/></svg>`;
+const R_SEEPFERD = `<svg viewBox="0 0 84 130"><defs><linearGradient id="spg" x1="0" x2="1"><stop offset="0" stop-color="#ffcc66"/><stop offset="1" stop-color="#ff9f43"/></linearGradient></defs>
+<path d="M46 86 C38 102 42 120 56 120 C68 120 68 104 58 104 C51 104 51 113 57 112" fill="none" stroke="#e08a1e" stroke-width="14" stroke-linecap="round"/>
+<path d="M46 86 C38 102 42 120 56 120 C68 120 68 104 58 104 C51 104 51 113 57 112" fill="none" stroke="#ffb24d" stroke-width="8.5" stroke-linecap="round"/>
+<path d="M26 62 Q6 56 8 74 Q12 86 28 80 Z" fill="#ffe0a3" stroke="#e08a1e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M14 64 L24 74 M10 72 L24 77" stroke="#e08a1e" stroke-width="1.8" opacity=".7"/>
+<path d="M38 12 C50 6 60 12 60 22 L71 25 C76 26 76 32 71 33 L59 34 C60 41 57 46 53 51 C64 59 66 74 58 86 C54 92 46 95 42 92 C36 88 32 84 34 80 C24 74 22 60 28 50 C22 42 24 28 30 21 C32 16 34 13 38 12 Z" fill="url(#spg)" stroke="#e08a1e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M54 56 Q60 66 56 82 M50 58 L58 60 M52 66 L60 67 M51 74 L59 74 M48 81 L56 81" stroke="#fff3d6" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M34 14 L31 4 L38 10 L41 2 L44 10 L49 5 L48 13" fill="#ffcc66" stroke="#e08a1e" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="47" cy="22" r="6" fill="#fff"/><circle cx="48.5" cy="22.5" r="3.6" fill="#1b1b2f"/><circle cx="50" cy="21" r="1.3" fill="#fff"/>
+<ellipse cx="45" cy="32" rx="4" ry="2.5" fill="#ff7f6e" opacity=".55"/>
+</svg>`;
 function taskRAngeln(t, used) {
   return new Promise(resolve => {
     const c = G.cfg, n = c.n;
@@ -613,6 +619,8 @@ function taskRAngeln(t, used) {
           const mini = document.createElement("div"); mini.className = "rmini"; mini.innerHTML = R_FISCH(rCol(b.f));
           mini.style.setProperty("--r", `${(Math.random() * 40 - 20).toFixed(0)}deg`);
           $("#reimerf").appendChild(mini);
+          // ab dem vierten Fisch rutschen alle in den Eimer – nur die Köpfe schauen heraus
+          $("#reimerf").classList.toggle("voll", gefangen >= 4);
           $("#reimerz").textContent = `${gefangen} / ${nZiel}`;
           const eimer = $("#reimer"); eimer.classList.remove("hops"); void eimer.offsetWidth; eimer.classList.add("hops");
           SFX.select();

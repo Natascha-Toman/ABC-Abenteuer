@@ -160,7 +160,8 @@ img.emo[src$="/2b50.svg"] { filter: drop-shadow(0 .05em .045em rgba(0,0,0,.35));
 .adminbtn.setbtn img.emo { filter: grayscale(1); opacity: .55; }
 .adminbtn.setbtn .lbl { font-size: calc(1.9 * var(--u)); opacity: .8; }
 /* ⚙ im Spiel: klein rechts unten (bei „Knopfleiste unten“ rechts oben), nur für Erwachsene mit der Maus */
-.adminbtn.spieleinst { position: absolute; right: calc(.8 * var(--w)); bottom: calc(.4 * var(--u)); z-index: 5; opacity: .3; font-size: calc(2.2 * var(--u)); padding: calc(.3 * var(--u)); }
+.adminbtn.spieleinst { position: absolute; right: calc(.8 * var(--w)); bottom: calc(.4 * var(--u)); z-index: 5; opacity: .35; font-size: calc(2.2 * var(--u)); padding: calc(.3 * var(--u)); }
+.adminbtn.spieleinst .lbl { font-size: calc(1.7 * var(--u)); }
 .adminbtn.spieleinst:hover { opacity: .9; }
 body.unten .adminbtn.spieleinst { bottom: auto; top: calc(.6 * var(--u)); }
 body:not(.unten) #game.miteinst .gaze.okbtn, body:not(.unten) #game.miteinst .gaze.nextbtn { bottom: calc(7 * var(--u)); }
@@ -1004,13 +1005,15 @@ body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0
 .reimer { flex: 0 0 calc(14 * var(--w)); display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: calc(6 * var(--u)); position: relative; }
 .reimerbild { font-size: calc(17 * var(--u)); line-height: 1; position: relative; z-index: 2; }
 .reimerfische { position: relative; height: calc(10 * var(--u)); width: 100%; display: flex; flex-wrap: wrap-reverse; justify-content: center; align-content: flex-start; margin-bottom: calc(-3.5 * var(--u)); z-index: 3; }
-.rmini { height: calc(6 * var(--u)); aspect-ratio: 150 / 96; transform: rotate(var(--r)); margin: 0 calc(-.6 * var(--w)); animation: pop-in .3s; }
+.rmini { height: calc(6 * var(--u)); aspect-ratio: 150 / 96; transform: rotate(var(--r)); margin: 0 calc(-.6 * var(--w)); animation: pop-in .3s; transition: transform .5s ease-in; }
+.reimerfische.voll { z-index: 1; flex-wrap: nowrap; }
+.reimerfische.voll .rmini { animation: none; margin: 0 calc(-1.2 * var(--w)); transform: translateY(calc(6 * var(--u))) rotate(-80deg); }
 .reimerzahl { font-size: calc(4.5 * var(--u)); font-weight: 700; color: var(--ink); }
 body.dark .reimerzahl { color: #fff; }
 /* Seesterne und Seepferdchen: nur zum Anschauen (schaukeln sanft) */
 .rdeko { position: absolute; pointer-events: none; z-index: 0; animation: rschaukeln 5s ease-in-out infinite; }
 .rdeko svg { width: 100%; height: 100%; display: block; overflow: visible; }
-.rdeko.pferd, .rdeko.pferd2 { aspect-ratio: 64 / 110; }
+.rdeko.pferd, .rdeko.pferd2 { aspect-ratio: 84 / 130; }
 .rdeko.stern, .rdeko.stern2 { aspect-ratio: 1; }
 .rdeko.stern { width: calc(11 * var(--u)); left: 3%; bottom: 4%; animation: none; transform: rotate(-12deg); }
 .rdeko.stern2 { width: calc(8 * var(--u)); right: 26%; bottom: 3%; animation: none; transform: rotate(20deg); }

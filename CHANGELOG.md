@@ -31,7 +31,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Fische angeln spannender: Fische schaukeln leicht, zappeln am Haken und landen im Eimer (mit Zähler); in Stufe 2
   und 3 ein alter Stiefel als Überraschung; Stufe 3 nur zwei Fischfarben. „Du hast alle gesuchten Fische geangelt!“
 - Fische angeln: Anzahl der gesuchten Fische wechselt jedes Mal, schönerer Gummistiefel, Seesterne und Seepferdchen,
-  Eimer höher (Zahl im Dunkelmodus gut lesbar). ⚙ im Spiel noch dezenter (nur ein blasses Zahnrad).
+  Eimer höher (Zahl im Dunkelmodus gut lesbar). ⚙ im Spiel noch dezenter (blasses „⚙ anpassen“). Schönere Seepferdchen;
+  ab dem vierten Fisch rutschen alle in den Eimer, nur die Köpfe schauen heraus.
 - Ballon-Jagd im Kreis: nach dem Platzen kommt an derselben Stelle nicht mehr automatisch wieder der gesuchte
   Buchstabe – fehlt einer, wechselt ein anderer Ballon seinen Buchstaben.
 - Entdeckungsreise-Menü: … Farben malen, Fische angeln, Ballon-Jagd, Meine Sticker (ganz am Ende).
