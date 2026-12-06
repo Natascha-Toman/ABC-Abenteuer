@@ -28,10 +28,13 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Entdeckungsreise: **Fische angeln** 🎣 ersetzt die Heißluftballone – schon Stufe 1 hat eine Aufgabe („Angle alle
   roten Fische!“, zwei Farben), Stufe 2 vier Farben, Stufe 3 Buchstaben. Ein richtiger Fisch wird an der Schnur
   herausgezogen.
+- Fische angeln spannender: Fische schaukeln leicht, zappeln am Haken und landen im Eimer (mit Zähler); in Stufe 2
+  und 3 ein alter Stiefel als Überraschung; Stufe 3 nur zwei Fischfarben. „Du hast alle gesuchten Fische geangelt!“
+- Entdeckungsreise-Menü: Fische angeln und Ballon-Jagd stehen hinter „Meine Sticker“.
 - Formen zuordnen: ein hungriges **Monster** zeigt die gesuchte Form schwarz auf dem Bauch; die richtige Form fliegt
   ihm in den Mund („Mjam, lecker!“). Anderer Aufbau als bei den Farben.
 - Ballon-Jagd im Kreis: viel langsamer (eine Runde in 4 Minuten, in allen Stufen gleich).
-- In jedem Spiel mit eigenen Einstellungen steht unten links ein kleines ⚙ Einstellungen (nur mit der Maus, nicht
+- In jedem Spiel mit eigenen Einstellungen steht rechts unten (bei Knopfleiste unten rechts oben) ein kleines ⚙ Einstellungen (nur mit der Maus, nicht
   mit den Augen). Es öffnet die Einstellungen gleich an der passenden Stelle, die kurz gelb aufleuchtet.
 - Einstellungen passen zum Bereich: Silben und Buchstabensuppe nur im ABC-Abenteuer, Ballon-Jagd nur in der
   Entdeckungsreise.

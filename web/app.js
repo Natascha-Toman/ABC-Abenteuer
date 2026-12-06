@@ -1213,12 +1213,13 @@ const GAMES = [
   { id: "album",   ico: "🏆", name: "Meine Sticker" },
 ];
 // Entdeckungsreise (für den Anfang): neue Spiele aus reise.js + „Ballon-Jagd“ und „Farben malen“
+const R_SPIEL = id => R_SPIELE.find(g => g.id === id);
 const REISE_GAMES = [
-  ...R_SPIELE.slice(0, 4),
-  { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },
-  ...R_SPIELE.slice(4),
+  ...["r_farbe", "r_form", "r_gleich", "r_finden", "r_malen"].map(R_SPIEL),
   { id: "color",   ico: "🎨", name: "Farben malen" },
   { id: "album",   ico: "🏆", name: "Meine Sticker" },
+  R_SPIEL("r_angeln"),
+  { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },
 ];
 // Drei Modi: ABC-Abenteuer (GAMES), Lese-Profi (PROFI_GAMES aus profi.js), Entdeckungsreise (REISE_GAMES) – gleicher Aufbau, andere Spiele
 const MODES = { reise: "Entdeckungsreise", abc: "ABC-Abenteuer", profi: "Lese-Profi" };
@@ -1250,7 +1251,11 @@ const SPIEL_EINST = {
   r_finden: "#setLetters", r_gleich: "#setLetters", r_angeln: "#setLetters", p_diktat: "#setDiktatMax",
 };
 const spielEinst = id => SPIEL_EINST[id] || null;
-function updateSpielEinst() { $("#btnSpielEinst").style.display = spielEinst(G.game) ? "" : "none"; }
+function updateSpielEinst() {
+  const da = !!spielEinst(G.game);
+  $("#btnSpielEinst").style.display = da ? "" : "none";
+  $("#game").classList.toggle("miteinst", da);         // OK- und Weiter-Knopf rücken dann etwas nach oben
+}
 function oeffneSpielEinst() {
   const ziel = spielEinst(G.game); if (!ziel) return;
   stopSpeech();

@@ -159,9 +159,10 @@ img.emo[src$="/2b50.svg"] { filter: drop-shadow(0 .05em .045em rgba(0,0,0,.35));
 .adminbtn.setbtn { display: flex; align-items: center; gap: calc(.4 * var(--w)); }
 .adminbtn.setbtn img.emo { filter: grayscale(1); opacity: .55; }
 .adminbtn.setbtn .lbl { font-size: calc(1.9 * var(--u)); opacity: .8; }
-/* ⚙ im Spiel: klein links unten (bei „Knopfleiste unten“ links oben), nur für Erwachsene mit der Maus */
-.adminbtn.spieleinst { position: absolute; left: calc(1.2 * var(--w)); bottom: calc(.6 * var(--u)); z-index: 5; opacity: .75; }
+/* ⚙ im Spiel: klein rechts unten (bei „Knopfleiste unten“ rechts oben), nur für Erwachsene mit der Maus */
+.adminbtn.spieleinst { position: absolute; right: calc(1.2 * var(--w)); bottom: calc(.6 * var(--u)); z-index: 5; opacity: .75; }
 body.unten .adminbtn.spieleinst { bottom: auto; top: calc(.6 * var(--u)); }
+body:not(.unten) #game.miteinst .gaze.okbtn, body:not(.unten) #game.miteinst .gaze.nextbtn { bottom: calc(7 * var(--u)); }
 #settings .springziel { animation: rspring 1.3s ease-in-out 2; border-radius: calc(1 * var(--u)); }
 @keyframes rspring { 0%,100% { background: transparent; } 50% { background: rgba(255,217,61,.55); } }
 
@@ -966,24 +967,41 @@ body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0
 .rkrow .rtaste { flex: 0 0 calc(7.6 * var(--w)); }
 #stage:has(.rsuppe) .prompt { flex: 0 0 auto; }
 
-/* Fische angeln: Teich mit Wellen, die Fische stehen still; ein richtiger wird an der Schnur herausgezogen */
-.rteich { position: relative; flex: 2.4; min-height: 0; width: calc(92 * var(--w)); border-radius: calc(4 * var(--u)); overflow: hidden;
+/* Fische angeln: Teich mit Pflanzen und Blasen, die Fische schaukeln leicht; rechts der Eimer */
+.rangelplatz { flex: 2.4; min-height: 0; width: calc(94 * var(--w)); display: flex; gap: calc(2 * var(--w)); align-items: stretch; }
+.rteich { position: relative; flex: 1; border-radius: calc(4 * var(--u));
   background: linear-gradient(#8fd3f4 0%, #4aa3df 45%, #2a76b8 100%); box-shadow: inset 0 calc(1.5 * var(--u)) 0 rgba(255,255,255,.45); }
-.rteich::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: calc(3 * var(--u));
+.rteich::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: calc(3 * var(--u)); border-radius: calc(4 * var(--u)) calc(4 * var(--u)) 0 0;
   background: radial-gradient(ellipse at 50% 0, rgba(255,255,255,.7) 0 40%, transparent 42%) 0 0 / calc(10 * var(--u)) 100% repeat-x; }
-.rrute { position: absolute; left: calc(1 * var(--w)); top: calc(.5 * var(--u)); font-size: calc(9 * var(--u)); z-index: 2; pointer-events: none; }
+.rpflanzen { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 45%; pointer-events: none; opacity: .8; }
+.rblasen i { position: absolute; bottom: 4%; width: calc(1.4 * var(--u)); height: calc(1.4 * var(--u)); border-radius: 50%; border: calc(.3 * var(--u)) solid rgba(255,255,255,.7);
+  animation: rblase 7s linear infinite; pointer-events: none; }
+.rblasen i:nth-child(1) { left: 12%; } .rblasen i:nth-child(2) { left: 38%; animation-delay: -2s; } .rblasen i:nth-child(3) { left: 66%; animation-delay: -4.5s; } .rblasen i:nth-child(4) { left: 90%; animation-delay: -6s; }
+@keyframes rblase { 0% { transform: translateY(0); opacity: 0; } 10% { opacity: 1; } 90% { opacity: .8; } 100% { transform: translateY(calc(-40 * var(--u))); opacity: 0; } }
 .rteichinnen { position: absolute; inset: calc(4 * var(--u)) calc(3 * var(--w)) calc(2 * var(--u)); display: grid; grid-auto-rows: minmax(0, 1fr); justify-items: center; align-items: center; gap: calc(1 * var(--u)) calc(3 * var(--w)); }
-.gaze.rfisch { height: 100%; max-height: calc(24 * var(--u)); aspect-ratio: 150 / 96; width: auto; background: transparent; border-color: transparent; box-shadow: none; overflow: visible; border-radius: 40%; }
-.gaze.rfisch > svg { display: block; }
-.gaze.rfisch.links > svg { transform: scaleX(-1); }
+.gaze.rfisch { height: 100%; max-height: calc(24 * var(--u)); aspect-ratio: 150 / 96; width: auto; background: transparent; border-color: transparent; box-shadow: none; overflow: visible; border-radius: 40%;
+  animation: rschaukeln 4s ease-in-out infinite; }
+.rkoerper { width: 100%; height: 100%; }
+.rkoerper > svg { display: block; }
+.gaze.rfisch.links .rkoerper > svg { transform: scaleX(-1); }
 .gaze.rfisch.looking { background: rgba(255,255,255,.25); }
-.gaze.rfisch.wrong { background: rgba(255,227,226,.6) !important; }
-.rschnur { position: absolute; left: 50%; bottom: 60%; width: calc(.35 * var(--u)); height: 300%; background: #333; transform: scaleY(0); transform-origin: top; opacity: 0; }
-.gaze.rfisch.gefangen { pointer-events: none; animation: rhochziehen 1.1s ease-in forwards; }
-.gaze.rfisch.gefangen .rschnur { opacity: 1; animation: rschnur .35s ease-out forwards; }
+.gaze.rfisch.wrong { background: rgba(255,227,226,.6) !important; animation: shake .5s; }
+@keyframes rschaukeln { 0%,100% { transform: translateY(0); } 50% { transform: translateY(calc(-.8 * var(--u))); } }
+.rschnur { position: absolute; left: 50%; bottom: 60%; width: calc(.35 * var(--u)); height: var(--schnur, 200%); background: #333; transform: scaleY(0); transform-origin: top; opacity: 0; }
+.gaze.rfisch.haken { pointer-events: none; animation: none; }
+.gaze.rfisch.haken .rschnur { opacity: 1; transform: translateY(0); animation: rschnur .35s ease-out forwards; }
+.gaze.rfisch.haken .rkoerper { animation: rzappeln .18s ease-in-out .35s 3; }
 @keyframes rschnur { from { transform: scaleY(0); } to { transform: scaleY(1); } }
-@keyframes rhochziehen { 0%, 32% { transform: translateY(0) rotate(0); } 45% { transform: translateY(calc(-2 * var(--u))) rotate(-12deg); } 100% { transform: translateY(-140%) rotate(-25deg); opacity: 0; } }
+@keyframes rzappeln { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-14deg); } 75% { transform: rotate(14deg); } }
+.gaze.rfisch.fliegt { transition: transform .7s ease-in, opacity .7s ease-in; transform: translate(var(--fx), var(--fy)) scale(.3) rotate(-30deg); opacity: .2; }
+.gaze.rfisch.fliegt .rschnur { opacity: 0; }
 .rfischvorlage { height: calc(14 * var(--u)); aspect-ratio: 150 / 96; }
+.reimer { flex: 0 0 calc(14 * var(--w)); display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: calc(2 * var(--u)); position: relative; }
+.reimerbild { font-size: calc(17 * var(--u)); line-height: 1; position: relative; z-index: 2; }
+.reimerfische { position: relative; height: calc(10 * var(--u)); width: 100%; display: flex; flex-wrap: wrap-reverse; justify-content: center; align-content: flex-start; margin-bottom: calc(-3.5 * var(--u)); z-index: 3; }
+.rmini { height: calc(6 * var(--u)); aspect-ratio: 150 / 96; transform: rotate(var(--r)); margin: 0 calc(-.6 * var(--w)); animation: pop-in .3s; }
+.reimerzahl { font-size: calc(4.5 * var(--u)); font-weight: 700; color: var(--ink); }
+.reimer.hops { animation: jump .5s; }
 /* Formen: das hungrige Monster links, das Futter rechts */
 .rmonsterspiel { flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; gap: calc(6 * var(--w)); }
 .rmonster { height: 100%; max-height: calc(62 * var(--u)); aspect-ratio: 200 / 232; }

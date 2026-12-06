@@ -81,8 +81,8 @@ const R_LV = {
   r_form:   [null, { n: 2, einfarbig: true }, { n: 3 }, { n: 4, buchst: true }],
   // Finde das Gleiche (offenes Memory): links eine Karte, rechts die passende finden
   r_gleich: [null, { n: 2, art: "bild" }, { n: 3, art: "gleich" }, { n: 3, art: "klein" }],
-  // Fische angeln: Stufe 1 zwei Farben (4 Fische), Stufe 2 vier Farben (6 Fische), Stufe 3 Buchstaben (6 Fische)
-  r_angeln: [null, { n: 4, art: "farbe", farben: 2 }, { n: 6, art: "farbe", farben: 4 }, { n: 6, art: "buchst" }],
+  // Fische angeln: Stufe 1 zwei Farben (4 Fische), Stufe 2 vier Farben (6 Fische + Stiefel), Stufe 3 Buchstaben auf Fischen in zwei Farben (+ Stiefel)
+  r_angeln: [null, { n: 4, art: "farbe", farben: 2 }, { n: 6, art: "farbe", farben: 4, stiefel: true }, { n: 6, art: "buchst", farben: 2, stiefel: true }],
   // Buchstaben finden: im Feld alle gleichen Buchstaben suchen
   r_finden: [null, { n: 6, z: 2 }, { n: 9, z: 3 }, { n: 12, z: 4, gemischt: true }],
   r_malen:  [null, { set: 1 }, { set: 2 }, { set: 3 }],
@@ -101,7 +101,7 @@ const R_MSG = {
   form: { frage: "Das Monster hat Hunger! Gib ihm die passende Form.", mjam: "Mjam, lecker!", baeh: "Die passt nicht in den Bauch." },
   gleich: { bild: "Finde das gleiche Bild!", gleich: "Finde den gleichen Buchstaben!", klein: "Finde den kleinen Buchstaben!",
     nochmal: "Schau noch einmal genau." },
-  angeln: { alle: "Du hast alle Fische geangelt!" },
+  angeln: { alle: "Du hast alle gesuchten Fische geangelt!", stiefel: "Hoppla, ein alter Stiefel!" },
   finden: { alle: "Du hast alle gefunden!" },
   malen: { tipp: "Fang beim grünen Punkt an und fahr mit den Augen den Weg entlang.", weiter: "Mal weiter!" },
   laut: { suppe: "Hol die Buchstaben aus der Suppe!", tasten: "Schreib die Buchstaben, die du hörst.",
@@ -518,51 +518,91 @@ function taskRGleich(t, used) {
   });
 }
 
-// ---- 4) Fische angeln: im Teich schwimmen Fische (stehen still); die richtigen werden herausgeangelt ----
+// ---- 4) Fische angeln: Fische schaukeln leicht im Teich; der richtige zappelt am Haken und landet im Eimer ----
+const R_STIEFEL = `<svg viewBox="0 0 150 96" width="100%" height="100%"><path d="M52 6 L92 6 L90 58 Q122 60 134 74 Q140 88 124 90 L44 90 Q34 90 36 78 Z" fill="#7a5230" stroke="#4e3218" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M50 18 L92 18" stroke="#4e3218" stroke-width="4"/><path d="M40 82 L134 82" stroke="#3a2410" stroke-width="6"/><circle cx="104" cy="68" r="4" fill="#4e3218"/><circle cx="116" cy="72" r="4" fill="#4e3218"/></svg>`;
 function taskRAngeln(t, used) {
   return new Promise(resolve => {
     const c = G.cfg, n = c.n;
     const alleF = Object.keys(R_BALLON_FARBEN);
-    let zielF = null, L = null, ansage, farben = alleF;
+    let zielF = null, L = null, ansage, farben;
     if (c.art === "farbe") {
       zielF = pickFresh(alleF.map(w => ({ w })), used).w;
       farben = [zielF, ...shuffle(alleF.filter(x => x !== zielF)).slice(0, c.farben - 1)];
       ansage = `Angle alle ${R_BALLON_FARBEN[zielF]} Fische!`;
-    } else { L = nextLetter(used); ansage = `Angle alle Fische mit dem Buchstaben ${L}!`; }
+    } else {
+      L = nextLetter(used); ansage = `Angle alle Fische mit dem Buchstaben ${L}!`;
+      farben = shuffle(alleF.slice()).slice(0, c.farben || 2);      // Stufe 3: wenige Farben, damit der Buchstabe zählt
+    }
     const nZiel = c.art === "farbe" && c.farben === 2 ? 2 : 2 + rnd(2);
     const andereL = L ? distractLetters(L, 3) : [];
     const fische = Array.from({ length: n }, (_, i) => {
       const ziel = i < nZiel;
-      const f = c.art === "farbe" ? (ziel ? zielF : pick(farben.filter(x => x !== zielF))) : pick(alleF);
+      const f = c.art === "farbe" ? (ziel ? zielF : pick(farben.filter(x => x !== zielF))) : pick(farben);
       const ch = c.art === "buchst" ? (ziel ? L : pick(andereL)) : null;
       return { ziel, f, ch };
     });
+    if (c.stiefel) fische[n - 1] = { stiefel: true };              // Überraschung: ein alter Stiefel im Teich
     const vorlage = L ? `<div class="rkarte rbuch aktiv">${cgHTML(rZeig(L))}</div>` : `<div class="rfischvorlage">${R_FISCH(rCol(zielF))}</div>`;
     const stage = $("#stage");
+    const pflanzen = [8, 30, 62, 88].map((x, k) => `<path d="M${x} 100 Q${x - 4} 80 ${x + 2} 64 Q${x + 8} 48 ${x + 1} ${30 + k * 5}" fill="none" stroke="#2e8b57" stroke-width="2.4" stroke-linecap="round"/>`).join("");
     stage.innerHTML = promptHTML(vorlage, esc(ansage)) +
-      `<div class="rteich"><div class="rrute">🎣</div><div class="rteichinnen" id="rt" style="grid-template-columns:repeat(${n > 4 ? 3 : 2},1fr)"></div></div>`;
-    let rest = nZiel, busy = false;
+      `<div class="rangelplatz"><div class="rteich" id="rteich"><svg class="rpflanzen" viewBox="0 0 100 100" preserveAspectRatio="none">${pflanzen}</svg>
+        <div class="rblasen"><i></i><i></i><i></i><i></i></div>
+        <div class="rteichinnen" id="rt" style="grid-template-columns:repeat(${n > 4 ? 3 : 2},1fr)"></div></div>
+       <div class="reimer" id="reimer"><div class="reimerfische" id="reimerf"></div><div class="reimerbild">🪣</div><div class="reimerzahl" id="reimerz">0 / ${nZiel}</div></div></div>`;
+    let rest = nZiel, gefangen = 0, busy = false;
+    const inDenEimer = async d => {
+      // Schnur bis zum oberen Teichrand, Fisch zappelt kurz am Haken, dann fliegt er in den Eimer
+      const teich = $("#rteich").getBoundingClientRect(), r = d.getBoundingClientRect();
+      d.style.setProperty("--schnur", `${r.top - teich.top + r.height * 0.4}px`);
+      d.classList.add("done", "haken");
+      await sleep(900);
+      if (t !== G.token) return false;
+      rPlatsch();
+      const e = $("#reimer").getBoundingClientRect(), r2 = d.getBoundingClientRect();
+      d.style.setProperty("--fx", `${e.left + e.width / 2 - (r2.left + r2.width / 2)}px`);
+      d.style.setProperty("--fy", `${e.top + e.height * 0.3 - (r2.top + r2.height / 2)}px`);
+      d.classList.add("fliegt");
+      await sleep(750);
+      return t === G.token;
+    };
     shuffle(fische).forEach(b => {
       const d = document.createElement("div");
       d.className = "gaze rfisch" + (Math.random() < 0.5 ? " links" : "");
       d.dataset.nosay = "1";
+      d.style.animationDelay = `${(-Math.random() * 4).toFixed(2)}s`;
       const txt = b.ch ? `<text x="78" y="66" font-size="44" font-weight="700" text-anchor="middle" fill="#fff" stroke="rgba(0,0,0,.35)" stroke-width="2" paint-order="stroke" font-family="Andika, sans-serif">${esc(rZeig(b.ch))}</text>` : "";
-      d.innerHTML = `<div class="rschnur"></div>${R_FISCH(rCol(b.f), txt)}`;
+      d.innerHTML = `<div class="rschnur"></div><div class="rkoerper">${b.stiefel ? R_STIEFEL : R_FISCH(rCol(b.f), txt)}</div>`;
       if (d.classList.contains("links") && b.ch) d.querySelector("text").setAttribute("transform", "translate(156 0) scale(-1 1)");
       onSelect(d, async () => {
         if (busy || t !== G.token || d.classList.contains("done")) return;
-        if (b.ziel) {
-          d.classList.add("done", "gefangen");
-          rPlatsch();
+        if (b.stiefel) {                                          // kein Fehler – nur ein Spaß
+          busy = true;
+          const ok = await inDenEimer(d);
+          busy = false; if (!ok) return;
+          d.style.visibility = "hidden";
+          say(R_MSG.angeln.stiefel);
+        } else if (b.ziel) {
+          busy = true;
           if (b.ch) stat(L, true);
-          rest--;
+          const ok = await inDenEimer(d);
+          if (!ok) return;
+          d.style.visibility = "hidden";
+          gefangen++; rest--;
+          const mini = document.createElement("div"); mini.className = "rmini"; mini.innerHTML = R_FISCH(rCol(b.f));
+          mini.style.setProperty("--r", `${(Math.random() * 40 - 20).toFixed(0)}deg`);
+          $("#reimerf").appendChild(mini);
+          $("#reimerz").textContent = `${gefangen} / ${nZiel}`;
+          const eimer = $("#reimer"); eimer.classList.remove("hops"); void eimer.offsetWidth; eimer.classList.add("hops");
+          SFX.select();
           if (rest <= 0) {
-            busy = true;
-            await sleep(1100);
+            await sleep(400);
             if (t !== G.token) return;
+            SFX.success();
             await say(`${pick(PRAISE)} ${R_MSG.angeln.alle}`);
             if (t === G.token) resolve(true);
-          }
+          } else busy = false;
         } else {
           G.errors++; SFX.wrong();
           d.classList.add("wrong"); setTimeout(() => d.classList.remove("wrong"), 500);

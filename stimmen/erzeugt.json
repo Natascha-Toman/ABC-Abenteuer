@@ -37974,11 +37974,6 @@
 "text_orig": "Die passt nicht in den Bauch.",
 "modell": "eleven_v4"
 },
-"satz/6b87d376eb": {
-"text": "Du hast alle Fische geangelt!",
-"text_orig": "Du hast alle Fische geangelt!",
-"modell": "eleven_v4"
-},
 "satz/3c6b2371e3": {
 "text": "Fische angeln",
 "text_orig": "Fische angeln",
@@ -38007,6 +38002,16 @@
 "satz/6e32c9ba5b": {
 "text": "Angle alle Fische mit dem Buchstaben",
 "text_orig": "Angle alle Fische mit dem Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/36d73d90b0": {
+"text": "Du hast alle gesuchten Fische geangelt!",
+"text_orig": "Du hast alle gesuchten Fische geangelt!",
+"modell": "eleven_v4"
+},
+"satz/d9df4d0fcb": {
+"text": "Hoppla, ein alter Stiefel!",
+"text_orig": "Hoppla, ein alter Stiefel!",
 "modell": "eleven_v4"
 }
 }
