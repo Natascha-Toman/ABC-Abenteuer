@@ -239,7 +239,7 @@ function sanitizeSettings(o) {
   num("rate", 0.5, 1.3); num("volume", 10, 100, true); num("unlockRounds", 1, 5, true);
   oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
-  oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi", "reise"]); num("lautStufe", 1, 5, true); oneOf("lautLaenge", ["auto", "3", "4", "5", "6"]);
+  oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi", "reise"]); num("lautStufe", 1, 5, true); oneOf("lautLaenge", ["auto", "3", "4", "5", "6", "7"]);
   ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm", "knopfUnten"]
     .forEach(k => { o[k] = typeof o[k] === "boolean" ? o[k] : DEFAULTS[k]; });
   o.voice = typeof o.voice === "string" ? o.voice.slice(0, 200) : "";
@@ -433,7 +433,7 @@ const LV = {
                   { n: 4, colors: 10, readAloud: false, similar: true, modes: ["mix", "mix", "paint", "word", "pick"] }],
 };
 Object.assign(LV, typeof PROFI_LV === "object" ? PROFI_LV : {});
-Object.assign(LV, typeof R_LV === "object" ? R_LV : {});              // Entdeckungsreise, Laut für Laut, Ja oder Nein? (reise.js)      // Lese-Profi (profi.js)
+Object.assign(LV, typeof R_LV === "object" ? R_LV : {});              // Entdeckungsreise, Buchstabensuppe, Ja oder Nein? (reise.js)      // Lese-Profi (profi.js)
 const LEVEL_TEXT = ["", "leicht", "mittel", "schwer"];
 function maxLevel(id) {
   if (id === "p_raetsel") {                              // Sticker-Rätsel: die Stufen hängen an der Zahl der gesammelten Sticker
@@ -580,6 +580,7 @@ function say(text, kind = "talk", rateF = 1, opts = {}) {
       for (const p of parts) {
         if (Speech.seq !== my) break;
         if (p.pause) { await sleep(p.pause); continue; }
+        if (p.fn) { p.fn(); continue; }                     // z. B. Buchstaben markieren, während sie gesagt werden
         if (p.clip) {
           const ok = await playClip(p.clip);
           if (!ok && Speech.seq === my) await sayTTS(p.text, rateF, {}, my);   // Datei fehlt -> Windows-Stimme
@@ -3035,7 +3036,7 @@ function bindSettings() {
 
   sel("#setRound", "round", true); sel("#setCase", "letterCase", false); sel("#setBalloonSpeed", "balloonSpeed", true);
   sel("#setLautStufe", "lautStufe", true); sel("#setLautLaenge", "lautLaenge", false);
-  $("#btnLautReset").onclick = () => { save("lautStand", { len: 3, ok: 0 }); toast("Laut für Laut beginnt wieder mit 3 Buchstaben."); };
+  $("#btnLautReset").onclick = () => { save("lautStand", { len: 3, ok: 0 }); toast("Die Buchstabensuppe beginnt wieder mit 3 Buchstaben."); };
   sel("#setTalkKb", "talkKb", false); sel("#setKbSpeak", "kbSpeak", false); sel("#setLetterVoice", "letterVoice", false); sel("#setLookColor", "lookColor", false); sel("#setDiktatMax", "diktatMax", true);
   $("#btnLearnReset").onclick = () => { if (confirm("Alle gelernten Wörter der Mitteil-Tafel vergessen?")) { Learn.w = {}; Learn.b = {}; save("talklearn", Learn); toast("Gelernte Wörter gelöscht"); } };
   const mn = $("#setManualNext");

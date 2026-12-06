@@ -6,12 +6,16 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 5.0 – 06.12.2026
 
 **Verbessert**
-- Laut für Laut ist jetzt eine **Buchstabensuppe**: Emil sagt das Wort und dann Laut für Laut, das Kind fischt den
-  passenden Buchstaben aus der Suppe (Stufe 1 nur die Laute des Wortes, Stufe 2 mit falschen Buchstaben, Stufe 3
-  Tastatur – umschaltbar zwischen ABC und QWERTZ). Gewählte Buchstaben bleiben in der Suppe. Am Ende erst das Lob,
-  dann die Lösung (alle Laute und das ganze Wort). Der Rabe ist entfernt (kein passendes Bild).
+- „Laut für Laut“ heißt jetzt **Buchstabensuppe** (eigenes Suppen-Symbol): Emil sagt das Wort, „Hol die Buchstaben
+  aus der Suppe! Ich sage dir die Buchstaben nacheinander. Hör gut zu!“ und dann Laut für Laut. Die Buchstaben
+  schwimmen ohne Hintergrund und ohne Wackeln in einer Brühe; ein richtiger wird mit Wassergeräusch herausgehoben,
+  danach kurze Pause und das nächste Kästchen hüpft. Stufe 1 nur die Laute des Wortes, Stufe 2 mit falschen
+  Buchstaben, Stufe 3 Tastatur (ABC oder QWERTZ). Gewählte Buchstaben bleiben in der Suppe. Am Ende erst das Lob,
+  dann die Lösung – die gesagten Buchstaben leuchten dabei mit.
+- Buchstabensuppe: 71 neue Wörter (z. B. Bär, Käse, Komet, Geige, Jacke, Panda, Kaktus, Roboter), Wortlänge jetzt
+  bis 7; der Rabe hat ein eigenes Bild.
 - Ja oder Nein?: immer mit „ein / eine“; Emil begründet die Antwort („Genau! Denn ein Elefant ist groß.“).
-- Menü im ABC-Abenteuer: Silben klatschen und Silben-Puzzle stehen vor Laut für Laut, Ja oder Nein? und Wörter
+- Menü im ABC-Abenteuer: Silben klatschen und Silben-Puzzle stehen vor Buchstabensuppe, Ja oder Nein? und Wörter
   schreiben.
 
 ## 4.9 – 05.12.2026

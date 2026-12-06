@@ -32,6 +32,25 @@ const R_BALLON = (col, txt = "") => `<svg viewBox="0 0 100 132" width="100%" hei
   <path d="M39 96 L42 111 M61 96 L58 111" stroke="#6b4b2a" stroke-width="2.4"/>
   <rect x="37" y="110" width="26" height="17" rx="3" fill="#a0522d"/><path d="M37 116 H63" stroke="#7a3d1e" stroke-width="2"/>${txt}</svg>`;
 const R_ICON_HEISS = R_BALLON("#ef6f6c").replace('width="100%" height="100%"', 'width="0.8em" height="1.05em"');
+// Buchstabensuppe: Schüssel mit Brühe, Buchstaben-Nudeln und Löffel
+const R_ICON_SUPPE = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><path d="M88 34 L112 6" stroke="#9aa3b5" stroke-width="7" stroke-linecap="round"/><ellipse cx="113" cy="6" rx="7" ry="5" fill="#9aa3b5"/><path d="M4 38 Q60 50 116 38 Q112 92 60 94 Q8 92 4 38 Z" fill="#4d96ff"/><path d="M14 74 Q60 86 106 74" stroke="#fff" stroke-width="4" fill="none" opacity=".55"/><ellipse cx="60" cy="38" rx="56" ry="16" fill="#3b7fe0"/><ellipse cx="60" cy="39" rx="50" ry="12.5" fill="#f2a23c"/>` +
+  [["A", 34, 46, -10], ["b", 60, 44, 6], ["c", 84, 47, -4]].map(([b, x, y, r]) => `<text x="${x}" y="${y}" font-size="21" font-weight="700" text-anchor="middle" fill="#fff6d6" stroke="#8a5a14" stroke-width="1.6" paint-order="stroke" transform="rotate(${r} ${x} ${y})" font-family="Andika, sans-serif">${b}</text>`).join("") + `</svg>`;
+// Rabe (eigenes Bild – das Noto-Bild war nicht gut als Rabe zu erkennen)
+const R_BILD_RABE = `<svg viewBox="0 4 120 112" width="1.18em" height="1.1em" style="vertical-align:-0.18em">
+  <path d="M6 101 Q60 95 114 103" stroke="#8d5524" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M40 72 L6 90 L10 97 L19 93 L16 101 L28 96 L48 84 Z" fill="#1d2130"/>
+  <ellipse cx="58" cy="66" rx="31" ry="22" transform="rotate(-20 58 66)" fill="#2c3245"/>
+  <path d="M60 40 Q70 30 80 30 L84 52 Q72 54 62 52 Z" fill="#2c3245"/>
+  <circle cx="81" cy="38" r="17" fill="#2c3245"/>
+  <path d="M33 66 Q44 44 72 52 Q72 74 50 85 Q40 80 33 66 Z" fill="#1b1e2a"/>
+  <path d="M42 72 Q54 64 66 58 M47 79 Q57 72 67 66" stroke="#46506a" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M70 29 Q78 23 88 25" stroke="#6a7896" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <path d="M95 31 Q110 33 118 43 Q106 47 95 47 Z" fill="#4d5466"/>
+  <path d="M96 40 Q106 41 116 43" stroke="#2c3245" stroke-width="1.6" fill="none"/>
+  <circle cx="87" cy="35" r="5.5" fill="#fff"/><circle cx="88.2" cy="35.4" r="3.3" fill="#111"/><circle cx="89.3" cy="34.2" r="1.2" fill="#fff"/>
+  <path d="M54 85 L53 99 M65 83 L65 99" stroke="#4d5466" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M47 100 L59 100 M59 99 L71 100" stroke="#4d5466" stroke-width="3.2" stroke-linecap="round"/>
+</svg>`;
 const R_ICON_JN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="30" y="70" font-size="58" text-anchor="middle">👍</text><text x="90" y="70" font-size="58" text-anchor="middle">👎</text></svg>`;
 
 // Spiele der Entdeckungsreise (dazu kommen in app.js „Buchstaben entdecken“, „Farben malen“ und „Meine Sticker“)
@@ -45,7 +64,7 @@ const R_SPIELE = [
 ];
 // neue Spiele im ABC-Abenteuer
 const R_ABC_SPIELE = {
-  laut: { id: "laut", ico: "🔡", name: "Laut für Laut" },
+  laut: { id: "laut", ico: R_ICON_SUPPE, name: "Buchstabensuppe", zeige: "Buchstaben&shy;suppe" },
   jn:   { id: "jn", ico: R_ICON_JN, name: "Ja oder Nein?" },
 };
 
@@ -61,7 +80,7 @@ const R_LV = {
   // Buchstaben finden: im Feld alle gleichen Buchstaben suchen
   r_finden: [null, { n: 6, z: 2 }, { n: 9, z: 3 }, { n: 12, z: 4, gemischt: true }],
   r_malen:  [null, { set: 1 }, { set: 2 }, { set: 3 }],
-  // Laut für Laut: Emil sagt die Laute einzeln, das Kind findet die Buchstaben – Stufe 1 Buchstabensuppe nur mit den
+  // Buchstabensuppe: Emil sagt die Laute einzeln, das Kind findet die Buchstaben – Stufe 1 Buchstabensuppe nur mit den
   // Lauten des Wortes, Stufe 2 Suppe mit falschen Buchstaben, Stufe 3 Tastatur (ABC oder QWERTZ)
   laut:     [null, { art: "suppe" }, { art: "salat" }, { art: "tasten" }],
   // Ja oder Nein?: Stufe 1 Bild + kurzer Satz, Stufe 2 kurze Sätze, Stufe 3 längere Sätze
@@ -79,8 +98,8 @@ const R_MSG = {
   heiss: { alle: "Schau die Heißluftballone an. Dann fliegen sie los!", weg: "Alle Heißluftballone sind losgeflogen!" },
   finden: { alle: "Du hast alle gefunden!" },
   malen: { tipp: "Fang beim grünen Punkt an und fahr mit den Augen den Weg entlang.", weiter: "Mal weiter!" },
-  laut: { suppe: "Fisch die Laute aus der Suppe!", tasten: "Schreib die Laute, die du hörst.", hoer: "Hör noch einmal:",
-    brauchen: "Wir brauchen jetzt" },
+  laut: { suppe: "Hol die Buchstaben aus der Suppe!", tasten: "Schreib die Buchstaben, die du hörst.",
+    ansage: "Ich sage dir die Buchstaben nacheinander. Hör gut zu!", hoer: "Hör noch einmal:", brauchen: "Wir brauchen jetzt" },
   jn: { frage: "Stimmt das?", lies: "Lies den Satz. Stimmt das?", nochmal: "Lies den Satz noch einmal genau." },
 };
 
@@ -151,31 +170,42 @@ const R_MAL_FARBEN = ["#ef6f6c", "#4d96ff", "#3cb371", "#ff9f43", "#9b72cf", "#f
 const rMalSatz = (k, sprechen) => R_MAL[k].s.replace(/#/g, sprechen ? k.toUpperCase() : k);
 const rMalAuftrag = (k, sprechen) => k === k.toLowerCase() ? `Mal das kleine ${sprechen ? k.toUpperCase() : k} an!` : `Mal den Buchstaben ${k} an!`;
 
-// ---- Laut für Laut: Wörter (Wort, Bild). Schwierigkeit wird aus dem Wort bestimmt (rLautKat). ----
+// ---- Buchstabensuppe: Wörter (Wort, Bild). Schwierigkeit wird aus dem Wort bestimmt (rLautKat). ----
 const R_LAUT_LISTE = [
   // lautgetreu, ohne Mitlaut-Verbindungen
   ["Oma", "👵"], ["Opa", "👴"], ["Uno", "🃏"], ["Hut", "👒"], ["Bus", "🚌"], ["rot", "🔴"], ["Tor", "🥅"], ["Ufo", "🛸"], ["Wal", "🐋"],
-  ["Kino", "🎬"], ["Note", "🎵"], ["Sofa", "🛋️"], ["Hose", "👖"], ["Rose", "🌹"], ["Nase", "👃"], ["Dose", "🥫"],
+  ["Kino", "🎬"], ["Note", "🎵"], ["Rabe", R_BILD_RABE], ["Sofa", "🛋️"], ["Hose", "👖"], ["Rose", "🌹"], ["Nase", "👃"], ["Dose", "🥫"],
   ["Lupe", "🔍"], ["Igel", "🦔"], ["Esel", "🫏"], ["Mama", "👩"], ["Papa", "👨"], ["Lama", "🦙"], ["Dino", "🦕"], ["Kanu", "🛶"],
   ["Puma", "🐆"], ["Limo", "🥤"], ["Hase", "🐰"], ["Mofa", "🛵"], ["Säge", "🪚"], ["Löwe", "🦁"],
   ["Gabel", "🍴"], ["Nudel", "🍝"], ["Pudel", "🐩"], ["Kamel", "🐫"], ["Salat", "🥗"], ["Tiger", "🐯"], ["Pilot", "🧑‍✈️"],
   ["Pirat", "🏴‍☠️"], ["Biber", "🦫"], ["Radio", "📻"], ["Koala", "🐨"], ["Paket", "📦"], ["Nebel", "🌫️"], ["Kabel", "🔌"],
   ["Tomate", "🍅"], ["Banane", "🍌"], ["Melone", "🍈"], ["Rakete", "🚀"], ["Kamera", "📷"], ["Ananas", "🍍"], ["Telefon", "☎️"],
+  ["Bär", "🐻"], ["Tür", "🚪"], ["Kiwi", "🥝"], ["Kuli", "🖊️"], ["Käse", "🧀"], ["Jojo", "🪀"], ["Besen", "🧹"], ["Regen", "🌧️"],
+  ["Komet", "☄️"], ["Käfer", "🪲"], ["Küken", "🐤"], ["Kokos", "🥥"], ["Lineal", "📏"], ["Roboter", "🤖"],
   // au, ei, eu
   ["Eis", "🍦"], ["Maus", "🐭"], ["Haus", "🏠"], ["Baum", "🌳"], ["Auto", "🚗"], ["Auge", "👁️"], ["Eule", "🦉"], ["Bein", "🦵"],
   ["Reis", "🍚"], ["Seife", "🧼"], ["Feuer", "🔥"], ["Raupe", "🐛"], ["Taube", "🕊️"], ["Eimer", "🪣"], ["Leiter", "🪜"], ["Daumen", "👍"],
+  ["Seil", "🪢"], ["Geige", "🎻"], ["Bauer", "🧑‍🌾"], ["Ameise", "🐜"], ["Reifen", "🛞"], ["Papagei", "🦜"], ["Polizei", "🚓"],
   // sch, ch, ck
   ["Schaf", "🐑"], ["Fisch", "🐟"], ["Buch", "📖"], ["Koch", "🧑‍🍳"], ["Schal", "🧣"], ["Socke", "🧦"], ["Dusche", "🚿"],
   ["Kuchen", "🎂"], ["Muschel", "🐚"], ["Tasche", "👜"], ["Schere", "✂️"], ["Schule", "🏫"], ["Wecker", "⏰"], ["Rucksack", "🎒"],
+  ["Jacke", "🧥"], ["Mücke", "🦟"],
   // Mitlaut-Verbindungen
   ["Brot", "🍞"], ["Gras", "🌿"], ["Glas", "🥛"], ["Kran", "🏗️"], ["Ente", "🦆"], ["Zelt", "⛺"], ["Pilz", "🍄"], ["Blume", "🌷"],
   ["Stern", "⭐"], ["Wolke", "☁️"], ["Kerze", "🕯️"], ["Gurke", "🥒"], ["Krone", "👑"], ["Lampe", "💡"], ["Ampel", "🚦"], ["Apfel", "🍎"],
   ["Zebra", "🦓"], ["Wurst", "🌭"], ["Torte", "🍰"], ["Frosch", "🐸"], ["Brezel", "🥨"], ["Kirsche", "🍒"], ["Flasche", "🍾"],
   ["Krokodil", "🐊"], ["Fenster", "🪟"], ["Prinz", "🤴"], ["Katze", "🐈"],
+  ["Wolf", "🐺"], ["Herz", "❤️"], ["Salz", "🧂"], ["Wurm", "🪱"], ["Nest", "🪺"], ["Panda", "🐼"], ["Krake", "🐙"], ["Palme", "🌴"],
+  ["Anker", "⚓"], ["Insel", "🏝️"], ["Birne", "🍐"], ["Stift", "✏️"], ["Kaktus", "🌵"], ["Planet", "🪐"], ["Drache", "🐉"], ["Delfin", "🐬"],
+  ["Kürbis", "🎃"], ["Pinsel", "🖌️"], ["Würfel", "🎲"], ["Traube", "🍇"], ["Glocke", "🔔"], ["Schwan", "🦢"], ["Hamster", "🐹"],
+  ["Elefant", "🐘"], ["Traktor", "🚜"], ["Zitrone", "🍋"], ["Paprika", "🫑"], ["Einhorn", "🦄"],
   // alles (doppelte Buchstaben, ie, Dehnungs-h, d/g/b am Ende …)
   ["Kuh", "🐄"], ["Uhr", "⌚"], ["Zug", "🚂"], ["Fee", "🧚"], ["Ball", "⚽"], ["Bett", "🛏️"], ["Zahn", "🦷"], ["Hund", "🐕"],
   ["Kind", "🧒"], ["Mond", "🌙"], ["Schuh", "👟"], ["Sonne", "☀️"], ["Biene", "🐝"], ["Ziege", "🐐"], ["Vogel", "🐦"], ["Puppe", "🪆"],
   ["Tasse", "☕"], ["Teller", "🍽️"], ["Hammer", "🔨"], ["Brille", "👓"], ["Spinne", "🕷️"], ["Schiff", "🚢"],
+  ["Ohr", "👂"], ["Fuß", "🦶"], ["Hand", "✋"], ["Mund", "👄"], ["Ring", "💍"], ["Affe", "🐒"], ["Huhn", "🐔"], ["Taxi", "🚕"],
+  ["Pizza", "🍕"], ["Honig", "🍯"], ["Robbe", "🦭"], ["Pferd", "🐎"], ["Tanne", "🌲"], ["Löffel", "🥄"], ["Messer", "🔪"], ["Roller", "🛴"],
+  ["Butter", "🧈"], ["Karotte", "🥕"], ["Gorilla", "🦍"], ["Zwiebel", "🧅"],
 ];
 // Lautzeichen aus mehreren Buchstaben (werden als ein Stein gelegt)
 const R_GRAPH = ["sch", "äu", "au", "eu", "ei", "ie", "ch", "ck", "qu"];
@@ -307,12 +337,35 @@ const rCol = f => R_FARBE_HEX[f] || "#999";
 // Laut oder Lautzeichen (sch, au …) als Tondatei sprechen
 // (immer als Laut, auch wenn „Buchstaben sprechen als Name“ eingestellt ist – hier geht es ums Hören der Laute)
 function rLautTeil(g) {
-  const k = slugW(g);
+  const k = slugW(g === "ß" ? "s" : g);                 // ß klingt wie s
   return AU_SET.laut.has(k) ? { clip: lautPath(k), text: g } : { tts: g };
 }
 // Buchstabe so, wie er eingestellt ist (groß / klein)
 const rZeig = L => S.letterCase === "lower" ? L.toLowerCase() : L.toUpperCase();
 const rSagTeile = parts => say("…", "talk", 1, { parts });
+// Buchstabe aus der Suppe holen: ein „Blubb“ wie aus dem Wasser gezogen, danach tropft es ab
+function rPlatsch() {
+  if (!S.sfx || S.muted) return;
+  const c = audio(); if (!c) return;
+  const t0 = c.currentTime, v = vol01();
+  const blubb = (t, f1, f2, dur, vol) => {
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = "sine"; o.frequency.setValueAtTime(f1, t0 + t); o.frequency.exponentialRampToValueAtTime(f2, t0 + t + dur);
+    g.gain.setValueAtTime(0.0001, t0 + t); g.gain.exponentialRampToValueAtTime(Math.max(0.0002, vol * v), t0 + t + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + t + dur);
+    o.connect(g); g.connect(c.destination); o.start(t0 + t); o.stop(t0 + t + dur + 0.05);
+  };
+  blubb(0, 240, 900, 0.14, 0.22);
+  // leises Plätschern (gedämpftes Rauschen)
+  const len = Math.floor(c.sampleRate * 0.35), buf = c.createBuffer(1, len, c.sampleRate), d = buf.getChannelData(0);
+  for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2);
+  const src = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
+  f.type = "lowpass"; f.frequency.value = 900; g.gain.value = 0.10 * v;
+  src.buffer = buf; src.connect(f); f.connect(g); g.connect(c.destination); src.start(t0 + 0.04);
+  // zwei kleine Tropfen
+  blubb(0.24, 700, 1500, 0.07, 0.08);
+  blubb(0.36, 850, 1800, 0.06, 0.06);
+}
 
 // ---- 1) Farben zuordnen ----
 function taskRFarbe(t, used) {
@@ -614,30 +667,30 @@ function rMalBuchstabe(t, k, farbe) {
   });
 }
 
-// ---- 7) Laut für Laut (ABC-Abenteuer): ein gehörtes Wort in seine Laute zerlegen ----
+// ---- 7) Buchstabensuppe (ABC-Abenteuer): ein gehörtes Wort in seine Laute zerlegen ----
 function rLautLaenge() {
   const st = S.lautLaenge || "auto";
   if (st !== "auto") return +st;
   const s = load("lautStand", { len: 3, ok: 0 });
-  return Math.min(6, Math.max(3, +s.len || 3));
+  return Math.min(7, Math.max(3, +s.len || 3));
 }
 function rLautMerken(fehlerfrei) {
   if ((S.lautLaenge || "auto") !== "auto") return;
   const s = load("lautStand", { len: 3, ok: 0 });
-  s.len = Math.min(6, Math.max(3, +s.len || 3)); s.ok = +s.ok || 0;
-  if (fehlerfrei) { s.ok++; if (s.ok >= 5 && s.len < 6) { s.len++; s.ok = 0; } }
+  s.len = Math.min(7, Math.max(3, +s.len || 3)); s.ok = +s.ok || 0;
+  if (fehlerfrei) { s.ok++; if (s.ok >= 5 && s.len < 7) { s.len++; s.ok = 0; } }
   else s.ok = Math.max(0, s.ok - 1);
   save("lautStand", s);
 }
 function rLautPool() {
   const stufe = +S.lautStufe || 1, len = rLautLaenge();
   const erlaubt = R_LAUT.filter(x => x.k <= stufe);
-  const lenOk = x => len >= 6 ? x.n >= 6 : x.n === len;
+  const lenOk = x => len >= 7 ? x.n >= 7 : x.n === len;
   let pool = erlaubt.filter(lenOk);
   // die neuen Laute der eingestellten Stufe öfter üben
   const neu = pool.filter(x => x.k === stufe);
   if (neu.length >= 3 && Math.random() < 0.6) pool = neu;
-  for (let d = 1; pool.length < 3 && d < 4; d++) pool = erlaubt.filter(x => Math.abs(Math.min(x.n, 6) - len) <= d);
+  for (let d = 1; pool.length < 3 && d < 4; d++) pool = erlaubt.filter(x => Math.abs(Math.min(x.n, 7) - len) <= d);
   return pool.length ? pool : R_LAUT.filter(x => x.k === 1);
 }
 function taskLaut(t, used) {
@@ -651,6 +704,7 @@ function taskLaut(t, used) {
     const zeig = g => S.letterCase === "upper" ? g.toUpperCase() : g.toLowerCase();
     const gleich = (a, b) => a.toLowerCase() === b.toLowerCase();
     const auftrag = tasten ? R_MSG.laut.tasten : R_MSG.laut.suppe;
+    const PAUSE_WEITER = 1100;                           // nach einem richtigen Buchstaben: kurz durchatmen, dann der nächste Laut
     const stage = $("#stage");
     stage.innerHTML = promptHTML(`<div class="bigpic" style="font-size:${u(14)}">${w.e}</div><div class="slots" id="slots"></div>` +
       (tasten ? `<div class="gaze pkbswitch" id="rkbsw" data-nosay="1"></div>` : ""), esc(auftrag)) +
@@ -660,26 +714,43 @@ function taskLaut(t, used) {
     draw();
     // gesprochen: immer der Laut (auch „sch“, „au“), nie die einzelnen Buchstaben davon
     const sagLaut = (vorher = []) => rSagTeile([...vorher, rLautTeil(teile[step])]);
-    const auftragSagen = () => sagLaut([...speechParts(`Hör genau: ${w.w}.`), { pause: 300 }, ...speechParts(auftrag), { pause: 450 }]);
+    const auftragSagen = () => sagLaut([...speechParts(`Hör genau: ${w.w}.`), { pause: 300 }, ...speechParts(auftrag), { pause: 300 },
+      ...speechParts(R_MSG.laut.ansage), { pause: 600 }]);
     G.repeat = () => sagLaut([...speechParts(`Hör genau: ${w.w}.`), { pause: 450 }]);
     let els = [];
     const richtig = async d => {
       els.forEach(e => e.classList.remove("hint"));
       d.classList.remove("hit"); void d.offsetWidth; d.classList.add("hit");
       errs = 0;
-      if (pos >= start[step] + teile[step].length) step++;
+      const neuerLaut = pos >= start[step] + teile[step].length;
+      if (neuerLaut) step++;
+      if (tasten) SFX.select(); else rPlatsch();
       draw();
       if (step >= teile.length) {
         busy = true; G.repeat = null;
         SFX.success();
         // erst loben, dann die Lösung: alle Laute nacheinander und das ganze Wort („r – o – t … rot“)
+        // dabei leuchten die Buchstaben auf, die Emil gerade sagt
+        const slots = [...document.querySelectorAll("#slots .slot")];
+        const zeige = (a, b) => ({ fn: () => slots.forEach((el, i) => el.classList.toggle("zeig", i >= a && i < b)) });
+        await sleep(400);
         const parts = [...speechParts(pick(PRAISE)), { pause: 450 }];
-        teile.forEach((g, i) => { if (i) parts.push({ pause: 300 }); parts.push(rLautTeil(g)); });
-        parts.push({ pause: 500 }, ...speechParts(`${w.w}.`));
+        teile.forEach((g, i) => { if (i) parts.push({ pause: 350 }); parts.push(zeige(start[i], start[i] + g.length), rLautTeil(g)); });
+        parts.push({ pause: 300 }, zeige(-1, -1), { pause: 250 }, zeige(0, buchst.length), ...speechParts(`${w.w}.`), { pause: 400 });
         await rSagTeile(parts);
+        slots.forEach(el => el.classList.remove("zeig"));
         rLautMerken(firstTry);
         if (t === G.token) resolve(true);
-      } else if (pos === start[step]) { SFX.pop(); await sleep(250); if (t === G.token && !busy) sagLaut(); }
+      } else if (neuerLaut) {
+        // kurze Pause, dann leuchtet das nächste Kästchen auf und Emil sagt den nächsten Laut
+        busy = true; stopSpeech();
+        await sleep(PAUSE_WEITER);
+        if (t !== G.token) return;
+        busy = false;
+        const n = document.querySelector("#slots .slot.next");
+        if (n) { n.classList.remove("kommt"); void n.offsetWidth; n.classList.add("kommt"); }
+        sagLaut();
+      }
     };
     const falsch = d => {
       errs++; firstTry = false; G.errors++;
@@ -729,8 +800,7 @@ function taskLaut(t, used) {
         d.className = "gaze rnudel" + (g.length > 1 ? " breit" : "");
         d.dataset.nosay = "1"; d._g = g; d.textContent = zeig(g);
         d.style.setProperty("--y", `calc(${(Math.random() * 4 - 2).toFixed(1)} * var(--u))`);
-        d.style.setProperty("--r", `${(Math.random() * 16 - 8).toFixed(0)}deg`);
-        d.style.animationDelay = `${(-Math.random() * 4).toFixed(2)}s`;
+        d.style.setProperty("--r", `${(Math.random() * 12 - 6).toFixed(0)}deg`);
         onSelect(d, () => waehle(d));
         $("#rsuppe").appendChild(d); return d;
       });

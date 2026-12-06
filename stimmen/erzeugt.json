@@ -36359,11 +36359,6 @@
 "text_orig": "Buchstaben malen",
 "modell": "eleven_v4"
 },
-"satz/b966b7103a": {
-"text": "Laut für Laut",
-"text_orig": "Laut für Laut",
-"modell": "eleven_v4"
-},
 "satz/d0f4439958": {
 "text": "Wir suchen rot.",
 "text_orig": "Wir suchen rot.",
@@ -37324,16 +37319,6 @@
 "text_orig": "Das ist ein Zug.",
 "modell": "eleven_v4"
 },
-"satz/6ffc4e31d3": {
-"text": "Fisch die Laute aus der Suppe!",
-"text_orig": "Fisch die Laute aus der Suppe!",
-"modell": "eleven_v4"
-},
-"satz/b054fb5418": {
-"text": "Schreib die Laute, die du hörst.",
-"text_orig": "Schreib die Laute, die du hörst.",
-"modell": "eleven_v4"
-},
 "satz/d4c657b414": {
 "text": "Schnee ist kalt.",
 "text_orig": "Schnee ist kalt.",
@@ -37807,6 +37792,191 @@
 "satz/273d6c4bd8": {
 "text": "Denn das ist ein Zug.",
 "text_orig": "Denn das ist ein Zug.",
+"modell": "eleven_v4"
+},
+"wort/rabe": {
+"text": "Rabe.",
+"text_orig": "Rabe.",
+"modell": "eleven_v4"
+},
+"wort/kuli": {
+"text": "Kuli.",
+"text_orig": "Kuli.",
+"modell": "eleven_v4"
+},
+"wort/jojo": {
+"text": "Jojo.",
+"text_orig": "Jojo.",
+"modell": "eleven_v4"
+},
+"wort/besen": {
+"text": "Besen.",
+"text_orig": "Besen.",
+"modell": "eleven_v4"
+},
+"wort/regen": {
+"text": "Regen.",
+"text_orig": "Regen.",
+"modell": "eleven_v4"
+},
+"wort/komet": {
+"text": "Komet.",
+"text_orig": "Komet.",
+"modell": "eleven_v4"
+},
+"wort/kueken": {
+"text": "Küken.",
+"text_orig": "Küken.",
+"modell": "eleven_v4"
+},
+"wort/kokos": {
+"text": "Kokos.",
+"text_orig": "Kokos.",
+"modell": "eleven_v4"
+},
+"wort/lineal": {
+"text": "Lineal.",
+"text_orig": "Lineal.",
+"modell": "eleven_v4"
+},
+"wort/seil": {
+"text": "Seil.",
+"text_orig": "Seil.",
+"modell": "eleven_v4"
+},
+"wort/geige": {
+"text": "Geige.",
+"text_orig": "Geige.",
+"modell": "eleven_v4"
+},
+"wort/bauer": {
+"text": "Bauer.",
+"text_orig": "Bauer.",
+"modell": "eleven_v4"
+},
+"wort/reifen": {
+"text": "Reifen.",
+"text_orig": "Reifen.",
+"modell": "eleven_v4"
+},
+"wort/polizei": {
+"text": "Polizei.",
+"text_orig": "Polizei.",
+"modell": "eleven_v4"
+},
+"wort/muecke": {
+"text": "Mücke.",
+"text_orig": "Mücke.",
+"modell": "eleven_v4"
+},
+"wort/salz": {
+"text": "Salz.",
+"text_orig": "Salz.",
+"modell": "eleven_v4"
+},
+"wort/wurm": {
+"text": "Wurm.",
+"text_orig": "Wurm.",
+"modell": "eleven_v4"
+},
+"wort/birne": {
+"text": "Birne.",
+"text_orig": "Birne.",
+"modell": "eleven_v4"
+},
+"wort/stift": {
+"text": "Stift.",
+"text_orig": "Stift.",
+"modell": "eleven_v4"
+},
+"wort/planet": {
+"text": "Planet.",
+"text_orig": "Planet.",
+"modell": "eleven_v4"
+},
+"wort/kuerbis": {
+"text": "Kürbis.",
+"text_orig": "Kürbis.",
+"modell": "eleven_v4"
+},
+"wort/traube": {
+"text": "Traube.",
+"text_orig": "Traube.",
+"modell": "eleven_v4"
+},
+"wort/schwan": {
+"text": "Schwan.",
+"text_orig": "Schwan.",
+"modell": "eleven_v4"
+},
+"wort/hamster": {
+"text": "Hamster.",
+"text_orig": "Hamster.",
+"modell": "eleven_v4"
+},
+"wort/paprika": {
+"text": "Paprika.",
+"text_orig": "Paprika.",
+"modell": "eleven_v4"
+},
+"wort/mund": {
+"text": "Mund.",
+"text_orig": "Mund.",
+"modell": "eleven_v4"
+},
+"wort/honig": {
+"text": "Honig.",
+"text_orig": "Honig.",
+"modell": "eleven_v4"
+},
+"wort/robbe": {
+"text": "Robbe.",
+"text_orig": "Robbe.",
+"modell": "eleven_v4"
+},
+"wort/tanne": {
+"text": "Tanne.",
+"text_orig": "Tanne.",
+"modell": "eleven_v4"
+},
+"wort/messer": {
+"text": "Messer.",
+"text_orig": "Messer.",
+"modell": "eleven_v4"
+},
+"wort/butter": {
+"text": "Butter.",
+"text_orig": "Butter.",
+"modell": "eleven_v4"
+},
+"wort/karotte": {
+"text": "Karotte.",
+"text_orig": "Karotte.",
+"modell": "eleven_v4"
+},
+"wort/zwiebel": {
+"text": "Zwiebel.",
+"text_orig": "Zwiebel.",
+"modell": "eleven_v4"
+},
+"satz/34ad28f652": {
+"text": "Hol die Buchstaben aus der Suppe!",
+"text_orig": "Hol die Buchstaben aus der Suppe!",
+"modell": "eleven_v4"
+},
+"satz/12ffc97595": {
+"text": "Schreib die Buchstaben, die du hörst.",
+"text_orig": "Schreib die Buchstaben, die du hörst.",
+"modell": "eleven_v4"
+},
+"satz/0646cbaab4": {
+"text": "Ich sage dir die Buchstaben nacheinander.",
+"text_orig": "Ich sage dir die Buchstaben nacheinander.",
+"modell": "eleven_v4"
+},
+"satz/ba510bb384": {
+"text": "Buchstabensuppe",
+"text_orig": "Buchstabensuppe",
 "modell": "eleven_v4"
 }
 }

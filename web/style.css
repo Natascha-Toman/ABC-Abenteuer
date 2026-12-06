@@ -916,17 +916,45 @@ body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0
 .opt.rjn.ja { background: #e2f6e7; }
 .opt.rjn.nein { background: #ffe6e4; }
 .rjnsatz { max-width: calc(70 * var(--w)); }
-/* Laut für Laut: Buchstabensuppe */
-.rsuppe { flex: 2.4; min-height: 0; width: calc(80 * var(--w)); display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  border-radius: 48% 48% 50% 50% / 34% 34% 66% 66%; border: calc(1.2 * var(--u)) solid #c96f1e;
-  background: radial-gradient(ellipse at 50% 32%, #ffe3a8 0%, #f9bb62 50%, #e2892d 100%);
-  box-shadow: inset 0 calc(2 * var(--u)) 0 rgba(255,255,255,.35), 0 calc(1 * var(--u)) 0 rgba(0,0,0,.15); }
-.rsuppeinnen { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: calc(1.5 * var(--u)) calc(2.5 * var(--w)); padding: calc(2 * var(--u)) calc(7 * var(--w)); max-height: 100%; }
-.gaze.rnudel { width: calc(15 * var(--u)); height: calc(15 * var(--u)); border-radius: 50%; background: #fffbe8; border-color: #e9c98a; font-size: calc(9 * var(--u)); font-weight: 700;
-  transform: translateY(var(--y)) rotate(var(--r)); animation: rsuppe 4s ease-in-out infinite; }
-.gaze.rnudel.breit { width: calc(21 * var(--u)); border-radius: 44%; font-size: calc(7.5 * var(--u)); }
-.gaze.rnudel.hit { animation: jump .5s; }
-@keyframes rsuppe { 0%,100% { transform: translateY(var(--y)) rotate(var(--r)); } 50% { transform: translateY(calc(var(--y) - 1 * var(--u))) rotate(calc(var(--r) * -1)); } }
+/* Buchstabensuppe: Teller mit Brühe, die Buchstaben-Nudeln schwimmen ohne Hintergrund darin */
+.rsuppe { flex: 2.4; min-height: 0; width: calc(80 * var(--w)); flex-shrink: 0; display: flex; padding: calc(2.2 * var(--u)) calc(2.6 * var(--w));
+  border-radius: 50%; background: radial-gradient(ellipse at 50% 45%, #ffffff 70%, #dfe7f2 100%);
+  border: calc(0.9 * var(--u)) solid #8fb0dc; box-shadow: 0 calc(1.2 * var(--u)) 0 rgba(0,0,0,.14); }
+.rsuppeinnen { flex: 1; min-height: 0; border-radius: 50%; display: flex; flex-wrap: wrap; justify-content: center; align-content: center;
+  gap: calc(1 * var(--u)) calc(2.5 * var(--w)); padding: calc(2 * var(--u)) calc(8 * var(--w));
+  background:
+    radial-gradient(circle at 18% 38%, rgba(255,255,255,.55) 0 calc(.7 * var(--u)), transparent calc(.9 * var(--u))),
+    radial-gradient(circle at 80% 62%, rgba(255,255,255,.5) 0 calc(.9 * var(--u)), transparent calc(1.1 * var(--u))),
+    radial-gradient(circle at 30% 76%, rgba(255,255,255,.45) 0 calc(.5 * var(--u)), transparent calc(.7 * var(--u))),
+    radial-gradient(circle at 70% 24%, rgba(255,255,255,.45) 0 calc(.6 * var(--u)), transparent calc(.8 * var(--u))),
+    radial-gradient(circle at 12% 58%, #5a9e3a 0 calc(.45 * var(--u)), transparent calc(.6 * var(--u))),
+    radial-gradient(circle at 88% 40%, #5a9e3a 0 calc(.45 * var(--u)), transparent calc(.6 * var(--u))),
+    radial-gradient(circle at 50% 88%, #5a9e3a 0 calc(.4 * var(--u)), transparent calc(.55 * var(--u))),
+    radial-gradient(ellipse at 40% 30%, rgba(255,255,255,.35) 0%, transparent 35%),
+    radial-gradient(ellipse at 50% 50%, #f4b552 0%, #e8952f 60%, #cf7419 100%);
+  box-shadow: inset 0 calc(1.6 * var(--u)) calc(2 * var(--u)) rgba(110,50,0,.45); }
+.gaze.rnudel { width: calc(15 * var(--u)); height: calc(15 * var(--u)); border-radius: 50%; overflow: visible;
+  background: transparent; border-color: transparent; box-shadow: none;
+  font-size: calc(11 * var(--u)); font-weight: 700; line-height: 1; color: #fff6d6;
+  -webkit-text-stroke: calc(.55 * var(--u)) #7a4a10; paint-order: stroke fill;
+  text-shadow: 0 calc(.5 * var(--u)) calc(.6 * var(--u)) rgba(90,40,0,.45);
+  transform: translateY(var(--y)) rotate(var(--r)); }
+.gaze.rnudel.breit { width: calc(22 * var(--u)); border-radius: 44%; font-size: calc(9 * var(--u)); }
+.gaze.rnudel.looking { box-shadow: 0 0 0 calc(0.8 * var(--u)) rgba(var(--look),.45); }
+.gaze.rnudel.wrong { background: rgba(255,227,226,.55) !important; }
+.gaze.rnudel.hint { box-shadow: 0 0 0 calc(1 * var(--u)) var(--yellow); }
+/* richtig: der Buchstabe wird aus der Brühe gehoben, das Wasser zieht Kreise */
+.gaze.rnudel.hit { animation: rheben .9s ease-out; }
+.gaze.rnudel::before { content: ""; position: absolute; left: 10%; right: 10%; top: 55%; height: 40%; border-radius: 50%;
+  border: calc(.5 * var(--u)) solid rgba(255,255,255,.8); opacity: 0; pointer-events: none; }
+.gaze.rnudel.hit::before { animation: rkreis .9s ease-out; }
+@keyframes rheben { 0% { transform: translateY(var(--y)) rotate(var(--r)); } 35% { transform: translateY(calc(var(--y) - 4 * var(--u))) rotate(0deg) scale(1.25); }
+  70% { transform: translateY(calc(var(--y) - 3 * var(--u))) rotate(0deg) scale(1.2); } 100% { transform: translateY(var(--y)) rotate(var(--r)); } }
+@keyframes rkreis { 0% { opacity: .9; transform: translateY(calc(3 * var(--u))) scale(.4); } 100% { opacity: 0; transform: translateY(calc(3 * var(--u))) scale(1.6); } }
+/* nächstes Kästchen kündigt den nächsten Buchstaben an; bei der Lösung leuchten die gesagten Buchstaben */
+.slot.next.kommt { animation: rkommt .8s ease-in-out 2; }
+@keyframes rkommt { 0%,100% { transform: translateY(0); } 50% { transform: translateY(calc(-1.5 * var(--u))); border-color: #ffb703; } }
+.slot.zeig { background: #fff1a8; border-radius: calc(1.5 * var(--u)); color: #1b1b2f !important; transform: scale(1.12); transition: transform .15s, background .15s; }
 .rtasten { display: flex; flex-direction: column; gap: calc(1 * var(--u)); }
 .rkrow { display: flex; justify-content: center; gap: calc(1 * var(--w)); }
 .rkrow .rtaste { flex: 0 0 calc(7.6 * var(--w)); }
