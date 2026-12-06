@@ -2202,9 +2202,10 @@ function runBalloon(t) {
     return true;
   }
   // Kreis: Ballon an einem festen Platz des Kreises (Platz k)
-  function spawnKreis(k) {
+  // erzwingen: true = gesuchter Buchstabe, false = anderer, undefined = Zufall (am Anfang mindestens 2 gesuchte)
+  function spawnKreis(k, erzwingen) {
     const ziele = balloons.filter(b => b.alive && b.ch === L).length;
-    const isT = ziele < 2 || Math.random() < 0.4;
+    const isT = erzwingen !== undefined ? erzwingen : ziele < 2 || Math.random() < 0.4;
     const ch = isT ? L : pick(distract);
     const el = document.createElement("div");
     el.className = "gaze balloon kreis";
@@ -2217,6 +2218,18 @@ function runBalloon(t) {
     field.appendChild(el);
     balloons.push(b);
     setzeKreis(b);
+  }
+  // Nach dem Platzen: an derselben Stelle nicht automatisch wieder der gesuchte Buchstabe.
+  // Fehlt dann ein gesuchter Ballon, tauscht ein anderer Ballon (an einer anderen Stelle) seinen Buchstaben.
+  function nachfuellenKreis(k) {
+    const ziele = balloons.filter(b => b.alive && b.ch === L).length;
+    if (ziele > 0) { spawnKreis(k, Math.random() < 0.3); return; }
+    spawnKreis(k, false);
+    const andere = balloons.filter(b => b.alive && b.k !== k && b.ch !== L);
+    if (!andere.length) return;
+    const x = pick(andere);
+    x.alive = false; x.el.classList.add("weg");
+    setTimeout(() => { x.el.remove(); if (t === G.token && !done) spawnKreis(x.k, true); }, 500);
   }
   function setzeKreis(b) {
     const fw_ = field.clientWidth, fh = field.clientHeight;
@@ -2242,7 +2255,7 @@ function runBalloon(t) {
       count++;
       setProgress(count, goal);
       setTimeout(() => b.el.remove(), 400);
-      if (kreis && count < goal) setTimeout(() => { if (t === G.token && !done) spawnKreis(b.k); }, 1300);
+      if (kreis && count < goal) setTimeout(() => { if (t === G.token && !done) nachfuellenKreis(b.k); }, 1300);
       if (count >= goal) {
         done = true;
         setTimeout(() => { if (t === G.token) finishRound(t); }, 800);

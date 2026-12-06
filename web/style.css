@@ -160,7 +160,8 @@ img.emo[src$="/2b50.svg"] { filter: drop-shadow(0 .05em .045em rgba(0,0,0,.35));
 .adminbtn.setbtn img.emo { filter: grayscale(1); opacity: .55; }
 .adminbtn.setbtn .lbl { font-size: calc(1.9 * var(--u)); opacity: .8; }
 /* ⚙ im Spiel: klein rechts unten (bei „Knopfleiste unten“ rechts oben), nur für Erwachsene mit der Maus */
-.adminbtn.spieleinst { position: absolute; right: calc(1.2 * var(--w)); bottom: calc(.6 * var(--u)); z-index: 5; opacity: .75; }
+.adminbtn.spieleinst { position: absolute; right: calc(.8 * var(--w)); bottom: calc(.4 * var(--u)); z-index: 5; opacity: .3; font-size: calc(2.2 * var(--u)); padding: calc(.3 * var(--u)); }
+.adminbtn.spieleinst:hover { opacity: .9; }
 body.unten .adminbtn.spieleinst { bottom: auto; top: calc(.6 * var(--u)); }
 body:not(.unten) #game.miteinst .gaze.okbtn, body:not(.unten) #game.miteinst .gaze.nextbtn { bottom: calc(7 * var(--u)); }
 #settings .springziel { animation: rspring 1.3s ease-in-out 2; border-radius: calc(1 * var(--u)); }
@@ -229,6 +230,10 @@ body:not(.unten) #game.miteinst .gaze.okbtn, body:not(.unten) #game.miteinst .ga
   border: none; box-shadow: inset calc(-1.5 * var(--u)) calc(-2 * var(--u)) 0 rgba(0,0,0,.12); text-shadow: 0 calc(.4 * var(--u)) 0 rgba(0,0,0,.2); overflow: visible; }
 .balloon::before { content: ""; position: absolute; bottom: calc(-6 * var(--u)); left: 50%; width: calc(.3 * var(--u)); height: calc(6 * var(--u)); background: #888; }
 .balloon.popped { animation: popout .35s forwards; }
+.balloon.kreis { animation: pop-in .5s; }
+.balloon.kreis.popped { animation: popout .35s forwards; }
+.balloon.kreis.wrong { animation: shake .5s; }
+.balloon.kreis.weg { animation: none; transition: opacity .45s; opacity: 0; pointer-events: none; }
 .balloon.kreis { width: calc(18 * var(--u)); height: calc(22 * var(--u)); font-size: calc(12.5 * var(--u)); }   /* Ballon-Jagd „im Kreis“ */
 @keyframes popout { to { transform: scale(1.8); opacity: 0; } }
 
@@ -996,11 +1001,21 @@ body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0
 .gaze.rfisch.fliegt { transition: transform .7s ease-in, opacity .7s ease-in; transform: translate(var(--fx), var(--fy)) scale(.3) rotate(-30deg); opacity: .2; }
 .gaze.rfisch.fliegt .rschnur { opacity: 0; }
 .rfischvorlage { height: calc(14 * var(--u)); aspect-ratio: 150 / 96; }
-.reimer { flex: 0 0 calc(14 * var(--w)); display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: calc(2 * var(--u)); position: relative; }
+.reimer { flex: 0 0 calc(14 * var(--w)); display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: calc(6 * var(--u)); position: relative; }
 .reimerbild { font-size: calc(17 * var(--u)); line-height: 1; position: relative; z-index: 2; }
 .reimerfische { position: relative; height: calc(10 * var(--u)); width: 100%; display: flex; flex-wrap: wrap-reverse; justify-content: center; align-content: flex-start; margin-bottom: calc(-3.5 * var(--u)); z-index: 3; }
 .rmini { height: calc(6 * var(--u)); aspect-ratio: 150 / 96; transform: rotate(var(--r)); margin: 0 calc(-.6 * var(--w)); animation: pop-in .3s; }
 .reimerzahl { font-size: calc(4.5 * var(--u)); font-weight: 700; color: var(--ink); }
+body.dark .reimerzahl { color: #fff; }
+/* Seesterne und Seepferdchen: nur zum Anschauen (schaukeln sanft) */
+.rdeko { position: absolute; pointer-events: none; z-index: 0; animation: rschaukeln 5s ease-in-out infinite; }
+.rdeko svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.rdeko.pferd, .rdeko.pferd2 { aspect-ratio: 64 / 110; }
+.rdeko.stern, .rdeko.stern2 { aspect-ratio: 1; }
+.rdeko.stern { width: calc(11 * var(--u)); left: 3%; bottom: 4%; animation: none; transform: rotate(-12deg); }
+.rdeko.stern2 { width: calc(8 * var(--u)); right: 26%; bottom: 3%; animation: none; transform: rotate(20deg); }
+.rdeko.pferd { height: calc(20 * var(--u)); right: 1.5%; top: 26%; }
+.rdeko.pferd2 { height: calc(15 * var(--u)); left: 45%; top: 6%; animation-delay: -2s; transform: scaleX(-1); }
 .reimer.hops { animation: jump .5s; }
 /* Formen: das hungrige Monster links, das Futter rechts */
 .rmonsterspiel { flex: 1; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; gap: calc(6 * var(--w)); }

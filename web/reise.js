@@ -519,8 +519,24 @@ function taskRGleich(t, used) {
 }
 
 // ---- 4) Fische angeln: Fische schaukeln leicht im Teich; der richtige zappelt am Haken und landet im Eimer ----
-const R_STIEFEL = `<svg viewBox="0 0 150 96" width="100%" height="100%"><path d="M52 6 L92 6 L90 58 Q122 60 134 74 Q140 88 124 90 L44 90 Q34 90 36 78 Z" fill="#7a5230" stroke="#4e3218" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M50 18 L92 18" stroke="#4e3218" stroke-width="4"/><path d="M40 82 L134 82" stroke="#3a2410" stroke-width="6"/><circle cx="104" cy="68" r="4" fill="#4e3218"/><circle cx="116" cy="72" r="4" fill="#4e3218"/></svg>`;
+// alter Gummistiefel (Überraschung beim Angeln) – tropft, mit etwas Seegras
+const R_STIEFEL = `<svg viewBox="0 0 150 96" width="100%" height="100%">
+  <path d="M50 4 Q46 4 46 9 L44 66 Q44 74 52 76 L112 80 Q128 82 132 72 Q134 60 118 56 L92 50 L94 9 Q94 4 89 4 Z" fill="#f4b400" stroke="#b07e00" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M44 72 Q44 86 58 86 L120 88 Q136 88 136 78 L136 72 Q130 82 112 80 L52 76 Q44 74 44 66 Z" fill="#5d4037" stroke="#3e2723" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M46 14 L93 14" stroke="#b07e00" stroke-width="5" stroke-linecap="round"/>
+  <path d="M56 22 Q54 44 56 62" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".55"/>
+  <path d="M60 84 L60 88 M76 85 L76 88 M92 86 L92 88 M108 86 L108 88" stroke="#3e2723" stroke-width="3"/>
+  <path d="M88 6 Q100 -2 104 12 Q98 20 104 30" fill="none" stroke="#2e8b57" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M70 90 q3 6 0 8 q-3 -2 0 -8 Z M122 90 q3 5 0 7 q-3 -2 0 -7 Z" fill="#8fd3f4"/>
+</svg>`;
+// Deko im Teich: Seestern und Seepferdchen (nur zum Anschauen)
+const R_SEESTERN = `<svg viewBox="0 0 100 100"><path d="M50 4 Q56 30 62 36 Q88 34 96 38 Q78 52 72 60 Q82 86 80 94 Q62 78 50 74 Q38 78 20 94 Q18 86 28 60 Q22 52 4 38 Q12 34 38 36 Q44 30 50 4 Z" fill="#ff8a65" stroke="#e5603a" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#ffd2c2"><circle cx="50" cy="24" r="3"/><circle cx="50" cy="52" r="4"/><circle cx="76" cy="44" r="3"/><circle cx="24" cy="44" r="3"/><circle cx="66" cy="74" r="3"/><circle cx="34" cy="74" r="3"/></g></svg>`;
+const R_SEEPFERD = `<svg viewBox="0 0 64 110"><path d="M30 8 Q44 4 48 16 L62 18 Q64 26 56 27 L46 28 Q48 42 40 52 Q32 62 38 74 Q42 88 32 98 Q22 104 18 94 Q16 86 24 86 Q30 86 28 80 Q30 72 24 64 Q14 52 20 38 Q14 30 18 18 Q22 9 30 8 Z" fill="#ffb74d" stroke="#e08a1e" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 40 Q8 44 12 56 Q18 52 22 50" fill="#ffd180" stroke="#e08a1e" stroke-width="2.5"/>
+  <path d="M30 36 L40 38 M28 46 L38 48 M28 56 L36 60" stroke="#e08a1e" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="38" cy="17" r="4" fill="#fff"/><circle cx="39" cy="17" r="2.2" fill="#1b1b2f"/>
+  <path d="M28 8 L24 0 L32 6 L34 -1 L36 7" fill="#ffb74d" stroke="#e08a1e" stroke-width="2" stroke-linejoin="round"/></svg>`;
 function taskRAngeln(t, used) {
   return new Promise(resolve => {
     const c = G.cfg, n = c.n;
@@ -534,7 +550,10 @@ function taskRAngeln(t, used) {
       L = nextLetter(used); ansage = `Angle alle Fische mit dem Buchstaben ${L}!`;
       farben = shuffle(alleF.slice()).slice(0, c.farben || 2);      // Stufe 3: wenige Farben, damit der Buchstabe zählt
     }
-    const nZiel = c.art === "farbe" && c.farben === 2 ? 2 : 2 + rnd(2);
+    // Anzahl der gesuchten Fische wechselt jedes Mal (Stufe 1: 1–3, sonst 1–4; nie zweimal gleich hintereinander)
+    const platz = n - (c.stiefel ? 1 : 0);
+    const moeglich = [1, 2, 3, 4].filter(x => x <= Math.min(platz - 1, n > 4 ? 4 : 3) && x !== G.angelZuletzt);
+    const nZiel = pick(moeglich); G.angelZuletzt = nZiel;
     const andereL = L ? distractLetters(L, 3) : [];
     const fische = Array.from({ length: n }, (_, i) => {
       const ziel = i < nZiel;
@@ -549,6 +568,7 @@ function taskRAngeln(t, used) {
     stage.innerHTML = promptHTML(vorlage, esc(ansage)) +
       `<div class="rangelplatz"><div class="rteich" id="rteich"><svg class="rpflanzen" viewBox="0 0 100 100" preserveAspectRatio="none">${pflanzen}</svg>
         <div class="rblasen"><i></i><i></i><i></i><i></i></div>
+        <div class="rdeko stern">${R_SEESTERN}</div><div class="rdeko stern2">${R_SEESTERN}</div><div class="rdeko pferd">${R_SEEPFERD}</div>${n > 4 ? "" : `<div class="rdeko pferd2">${R_SEEPFERD}</div>`}
         <div class="rteichinnen" id="rt" style="grid-template-columns:repeat(${n > 4 ? 3 : 2},1fr)"></div></div>
        <div class="reimer" id="reimer"><div class="reimerfische" id="reimerf"></div><div class="reimerbild">🪣</div><div class="reimerzahl" id="reimerz">0 / ${nZiel}</div></div></div>`;
     let rest = nZiel, gefangen = 0, busy = false;

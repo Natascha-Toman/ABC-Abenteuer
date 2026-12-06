@@ -30,6 +30,10 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   herausgezogen.
 - Fische angeln spannender: Fische schaukeln leicht, zappeln am Haken und landen im Eimer (mit Zähler); in Stufe 2
   und 3 ein alter Stiefel als Überraschung; Stufe 3 nur zwei Fischfarben. „Du hast alle gesuchten Fische geangelt!“
+- Fische angeln: Anzahl der gesuchten Fische wechselt jedes Mal, schönerer Gummistiefel, Seesterne und Seepferdchen,
+  Eimer höher (Zahl im Dunkelmodus gut lesbar). ⚙ im Spiel noch dezenter (nur ein blasses Zahnrad).
+- Ballon-Jagd im Kreis: nach dem Platzen kommt an derselben Stelle nicht mehr automatisch wieder der gesuchte
+  Buchstabe – fehlt einer, wechselt ein anderer Ballon seinen Buchstaben.
 - Entdeckungsreise-Menü: Fische angeln und Ballon-Jagd stehen hinter „Meine Sticker“.
 - Formen zuordnen: ein hungriges **Monster** zeigt die gesuchte Form schwarz auf dem Bauch; die richtige Form fliegt
   ihm in den Mund („Mjam, lecker!“). Anderer Aufbau als bei den Farben.
