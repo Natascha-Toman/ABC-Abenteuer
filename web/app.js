@@ -1217,9 +1217,9 @@ const R_SPIEL = id => R_SPIELE.find(g => g.id === id);
 const REISE_GAMES = [
   ...["r_farbe", "r_form", "r_gleich", "r_finden", "r_malen"].map(R_SPIEL),
   { id: "color",   ico: "🎨", name: "Farben malen" },
-  { id: "album",   ico: "🏆", name: "Meine Sticker" },
   R_SPIEL("r_angeln"),
   { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },
+  { id: "album",   ico: "🏆", name: "Meine Sticker" },
 ];
 // Drei Modi: ABC-Abenteuer (GAMES), Lese-Profi (PROFI_GAMES aus profi.js), Entdeckungsreise (REISE_GAMES) – gleicher Aufbau, andere Spiele
 const MODES = { reise: "Entdeckungsreise", abc: "ABC-Abenteuer", profi: "Lese-Profi" };

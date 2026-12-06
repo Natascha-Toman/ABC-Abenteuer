@@ -34,7 +34,7 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Eimer höher (Zahl im Dunkelmodus gut lesbar). ⚙ im Spiel noch dezenter (nur ein blasses Zahnrad).
 - Ballon-Jagd im Kreis: nach dem Platzen kommt an derselben Stelle nicht mehr automatisch wieder der gesuchte
   Buchstabe – fehlt einer, wechselt ein anderer Ballon seinen Buchstaben.
-- Entdeckungsreise-Menü: Fische angeln und Ballon-Jagd stehen hinter „Meine Sticker“.
+- Entdeckungsreise-Menü: … Farben malen, Fische angeln, Ballon-Jagd, Meine Sticker (ganz am Ende).
 - Formen zuordnen: ein hungriges **Monster** zeigt die gesuchte Form schwarz auf dem Bauch; die richtige Form fliegt
   ihm in den Mund („Mjam, lecker!“). Anderer Aufbau als bei den Farben.
 - Ballon-Jagd im Kreis: viel langsamer (eine Runde in 4 Minuten, in allen Stufen gleich).
