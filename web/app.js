@@ -1243,12 +1243,34 @@ function buildMenu() {
 const TASKS = { anlaut: taskAnlaut, hear: taskHear, read: taskRead, write: taskWrite, syll: taskSyll, color: taskColor, puzzle: taskPuzzle, sent: taskSent };
 Object.assign(TASKS, typeof PROFI_TASKS === "object" ? PROFI_TASKS : {}, typeof R_TASKS === "object" ? R_TASKS : {});
 
+// Dezenter ⚙-Knopf unten im Spiel (nur mit Maus, nicht mit den Augen): öffnet die Einstellungen gleich bei denen dieses Spiels
+const SPIEL_EINST = {
+  read: "#setSylColor", sent: "#setSylColor", syll: "#setSylHelp", laut: "#setLautStufe", balloon: "#setBalloonMove",
+  explore: "#setLetters", anlaut: "#setLetters", hear: "#setLetters", memory: "#setLetters",
+  r_finden: "#setLetters", r_gleich: "#setLetters", r_angeln: "#setLetters", p_diktat: "#setDiktatMax",
+};
+const spielEinst = id => SPIEL_EINST[id] || (/^p_/.test(id) && id !== "p_raetsel" ? "#setConfirm" : null);
+function updateSpielEinst() { $("#btnSpielEinst").style.display = spielEinst(G.game) ? "" : "none"; }
+function oeffneSpielEinst() {
+  const ziel = spielEinst(G.game); if (!ziel) return;
+  stopSpeech();
+  $("#btnSettings").onclick();
+  const el = $(ziel);
+  // bei der Buchstaben-Auswahl zur Überschrift springen, sonst zur Zeile der Einstellung
+  const zeile = ziel === "#setLetters" ? el.parentElement.querySelector("h3") || el : el.closest("label") || el;
+  setTimeout(() => {
+    zeile.scrollIntoView({ block: "center" });
+    zeile.classList.remove("springziel"); void zeile.offsetWidth; zeile.classList.add("springziel");
+    setTimeout(() => zeile.classList.remove("springziel"), 2600);
+  }, 30);
+}
 function openGame(id) {
   if (LV[id] && (maxLevel(id) > 1 || id === "p_raetsel")) showLevelSelect(id);   // Sticker-Rätsel: immer zeigen, ab wie vielen Stickern die Stufen frei werden
   else startGame(id, 1);
 }
 function showLevelSelect(id) {
   G.token++; G.game = id; stopSpeech(); hideOverlays();
+  updateSpielEinst();
   show("game");
   updateSylHelpBtn();                                    // 👏-Knopf nur im Spiel Silben klatschen (nicht in der Stufenwahl anderer Spiele)
   setTitle(gameName(id));
@@ -1286,6 +1308,7 @@ function toggleSylHelp() {
 async function startGame(id, level = 1) {
   G.token++; const t = G.token;
   G.game = id; G.level = level; G.cfg = LV[id] ? LV[id][level] : {};
+  updateSpielEinst();
   G.repeat = null; G.errors = 0; G.modeQueue = [];
   stopSpeech();
   hideOverlays();
@@ -3271,6 +3294,7 @@ function init() {
   onSelect($("#btnModeProfi"), () => setMode("profi"));
   onSelect($("#btnModeReise"), () => setMode("reise"));
   onSelect($("#btnBereich"), () => bereichPop(true));
+  $("#btnSpielEinst").onclick = oeffneSpielEinst;
   $("#setMode").onchange = e => { setMode(e.target.value, false); toast("Jetzt: " + MODES[S.mode]); };
   updateModeSetting();
   onSelect($("#stkUp"), () => albumScroll(-1));

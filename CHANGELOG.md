@@ -31,6 +31,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Formen zuordnen: ein hungriges **Monster** zeigt die gesuchte Form schwarz auf dem Bauch; die richtige Form fliegt
   ihm in den Mund („Mjam, lecker!“). Anderer Aufbau als bei den Farben.
 - Ballon-Jagd im Kreis: viel langsamer (eine Runde in 4 Minuten, in allen Stufen gleich).
+- In jedem Spiel mit eigenen Einstellungen steht unten links ein kleines ⚙ Einstellungen (nur mit der Maus, nicht
+  mit den Augen). Es öffnet die Einstellungen gleich an der passenden Stelle, die kurz gelb aufleuchtet.
 - Einstellungen passen zum Bereich: Silben und Buchstabensuppe nur im ABC-Abenteuer, Ballon-Jagd nur in der
   Entdeckungsreise.
 - Menü im ABC-Abenteuer: Buchstaben entdecken, Anfang und Ende, …, Silben klatschen, Silben-Puzzle, Buchstabensuppe,
