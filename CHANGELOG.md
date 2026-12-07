@@ -40,6 +40,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   gewählter Topf/gewähltes Werkzeug mit gelbem Ring und grünem Häkchen.
 - Knopfleiste unten: in „Buchstaben entdecken“ (einzelner Buchstabe, Ausmalen, Aufbau) stehen ⏸️, Zurück, Emil und
   „zum kleinen/großen Buchstaben“ jetzt ebenfalls unten.
+- Sticker beim Ausmalen ragen nicht mehr aus dem Buchstaben: sie rücken auf die Mitte des Strichs und werden am
+  Rand des Buchstabens abgeschnitten.
 - Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`
   und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `web\buchstaben-bilder\`).
   Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil

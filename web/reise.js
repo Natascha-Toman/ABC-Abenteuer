@@ -740,7 +740,7 @@ function rMalBuchstabe(t, k, opts = {}) {
           <g stroke="#3a4060" stroke-width="${W + 3.5}" ${lin}>${pfade(def.st)}</g>
           <g id="rminnen" stroke="#fff" stroke-width="${W}" ${lin}>${pfade(def.st)}</g>
           <g mask="url(#rmMaske)" id="rmfarbe"></g>
-          <g id="rmsticker"></g></svg></div>
+          <g id="rmsticker" mask="url(#rmMaske)"></g></svg></div>
         <div class="rmalrechts"><div class="gaze rmfertig" id="rmfertig" data-say="Fertig"><span>✔ Fertig</span></div></div>
         <div class="rmalerkl"><div class="rmegross"><svg id="rmesvg"></svg></div><div class="rmebild" id="rmbild"></div></div>
       </div>`;
@@ -799,7 +799,11 @@ function rMalBuchstabe(t, k, opts = {}) {
       if (Math.hypot(x - lx, y - ly) < (sticker ? R * 1.15 : R * .3) && lf === wahl) return false;
       if (sticker) {
         if (!imStrich(new DOMPoint(x, y))) return false;      // Sticker nur auf den Buchstaben kleben
-        const e = stick === "bunt" ? pick(R_MAL_STICKER) : stick, gr = W * 1.15;
+        // auf die Mitte des Strichs rücken, damit der Sticker nicht über den Rand ragt (Rest schneidet die Maske ab)
+        let best = null, bd = 1e9;
+        punkte.forEach(p => { const d = (p.x - x) ** 2 + (p.y - y) ** 2; if (d < bd) { bd = d; best = p; } });
+        if (best) { x = best.x; y = best.y; }
+        const e = stick === "bunt" ? pick(R_MAL_STICKER) : stick, gr = W * .95;
         const img = document.createElementNS(NS, "image");
         img.setAttribute("href", `emoji/${emoKey(e)}.svg`);
         img.setAttribute("x", (x - gr / 2).toFixed(1)); img.setAttribute("y", (y - gr / 2).toFixed(1));
