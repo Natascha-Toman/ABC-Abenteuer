@@ -2806,6 +2806,8 @@ function saveS() { save("settings", S); applyS(); }
 function applyS() {
   document.body.classList.toggle("hide-cursor", !!S.hideCursor);
   document.body.classList.toggle("dark", !!S.dark);          // dunkler Hintergrund (dunkelblau)
+  document.documentElement.classList.toggle("dark", !!S.dark);
+  if (Native.on && Native.dark !== !!S.dark) { Native.dark = !!S.dark; Native.post({ t: "dark", on: Native.dark }); }   // Fenster merkt sich die Farbe für den nächsten Start
   document.body.classList.toggle("unten", !!S.knopfUnten);   // Knopfleiste unten statt oben
   document.documentElement.style.setProperty("--look", LOOK_COLORS[S.lookColor] || LOOK_COLORS.blau);   // Farbe der Blick-Markierung
   document.body.classList.toggle("no-dwell", !dwellOn());

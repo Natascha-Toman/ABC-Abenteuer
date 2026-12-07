@@ -77,7 +77,10 @@ namespace AbcAbenteuer
     {
         private const string Origin = "https://abc-abenteuer.local/";
         private readonly string[] args;
-        private readonly WebView2 web = new WebView2 { Dock = DockStyle.Fill, DefaultBackgroundColor = Color.FromArgb(253, 246, 227) };
+        // Hintergrund vor dem Laden der Seite: hell oder (Dunkelmodus gemerkt) dunkelblau – kein helles Aufleuchten
+        private static readonly string DarkFile = Path.Combine(Log.Dir, "dunkel.txt");
+        private static readonly Color StartColor = File.Exists(DarkFile) ? Color.FromArgb(30, 45, 82) : Color.FromArgb(253, 246, 227);
+        private readonly WebView2 web = new WebView2 { Dock = DockStyle.Fill, DefaultBackgroundColor = StartColor };
         // bewusst ohne Tobii-Typ: fehlen die Tobii-Dateien, darf das Fenster trotzdem laden und schließen
         private IDisposable eyeHost;
         private int gazeCount;
@@ -114,7 +117,7 @@ namespace AbcAbenteuer
         {
             this.args = args;
             Text = "ABC-Abenteuer";
-            BackColor = Color.FromArgb(253, 246, 227);
+            BackColor = StartColor;
             try { Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch { }
             if (!Has("--window")) { FormBorderStyle = FormBorderStyle.None; WindowState = FormWindowState.Maximized; }
             else { Size = new Size(1280, 760); StartPosition = FormStartPosition.CenterScreen; }
@@ -486,6 +489,10 @@ namespace AbcAbenteuer
                         ShowOsk(Bool(m, "show"), Num(m, "top", 0, 1, 0.6), Num(m, "left", 0, 1, 0.2), Num(m, "right", 0, 1, 0.8), Bool(m, "dock"));
                         break;
                     case "manual": OpenManual(); break;
+                    case "dark":
+                        try { if (Bool(m, "on")) { Directory.CreateDirectory(Log.Dir); File.WriteAllText(DarkFile, "1"); } else if (File.Exists(DarkFile)) File.Delete(DarkFile); }
+                        catch (Exception ex) { Log.Error("Dunkelmodus merken", ex); }
+                        break;
                     case "quit":
                         if (Has("--quittest")) File.WriteAllText(Path.Combine(Path.GetDirectoryName(Application.ExecutablePath), "selbsttest.txt"), "beendet per Tuer-Knopf + Ja nach " + (DateTime.Now - Process.GetCurrentProcess().StartTime).TotalSeconds.ToString("0.0") + " s", Encoding.UTF8);
                         SafeInvoke(Close); break;

@@ -9,6 +9,13 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Beim Start blitzten kurz die drei Spielbereiche (Entdeckungsreise, ABC-Abenteuer, Lese-Profi) auf, bevor die
   Profilwahl „Wer spielt?“ erschien. Die Bereiche werden jetzt erst angezeigt, wenn feststeht, ob Profile benutzt
   werden.
+- Dunkler Hintergrund: Beim Start leuchtet nicht mehr kurz der helle Hintergrund auf – das Programm merkt sich
+  den dunklen Hintergrund und zeigt ihn sofort.
+- Fische angeln: Ab dem vierten Fisch fallen die Fische jetzt wirklich in den Eimer (nur die Köpfe schauen
+  heraus) statt dahinter. Der Eimer ist dafür neu gezeichnet.
+
+**Verbessert**
+- Fische angeln: Der alte Stiefel taucht nur noch ab und zu auf (unregelmäßig), nicht mehr bei jeder Aufgabe.
 
 
 ## 5.0 – 06.12.2026

@@ -595,7 +595,7 @@ body.kb-open #dlg .dlgbox { max-height: 52vh; }
 .sylhelpbtn.off .strike { display: block; }
 
 /* ---------- Dunkler Hintergrund (Einstellung) – nur der Hintergrund wird dunkelblau, Kacheln bleiben hell ---------- */
-body.dark { --bg: #1e2d52; }
+html.dark, body.dark { --bg: #1e2d52; }
 body.dark #start { background: radial-gradient(circle at 50% 30%, #34497c, var(--bg)); }
 body.dark .topbar .title, body.dark #start .ver, body.dark #menu .title { color: #f3f5ff; }
 body.dark .progress, body.dark #album .empty { color: #e6ebff; }
@@ -1003,11 +1003,15 @@ body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0
 .gaze.rfisch.fliegt .rschnur { opacity: 0; }
 .rfischvorlage { height: calc(14 * var(--u)); aspect-ratio: 150 / 96; }
 .reimer { flex: 0 0 calc(14 * var(--w)); display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: calc(6 * var(--u)); position: relative; }
-.reimerbild { font-size: calc(17 * var(--u)); line-height: 1; position: relative; z-index: 2; }
+.reimerbild { width: calc(18 * var(--u)); height: calc(18 * var(--u)); position: relative; }
+.reimerhinten, .reimervorne { position: absolute; inset: 0; }
+.reimerhinten { z-index: 0; }
+.reimervorne { z-index: 2; pointer-events: none; }
+.reimerhinten svg, .reimervorne svg { display: block; }
 .reimerfische { position: relative; height: calc(10 * var(--u)); width: 100%; display: flex; flex-wrap: wrap-reverse; justify-content: center; align-content: flex-start; margin-bottom: calc(-3.5 * var(--u)); z-index: 3; }
 .rmini { height: calc(6 * var(--u)); aspect-ratio: 150 / 96; transform: rotate(var(--r)); margin: 0 calc(-.6 * var(--w)); animation: pop-in .3s; transition: transform .5s ease-in; }
 .reimerfische.voll { z-index: 1; flex-wrap: nowrap; }
-.reimerfische.voll .rmini { animation: none; margin: 0 calc(-1.2 * var(--w)); transform: translateY(calc(6 * var(--u))) rotate(-80deg); }
+.reimerfische.voll .rmini { animation: none; height: calc(5 * var(--u)); flex: none; margin: 0 calc(-2.6 * var(--u)); transform: translateY(calc(7.5 * var(--u))) rotate(-84deg); }
 .reimerzahl { font-size: calc(4.5 * var(--u)); font-weight: 700; color: var(--ink); }
 body.dark .reimerzahl { color: #fff; }
 /* Seesterne: nur zum Anschauen */

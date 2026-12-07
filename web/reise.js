@@ -522,6 +522,14 @@ function taskRGleich(t, used) {
 }
 
 // ---- 4) Fische angeln: Fische schaukeln leicht im Teich; der richtige zappelt am Haken und landet im Eimer ----
+// Eimer in zwei Ebenen: hinten (Öffnung innen), vorne (Wand, Rand, Henkel) – die Fische liegen dazwischen
+const R_EIMER_HINTEN = `<svg viewBox="0 0 100 100" width="100%" height="100%"><ellipse cx="50" cy="24" rx="38" ry="10" fill="#0d47a1" stroke="#64b5f6" stroke-width="3"/></svg>`;
+const R_EIMER_VORNE = `<svg viewBox="0 0 100 100" width="100%" height="100%">
+  <path d="M12 24 Q50 44 88 24 L79 90 Q50 99 21 90 Z" fill="#2196f3" stroke="#1565c0" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M27 40 L32 86" stroke="#90caf9" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <path d="M12 24 Q50 44 88 24" fill="none" stroke="#64b5f6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M15 38 Q50 78 85 38" fill="none" stroke="#9e9e9e" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="15" cy="38" r="3" fill="#757575"/><circle cx="85" cy="38" r="3" fill="#757575"/></svg>`;
 // alter Gummistiefel (Überraschung beim Angeln) – tropft, mit etwas Seegras
 const R_STIEFEL = `<svg viewBox="0 0 150 96" width="100%" height="100%">
   <path d="M50 4 Q46 4 46 9 L44 66 Q44 74 52 76 L112 80 Q128 82 132 72 Q134 60 118 56 L92 50 L94 9 Q94 4 89 4 Z" fill="#f4b400" stroke="#b07e00" stroke-width="3" stroke-linejoin="round"/>
@@ -549,7 +557,9 @@ function taskRAngeln(t, used) {
       farben = shuffle(alleF.slice()).slice(0, c.farben || 2);      // Stufe 3: wenige Farben, damit der Buchstabe zählt
     }
     // Anzahl der gesuchten Fische wechselt jedes Mal (Stufe 1: 1–3, sonst 1–4; nie zweimal gleich hintereinander)
-    const platz = n - (c.stiefel ? 1 : 0);
+    // alter Stiefel nur ab und zu (unregelmäßig): nach einem Stiefel seltener, sonst etwa jedes zweite Mal
+    const stiefel = !!c.stiefel && Math.random() < (G.angelStiefel ? 0.25 : 0.5); G.angelStiefel = stiefel;
+    const platz = n - (stiefel ? 1 : 0);
     const moeglich = [1, 2, 3, 4].filter(x => x <= Math.min(platz - 1, n > 4 ? 4 : 3) && x !== G.angelZuletzt);
     const nZiel = pick(moeglich); G.angelZuletzt = nZiel;
     const andereL = L ? distractLetters(L, 3) : [];
@@ -559,7 +569,7 @@ function taskRAngeln(t, used) {
       const ch = c.art === "buchst" ? (ziel ? L : pick(andereL)) : null;
       return { ziel, f, ch };
     });
-    if (c.stiefel) fische[n - 1] = { stiefel: true };              // Überraschung: ein alter Stiefel im Teich
+    if (stiefel) fische[n - 1] = { stiefel: true };              // Überraschung: ein alter Stiefel im Teich
     const vorlage = L ? `<div class="rkarte rbuch aktiv">${cgHTML(rZeig(L))}</div>` : `<div class="rfischvorlage">${R_FISCH(rCol(zielF))}</div>`;
     const stage = $("#stage");
     const pflanzen = [8, 30, 62, 88].map((x, k) => `<path d="M${x} 100 Q${x - 4} 80 ${x + 2} 64 Q${x + 8} 48 ${x + 1} ${30 + k * 5}" fill="none" stroke="#2e8b57" stroke-width="2.4" stroke-linecap="round"/>`).join("");
@@ -568,7 +578,7 @@ function taskRAngeln(t, used) {
         <div class="rblasen"><i></i><i></i><i></i><i></i></div>
         <div class="rdeko stern">${R_SEESTERN}</div><div class="rdeko stern2">${R_SEESTERN}</div>
         <div class="rteichinnen" id="rt" style="grid-template-columns:repeat(${n > 4 ? 3 : 2},1fr)"></div></div>
-       <div class="reimer" id="reimer"><div class="reimerfische" id="reimerf"></div><div class="reimerbild">🪣</div><div class="reimerzahl" id="reimerz">0 / ${nZiel}</div></div></div>`;
+       <div class="reimer" id="reimer"><div class="reimerfische" id="reimerf"></div><div class="reimerbild"><div class="reimerhinten">${R_EIMER_HINTEN}</div><div class="reimervorne">${R_EIMER_VORNE}</div></div><div class="reimerzahl" id="reimerz">0 / ${nZiel}</div></div></div>`;
     let rest = nZiel, gefangen = 0, busy = false;
     const inDenEimer = async d => {
       // Schnur bis zum oberen Teichrand, Fisch zappelt kurz am Haken, dann fliegt er in den Eimer
