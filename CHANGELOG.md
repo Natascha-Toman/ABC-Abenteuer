@@ -47,6 +47,9 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   für 🖍️ Ausmalen bei „Buchstaben entdecken“.
 - Fehler behoben: Verließ man die Aufbau-Geschichte (oder wechselte zu groß/klein), während die Striche noch
   entstanden, lief sie im Hintergrund weiter und brach mit einem Fehler ab.
+- Entdeckungsreise: „Finde das Gleiche“ heißt jetzt **Finde Paare** und ist neu aufgebaut: links und rechts dieselben
+  Sachen, wie beim Memory beide anschauen, gefundene Paare werden mit einem Strich verbunden. Stufe 1: 3 Paare
+  (Buchstaben und Formen), Stufe 2: 4 Paare (Buchstaben, Formen, Bilder), Stufe 3: 5 Paare ähnlicher Buchstaben.
 - Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`
   und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `web\buchstaben-bilder\`).
   Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil

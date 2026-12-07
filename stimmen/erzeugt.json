@@ -36269,21 +36269,6 @@
 "text_orig": "Finde die gleiche Farbe!",
 "modell": "eleven_v4"
 },
-"satz/a51af8e10f": {
-"text": "Finde das gleiche Bild!",
-"text_orig": "Finde das gleiche Bild!",
-"modell": "eleven_v4"
-},
-"satz/ab9d545167": {
-"text": "Finde den gleichen Buchstaben!",
-"text_orig": "Finde den gleichen Buchstaben!",
-"modell": "eleven_v4"
-},
-"satz/2edb9beba0": {
-"text": "Finde den kleinen Buchstaben!",
-"text_orig": "Finde den kleinen Buchstaben!",
-"modell": "eleven_v4"
-},
 "satz/81e793c773": {
 "text": "Du hast alle gefunden!",
 "text_orig": "Du hast alle gefunden!",
@@ -36307,11 +36292,6 @@
 "satz/e8330f0673": {
 "text": "Formen zuordnen",
 "text_orig": "Formen zuordnen",
-"modell": "eleven_v4"
-},
-"satz/f01f4ff5d6": {
-"text": "Finde das Gleiche",
-"text_orig": "Finde das Gleiche",
 "modell": "eleven_v4"
 },
 "satz/500efb45e1": {
@@ -38707,6 +38687,26 @@
 "satz/69d2d0f78c": {
 "text": "der rechts an einer kleinen Wand lehnt.",
 "text_orig": "der rechts an einer kleinen Wand lehnt.",
+"modell": "eleven_v4"
+},
+"satz/6961b62c30": {
+"text": "Finde die Paare!",
+"text_orig": "Finde die Paare!",
+"modell": "eleven_v4"
+},
+"satz/d1e0cf8fda": {
+"text": "Schau auf eine Sache auf der einen Seite und dann auf die gleiche Sache auf der anderen Seite.",
+"text_orig": "Schau auf eine Sache auf der einen Seite und dann auf die gleiche Sache auf der anderen Seite.",
+"modell": "eleven_v4"
+},
+"satz/a85f45e9b7": {
+"text": "Das passt nicht zusammen.",
+"text_orig": "Das passt nicht zusammen.",
+"modell": "eleven_v4"
+},
+"satz/d4231fb74a": {
+"text": "Finde Paare",
+"text_orig": "Finde Paare",
 "modell": "eleven_v4"
 }
 }

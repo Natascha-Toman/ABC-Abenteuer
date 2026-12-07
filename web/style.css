@@ -909,6 +909,21 @@ body.unten #stage.mitok > .prompt { padding-right: calc(16 * var(--w)); }   /* P
 body.modus-reise #settings .profionly { display: none; }
 /* Einstellungen nur für einen Bereich: nurabc = nur ABC-Abenteuer, nurreise = nur Entdeckungsreise */
 body.modus-reise #settings .nurabc, body.modus-profi #settings .nurabc, body:not(.modus-reise) #settings .nurreise { display: none; }
+/* Finde Paare: zwei Spalten, gefundene Paare mit einem Strich verbunden */
+.rpaare { flex: 2.2; min-height: 0; width: 100%; position: relative; display: flex; justify-content: center; align-items: center; gap: calc(30 * var(--w)); --k: calc(19 * var(--u)); }
+.rpaare.n4 { --k: calc(15 * var(--u)); } .rpaare.n5 { --k: calc(12 * var(--u)); } .rpaare.n6 { --k: calc(10 * var(--u)); }
+.rplinien { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; overflow: visible; }
+.rplinie.neu line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: rpzieh .6s ease-out forwards; }
+.rplinie.neu circle { opacity: 0; animation: rpda .2s .5s forwards; }
+@keyframes rpzieh { to { stroke-dashoffset: 0; } }
+@keyframes rpda { to { opacity: 1; } }
+.rpspalte { display: flex; flex-direction: column; justify-content: center; gap: calc(2 * var(--u)); z-index: 2; max-height: 100%; }
+.rpaare.n5 .rpspalte, .rpaare.n6 .rpspalte { gap: calc(1.5 * var(--u)); }
+.gaze.rpkarte { width: calc(var(--k) * 1.25); height: var(--k); font-size: calc(var(--k) * .7); font-weight: 700; line-height: 1; display: flex; align-items: center; justify-content: center; padding: 0; }
+.gaze.rpkarte.pic { font-size: calc(var(--k) * .66); }
+.rpaare.n4 .gaze.rpkarte { width: calc(var(--k) * 1.6); } .rpaare.n5 .gaze.rpkarte, .rpaare.n6 .gaze.rpkarte { width: calc(var(--k) * 2.1); font-size: calc(var(--k) * .8); }
+.gaze.rpkarte.gewaehlt { border-color: var(--orange); box-shadow: 0 0 0 calc(1 * var(--u)) rgba(255,159,67,.55); }
+.gaze.rpkarte.done { border-color: var(--paar); background: color-mix(in srgb, var(--paar) 14%, #fff); }
 /* Farben und Formen zuordnen */
 .rziel { font-size: calc(30 * var(--u)); line-height: 1; display: flex; animation: pop-in .4s; background: #fff; border-radius: var(--radius); padding: calc(2 * var(--u)); }
 .opt.rformopt { flex: 0 1 calc(22 * var(--w)); }

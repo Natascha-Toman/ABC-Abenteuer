@@ -57,13 +57,19 @@ const R_BILD_RABE = `<svg viewBox="0 4 120 112" width="1.18em" height="1.1em" st
   <path d="M54 85 L53 99 M65 83 L65 99" stroke="#4d5466" stroke-width="3.6" stroke-linecap="round"/>
   <path d="M47 100 L59 100 M59 99 L71 100" stroke="#4d5466" stroke-width="3.2" stroke-linecap="round"/>
 </svg>`;
+// Finde Paare: zwei Karten, durch einen Strich verbunden
+const R_ICON_PAARE = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><path d="M42 50 L78 50" stroke="#ff9f43" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="42" cy="50" r="6" fill="#ff9f43"/><circle cx="78" cy="50" r="6" fill="#ff9f43"/>
+  <rect x="4" y="22" width="38" height="56" rx="8" fill="#fff" stroke="#4d96ff" stroke-width="4"/><rect x="78" y="22" width="38" height="56" rx="8" fill="#fff" stroke="#4d96ff" stroke-width="4"/>
+  <text x="23" y="63" font-size="36" font-weight="700" text-anchor="middle" fill="#ef6f6c" font-family="Andika, sans-serif">A</text>
+  <text x="97" y="63" font-size="36" font-weight="700" text-anchor="middle" fill="#ef6f6c" font-family="Andika, sans-serif">A</text></svg>`;
 const R_ICON_JN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="30" y="70" font-size="58" text-anchor="middle">👍</text><text x="90" y="70" font-size="58" text-anchor="middle">👎</text></svg>`;
 
 // Spiele der Entdeckungsreise (dazu kommen in app.js „Buchstaben entdecken“, „Farben malen“ und „Meine Sticker“)
 const R_SPIELE = [
   { id: "r_farbe",  ico: R_ICON_FARBE, name: "Farben zuordnen" },
   { id: "r_form",   ico: R_ICON_FORM,  name: "Formen zuordnen" },
-  { id: "r_gleich", ico: "🔍", name: "Finde das Gleiche" },
+  { id: "r_gleich", ico: R_ICON_PAARE, name: "Finde Paare" },
   { id: "r_angeln", ico: R_ICON_ANGEL, name: "Fische angeln" },
   { id: "r_finden", ico: "🔤", name: "Buchstaben finden" },
   { id: "r_malen",  ico: "🖍️", name: "Buchstaben ausmalen" },
@@ -79,8 +85,9 @@ const R_LV = {
   r_farbe:  [null, { n: 2 }, { n: 3 }, { n: 4, formen: true }],
   // Formen: Stufe 1 alles gleiche Farbe, Stufe 2 bunt (nur die Form zählt), Stufe 3 Formen, die in Buchstaben stecken
   r_form:   [null, { n: 2, einfarbig: true }, { n: 3 }, { n: 4, buchst: true }],
-  // Finde das Gleiche (offenes Memory): links eine Karte, rechts die passende finden
-  r_gleich: [null, { n: 2, art: "bild" }, { n: 3, art: "gleich" }, { n: 3, art: "klein" }],
+  // Finde Paare: links und rechts dieselben Sachen – Stufe 1 drei Paare (Buchstaben und Formen), Stufe 2 vier Paare
+  // (Buchstaben, Formen und Bilder), Stufe 3 fünf Paare aus Buchstaben, die sich ähnlich sehen (b d p q, M N W …)
+  r_gleich: [null, { n: 3, art: "mix" }, { n: 4, art: "bunt" }, { n: 5, art: "aehnlich" }],
   // Fische angeln: Stufe 1 zwei Farben (4 Fische), Stufe 2 Buchstaben, alle Fische gleiche Farbe (6 Fische + Stiefel), Stufe 3 Buchstaben in zwei Farben (8 Fische + Stiefel)
   r_angeln: [null, { n: 4, art: "farbe", farben: 2 }, { n: 6, art: "buchst", farben: 1, stiefel: true }, { n: 8, art: "buchst", farben: 2, stiefel: true, anz: [3, 6] }],
   // Buchstaben finden: im Feld alle gleichen Buchstaben suchen
@@ -99,8 +106,8 @@ const R_MSG = {
   name: "Entdeckungsreise",
   farbe: { frage: "Finde die gleiche Farbe!" },
   form: { frage: "Das Monster hat Hunger! Gib ihm die passende Form.", mjam: "Mjam, lecker!", baeh: "Die passt nicht in den Bauch." },
-  gleich: { bild: "Finde das gleiche Bild!", gleich: "Finde den gleichen Buchstaben!", klein: "Finde den kleinen Buchstaben!",
-    nochmal: "Schau noch einmal genau." },
+  gleich: { frage: "Finde die Paare!", erklaer: "Schau auf eine Sache auf der einen Seite und dann auf die gleiche Sache auf der anderen Seite.",
+    passtNicht: "Das passt nicht zusammen. Schau noch einmal genau." },
   angeln: { alle: "Du hast alle gesuchten Fische geangelt!", stiefel: "Hoppla, ein alter Stiefel!" },
   finden: { alle: "Du hast alle gefunden!" },
   malen: { farbe: "Such dir eine Farbe aus.", sticker: "Such dir Sticker aus.", tipp: "Schau auf den Buchstaben, dann malst du ihn an.",
@@ -304,7 +311,7 @@ function reiseTexte() {
   // Buchstaben ausmalen (Farbtöpfe, Auftrag, Aufbau und die Beschreibung in ihren Teilen)
   s.push("Bunt", "Fertig", ...R_MAL_WERKZEUGE.map(w => w[2]));
   Object.entries(R_MAL).forEach(([k, def]) => { s.push(rMalAuftrag(k, true), rMalAufbau(k, true), ...def.d.map(([x]) => rMalTeil(k, x, true))); });
-  // Finde das Gleiche (Bilder): „Das ist der Hund!“ gibt es schon für alle Wörter
+  // Finde Paare (Bilder): „Das ist der Hund!“ gibt es schon für alle Wörter
   // Laut für Laut
   R_LAUT.forEach(x => s.push(`Hör genau: ${x.w}.`));
   // Ja oder Nein?
@@ -439,61 +446,104 @@ function taskRForm(t, used) {
   });
 }
 
-// ---- 3) Finde das Gleiche (offenes Memory): links ist eine Karte markiert, rechts die passende finden ----
+// ---- 3) Finde Paare: links und rechts stehen dieselben Sachen (rechts in anderer Reihenfolge). Wie beim Memory
+//      zwei zusammengehörige Sachen anschauen – ein gefundenes Paar wird mit einem Strich verbunden ----
+const R_PAARE_AEHNLICH = {
+  gross: [["E", "F"], ["M", "N", "W"], ["O", "Q", "C", "G"], ["P", "R", "B"], ["I", "L", "T"], ["V", "Y", "X"], ["U", "J"]],
+  klein: [["b", "d", "p", "q"], ["n", "m", "h", "u"], ["i", "l", "j"], ["a", "o", "e"], ["f", "t"], ["v", "w", "y"]],
+};
+const R_PAAR_FARBEN = ["#ff9f43", "#4d96ff", "#2e9e44", "#e53935", "#8e44ad", "#00a3a3"];
+function rPaareSachen(c, used) {
+  const out = [], keys = new Set();
+  const add = x => { if (keys.has(x.key)) return false; keys.add(x.key); out.push(x); return true; };
+  const buchst = n => { for (let k = 0; k < 40 && n > 0; k++) { const L = nextLetter(used); if (add({ key: "L" + L, L, html: cgHTML(rZeig(L)), cls: "buch", sag: `Das ist der Buchstabe ${L}.` })) n--; } };
+  const formen = n => { const fa = shuffle(Object.keys(R_FARBE_HEX).filter(f => f !== "gelb"));
+    shuffle(R_FORMEN.slice()).slice(0, n).forEach((f, i) => add({ key: "F" + f.id, html: rFormSVG(f, rCol(fa[i])), cls: "form", sag: `Das ist ${f.n}.` })); };
+  const bilder = n => { const pool = WORDS.filter(w => w.e && !/[- ]/.test(w.w));
+    for (let k = 0; k < 60 && n > 0; k++) { const w = pickFresh(pool, used); if (add({ key: "W" + w.e, html: w.e, cls: "pic", sag: `Das ist ${art(w)}!` })) n--; } };
+  if (c.art === "aehnlich") {
+    // ganze Gruppen nehmen, damit die ähnlichen Buchstaben wirklich zusammen vorkommen
+    const klein = S.letterCase === "lower" || (S.letterCase === "mixed" && Math.random() < .5);
+    for (const g of shuffle(R_PAARE_AEHNLICH[klein ? "klein" : "gross"].slice())) {
+      for (const L of shuffle(g.slice())) if (out.length < c.n) add({ key: "L" + L, L: L.toUpperCase(), html: cgHTML(L), cls: "buch", sag: `Das ist der Buchstabe ${L.toUpperCase()}.` });
+      if (out.length >= c.n) break;
+    }
+  } else if (c.art === "bunt") { buchst(2); formen(1); bilder(c.n - 3); }
+  else { const nb = Math.random() < .5 ? 1 : 2; buchst(nb); formen(c.n - nb); }
+  return shuffle(out);
+}
 function taskRGleich(t, used) {
   return new Promise(resolve => {
-    const c = G.cfg;
-    let paare = [];
-    if (c.art === "bild") {
-      const pool = WORDS.filter(w => w.e && !/[- ]/.test(w.w));
-      while (paare.length < c.n) {
-        const w = pickFresh(pool, used);
-        if (!paare.some(p => p.w.e === w.e)) paare.push({ key: w.w, w, l: w.e, r: w.e, cls: "pic" });
-      }
-    } else {
-      const Ls = [];
-      for (let k = 0; k < c.n * 4 && Ls.length < c.n; k++) { const L = nextLetter(used); if (!Ls.includes(L)) Ls.push(L); }
-      shuffle(ALPHABET.slice()).forEach(L => { if (Ls.length < c.n && !Ls.includes(L)) Ls.push(L); });
-      // Stufe 3: links groß, rechts klein (bei Großbuchstaben-Einstellung trotzdem – es geht ja um Groß und Klein)
-      paare = Ls.map(L => ({ key: L, L, l: cgHTML(c.art === "klein" ? L : rZeig(L)), r: cgHTML(c.art === "klein" ? L.toLowerCase() : rZeig(L)) }));
-    }
-    const frage = R_MSG.gleich[c.art];
+    const c = G.cfg, sachen = rPaareSachen(c, used);
+    let rechtsOrd = shuffle(sachen.slice());
+    for (let k = 0; k < 9 && rechtsOrd.every((x, i) => x === sachen[i]); k++) rechtsOrd = shuffle(sachen.slice());
     const stage = $("#stage");
-    stage.innerHTML = promptHTML("", frage) + `<div class="rgleich"><div class="rlinks" id="rl"></div><div class="rpfeil">➜</div><div class="rrechts" id="rr"></div></div>`;
-    const links = paare.map(p => { const d = document.createElement("div"); d.className = "rkarte " + (p.cls || "rbuch"); d.innerHTML = p.l; $("#rl").appendChild(d); return d; });
-    const rechts = shuffle(paare).map(p => {
-      const d = document.createElement("div"); d.className = "gaze rkarte " + (p.cls || "rbuch"); d.innerHTML = p.r; d._p = p;
-      if (p.w) d.dataset.say = art(p.w); else d.dataset.nosay = "1";
-      $("#rr").appendChild(d); return d;
-    });
-    let i = 0, errs = 0, busy = false;
-    const markiere = () => links.forEach((d, k) => { d.classList.toggle("aktiv", k === i); d.classList.toggle("fertig", k < i); });
-    markiere();
-    fitText(stage);
-    G.repeat = () => say(frage);
-    rechts.forEach(d => onSelect(d, async () => {
+    stage.innerHTML = promptHTML("", esc(R_MSG.gleich.frage)) +
+      `<div class="rpaare n${sachen.length}" id="rpa"><svg class="rplinien" id="rplin"></svg><div class="rpspalte" id="rpL"></div><div class="rpspalte" id="rpR"></div></div>`;
+    let wahl = null, busy = false, fertig = 0, errs = 0;
+    const linien = [];                                    // [linke Karte, rechte Karte, Farbe]
+    // Striche zwischen den Paaren (neu: wird gezogen; nach Größenänderung alle ohne Animation neu)
+    const linie = ([a, b, col], neu) => {
+      // Lage im Spielfeld ohne Animationen (offsetLeft/-Top beziehen sich auf #rpa)
+      const pos = e => { let x = 0, y = 0; for (let n = e; n && n.id !== "rpa"; n = n.offsetParent) { x += n.offsetLeft; y += n.offsetTop; } return { x, y }; };
+      const p1 = pos(a), p2 = pos(b);
+      const x1 = p1.x + a.offsetWidth, y1 = p1.y + a.offsetHeight / 2, x2 = p2.x, y2 = p2.y + b.offsetHeight / 2, w = a.offsetHeight * .09;
+      return `<g class="rplinie${neu ? " neu" : ""}"><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="${w}" stroke-linecap="round" pathLength="1"/>
+        <circle cx="${x1}" cy="${y1}" r="${w * 1.1}" fill="${col}"/><circle cx="${x2}" cy="${y2}" r="${w * 1.1}" fill="${col}"/></g>`;
+    };
+    // Kartengröße so, dass alle Karten einer Spalte in das Spielfeld passen
+    const passe = () => {
+      const feld = $("#rpa"), u = window.innerHeight / 100, n = sachen.length, gap = (n > 4 ? 1.5 : 2) * u;
+      const k = Math.max(7 * u, Math.min((n > 4 ? 13 : n > 3 ? 16 : 19) * u, (feld.clientHeight - (n - 1) * gap) / n));
+      feld.style.setProperty("--k", k + "px");
+    };
+    const alleLinien = () => {
+      const svg = $("#rplin"); if (!svg || t !== G.token) { window.removeEventListener("resize", alleLinien); return; }
+      passe(); svg.innerHTML = linien.map(l => linie(l, false)).join("");
+    };
+    window.addEventListener("resize", alleLinien);
+    const karte = (x, seite) => {
+      const d = document.createElement("div");
+      d.className = `gaze rpkarte ${x.cls}`; d.innerHTML = x.html; d._x = x; d._seite = seite; d.dataset.nosay = "1";
+      onSelect(d, () => waehle(d));
+      $(seite === "l" ? "#rpL" : "#rpR").appendChild(d); return d;
+    };
+    const waehle = async d => {
       if (busy || t !== G.token || d.classList.contains("done")) return;
-      const p = paare[i];
-      if (d._p.key === p.key) {
-        busy = true; errs = 0;
-        d.classList.remove("hint"); d.classList.add("correct", "done"); links[i].classList.add("ok");
-        SFX.success();
-        if (p.L) stat(p.L, true);
-        await say(p.w ? `${pick(PRAISE)} Das ist ${art(p.w)}!` : c.art === "klein" ? `${pick(PRAISE)} Großes ${p.L} und kleines ${p.L}.`
-          : `${pick(PRAISE)} Das ist der Buchstabe ${p.L}.`, "talk", 1, { noName: true });
-        if (t !== G.token) return;
-        i++;
-        if (i >= paare.length) { resolve(true); return; }
-        markiere(); busy = false;
-      } else {
-        errs++; G.errors++;
-        d.classList.add("wrong"); SFX.wrong();
-        setTimeout(() => d.classList.remove("wrong"), 500);
-        if (errs >= 2) rechts.find(e => e._p.key === p.key).classList.add("hint");
-        say(p.w ? `Das ist ${art(d._p.w)}. ${R_MSG.gleich.nochmal}` : `Das ist der Buchstabe ${d._p.L}. Wir suchen den Buchstaben ${p.L}.`, "talk", 1, { noName: true });
+      // erste Karte (oder andere Karte auf derselben Seite): merken und nennen
+      if (!wahl || wahl._seite === d._seite) {
+        if (wahl === d) { d.classList.remove("gewaehlt"); wahl = null; return; }
+        if (wahl) wahl.classList.remove("gewaehlt");
+        wahl = d; d.classList.add("gewaehlt"); SFX.select();
+        say(d._x.sag, "talk", 1, { noName: true });
+        return;
       }
-    }));
-    G.repeat();
+      const a = wahl; wahl = null; a.classList.remove("gewaehlt");
+      if (a._x === d._x) {
+        busy = true; errs = 0;
+        const l = a._seite === "l" ? a : d, r = l === a ? d : a, col = R_PAAR_FARBEN[fertig % R_PAAR_FARBEN.length];
+        [l, r].forEach(x => { x.classList.remove("hint"); x.classList.add("done", "correct"); x.style.setProperty("--paar", col); });
+        linien.push([l, r, col]);
+        $("#rplin").insertAdjacentHTML("beforeend", linie(linien[linien.length - 1], true));
+        SFX.success(); if (a._x.L) stat(a._x.L, true);
+        fertig++;
+        await say(`${pick(PRAISE)} ${a._x.sag}`, "talk", 1, { noName: true });
+        if (t !== G.token) return;
+        if (fertig >= sachen.length) { await sleep(700); if (t === G.token) resolve(true); return; }
+        busy = false;
+      } else {
+        errs++; G.errors++; SFX.wrong();
+        [a, d].forEach(x => { x.classList.add("wrong"); setTimeout(() => x.classList.remove("wrong"), 500); });
+        // nach zwei Fehlversuchen leuchtet das Paar zur zuerst gewählten Sache
+        if (errs >= 2) [...stage.querySelectorAll(".rpkarte")].filter(x => x._x === a._x && !x.classList.contains("done")).forEach(x => x.classList.add("hint"));
+        say(R_MSG.gleich.passtNicht, "talk", 1, { noName: true });
+      }
+    };
+    sachen.forEach(x => karte(x, "l"));
+    rechtsOrd.forEach(x => karte(x, "r"));
+    passe();
+    G.repeat = () => say(`${R_MSG.gleich.frage} ${R_MSG.gleich.erklaer}`);
+    if (G.taskNo === 0) G.repeat(); else say(R_MSG.gleich.frage);
   });
 }
 
