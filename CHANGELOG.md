@@ -45,6 +45,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Rand des Buchstabens abgeschnitten.
 - Die Einstellungen zum Ausmalen (Werkzeug, Farbtöpfe, Seite) gibt es jetzt auch im ABC-Abenteuer – sie gelten
   für 🖍️ Ausmalen bei „Buchstaben entdecken“.
+- Fehler behoben: Verließ man die Aufbau-Geschichte (oder wechselte zu groß/klein), während die Striche noch
+  entstanden, lief sie im Hintergrund weiter und brach mit einem Fehler ab.
 - Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`
   und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `web\buchstaben-bilder\`).
   Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil

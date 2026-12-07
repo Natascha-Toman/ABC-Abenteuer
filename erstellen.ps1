@@ -23,7 +23,7 @@ foreach ($p in "ABC-Abenteuer\ABC-Abenteuer.csproj", "Starter\Starter.csproj") {
 }
 
 Write-Host "2/5  Oberfläche kopieren ..."
-# Tondateien (webudio) liegen im Quellcode; neu erzeugen mit: python stimmen-erzeugen.py --los
+# Tondateien (web\audio) liegen im Quellcode; neu erzeugen mit: python stimmen-erzeugen.py --los
 if (-not $files.EndsWith("ABC-Lernprogramm\files")) { throw "Unerwarteter Zielordner: $files" }
 New-Item -ItemType Directory -Force $files | Out-Null
 # Spiegeln: im Zielordner wird alles entfernt, was es im Quellcode nicht (mehr) gibt –

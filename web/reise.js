@@ -880,6 +880,7 @@ function rMalBuchstabe(t, k, opts = {}) {
       await ansage;
       if (aus()) return;
       await sleep(400);
+      if (aus()) return;                                   // inzwischen verlassen oder zum anderen Buchstaben gewechselt
       $("#rmenr").classList.add("weg");
       // 2) Beschreibung: das Bild erscheint, der beschriebene Teil leuchtet
       const bild = $("#rmbild");
