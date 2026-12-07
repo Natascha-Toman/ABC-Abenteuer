@@ -19,6 +19,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Fische angeln: Sobald alle gesuchten Fische gefangen sind, fallen sie zusammen in den Eimer (bisher erst ab
   dem vierten Fisch).
 - Fische angeln, Stufe 3: Gesucht werden jetzt 3 bis 6 Fische; dafür schwimmen 8 Fische im Teich.
+- Fische angeln, Stufe 2: jetzt schon mit Buchstaben („Angle alle Fische mit dem Buchstaben A!“); alle Fische
+  haben dieselbe Farbe, damit nur der Buchstabe zählt.
 
 
 ## 5.0 – 06.12.2026

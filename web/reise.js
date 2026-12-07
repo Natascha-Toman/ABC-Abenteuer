@@ -81,8 +81,8 @@ const R_LV = {
   r_form:   [null, { n: 2, einfarbig: true }, { n: 3 }, { n: 4, buchst: true }],
   // Finde das Gleiche (offenes Memory): links eine Karte, rechts die passende finden
   r_gleich: [null, { n: 2, art: "bild" }, { n: 3, art: "gleich" }, { n: 3, art: "klein" }],
-  // Fische angeln: Stufe 1 zwei Farben (4 Fische), Stufe 2 vier Farben (6 Fische + Stiefel), Stufe 3 Buchstaben auf Fischen in zwei Farben (+ Stiefel)
-  r_angeln: [null, { n: 4, art: "farbe", farben: 2 }, { n: 6, art: "farbe", farben: 4, stiefel: true }, { n: 8, art: "buchst", farben: 2, stiefel: true, anz: [3, 6] }],
+  // Fische angeln: Stufe 1 zwei Farben (4 Fische), Stufe 2 Buchstaben, alle Fische gleiche Farbe (6 Fische + Stiefel), Stufe 3 Buchstaben in zwei Farben (8 Fische + Stiefel)
+  r_angeln: [null, { n: 4, art: "farbe", farben: 2 }, { n: 6, art: "buchst", farben: 1, stiefel: true }, { n: 8, art: "buchst", farben: 2, stiefel: true, anz: [3, 6] }],
   // Buchstaben finden: im Feld alle gleichen Buchstaben suchen
   r_finden: [null, { n: 6, z: 2 }, { n: 9, z: 3 }, { n: 12, z: 4, gemischt: true }],
   r_malen:  [null, { set: 1 }, { set: 2 }, { set: 3 }],
@@ -554,7 +554,7 @@ function taskRAngeln(t, used) {
       ansage = `Angle alle ${R_BALLON_FARBEN[zielF]} Fische!`;
     } else {
       L = nextLetter(used); ansage = `Angle alle Fische mit dem Buchstaben ${L}!`;
-      farben = shuffle(alleF.slice()).slice(0, c.farben || 2);      // Stufe 3: wenige Farben, damit der Buchstabe zählt
+      farben = shuffle(alleF.slice()).slice(0, c.farben || 2);      // Stufe 2: alle Fische gleich, Stufe 3: zwei Farben – nur der Buchstabe zählt
     }
     // Anzahl der gesuchten Fische wechselt jedes Mal (Stufe 1: 1–3, Stufe 2: 1–4, Stufe 3: 3–6; nie zweimal gleich hintereinander)
     // alter Stiefel nur ab und zu (unregelmäßig): nach einem Stiefel seltener, sonst etwa jedes zweite Mal
