@@ -106,7 +106,7 @@
     "Nächste Stufe", "Silben", "Tastatur umschalten", "Ton", "Ton ausschalten", "Wort", "Zum Menü", "Zurück zum Menü",
     "Zurück zum Album", "nach oben", "nach unten", "Sticker",
     "Buchstaben entdecken", "Anfang und Ende", "Wörter lesen", "Sätze lesen", "Wörter schreiben", "Silben klatschen",
-    "Silben-Puzzle", "Memory", "Ballon-Jagd", "Farben malen", "Meine Sticker",
+    "Silben-Puzzle", "Memory", "Ballon-Jagd", "Färb es ein", "Meine Sticker",
     "Stufe 1, leicht", "Stufe 2, mittel", "Stufe 3, schwer", "Stufe 2 ist noch gesperrt", "Stufe 3 ist noch gesperrt",
   ].forEach(t => add(1, t));
   for (let n = 2; n <= 100; n++) add(1, `Du hast schon ${n} Sticker gesammelt!`);
@@ -121,7 +121,7 @@
   }));
   COLOR_PICS.forEach(p => COLORS.slice(0, 6).forEach(c => add(3, `${cap(p.g)} ${p.n} ist ${c.w}.`)));
 
-  // ---- Farben malen ----
+  // ---- Färb es ein (früher „Farben malen“) ----
   COLOR_PICS.forEach(p => {
     add(5, `Welche Farbe hat ${p.g} ${p.n}?`);
     COLORS.forEach(c => { add(5, `${cap(p.g)} ${p.n} ist ${c.w}.`); add(5, `${cap(p.g)} ${p.n} ist jetzt ${c.w}.`); });

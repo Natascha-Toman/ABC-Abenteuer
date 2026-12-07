@@ -65,7 +65,7 @@ const R_ICON_PAARE = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><pat
   <text x="97" y="63" font-size="36" font-weight="700" text-anchor="middle" fill="#ef6f6c" font-family="Andika, sans-serif">A</text></svg>`;
 const R_ICON_JN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="30" y="70" font-size="58" text-anchor="middle">👍</text><text x="90" y="70" font-size="58" text-anchor="middle">👎</text></svg>`;
 
-// Spiele der Entdeckungsreise (dazu kommen in app.js „Buchstaben entdecken“, „Farben malen“ und „Meine Sticker“)
+// Spiele der Entdeckungsreise (dazu kommen in app.js „Färb es ein“, „Ballon-Jagd“ und „Meine Sticker“)
 const R_SPIELE = [
   { id: "r_farbe",  ico: R_ICON_FARBE, name: "Farben zuordnen" },
   { id: "r_form",   ico: R_ICON_FORM,  name: "Formen zuordnen" },
@@ -510,12 +510,11 @@ function taskRGleich(t, used) {
     };
     const waehle = async d => {
       if (busy || t !== G.token || d.classList.contains("done")) return;
-      // erste Karte (oder andere Karte auf derselben Seite): merken und nennen
+      // erste Karte (oder andere Karte auf derselben Seite): nur merken – angesagt wird erst das gefundene Paar
       if (!wahl || wahl._seite === d._seite) {
         if (wahl === d) { d.classList.remove("gewaehlt"); wahl = null; return; }
         if (wahl) wahl.classList.remove("gewaehlt");
         wahl = d; d.classList.add("gewaehlt"); SFX.select();
-        say(d._x.sag, "talk", 1, { noName: true });
         return;
       }
       const a = wahl; wahl = null; a.classList.remove("gewaehlt");

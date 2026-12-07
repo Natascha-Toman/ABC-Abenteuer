@@ -1214,13 +1214,13 @@ const GAMES = [
   { id: "memory",  ico: ICON_MEMORY, name: "Memory" },
   { id: "album",   ico: "🏆", name: "Meine Sticker" },
 ];
-// Entdeckungsreise (für den Anfang): neue Spiele aus reise.js + „Ballon-Jagd“ und „Farben malen“
+// Entdeckungsreise (für den Anfang): neue Spiele aus reise.js + „Ballon-Jagd“ und „Färb es ein“
 const R_SPIEL = id => R_SPIELE.find(g => g.id === id);
 const REISE_GAMES = [
   ...["r_farbe", "r_form", "r_malen", "r_gleich", "r_finden"].map(R_SPIEL),
-  { id: "color",   ico: "🎨", name: "Farben malen" },
   R_SPIEL("r_angeln"),
   { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },
+  { id: "color",   ico: "🎨", name: "Färb es ein" },
   { id: "album",   ico: "🏆", name: "Meine Sticker" },
 ];
 // Drei Modi: ABC-Abenteuer (GAMES), Lese-Profi (PROFI_GAMES aus profi.js), Entdeckungsreise (REISE_GAMES) – gleicher Aufbau, andere Spiele
@@ -1680,7 +1680,7 @@ async function taskSyll(t, used) {
   });
 }
 
-// ---- Spiel: Farben malen ----
+// ---- Spiel: Färb es ein (früher „Farben malen“) ----
 // Abwechselnde Aufgaben:  paint = Wort lesen -> Farbtopf wählen, das Bild wird ausgemalt
 //                         pick  = Wort lesen -> das Bild in dieser Farbe finden
 //                         word  = buntes Bild -> passendes Farbwort finden

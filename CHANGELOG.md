@@ -52,6 +52,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   (Buchstaben und Formen), Stufe 2: 4 Paare (Buchstaben, Formen, Bilder), Stufe 3: 5 Paare ähnlicher Buchstaben.
   Gefundene Karten werden nicht eingefärbt (nur der Strich), größere Abstände zwischen den Karten.
 - Entdeckungsreise-Menü: „Buchstaben ausmalen“ steht jetzt vor „Finde Paare“.
+- Finde Paare: Emil nennt eine Karte erst, wenn das Paar gefunden ist (nicht schon beim ersten Anschauen).
+- „Farben malen“ heißt jetzt **Färb es ein** und steht im Menü der Entdeckungsreise direkt vor „Meine Sticker“.
 - Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`
   und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `web\buchstaben-bilder\`).
   Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil
