@@ -3,6 +3,14 @@
 Alle wichtigen Änderungen, die neueste Version steht oben.
 
 
+## 5.1 – 07.12.2026
+
+**Behoben**
+- Beim Start blitzten kurz die drei Spielbereiche (Entdeckungsreise, ABC-Abenteuer, Lese-Profi) auf, bevor die
+  Profilwahl „Wer spielt?“ erschien. Die Bereiche werden jetzt erst angezeigt, wenn feststeht, ob Profile benutzt
+  werden.
+
+
 ## 5.0 – 06.12.2026
 
 **Verbessert**
