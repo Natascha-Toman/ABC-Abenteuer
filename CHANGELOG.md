@@ -27,8 +27,10 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Die zuletzt gewählte Farbe, der Sticker und das Werkzeug werden gemerkt (je Profil).
 - Buchstaben entdecken (ABC-Abenteuer): zwei neue Knöpfe – **📖 So ist der Buchstabe gebaut** (Aufbau und Geschichte
   mit Bild) und **🖍️ Ausmalen** (wie in der Entdeckungsreise), jeweils mit Zurück-Knopf.
-- Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `webuchstaben-geschichten.js`
-  und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `webuchstaben-bilder\`).
+  „Ausmalen“ ist dort nur Ausmalen (ohne Fertig/Aufbau). Bei Schrift „Groß und klein“ wechselt ein Knopf
+  „zum kleinen b“ / „zum großen B“ zwischen beiden Formen (beim Ausmalen anstelle von „Fertig“).
+- Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`
+  und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `web\buchstaben-bilder\`).
   Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil
   „Das ist orange.“ (statt „Orange“, das wie die Frucht klang).
 - Fische angeln: Der alte Stiefel taucht nur noch ab und zu auf (unregelmäßig), nicht mehr bei jeder Aufgabe.

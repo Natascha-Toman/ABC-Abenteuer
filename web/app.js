@@ -2078,14 +2078,24 @@ function exMalBuchstabe() {
   const k = S.letterCase === "lower" ? EX.L.toLowerCase() : EX.L;
   return R_MAL[k] ? k : R_MAL[EX.L] ? EX.L : null;
 }
-function exMal(nurErklaeren) {
-  const k = exMalBuchstabe();
-  if (!k) return;
+// nurErklaeren: Aufbau + Geschichte; sonst nur ausmalen. Bei „Groß und klein“ wechselt ein Knopf zum anderen Buchstaben
+// (beim Ausmalen dort, wo sonst „Fertig“ steht, bei der Geschichte oben rechts).
+function exMal(nurErklaeren, k = exMalBuchstabe()) {
+  if (!k || !R_MAL[k]) return;
   exMalZu(); stopSpeech();
   const ctl = { stop: false }, vorher = G.repeat;
   EX.mal = { ctl, vorher };
   $("#malView").classList.add("show");
-  rMalBuchstabe(G.token, k, { ziel: $("#malBox"), ctl, nurErklaeren });
+  rMalBuchstabe(G.token, k, { ziel: $("#malBox"), ctl, nurErklaeren, nurMalen: !nurErklaeren });
+  const klein = k !== k.toUpperCase(), ander = klein ? k.toUpperCase() : k.toLowerCase();
+  if (S.letterCase === "mixed" && ander !== k && R_MAL[ander]) {
+    const b = document.createElement("div");
+    b.className = "gaze malwechsel" + (nurErklaeren ? " oben" : "");
+    b.dataset.say = klein ? "Zum großen Buchstaben" : "Zum kleinen Buchstaben";
+    b.innerHTML = `<span>${klein ? "zum großen" : "zum kleinen"}</span><b>${esc(ander)}</b>`;
+    onSelect(b, () => exMal(nurErklaeren, ander));
+    (nurErklaeren ? $("#malBox") : $("#malBox .rmalrechts")).appendChild(b);
+  }
 }
 function exMalZu() {
   if (!EX.mal) return;

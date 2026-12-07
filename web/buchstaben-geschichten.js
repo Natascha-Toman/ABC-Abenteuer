@@ -24,7 +24,7 @@
 //
 //  bild  – entweder ein Emoji, z. B. "⛺" oder "🐻",
 //          oder der Name einer eigenen Zeichnung aus BUCHSTABEN_BILDER (weiter unten), z. B. "keks",
-//          oder eine eigene Bilddatei: die Datei in den Ordner  webuchstaben-bilder\  legen
+//          oder eine eigene Bilddatei: die Datei in den Ordner  web\buchstaben-bilder\  legen
 //          und den Dateinamen eintragen, z. B. "zelt.png" (auch .jpg, .svg, .webp).
 //  dreh  – (freiwillig) dreht das Emoji, z. B. dreh: 180 = auf den Kopf, dreh: -90 = eine Vierteldrehung nach links.
 //

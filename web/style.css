@@ -257,6 +257,13 @@ body.dark #malView { background: #1e2d52; }
 #malView .malbox .prompt { flex: 0 0 auto; }
 #malView .gaze.malzurueck { position: absolute; left: calc(2 * var(--w)); top: calc(2 * var(--u)); width: calc(16 * var(--u)); height: calc(13 * var(--u)); font-size: calc(7 * var(--u)); display: flex; align-items: center; justify-content: center; z-index: 2; background: #fff; }
 .rmal.nurerkl .rmalfeld { display: none; }
+/* Wechsel zum großen/kleinen Buchstaben (Buchstaben entdecken) */
+.gaze.malwechsel { width: 100%; height: calc(24 * var(--u)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(.5 * var(--u));
+  background: #fff; font-size: calc(3.6 * var(--u)); font-weight: 700; line-height: 1.1; }
+.gaze.malwechsel b { font-size: calc(11 * var(--u)); line-height: 1; color: var(--blue, #4d96ff); }
+.gaze.malwechsel.oben { position: absolute; right: calc(2 * var(--w)); top: calc(-1 * var(--u)); width: calc(32 * var(--u)); white-space: nowrap; height: calc(15 * var(--u)); flex-direction: row; gap: calc(1.5 * var(--u)); z-index: 2; }
+.gaze.malwechsel.oben b { font-size: calc(8 * var(--u)); }
+.rmalrechts:has(.malwechsel) .rmfertig { display: none; }
 .rmebild img.rmdatei { width: 100%; height: 100%; object-fit: contain; }
 
 /* Belohnung */

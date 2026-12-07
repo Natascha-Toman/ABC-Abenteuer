@@ -38698,5 +38698,15 @@
 "text": "Ausmalen",
 "text_orig": "Ausmalen",
 "modell": "eleven_v4"
+},
+"satz/41b9b66bd2": {
+"text": "Zum großen Buchstaben",
+"text_orig": "Zum großen Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/2273a8a6ab": {
+"text": "Zum kleinen Buchstaben",
+"text_orig": "Zum kleinen Buchstaben",
+"modell": "eleven_v4"
 }
 }

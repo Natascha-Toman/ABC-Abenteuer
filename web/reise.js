@@ -697,10 +697,10 @@ async function runRMalen(t) {
   finishRound(t);
 }
 // opts.ziel: wohin (Standard #stage), opts.ctl: { stop } zum Abbrechen (Zurück-Knopf),
-// opts.nurErklaeren: gleich Aufbau und Geschichte zeigen (ohne Ausmalen) – für „Buchstaben entdecken“
+// opts.nurErklaeren: gleich Aufbau und Geschichte zeigen (ohne Ausmalen), opts.nurMalen: nur ausmalen (ohne „Fertig“) – für „Buchstaben entdecken“
 function rMalBuchstabe(t, k, opts = {}) {
   return new Promise(resolve => {
-    const ctl = opts.ctl || {}, aus = () => t !== G.token || !!ctl.stop, nurErkl = !!opts.nurErklaeren;
+    const ctl = opts.ctl || {}, aus = () => t !== G.token || !!ctl.stop, nurErkl = !!opts.nurErklaeren, nurMalen = !!opts.nurMalen;
     const def = R_MAL[k], NS = "http://www.w3.org/2000/svg";
     const W = rMalKlein(k) ? 17 : 19;                        // Strichbreite: dick, damit viel Platz zum Ausmalen ist
     // Werkzeug aus den Einstellungen – bei „alle“ wählt das Kind im Spiel (bleibt für die Runde gemerkt)
@@ -876,8 +876,8 @@ function rMalBuchstabe(t, k, opts = {}) {
         if (m) {
           const q = new DOMPoint(pt.x, pt.y).matrixTransform(m.inverse());
           if (male(q.x, q.y)) letzt = now;
-          if (tupfer >= 6 && !fertigKnopf.classList.contains("zeig")) fertigKnopf.classList.add("zeig");
-          if (!gesagtVoll && gemalt >= punkte.length * .9 && !Speech.kind) { gesagtVoll = true; say(R_MSG.malen.voll); }
+          if (!nurMalen && tupfer >= 6 && !fertigKnopf.classList.contains("zeig")) fertigKnopf.classList.add("zeig");
+          if (!nurMalen && !gesagtVoll && gemalt >= punkte.length * .9 && !Speech.kind) { gesagtVoll = true; say(R_MSG.malen.voll); }
         }
         // lange nichts gemalt: Emil hilft einmal
         if (!getippt && !tupfer && now - letzt > 15000 && !Speech.kind) { getippt = true; say(istSticker() ? R_MSG.malen.tippSticker : R_MSG.malen.tipp); }
