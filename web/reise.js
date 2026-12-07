@@ -493,9 +493,9 @@ function taskRGleich(t, used) {
     };
     // Kartengröße so, dass alle Karten einer Spalte in das Spielfeld passen
     const passe = () => {
-      const feld = $("#rpa"), u = window.innerHeight / 100, n = sachen.length, gap = (n > 4 ? 1.5 : 2) * u;
+      const feld = $("#rpa"), u = window.innerHeight / 100, n = sachen.length, gap = (n > 4 ? 2.8 : n > 3 ? 3.5 : 4.5) * u;
       const k = Math.max(7 * u, Math.min((n > 4 ? 13 : n > 3 ? 16 : 19) * u, (feld.clientHeight - (n - 1) * gap) / n));
-      feld.style.setProperty("--k", k + "px");
+      feld.style.setProperty("--k", k + "px"); feld.style.setProperty("--g", gap + "px");
     };
     const alleLinien = () => {
       const svg = $("#rplin"); if (!svg || t !== G.token) { window.removeEventListener("resize", alleLinien); return; }
@@ -522,7 +522,7 @@ function taskRGleich(t, used) {
       if (a._x === d._x) {
         busy = true; errs = 0;
         const l = a._seite === "l" ? a : d, r = l === a ? d : a, col = R_PAAR_FARBEN[fertig % R_PAAR_FARBEN.length];
-        [l, r].forEach(x => { x.classList.remove("hint"); x.classList.add("done", "correct"); x.style.setProperty("--paar", col); });
+        [l, r].forEach(x => { x.classList.remove("hint"); x.classList.add("done"); });   // nicht einfärben – der Strich zeigt das Paar
         linien.push([l, r, col]);
         $("#rplin").insertAdjacentHTML("beforeend", linie(linien[linien.length - 1], true));
         SFX.success(); if (a._x.L) stat(a._x.L, true);
