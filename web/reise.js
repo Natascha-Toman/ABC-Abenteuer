@@ -728,7 +728,7 @@ function rMalBuchstabe(t, k, opts = {}) {
     const vb0 = `x="0" y="0" width="1" height="1"`;           // Filterbereich wird unten auf den Bildausschnitt gesetzt
     stage.innerHTML = promptHTML("", esc(rMalAuftrag(k, false))) +
       `<div class="rmal${toepfeAn || alle ? "" : " ohnetoepfe"}${rechts ? " rechts" : ""}" id="rmal">
-        <div class="rmalpalette${alle ? " alle" : ""}">${werkzeugHTML}<div class="rmtoepfe" id="rmtoepfe">${toepfeAn ? toepfeHTML() : ""}</div></div>
+        <div class="rmalpalette${alle ? " alle" : ""}"><div class="rmjetzt" id="rmjetzt"></div>${werkzeugHTML}<div class="rmtoepfe" id="rmtoepfe">${toepfeAn ? toepfeHTML() : ""}</div></div>
         <div class="rmalfeld"><svg id="rmsvg">
           <defs><mask id="rmMaske" maskUnits="userSpaceOnUse"><g stroke="#fff" stroke-width="${W}" ${lin}>${pfade(def.st)}</g></mask>
             <filter id="rmKorn" filterUnits="userSpaceOnUse" ${vb0}><feTurbulence type="fractalNoise" baseFrequency="1.6 .45" numOctaves="2" seed="7" result="n"/>
@@ -767,15 +767,24 @@ function rMalBuchstabe(t, k, opts = {}) {
       $("#rmfarbe").appendChild(ebene);
     };
     neueEbene();
+    // Anzeige oben in der Leiste: womit und in welcher Farbe gerade gemalt wird
+    const jetztZeigen = () => {
+      const w = R_MAL_WERKZEUGE.find(x => x[0] === art) || R_MAL_WERKZEUGE[0], st = istSticker();
+      const muster = st ? (stick === "bunt" ? `<b class="bunt st">⭐❤️</b>` : `<b class="st">${stick}</b>`)
+        : `<b class="${farbe === "bunt" ? "bunt" : ""}"${farbe === "bunt" ? "" : ` style="background:${farbe}"`}></b>`;
+      $("#rmjetzt").innerHTML = `<i>${w[1]}</i>${muster}`;
+      if (typeof emojify === "function") emojify($("#rmjetzt"));
+    };
+    jetztZeigen();
     const toepfeBinden = () => stage.querySelectorAll(".rmtopf").forEach(el => onSelect(el, () => {
       if (istSticker()) stick = el.dataset.f; else farbe = el.dataset.f;
-      SFX.select(); merken();
+      SFX.select(); merken(); jetztZeigen();
       stage.querySelectorAll(".rmtopf").forEach(x => x.classList.toggle("an", x === el));
     }));
     toepfeBinden();
     stage.querySelectorAll(".rmwerkzeug").forEach(el => onSelect(el, () => {
       if (art === el.dataset.w) return;
-      art = el.dataset.w; SFX.select(); merken();
+      art = el.dataset.w; SFX.select(); merken(); jetztZeigen();
       stage.querySelectorAll(".rmwerkzeug").forEach(x => x.classList.toggle("an", x === el));
       if (toepfeAn) { $("#rmtoepfe").innerHTML = toepfeHTML(); toepfeBinden(); }
       neueEbene();
