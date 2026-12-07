@@ -43,6 +43,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Beim einzelnen Buchstaben steht ⏸️ dann links in der Knopfreihe (Bild und Wort werden oben nicht abgeschnitten).
 - Sticker beim Ausmalen ragen nicht mehr aus dem Buchstaben: sie rücken auf die Mitte des Strichs und werden am
   Rand des Buchstabens abgeschnitten.
+- Die Einstellungen zum Ausmalen (Werkzeug, Farbtöpfe, Seite) gibt es jetzt auch im ABC-Abenteuer – sie gelten
+  für 🖍️ Ausmalen bei „Buchstaben entdecken“.
 - Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`
   und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `web\buchstaben-bilder\`).
   Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil
