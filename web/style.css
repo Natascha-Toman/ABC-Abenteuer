@@ -910,14 +910,26 @@ body.modus-reise #settings .nurabc, body.modus-profi #settings .nurabc, body:not
 .rmal { flex: 3; min-height: 0; width: calc(94 * var(--w)); display: flex; align-items: stretch; justify-content: center; gap: calc(2.5 * var(--w)); }
 .rmalfeld { flex: 1; min-width: 0; background: #fff; border-radius: var(--radius); box-shadow: 0 calc(.8 * var(--u)) 0 rgba(0,0,0,.12); padding: calc(2 * var(--u)); transition: flex .6s, height .6s; }
 .rmalfeld svg { width: 100%; height: 100%; display: block; }
-.rmalpalette { flex: none; display: grid; grid-template-columns: repeat(3, calc(11 * var(--u))); gap: calc(1.6 * var(--u)); align-content: center; }
-.gaze.rmtopf { width: calc(11 * var(--u)); height: calc(11 * var(--u)); border-radius: 50%; padding: calc(1 * var(--u)); background: #fff; }
+.rmalpalette { --topf: calc(11 * var(--u)); flex: none; display: grid; grid-template-columns: repeat(3, var(--topf)); gap: calc(1.6 * var(--u)); align-content: center; }
+.gaze.rmtopf { width: var(--topf); height: var(--topf); border-radius: 50%; padding: calc(1 * var(--u)); background: #fff; }
 .gaze.rmtopf i { display: block; width: 100%; height: 100%; border-radius: 50%; box-shadow: inset 0 calc(-.6 * var(--u)) 0 rgba(0,0,0,.15); }
 .gaze.rmtopf i.bunt { background: conic-gradient(#ef4444, #ff9f43, #ffd43b, #3cb371, #4d96ff, #9b72cf, #ff7eb6, #ef4444); }
 .gaze.rmtopf.an { border-color: var(--ink); transform: scale(1.08); }
 body.dark .gaze.rmtopf.an { border-color: #fff; }
 .rmalrechts { flex: none; width: calc(30 * var(--u)); display: flex; align-items: center; }
 .rmal.ohnetoepfe .rmalpalette { display: none; }
+.rmalpalette.alle { --topf: calc(10 * var(--u)); grid-template-columns: repeat(4, var(--topf)); gap: calc(1.4 * var(--u)); }
+.rmtoepfe { display: contents; }
+.gaze.rmwerkzeug { width: var(--topf); height: var(--topf); border-radius: 28%; background: #fff; display: flex; align-items: center; justify-content: center; padding: 0; }
+.gaze.rmwerkzeug i { font-style: normal; font-size: calc(6.5 * var(--u)); line-height: 1; }
+.gaze.rmwerkzeug.an { border-color: var(--ink); background: #fff4c2; transform: scale(1.08); }
+body.dark .gaze.rmwerkzeug.an { border-color: #fff; }
+.rmtrenn { grid-column: 1 / -1; height: calc(.5 * var(--u)); border-radius: 9px; background: rgba(0,0,0,.12); margin: calc(.3 * var(--u)) 0; }
+body.dark .rmtrenn { background: rgba(255,255,255,.25); }
+.gaze.rmtopf.st i.bunt { font-size: calc(3.6 * var(--u)); }
+/* Farben und Werkzeuge rechts, „Fertig“ links */
+.rmal .rmalpalette { order: 0; } .rmal .rmalfeld { order: 1; } .rmal .rmalrechts { order: 2; } .rmal .rmalerkl { order: 3; }
+.rmal.rechts .rmalpalette { order: 2; } .rmal.rechts .rmalrechts { order: 0; }
 .gaze.rmtopf.st i { background: none; box-shadow: none; display: flex; align-items: center; justify-content: center; font-size: calc(6.5 * var(--u)); line-height: 1; }
 .gaze.rmfertig { width: 100%; height: calc(14 * var(--u)); display: flex; align-items: center; justify-content: center;
   font-size: calc(5 * var(--u)); font-weight: 700; background: #3cb371; color: #fff; visibility: hidden; }

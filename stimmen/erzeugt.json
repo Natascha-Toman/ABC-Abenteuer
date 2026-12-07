@@ -38678,5 +38678,15 @@
 "text": "Hier ist das kleine scharfe",
 "text_orig": "Hier ist das kleine scharfe",
 "modell": "eleven_v4"
+},
+"satz/fcfff307ad": {
+"text": "Buntstift",
+"text_orig": "Buntstift",
+"modell": "eleven_v4"
+},
+"satz/8143c6041c": {
+"text": "Acrylfarbe",
+"text_orig": "Acrylfarbe",
+"modell": "eleven_v4"
 }
 }

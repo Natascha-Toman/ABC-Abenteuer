@@ -418,6 +418,7 @@ const rMalName = (k, sprechen) => k === "ẞ" ? "große scharfe S" : k === "ß" 
   : `${rMalKlein(k) ? "kleine" : "große"} ${sprechen ? k.toUpperCase() : k}`;
 const rMalAuftrag = (k, sprechen) => `Hier ist das ${rMalName(k, sprechen)}.`;
 const R_MAL_STICKER = ["⭐", "❤️", "🌸", "🦋", "🍓", "🐞", "🌈", "🍎"];
+const R_MAL_WERKZEUGE = [["pinsel", "🖌️", "Pinsel"], ["buntstift", "🖍️", "Buntstift"], ["acryl", "🎨", "Acrylfarbe"], ["sticker", "🌟", "Sticker"]];
 const rMalAufbau = (k, sprechen) => `Schau, so ist das ${rMalName(k, sprechen)} aufgebaut.`;
 const rMalTeil = (k, txt, sprechen) => txt.replace(/#/g, sprechen ? k.toUpperCase() : k);
 
@@ -572,7 +573,7 @@ function reiseTexte() {
   s.push("Das ist der Buchstabe A.", "Wir suchen den Buchstaben A.", "Finde alle A!", "Finde alle A, große und kleine!",
     "Angle alle Fische mit dem Buchstaben A!", "Großes A und kleines A.");
   // Buchstaben ausmalen (Farbtöpfe, Auftrag, Aufbau und die Beschreibung in ihren Teilen)
-  s.push("Bunt", "Fertig");
+  s.push("Bunt", "Fertig", ...R_MAL_WERKZEUGE.map(w => w[2]));
   Object.entries(R_MAL).forEach(([k, def]) => { s.push(rMalAuftrag(k, true), rMalAufbau(k, true), ...def.d.map(([x]) => rMalTeil(k, x, true))); });
   // Finde das Gleiche (Bilder): „Das ist der Hund!“ gibt es schon für alle Wörter
   // Laut für Laut
@@ -970,21 +971,27 @@ function rMalBuchstabe(t, k) {
   return new Promise(resolve => {
     const def = R_MAL[k], NS = "http://www.w3.org/2000/svg";
     const W = rMalKlein(k) ? 17 : 19;                        // Strichbreite: dick, damit viel Platz zum Ausmalen ist
-    const art = S.malArt || "pinsel", sticker = art === "sticker", toepfeAn = S.malFarben !== false;
+    // Werkzeug aus den Einstellungen – bei „alle“ wählt das Kind im Spiel (bleibt für die Runde gemerkt)
+    const alle = S.malArt === "alle", toepfeAn = S.malFarben !== false, rechts = S.malSeite === "rechts";
+    let art = alle ? (G.malWerkzeug || "pinsel") : (S.malArt || "pinsel");
+    const istSticker = () => art === "sticker";
     const pfade = (st, extra = "") => st.map(d => `<path d="${d}"${extra}/>`).join("");
     const lin = `fill="none" stroke-linecap="round" stroke-linejoin="round"`;
     const stage = $("#stage");
-    // Farbtöpfe (beim Stickern: Sticker-Töpfe) – „bunt“ mischt
-    const wahl = sticker ? R_MAL_STICKER.map(e => [e, e]) : R_MAL_FARBEN.map(([n, c]) => [n, c]);
-    const startWahl = toepfeAn ? 0 : rnd(wahl.length);
-    const toepfe = wahl.map(([n, c], i) => sticker
-      ? `<div class="gaze rmtopf st${i === startWahl ? " an" : ""}" data-f="${c}"><i>${c}</i></div>`
-      : `<div class="gaze rmtopf${i === startWahl ? " an" : ""}" data-f="${c}" data-say="Das ist ${n}."><i style="background:${c}"></i></div>`).join("")
-      + `<div class="gaze rmtopf${sticker ? " st" : ""}" data-f="bunt" data-say="Bunt"><i class="bunt">${sticker ? "🎨" : ""}</i></div>`;
+    const werkzeugHTML = alle ? R_MAL_WERKZEUGE.map(([id, e, n]) => `<div class="gaze rmwerkzeug${id === art ? " an" : ""}" data-w="${id}" data-say="${n}"><i>${e}</i></div>`).join("")
+      + (toepfeAn ? `<div class="rmtrenn"></div>` : "") : "";
+    // Farbe bzw. Sticker: mit Farbtöpfen wählt das Kind, sonst wechselt die Farbe bei jedem Buchstaben
+    let farbe = toepfeAn ? R_MAL_FARBEN[0][1] : pick(R_MAL_FARBEN)[1], stick = toepfeAn ? R_MAL_STICKER[0] : "bunt";
+    const toepfeHTML = () => {
+      const st = istSticker(), akt = st ? stick : farbe;
+      return (st ? R_MAL_STICKER.map(e => `<div class="gaze rmtopf st${e === akt ? " an" : ""}" data-f="${e}"><i>${e}</i></div>`)
+        : R_MAL_FARBEN.map(([n, c]) => `<div class="gaze rmtopf${c === akt ? " an" : ""}" data-f="${c}" data-say="Das ist ${n}."><i style="background:${c}"></i></div>`)).join("")
+        + `<div class="gaze rmtopf${st ? " st" : ""}${akt === "bunt" ? " an" : ""}" data-f="bunt" data-say="Bunt"><i class="bunt">${st ? "⭐❤️" : ""}</i></div>`;
+    };
     const vb0 = `x="0" y="0" width="1" height="1"`;           // Filterbereich wird unten auf den Bildausschnitt gesetzt
     stage.innerHTML = promptHTML("", esc(rMalAuftrag(k, false))) +
-      `<div class="rmal${toepfeAn ? "" : " ohnetoepfe"}" id="rmal">
-        <div class="rmalpalette">${toepfe}</div>
+      `<div class="rmal${toepfeAn || alle ? "" : " ohnetoepfe"}${rechts ? " rechts" : ""}" id="rmal">
+        <div class="rmalpalette${alle ? " alle" : ""}">${werkzeugHTML}<div class="rmtoepfe" id="rmtoepfe">${toepfeAn ? toepfeHTML() : ""}</div></div>
         <div class="rmalfeld"><svg id="rmsvg">
           <defs><mask id="rmMaske" maskUnits="userSpaceOnUse"><g stroke="#fff" stroke-width="${W}" ${lin}>${pfade(def.st)}</g></mask>
             <filter id="rmKorn" filterUnits="userSpaceOnUse" ${vb0}><feTurbulence type="fractalNoise" baseFrequency="1.6 .45" numOctaves="2" seed="7" result="n"/>
@@ -995,7 +1002,7 @@ function rMalBuchstabe(t, k) {
               <feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/><feComposite in="SourceGraphic" in2="s2" operator="arithmetic" k2="1" k3=".7"/></filter></defs>
           <g stroke="#3a4060" stroke-width="${W + 3.5}" ${lin}>${pfade(def.st)}</g>
           <g id="rminnen" stroke="#fff" stroke-width="${W}" ${lin}>${pfade(def.st)}</g>
-          <g mask="url(#rmMaske)"><g id="rmfarbe"${art === "buntstift" ? ` filter="url(#rmKorn)"` : art === "acryl" ? ` filter="url(#rmAcryl)"` : ""}></g></g>
+          <g mask="url(#rmMaske)" id="rmfarbe"></g>
           <g id="rmsticker"></g></svg></div>
         <div class="rmalrechts"><div class="gaze rmfertig" id="rmfertig" data-say="Fertig"><span>✔ Fertig</span></div></div>
         <div class="rmalerkl"><div class="rmegross"><svg id="rmesvg"></svg></div><div class="rmebild" id="rmbild"></div></div>
@@ -1013,21 +1020,39 @@ function rMalBuchstabe(t, k) {
       const len = p.getTotalLength(), n = Math.max(1, Math.round(len / 3));
       for (let j = 0; j <= n; j++) { const q = p.getPointAtLength(len * j / n); punkte.push({ x: q.x, y: q.y, ok: false }); }
     });
-    let farbe = wahl[startWahl][1], farbton = rnd(360);
-    stage.querySelectorAll(".rmtopf").forEach(el => onSelect(el, () => {
-      farbe = el.dataset.f; SFX.select();
+    let farbton = rnd(360), ebene = null;
+    // jede Werkzeug-Wahl bekommt eine eigene Ebene (Buntstift = Körnung, Acryl = dicke, glänzende Farbe)
+    const neueEbene = () => {
+      ebene = document.createElementNS(NS, "g");
+      if (art === "buntstift") ebene.setAttribute("filter", "url(#rmKorn)");
+      if (art === "acryl") ebene.setAttribute("filter", "url(#rmAcryl)");
+      $("#rmfarbe").appendChild(ebene);
+    };
+    neueEbene();
+    const toepfeBinden = () => stage.querySelectorAll(".rmtopf").forEach(el => onSelect(el, () => {
+      if (istSticker()) stick = el.dataset.f; else farbe = el.dataset.f;
+      SFX.select();
       stage.querySelectorAll(".rmtopf").forEach(x => x.classList.toggle("an", x === el));
     }));
+    toepfeBinden();
+    stage.querySelectorAll(".rmwerkzeug").forEach(el => onSelect(el, () => {
+      if (art === el.dataset.w) return;
+      art = G.malWerkzeug = el.dataset.w; SFX.select();
+      stage.querySelectorAll(".rmwerkzeug").forEach(x => x.classList.toggle("an", x === el));
+      if (toepfeAn) { $("#rmtoepfe").innerHTML = toepfeHTML(); toepfeBinden(); }
+      neueEbene();
+    }));
     // Pinselgröße je nach Werkzeug (Buntstift dünner, Acryl dicker, Sticker etwa so breit wie der Strich)
-    const R = W * (art === "buntstift" ? .5 : art === "acryl" ? .85 : sticker ? .62 : .8);
+    const pinselR = () => W * (art === "buntstift" ? .5 : art === "acryl" ? .85 : art === "sticker" ? .62 : .8);
     let fertig = false, letzt = performance.now(), getippt = false, gesagtVoll = false, tupfer = 0, gemalt = 0, lx = -1e9, ly = -1e9, lf = "";
     const imStrich = pt => innen.some(p => { try { return p.isPointInStroke(pt); } catch (e) { return true; } });
     const male = (x, y) => {
       if (x < vb.x || y < vb.y || x > vb.x + vb.w || y > vb.y + vb.h) return false;
-      if (Math.hypot(x - lx, y - ly) < (sticker ? R * 1.15 : R * .3) && lf === farbe) return false;
+      const R = pinselR(), sticker = istSticker(), wahl = `${art}|${sticker ? stick : farbe}`;
+      if (Math.hypot(x - lx, y - ly) < (sticker ? R * 1.15 : R * .3) && lf === wahl) return false;
       if (sticker) {
         if (!imStrich(new DOMPoint(x, y))) return false;      // Sticker nur auf den Buchstaben kleben
-        const e = farbe === "bunt" ? pick(R_MAL_STICKER) : farbe, gr = W * 1.15;
+        const e = stick === "bunt" ? pick(R_MAL_STICKER) : stick, gr = W * 1.15;
         const img = document.createElementNS(NS, "image");
         img.setAttribute("href", `emoji/${emoKey(e)}.svg`);
         img.setAttribute("x", (x - gr / 2).toFixed(1)); img.setAttribute("y", (y - gr / 2).toFixed(1));
@@ -1039,9 +1064,9 @@ function rMalBuchstabe(t, k) {
         c.setAttribute("cx", x.toFixed(1)); c.setAttribute("cy", y.toFixed(1)); c.setAttribute("r", R);
         c.setAttribute("fill", farbe === "bunt" ? `hsl(${(farbton += 9) % 360} 85% 58%)` : farbe);
         if (art === "buntstift") c.setAttribute("opacity", ".8");
-        $("#rmfarbe").appendChild(c);
+        ebene.appendChild(c);
       }
-      lx = x; ly = y; lf = farbe;
+      lx = x; ly = y; lf = wahl;
       let neu = 0;
       punkte.forEach(p => { if (!p.ok && Math.hypot(p.x - x, p.y - y) <= R) { p.ok = true; neu++; } });
       gemalt += neu; tupfer++;
@@ -1117,10 +1142,10 @@ function rMalBuchstabe(t, k) {
           if (!gesagtVoll && gemalt >= punkte.length * .9 && !Speech.kind) { gesagtVoll = true; say(R_MSG.malen.voll); }
         }
         // lange nichts gemalt: Emil hilft einmal
-        if (!getippt && !tupfer && now - letzt > 15000 && !Speech.kind) { getippt = true; say(sticker ? R_MSG.malen.tippSticker : R_MSG.malen.tipp); }
+        if (!getippt && !tupfer && now - letzt > 15000 && !Speech.kind) { getippt = true; say(istSticker() ? R_MSG.malen.tippSticker : R_MSG.malen.tipp); }
       } else letzt = now;
     };
-    G.repeat = () => say(`${rMalAuftrag(k, true)}${toepfeAn ? " " + (sticker ? R_MSG.malen.sticker : R_MSG.malen.farbe) : ""}`, "talk", 1, { noName: true });
+    G.repeat = () => say(`${rMalAuftrag(k, true)}${toepfeAn ? " " + (istSticker() ? R_MSG.malen.sticker : R_MSG.malen.farbe) : ""}`, "talk", 1, { noName: true });
     G.repeat();
     const takt = setInterval(loop, 40);
   });
