@@ -906,7 +906,7 @@ body.modus-reise #settings .nurabc, body.modus-profi #settings .nurabc, body:not
 .rfeld { display: grid; gap: calc(2 * var(--u)) calc(2.5 * var(--w)); align-content: center; }
 .rfeld .rkarte { width: calc(17 * var(--u)); height: calc(15 * var(--u)); font-size: calc(10 * var(--u)); }
 .rfeld .rkarte.done { opacity: 1; }
-/* Buchstaben ausmalen: links der große Buchstabe, rechts die Farbtöpfe und „Fertig“ */
+/* Buchstaben ausmalen: links die Farbtöpfe (abschaltbar), in der Mitte der große Buchstabe, rechts „Fertig“ */
 .rmal { flex: 3; min-height: 0; width: calc(94 * var(--w)); display: flex; align-items: stretch; justify-content: center; gap: calc(2.5 * var(--w)); }
 .rmalfeld { flex: 1; min-width: 0; background: #fff; border-radius: var(--radius); box-shadow: 0 calc(.8 * var(--u)) 0 rgba(0,0,0,.12); padding: calc(2 * var(--u)); transition: flex .6s, height .6s; }
 .rmalfeld svg { width: 100%; height: 100%; display: block; }
@@ -916,13 +916,16 @@ body.modus-reise #settings .nurabc, body.modus-profi #settings .nurabc, body:not
 .gaze.rmtopf i.bunt { background: conic-gradient(#ef4444, #ff9f43, #ffd43b, #3cb371, #4d96ff, #9b72cf, #ff7eb6, #ef4444); }
 .gaze.rmtopf.an { border-color: var(--ink); transform: scale(1.08); }
 body.dark .gaze.rmtopf.an { border-color: #fff; }
-.gaze.rmfertig { grid-column: 1 / -1; height: calc(12 * var(--u)); margin-top: calc(1.5 * var(--u)); display: flex; align-items: center; justify-content: center;
+.rmalrechts { flex: none; width: calc(30 * var(--u)); display: flex; align-items: center; }
+.rmal.ohnetoepfe .rmalpalette { display: none; }
+.gaze.rmtopf.st i { background: none; box-shadow: none; display: flex; align-items: center; justify-content: center; font-size: calc(6.5 * var(--u)); line-height: 1; }
+.gaze.rmfertig { width: 100%; height: calc(14 * var(--u)); display: flex; align-items: center; justify-content: center;
   font-size: calc(5 * var(--u)); font-weight: 700; background: #3cb371; color: #fff; visibility: hidden; }
 .gaze.rmfertig span { white-space: nowrap; }
 .gaze.rmfertig.zeig { visibility: visible; animation: pop-in .4s; }
 /* nach „Fertig“: das ausgemalte Bild wird klein, daneben der Aufbau (groß) und das Bild dazu */
 .rmalerkl { display: none; }
-.rmal.erklaer .rmalpalette { display: none; }
+.rmal.erklaer .rmalpalette, .rmal.erklaer .rmalrechts { display: none; }
 .rmal.erklaer .rmalfeld { flex: 0 0 calc(17 * var(--w)); align-self: flex-end; height: 50%; }
 .rmal.erklaer .rmalerkl { display: flex; flex: 1; min-width: 0; gap: calc(2.5 * var(--w)); animation: pop-in .4s; }
 .rmegross { flex: 1.1; min-width: 0; background: #fff; border-radius: var(--radius); box-shadow: 0 calc(.8 * var(--u)) 0 rgba(0,0,0,.12); padding: calc(2.5 * var(--u)); }

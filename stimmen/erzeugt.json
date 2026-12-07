@@ -36289,11 +36289,6 @@
 "text_orig": "Du hast alle gefunden!",
 "modell": "eleven_v4"
 },
-"satz/7b0a6d3c19": {
-"text": "Mal weiter!",
-"text_orig": "Mal weiter!",
-"modell": "eleven_v4"
-},
 "satz/1298679245": {
 "text": "Wir brauchen jetzt",
 "text_orig": "Wir brauchen jetzt",
@@ -36632,11 +36627,6 @@
 "satz/facadfdfa4": {
 "text": "Das kleine",
 "text_orig": "Das kleine",
-"modell": "eleven_v4"
-},
-"satz/13f2713c24": {
-"text": "Mal das kleine",
-"text_orig": "Mal das kleine",
 "modell": "eleven_v4"
 },
 "satz/75e98a3d33": {
@@ -37884,11 +37874,6 @@
 "text_orig": "Hoppla, ein alter Stiefel!",
 "modell": "eleven_v4"
 },
-"satz/1aa29b3d74": {
-"text": "Such dir rechts eine Farbe aus und mal den Buchstaben aus.",
-"text_orig": "Such dir rechts eine Farbe aus und mal den Buchstaben aus.",
-"modell": "eleven_v4"
-},
 "satz/407ba15044": {
 "text": "Wenn du fertig bist, schau auf Fertig.",
 "text_orig": "Wenn du fertig bist, schau auf Fertig.",
@@ -37897,16 +37882,6 @@
 "satz/e7f8526032": {
 "text": "Buchstaben ausmalen",
 "text_orig": "Buchstaben ausmalen",
-"modell": "eleven_v4"
-},
-"satz/c6d59fa451": {
-"text": "Mal das große",
-"text_orig": "Mal das große",
-"modell": "eleven_v4"
-},
-"satz/ff0187bcd4": {
-"text": "aus!",
-"text_orig": "aus!",
 "modell": "eleven_v4"
 },
 "satz/242526489d": {
@@ -38037,21 +38012,6 @@
 "satz/f067e060d4": {
 "text": "unten biegt er sich nach links.",
 "text_orig": "unten biegt er sich nach links.",
-"modell": "eleven_v4"
-},
-"satz/d11684116c": {
-"text": "sieht aus wie ein Kind, das aufrecht steht",
-"text_orig": "sieht aus wie ein Kind, das aufrecht steht",
-"modell": "eleven_v4"
-},
-"satz/a1177e3aa5": {
-"text": "und einen Arm nach rechts oben",
-"text_orig": "und einen Arm nach rechts oben",
-"modell": "eleven_v4"
-},
-"satz/319335f18f": {
-"text": "und ein Bein nach rechts unten streckt.",
-"text_orig": "und ein Bein nach rechts unten streckt.",
 "modell": "eleven_v4"
 },
 "satz/d307e72fda": {
@@ -38287,11 +38247,6 @@
 "satz/4e29bf4c93": {
 "text": "über dem zwei kleine Bälle in der Luft schweben.",
 "text_orig": "über dem zwei kleine Bälle in der Luft schweben.",
-"modell": "eleven_v4"
-},
-"satz/19093278f5": {
-"text": "Mal das große scharfe",
-"text_orig": "Mal das große scharfe",
 "modell": "eleven_v4"
 },
 "satz/e175fc1ba7": {
@@ -38649,11 +38604,6 @@
 "text_orig": "und rechts hat sie ein kleines Füßchen.",
 "modell": "eleven_v4"
 },
-"satz/bde4f2dd96": {
-"text": "Mal das kleine scharfe",
-"text_orig": "Mal das kleine scharfe",
-"modell": "eleven_v4"
-},
 "satz/d75d3fec4f": {
 "text": "Schau, so ist das kleine scharfe",
 "text_orig": "Schau, so ist das kleine scharfe",
@@ -38677,6 +38627,56 @@
 "satz/76b688a687": {
 "text": "und einem runden Bauch auf der rechten Seite.",
 "text_orig": "und einem runden Bauch auf der rechten Seite.",
+"modell": "eleven_v4"
+},
+"satz/5322311245": {
+"text": "Such dir eine Farbe aus.",
+"text_orig": "Such dir eine Farbe aus.",
+"modell": "eleven_v4"
+},
+"satz/72516f7d31": {
+"text": "Such dir Sticker aus.",
+"text_orig": "Such dir Sticker aus.",
+"modell": "eleven_v4"
+},
+"satz/e42c4e410a": {
+"text": "Schau auf den Buchstaben, dann malst du ihn an.",
+"text_orig": "Schau auf den Buchstaben, dann malst du ihn an.",
+"modell": "eleven_v4"
+},
+"satz/b9c2373563": {
+"text": "Schau auf den Buchstaben, dann klebst du Sticker darauf.",
+"text_orig": "Schau auf den Buchstaben, dann klebst du Sticker darauf.",
+"modell": "eleven_v4"
+},
+"satz/73680a6824": {
+"text": "Hier ist das große",
+"text_orig": "Hier ist das große",
+"modell": "eleven_v4"
+},
+"satz/1b3c65e045": {
+"text": "sieht aus wie ein kleines Küken mit einem geraden Rücken.",
+"text_orig": "sieht aus wie ein kleines Küken mit einem geraden Rücken.",
+"modell": "eleven_v4"
+},
+"satz/e59dccf715": {
+"text": "Es macht seinen Schnabel nach rechts ganz weit auf.",
+"text_orig": "Es macht seinen Schnabel nach rechts ganz weit auf.",
+"modell": "eleven_v4"
+},
+"satz/3487c2b115": {
+"text": "Hier ist das große scharfe",
+"text_orig": "Hier ist das große scharfe",
+"modell": "eleven_v4"
+},
+"satz/7d56a18685": {
+"text": "Hier ist das kleine",
+"text_orig": "Hier ist das kleine",
+"modell": "eleven_v4"
+},
+"satz/9a7ded524d": {
+"text": "Hier ist das kleine scharfe",
+"text_orig": "Hier ist das kleine scharfe",
 "modell": "eleven_v4"
 }
 }

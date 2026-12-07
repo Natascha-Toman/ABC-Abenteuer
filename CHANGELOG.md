@@ -21,6 +21,10 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Nummern („So ist das große A aufgebaut.“), dann erzählt er, wie der Buchstabe aussieht, mit passendem Bild – der
   Teil, von dem er gerade spricht, leuchtet orange. Jetzt mit allen Buchstaben: Stufe 1 große mit geraden Strichen,
   Stufe 2 große mit Bögen und Ä Ö Ü ẞ, Stufe 3 alle kleinen (mit ä ö ü ß). 161 neue Sprachaufnahmen.
+- Buchstaben ausmalen: Emil sagt freundlich „Hier ist das große A.“ und gibt beim Malen nur noch wenig Hinweise. Neue
+  Einstellungen: malen mit **Pinsel, Buntstift, Acrylfarbe oder Stickern**, und Farbtöpfe (links) ein- oder ausschalten.
+  Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil
+  „Das ist orange.“ (statt „Orange“, das wie die Frucht klang).
 - Fische angeln: Der alte Stiefel taucht nur noch ab und zu auf (unregelmäßig), nicht mehr bei jeder Aufgabe.
 - Fische angeln: Sobald alle gesuchten Fische gefangen sind, fallen sie zusammen in den Eimer (bisher erst ab
   dem vierten Fisch).

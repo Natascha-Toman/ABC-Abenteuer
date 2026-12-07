@@ -107,7 +107,7 @@ const DEFAULTS = {
   dwellMs: 1200, dwellBigMs: 1800, dot: false, hideCursor: false, mouseGuard: true,
   voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false, knopfUnten: false, modeBtn: false,
   round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", mode: "abc", diktatMax: 0, allLevels: false,
-  manualNext: false, balloonSpeed: 1, balloonMove: "steigen", autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
+  manualNext: false, balloonSpeed: 1, balloonMove: "steigen", malArt: "pinsel", malFarben: true, autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
   volume: 100, unlockRounds: 3, confirm: true, lautStufe: 1, lautLaenge: "auto",
   letters: DEFAULT_LETTERS.slice(), talk: DEFAULT_TALK, talkKb: "abc", talkKbOpen: false, kbSpeak: "both", letterVoice: "laut",
 };
@@ -237,10 +237,10 @@ function sanitizeSettings(o) {
   const oneOf = (k, list) => { if (!list.includes(o[k])) o[k] = DEFAULTS[k]; };
   num("dwellMs", 400, 4000, true); num("dwellBigMs", 400, 4000, true);
   num("rate", 0.5, 1.3); num("volume", 10, 100, true); num("unlockRounds", 1, 5, true);
-  oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]); oneOf("balloonMove", ["steigen", "kreis"]);
+  oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]); oneOf("balloonMove", ["steigen", "kreis"]); oneOf("malArt", ["pinsel", "buntstift", "acryl", "sticker"]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
   oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi", "reise"]); num("lautStufe", 1, 5, true); oneOf("lautLaenge", ["auto", "3", "4", "5", "6", "7"]);
-  ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm", "knopfUnten", "modeBtn"]
+  ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm", "knopfUnten", "modeBtn", "malFarben"]
     .forEach(k => { o[k] = typeof o[k] === "boolean" ? o[k] : DEFAULTS[k]; });
   o.voice = typeof o.voice === "string" ? o.voice.slice(0, 200) : "";
   const L = Array.isArray(o.letters) ? [...new Set(o.letters.filter(x => typeof x === "string" && ALPHABET.includes(x)))] : [];
@@ -1246,7 +1246,7 @@ Object.assign(TASKS, typeof PROFI_TASKS === "object" ? PROFI_TASKS : {}, typeof 
 
 // Dezenter ⚙-Knopf unten im Spiel (nur mit Maus, nicht mit den Augen): öffnet die Einstellungen gleich bei denen dieses Spiels
 const SPIEL_EINST = {
-  read: "#setSylColor", sent: "#setSylColor", syll: "#setSylHelp", laut: "#setLautStufe", balloon: "#setBalloonMove",
+  read: "#setSylColor", sent: "#setSylColor", syll: "#setSylHelp", laut: "#setLautStufe", balloon: "#setBalloonMove", r_malen: "#setMalArt",
   explore: "#setLetters", anlaut: "#setLetters", hear: "#setLetters", memory: "#setLetters",
   r_finden: "#setLetters", r_gleich: "#setLetters", r_angeln: "#setLetters", p_diktat: "#setDiktatMax",
 };
@@ -3103,7 +3103,7 @@ function bindSettings() {
       : performance.now() - Native.lastEye < 500 ? "aktiv – Augen erkannt ✔" : "aktiv – gerade keine Augen erkannt")
       + ` (Klicks gesperrt: ${Native.blocked || 0}, durchgelassen: ${Native.allowed || 0})`;
   }, 500);
-  chk("#setConfirm", "confirm", updateConfirmBtn); chk("#setHoverSay", "hoverSay"); chk("#setSfx", "sfx"); chk("#setSylColor", "sylColor"); chk("#setSylHelp", "sylHelp"); chk("#setDark", "dark"); chk("#setKnopfUnten", "knopfUnten"); chk("#setModeBtn", "modeBtn", updateModeSetting); chk("#setMuted", "muted");
+  chk("#setConfirm", "confirm", updateConfirmBtn); chk("#setHoverSay", "hoverSay"); chk("#setSfx", "sfx"); chk("#setSylColor", "sylColor"); chk("#setSylHelp", "sylHelp"); chk("#setDark", "dark"); chk("#setKnopfUnten", "knopfUnten"); chk("#setModeBtn", "modeBtn", updateModeSetting); chk("#setMalFarben", "malFarben"); chk("#setMuted", "muted");
   chk("#setAllLevels", "allLevels", renderStats);
 
   const vo = $("#setVolume"), vv = $("#valVolume");
@@ -3123,7 +3123,7 @@ function bindSettings() {
   rt.value = S.rate; vr.textContent = S.rate.toFixed(2);
   rt.oninput = () => { S.rate = +rt.value; vr.textContent = S.rate.toFixed(2); saveS(); };
 
-  sel("#setRound", "round", true); sel("#setCase", "letterCase", false); sel("#setBalloonSpeed", "balloonSpeed", true); sel("#setBalloonMove", "balloonMove", false);
+  sel("#setRound", "round", true); sel("#setCase", "letterCase", false); sel("#setBalloonSpeed", "balloonSpeed", true); sel("#setBalloonMove", "balloonMove", false); sel("#setMalArt", "malArt", false);
   sel("#setLautStufe", "lautStufe", true); sel("#setLautLaenge", "lautLaenge", false);
   $("#btnLautReset").onclick = () => { save("lautStand", { len: 3, ok: 0 }); toast("Die Buchstabensuppe beginnt wieder mit 3 Buchstaben."); };
   sel("#setTalkKb", "talkKb", false); sel("#setKbSpeak", "kbSpeak", false); sel("#setLetterVoice", "letterVoice", false); sel("#setLookColor", "lookColor", false); sel("#setDiktatMax", "diktatMax", true);
