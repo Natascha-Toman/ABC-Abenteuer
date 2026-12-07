@@ -40,6 +40,7 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   gewählter Topf/gewähltes Werkzeug mit gelbem Ring und grünem Häkchen.
 - Knopfleiste unten: in „Buchstaben entdecken“ (einzelner Buchstabe, Ausmalen, Aufbau) stehen ⏸️, Zurück, Emil und
   „zum kleinen/großen Buchstaben“ jetzt ebenfalls unten.
+  Beim einzelnen Buchstaben steht ⏸️ dann links in der Knopfreihe (Bild und Wort werden oben nicht abgeschnitten).
 - Sticker beim Ausmalen ragen nicht mehr aus dem Buchstaben: sie rücken auf die Mitte des Strichs und werden am
   Rand des Buchstabens abgeschnitten.
 - Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`

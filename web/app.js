@@ -2057,6 +2057,9 @@ function runExplore(t) {
 }
 function openExplore(L) {
   EX.L = L; EX.words = shuffle(anlautWords(L)); EX.i = 0;
+  // Knopfleiste unten: ⏸️ links in die Knopfreihe (braucht keine eigene Zeile), sonst oben links
+  const pb = $("#explore .ovpause");
+  if (S.knopfUnten) $("#explore .btns").prepend(pb); else $("#explore").prepend(pb);
   $("#explore").classList.add("show");
   showExplore();
 }
