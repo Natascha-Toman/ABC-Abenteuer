@@ -902,7 +902,7 @@ body.unten #malView .malbox > .prompt { order: 99; }
 body.unten .topbtn.ovpause, body.unten #malView .gaze.malzurueck { top: auto; bottom: calc(2 * var(--u)); }
 body.unten .gaze.malwechsel.oben { top: auto; bottom: calc(-1 * var(--u)); }
 body.unten #explore .btns { gap: calc(3 * var(--w)); }
-#explore .btns .gaze.ovpause { position: static; width: calc(13 * var(--u)); height: calc(12 * var(--u)); font-size: calc(7 * var(--u)); align-self: flex-end; }
+#explore .btns .gaze.ovpause { position: relative; left: auto; top: auto; bottom: auto; width: calc(13 * var(--u)); height: calc(12 * var(--u)); font-size: calc(7 * var(--u)); align-self: flex-end; }
 body.unten #stage.mitok > .prompt { padding-right: calc(16 * var(--w)); }   /* Platz für ✔️ OK rechts neben Emil */
 
 /* ---------- Entdeckungsreise und neue ABC-Spiele (reise.js) ---------- */
