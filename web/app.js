@@ -888,7 +888,7 @@ function toggleDwell() {
 const okGaze = g => g && !g.classList.contains("disabled") && !g.classList.contains("done") && !g.classList.contains("matched") && !g.classList.contains("notyet");
 // Oberste sichtbare Ebene (Mitteil-Tafel, Belohnung, Entdecken oder der aktuelle Bildschirm)
 function gazeLayer() {
-  for (const sel of ["#quitAsk.show", "#kbBig.show", "#talk.show", "#reward.show", "#explore.show", "#stickerView.show"]) { const e = $(sel); if (e) return e; }
+  for (const sel of ["#quitAsk.show", "#kbBig.show", "#talk.show", "#reward.show", "#malView.show", "#explore.show", "#stickerView.show"]) { const e = $(sel); if (e) return e; }
   return document.querySelector(".screen.active");
 }
 // Blickpunkt beruhigen: Mittelwert der letzten Zeigerpositionen (Augen zittern immer ein wenig)
@@ -903,7 +903,7 @@ function smoothPos() {
 // die großen Kacheln darunter zählen kurz nicht – so lassen sich die kleinen Knöpfe sicher treffen.
 const Lens = { on: false, since: 0, out: 0 };
 function activeTopbar() {
-  if ($("#quitAsk.show") || $("#kbBig.show") || $("#reward.show") || $("#explore.show")) return null;   // Sticker groß: Leiste des Albums bleibt
+  if ($("#quitAsk.show") || $("#kbBig.show") || $("#reward.show") || $("#explore.show") || $("#malView.show")) return null;   // Sticker groß: Leiste des Albums bleibt
   if ($("#talk.show")) return $("#talk .topbar");
   const scr = document.querySelector(".screen.active");
   return scr ? scr.querySelector(".topbar") : null;
@@ -1176,6 +1176,7 @@ function hideOverlays() {
   $("#reward").classList.remove("show");
   $("#bereichPop").classList.remove("show");
   $("#explore").classList.remove("show");
+  exMalZu();
   if (svOpen()) closeSticker();
   document.querySelectorAll(".nextbtn, #okbtn").forEach(b => b.remove());
   G.chosen = null;
@@ -2063,11 +2064,34 @@ function showExplore() {
   const word = fw(w.w);
   $("#exCount").textContent = `${EX.i % EX.words.length + 1} / ${EX.words.length}`;   // welches Bild von wie vielen
   $("#exLetter").innerHTML = flH(EX.L);
+  const malOk = !!exMalBuchstabe(); $("#exStory").style.display = $("#exPaint").style.display = malOk ? "" : "none";
   const pic = $("#exPic");
   pic.innerHTML = w.e;
   pic.style.animation = "none"; void pic.offsetWidth; pic.style.animation = "";
   $("#exWord").innerHTML = `<span style="color:var(--orange)">${esc(word[0])}</span>${esc(word.slice(1))}`;
   say(`${LN(EX.L)} wie ${w.w}.`, "talk", 1, { noName: true });
+}
+
+// „So ist er gebaut“ (Aufbau + Geschichte) und „Ausmalen“ – dieselben Bilder und Texte wie in der Entdeckungsreise
+// (buchstaben-geschichten.js). Groß oder klein je nach Einstellung „Groß- und Kleinbuchstaben“.
+function exMalBuchstabe() {
+  const k = S.letterCase === "lower" ? EX.L.toLowerCase() : EX.L;
+  return R_MAL[k] ? k : R_MAL[EX.L] ? EX.L : null;
+}
+function exMal(nurErklaeren) {
+  const k = exMalBuchstabe();
+  if (!k) return;
+  exMalZu(); stopSpeech();
+  const ctl = { stop: false }, vorher = G.repeat;
+  EX.mal = { ctl, vorher };
+  $("#malView").classList.add("show");
+  rMalBuchstabe(G.token, k, { ziel: $("#malBox"), ctl, nurErklaeren });
+}
+function exMalZu() {
+  if (!EX.mal) return;
+  EX.mal.ctl.stop = true; G.repeat = EX.mal.vorher; EX.mal = null;
+  stopSpeech();
+  $("#malView").classList.remove("show"); $("#malBox").innerHTML = "";
 }
 
 // ---- Spiel: Memory ----
@@ -3382,6 +3406,9 @@ function init() {
   onSelect($("#exAgain"), () => { const w = EX.words[EX.i % EX.words.length]; say(`${LN(EX.L)} wie ${w.w}.`, "talk", 1, { noName: true }); });
   onSelect($("#exNext"), () => { EX.i++; showExplore(); });
   onSelect($("#exBack"), () => { $("#explore").classList.remove("show"); stopSpeech(); });
+  onSelect($("#exStory"), () => exMal(true));
+  onSelect($("#exPaint"), () => exMal(false));
+  onSelect($("#malBack"), exMalZu);
   onSelect($("#svSay"), () => { SV.token++; stopSpeech(); svSayWord(); });
   onSelect($("#svLetter"), () => { SV.token++; stopSpeech(); svSayLetter(); });
   onSelect($("#svClap"), () => { SV.token++; stopSpeech(); svClap(); });

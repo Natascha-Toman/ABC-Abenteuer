@@ -102,7 +102,7 @@
     "Alles gelöscht.", "Alles löschen?", "Dann wähl den Mülleimer noch einmal.", "Möchtest du noch etwas sagen?", "Komma", "Punkt", "Fragezeichen", "scharfes S", "A B C Tastatur", "Quertz Tastatur",
     "Lies noch einmal genau.", "Lies noch einmal.", "eine Silbe", "zwei Silben", "drei Silben", "vier Silben", "So laut spreche ich jetzt.", "Tastatur", "Bilder", "Zurück", "Vorlesen", "Groß anzeigen",
     // Felder, die beim Anschauen vorgelesen werden (data-say in index.html und app.js)
-    "Anfangsbuchstabe", "Fertig", "Weiter", "Ich möchte etwas sagen", "Ja", "Nein", "Noch ein Bild", "Nochmal spielen",
+    "Anfangsbuchstabe", "Fertig", "Weiter", "Ich möchte etwas sagen", "Ja", "Nein", "Noch ein Bild", "So ist der Buchstabe gebaut", "Ausmalen", "Nochmal spielen",
     "Nächste Stufe", "Silben", "Tastatur umschalten", "Ton", "Ton ausschalten", "Wort", "Zum Menü", "Zurück zum Menü",
     "Zurück zum Album", "nach oben", "nach unten", "Sticker",
     "Buchstaben entdecken", "Anfang und Ende", "Wörter lesen", "Sätze lesen", "Wörter schreiben", "Silben klatschen",

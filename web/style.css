@@ -247,7 +247,17 @@ body:not(.unten) #game.miteinst .gaze.okbtn, body:not(.unten) #game.miteinst .ga
 #explore .excount { white-space: nowrap; font-size: calc(3.2 * var(--u)); font-weight: 700; color: #9a8a62; background: rgba(255,255,255,.8); border-radius: calc(2.5 * var(--u)); padding: calc(.3 * var(--u)) calc(1.6 * var(--w)); margin-top: calc(-1.5 * var(--u)); }
 #explore .row { display: flex; align-items: center; gap: calc(5 * var(--w)); }
 #explore .btns { display: flex; gap: calc(4 * var(--w)); }
-#explore .btns .gaze { width: calc(30 * var(--u)); height: calc(20 * var(--u)); font-size: calc(10 * var(--u)); }
+#explore .btns .gaze { width: calc(25 * var(--u)); height: calc(20 * var(--u)); font-size: calc(10 * var(--u)); }
+/* Aufbau/Geschichte und Ausmalen aus „Buchstaben entdecken“ */
+#malView { position: absolute; inset: 0; background: #fdf6e3; display: none; z-index: 210; }
+#malView.show { display: block; }
+body.dark #malView { background: #1e2d52; }
+#malView .malbox { position: absolute; inset: calc(3 * var(--u)) 0 0; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+  padding: 0 calc(3 * var(--w)) calc(4 * var(--u)); gap: calc(2 * var(--u)); }
+#malView .malbox .prompt { flex: 0 0 auto; }
+#malView .gaze.malzurueck { position: absolute; left: calc(2 * var(--w)); top: calc(2 * var(--u)); width: calc(16 * var(--u)); height: calc(13 * var(--u)); font-size: calc(7 * var(--u)); display: flex; align-items: center; justify-content: center; z-index: 2; background: #fff; }
+.rmal.nurerkl .rmalfeld { display: none; }
+.rmebild img.rmdatei { width: 100%; height: 100%; object-fit: contain; }
 
 /* Belohnung */
 #reward { position: absolute; inset: 0; background: rgba(43,45,66,.78); display: none; align-items: center; justify-content: center; flex-direction: column; z-index: 300; color: #fff; gap: calc(3 * var(--u)); }

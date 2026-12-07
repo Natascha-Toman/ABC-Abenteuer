@@ -1,0 +1,2 @@
+Eigene Bilder für die Buchstaben-Geschichten hier ablegen (z. B. zelt.png)
+und in buchstaben-geschichten.js bei bild: "zelt.png" eintragen.

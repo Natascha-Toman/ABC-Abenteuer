@@ -26,7 +26,7 @@ def key(e):
 
 
 def main():
-    text = "".join(open(os.path.join(WEB, f), encoding="utf-8").read() for f in ("index.html", "app.js", "data.js", "profi.js", "profi-daten.js", "reise.js"))
+    text = "".join(open(os.path.join(WEB, f), encoding="utf-8").read() for f in ("index.html", "app.js", "data.js", "profi.js", "profi-daten.js", "reise.js", "buchstaben-geschichten.js"))
     found = {key(m.group(0)) for m in EMOJI.finditer(text + " ".join(sys.argv[1:]))}
     os.makedirs(OUT, exist_ok=True)
     have, missing = set(), []
