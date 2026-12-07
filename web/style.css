@@ -896,6 +896,12 @@ body.unten #stickerView { inset: 0 0 calc(16 * var(--u)) 0; }
 body.unten .badge, body.unten #badgeOff { bottom: auto; top: calc(.6 * var(--u)); }
 /* Knopfleiste unten: Emil (mit Frage) steht unter den Antworten, nahe der Leiste */
 body.unten #game .stage > .prompt { order: 99; }
+/* Knopfleiste unten: auch in „Buchstaben entdecken“ und beim Ausmalen/Aufbau – Pause, Zurück, Emil und groß/klein nach unten */
+body.unten #malView .malbox { inset: 0 0 calc(3 * var(--u)); padding-top: calc(4 * var(--u)); padding-bottom: 0; }
+body.unten #malView .malbox > .prompt { order: 99; }
+body.unten .topbtn.ovpause, body.unten #malView .gaze.malzurueck { top: auto; bottom: calc(2 * var(--u)); }
+body.unten .gaze.malwechsel.oben { top: auto; bottom: calc(-1 * var(--u)); }
+body.unten #explore { padding-bottom: calc(19 * var(--u)); }
 body.unten #stage.mitok > .prompt { padding-right: calc(16 * var(--w)); }   /* Platz für ✔️ OK rechts neben Emil */
 
 /* ---------- Entdeckungsreise und neue ABC-Spiele (reise.js) ---------- */

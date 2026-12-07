@@ -38,6 +38,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Ausmalen auch mit Maus (gedrückt ziehen) und Finger (Touch), auch zusätzlich zur Augensteuerung.
 - Ausmalen: Anzeige oben in der Farbleiste, welches Werkzeug und welche Farbe (bzw. welcher Sticker) gewählt ist;
   gewählter Topf/gewähltes Werkzeug mit gelbem Ring und grünem Häkchen.
+- Knopfleiste unten: in „Buchstaben entdecken“ (einzelner Buchstabe, Ausmalen, Aufbau) stehen ⏸️, Zurück, Emil und
+  „zum kleinen/großen Buchstaben“ jetzt ebenfalls unten.
 - Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`
   und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `web\buchstaben-bilder\`).
   Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil
