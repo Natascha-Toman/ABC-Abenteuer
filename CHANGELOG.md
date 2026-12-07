@@ -33,6 +33,9 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   buntes A mit Strich-Nummern 1 2 3 (statt 📖).
 - Pause-Knopf ⏸️/▶️ jetzt auch in „Buchstaben entdecken“ (einzelner Buchstabe) und in der Mal-/Aufbau-Ansicht
   oben links. Vorher fehlte er dort – war die Augensteuerung pausiert, kam man dort per Blick nicht weiter.
+- Kleines a beim Ausmalen jetzt einstöckig wie in der Schrift des Programms (Kreis + Strich rechts);
+  neues Bild und Text: „ein runder Ball, der rechts an einer kleinen Wand lehnt“.
+- Ausmalen auch mit Maus (gedrückt ziehen) und Finger (Touch), auch zusätzlich zur Augensteuerung.
 - Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`
   und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `web\buchstaben-bilder\`).
   Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil

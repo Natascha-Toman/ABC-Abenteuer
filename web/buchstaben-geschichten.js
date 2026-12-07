@@ -173,9 +173,9 @@ const BUCHSTABEN_GESCHICHTEN = {
   ] },
 
   // ---------------- kleine Buchstaben ----------------
-  a: { bild: "amuetze", text: [   // leuchten kann: Striche 1–2
-    ["Das kleine # sieht aus wie ein runder Bauch mit einer Mütze auf dem Kopf.", "alles"],
-    ["Die Mütze reicht auf der rechten Seite bis zum Bauch hinunter.", "1"],
+  a: { bild: "ballwand", text: [   // leuchten kann: Striche 1–2
+    ["Das kleine # sieht aus wie ein runder Ball,", "1"],
+    ["der rechts an einer kleinen Wand lehnt.", "2"],
   ] },
   b: { bild: "golf", text: [   // leuchten kann: Striche 1–2
     ["Das kleine # sieht aus wie ein Golfschläger.", "alles"],
@@ -371,9 +371,12 @@ const BUCHSTABEN_BILDER = {
     <circle cx="46" cy="44" r="12" fill="#f6c9a0"/><path d="M34 46 Q36 66 46 68 Q56 66 58 46 Q46 54 34 46 Z" fill="#fff"/>
     <circle cx="46" cy="47" r="3" fill="#e89a7a"/><circle cx="41" cy="41" r="1.6" fill="#222"/><circle cx="51" cy="41" r="1.6" fill="#222"/>
     <path d="M33 38 Q35 18 47 6 Q53 2 60 8 Q56 16 59 38 Z" fill="#ef4f5b"/><rect x="31" y="34" width="30" height="7" rx="3.5" fill="#c0392b"/>`),
-  amuetze: rSvg(`<circle cx="46" cy="70" r="24" fill="#ffcf99" stroke="#e0a56a" stroke-width="3"/>
-    <circle cx="40" cy="64" r="2.6" fill="#333"/><circle cx="52" cy="64" r="2.6" fill="#333"/><path d="M40 74 Q46 79 52 74" stroke="#333" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-    <path d="M26 40 Q30 18 50 18 Q74 18 74 42 L74 92" fill="none" stroke="#4d96ff" stroke-width="12" stroke-linecap="round"/><circle cx="24" cy="42" r="7" fill="#fff" stroke="#4d96ff" stroke-width="2"/>`),
+  ballwand: rSvg(`<ellipse cx="50" cy="96" rx="44" ry="3.5" fill="#3cb371"/>
+    <rect x="70" y="38" width="22" height="58" fill="#c8693f"/>
+    <g stroke="#f3e3d3" stroke-width="2"><path d="M70 52 H92 M70 67 H92 M70 82 H92"/><path d="M81 38 V52 M75 52 V67 M87 52 V67 M81 67 V82 M75 82 V96 M87 82 V96"/></g>
+    <circle cx="44" cy="70" r="25" fill="#ef4f5b"/>
+    <path d="M44 45 Q30 70 44 95 Q58 70 44 45 Z" fill="#fff"/><path d="M19 70 Q44 60 69 70 Q44 80 19 70 Z" fill="#ffd93d" opacity=".9"/>
+    <ellipse cx="34" cy="58" rx="6" ry="4" fill="#fff" opacity=".5" transform="rotate(-35 34 58)"/>`),
   golf: rSvg(`<ellipse cx="55" cy="96" rx="40" ry="3.5" fill="#3cb371"/><path d="M30 6 L30 78" stroke="#9aa3b5" stroke-width="6" stroke-linecap="round"/>
     <rect x="25" y="4" width="10" height="22" rx="4" fill="#333"/>
     <path d="M27 74 L58 74 Q70 74 70 84 Q70 94 58 94 L32 94 Q26 94 26 86 Z" fill="#555"/><circle cx="84" cy="89" r="6" fill="#fff" stroke="#bbb" stroke-width="1.5"/>`),
@@ -477,7 +480,7 @@ const BUCHSTABEN_STRICHE = {
   "Ö": {"st": ["M50 10 Q14 10 14 60 Q14 110 50 110 Q86 110 86 60 Q86 10 50 10", "M36 -16 L36 -15.9", "M64 -16 L64 -15.9"]},
   "Ü": {"st": ["M22 10 L22 72 Q22 110 50 110 Q78 110 78 72 L78 10", "M34 -16 L34 -15.9", "M66 -16 L66 -15.9"]},
   "ẞ": {"st": ["M24 110 L24 36 Q24 10 52 10 L80 10 L54 50 Q84 52 84 80 Q84 110 56 110 L46 110"], "h": {"ruecken": "M24 110 L24 36", "haube": "M24 36 Q24 10 52 10 L80 10 L54 50", "bauch": "M54 50 Q84 52 84 80 Q84 110 56 110 L46 110"}},
-  a: {"st": ["M30 60 Q36 50 50 50 Q74 50 74 70 L74 110", "M74 80 L52 80 Q26 80 26 96 Q26 111 48 110 Q66 109 74 98"]},
+  a: {"st": ["M74 80 Q74 50 48 50 Q22 50 22 80 Q22 110 48 110 Q74 110 74 80", "M74 50 L74 110"]},
   b: {"st": ["M28 10 L28 110", "M28 80 Q28 50 54 50 Q78 50 78 80 Q78 110 54 110 Q28 110 28 80"]},
   c: {"st": ["M76 60 Q66 50 52 50 Q24 50 24 80 Q24 110 52 110 Q66 110 76 100"], "g": {"offen": "M80 66 L80 94"}},
   d: {"st": ["M74 80 Q74 50 48 50 Q22 50 22 80 Q22 110 48 110 Q74 110 74 80", "M74 10 L74 110"]},

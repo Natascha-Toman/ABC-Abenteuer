@@ -812,6 +812,29 @@ function rMalBuchstabe(t, k, opts = {}) {
     };
     const fertigKnopf = $("#rmfertig");
     onSelect(fertigKnopf, () => { if (!fertig && fertigKnopf.classList.contains("zeig")) abschluss(); });
+    // „Fertig“ zeigen bzw. „Schön!“ sagen, sobald genug gemalt ist (Blick, Maus oder Finger)
+    const pruefe = () => {
+      if (nurMalen || fertig) return;
+      if (tupfer >= 6 && !fertigKnopf.classList.contains("zeig")) fertigKnopf.classList.add("zeig");
+      if (!gesagtVoll && gemalt >= punkte.length * .9 && !Speech.kind) { gesagtVoll = true; say(R_MSG.malen.voll); }
+    };
+    // ---- Maus (mit gedrückter Taste) und Finger: direkt malen – auch zusätzlich zur Augensteuerung ----
+    let zp = null;
+    const zeiger = e => {
+      if (aus() || fertig || !(e.buttons & 1)) { zp = null; return; }
+      const m = svgEl.getScreenCTM(); if (!m) return;
+      e.preventDefault();
+      const q = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse());
+      if (zp) {             // schnelle Bewegung: Zwischenpunkte, damit keine Lücken bleiben
+        const n = Math.min(60, Math.ceil(Math.hypot(q.x - zp.x, q.y - zp.y) / (pinselR() * .5)));
+        for (let i = 1; i < n; i++) male(zp.x + (q.x - zp.x) * i / n, zp.y + (q.y - zp.y) * i / n);
+      }
+      male(q.x, q.y); zp = { x: q.x, y: q.y }; letzt = performance.now();
+      pruefe();
+    };
+    svgEl.addEventListener("pointerdown", e => { zp = null; try { svgEl.setPointerCapture(e.pointerId); } catch (x) { } zeiger(e); });
+    svgEl.addEventListener("pointermove", zeiger);
+    ["pointerup", "pointercancel"].forEach(n => svgEl.addEventListener(n, () => { zp = null; }));
     // ---- fertig: Aufbau zeigen und beschreiben ----
     const abschluss = async () => {
       fertig = true; clearInterval(takt);
@@ -876,9 +899,8 @@ function rMalBuchstabe(t, k, opts = {}) {
         if (m) {
           const q = new DOMPoint(pt.x, pt.y).matrixTransform(m.inverse());
           if (male(q.x, q.y)) letzt = now;
-          if (!nurMalen && tupfer >= 6 && !fertigKnopf.classList.contains("zeig")) fertigKnopf.classList.add("zeig");
-          if (!nurMalen && !gesagtVoll && gemalt >= punkte.length * .9 && !Speech.kind) { gesagtVoll = true; say(R_MSG.malen.voll); }
         }
+        pruefe();
         // lange nichts gemalt: Emil hilft einmal
         if (!getippt && !tupfer && now - letzt > 15000 && !Speech.kind) { getippt = true; say(istSticker() ? R_MSG.malen.tippSticker : R_MSG.malen.tipp); }
       } else letzt = now;

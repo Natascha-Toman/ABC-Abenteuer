@@ -38279,16 +38279,6 @@
 "text_orig": "Schau, so ist das kleine",
 "modell": "eleven_v4"
 },
-"satz/16bb03210f": {
-"text": "sieht aus wie ein runder Bauch mit einer Mütze auf dem Kopf.",
-"text_orig": "sieht aus wie ein runder Bauch mit einer Mütze auf dem Kopf.",
-"modell": "eleven_v4"
-},
-"satz/6cbab02d42": {
-"text": "Die Mütze reicht auf der rechten Seite bis zum Bauch hinunter.",
-"text_orig": "Die Mütze reicht auf der rechten Seite bis zum Bauch hinunter.",
-"modell": "eleven_v4"
-},
 "satz/2e169a4f29": {
 "text": "sieht aus wie ein Golfschläger.",
 "text_orig": "sieht aus wie ein Golfschläger.",
@@ -38707,6 +38697,16 @@
 "satz/2273a8a6ab": {
 "text": "Zum kleinen Buchstaben",
 "text_orig": "Zum kleinen Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/200b78d6af": {
+"text": "sieht aus wie ein runder Ball,",
+"text_orig": "sieht aus wie ein runder Ball,",
+"modell": "eleven_v4"
+},
+"satz/69d2d0f78c": {
+"text": "der rechts an einer kleinen Wand lehnt.",
+"text_orig": "der rechts an einer kleinen Wand lehnt.",
 "modell": "eleven_v4"
 }
 }
