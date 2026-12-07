@@ -1217,7 +1217,7 @@ const GAMES = [
 // Entdeckungsreise (für den Anfang): neue Spiele aus reise.js + „Ballon-Jagd“ und „Farben malen“
 const R_SPIEL = id => R_SPIELE.find(g => g.id === id);
 const REISE_GAMES = [
-  ...["r_farbe", "r_form", "r_gleich", "r_finden", "r_malen"].map(R_SPIEL),
+  ...["r_farbe", "r_form", "r_malen", "r_gleich", "r_finden"].map(R_SPIEL),
   { id: "color",   ico: "🎨", name: "Farben malen" },
   R_SPIEL("r_angeln"),
   { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },

@@ -51,6 +51,7 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Sachen, wie beim Memory beide anschauen, gefundene Paare werden mit einem Strich verbunden. Stufe 1: 3 Paare
   (Buchstaben und Formen), Stufe 2: 4 Paare (Buchstaben, Formen, Bilder), Stufe 3: 5 Paare ähnlicher Buchstaben.
   Gefundene Karten werden nicht eingefärbt (nur der Strich), größere Abstände zwischen den Karten.
+- Entdeckungsreise-Menü: „Buchstaben ausmalen“ steht jetzt vor „Finde Paare“.
 - Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`
   und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `web\buchstaben-bilder\`).
   Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil
