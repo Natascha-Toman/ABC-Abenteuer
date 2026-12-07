@@ -82,7 +82,7 @@ const R_LV = {
   // Finde das Gleiche (offenes Memory): links eine Karte, rechts die passende finden
   r_gleich: [null, { n: 2, art: "bild" }, { n: 3, art: "gleich" }, { n: 3, art: "klein" }],
   // Fische angeln: Stufe 1 zwei Farben (4 Fische), Stufe 2 vier Farben (6 Fische + Stiefel), Stufe 3 Buchstaben auf Fischen in zwei Farben (+ Stiefel)
-  r_angeln: [null, { n: 4, art: "farbe", farben: 2 }, { n: 6, art: "farbe", farben: 4, stiefel: true }, { n: 6, art: "buchst", farben: 2, stiefel: true }],
+  r_angeln: [null, { n: 4, art: "farbe", farben: 2 }, { n: 6, art: "farbe", farben: 4, stiefel: true }, { n: 8, art: "buchst", farben: 2, stiefel: true, anz: [3, 6] }],
   // Buchstaben finden: im Feld alle gleichen Buchstaben suchen
   r_finden: [null, { n: 6, z: 2 }, { n: 9, z: 3 }, { n: 12, z: 4, gemischt: true }],
   r_malen:  [null, { set: 1 }, { set: 2 }, { set: 3 }],
@@ -556,11 +556,12 @@ function taskRAngeln(t, used) {
       L = nextLetter(used); ansage = `Angle alle Fische mit dem Buchstaben ${L}!`;
       farben = shuffle(alleF.slice()).slice(0, c.farben || 2);      // Stufe 3: wenige Farben, damit der Buchstabe zählt
     }
-    // Anzahl der gesuchten Fische wechselt jedes Mal (Stufe 1: 1–3, sonst 1–4; nie zweimal gleich hintereinander)
+    // Anzahl der gesuchten Fische wechselt jedes Mal (Stufe 1: 1–3, Stufe 2: 1–4, Stufe 3: 3–6; nie zweimal gleich hintereinander)
     // alter Stiefel nur ab und zu (unregelmäßig): nach einem Stiefel seltener, sonst etwa jedes zweite Mal
     const stiefel = !!c.stiefel && Math.random() < (G.angelStiefel ? 0.25 : 0.5); G.angelStiefel = stiefel;
     const platz = n - (stiefel ? 1 : 0);
-    const moeglich = [1, 2, 3, 4].filter(x => x <= Math.min(platz - 1, n > 4 ? 4 : 3) && x !== G.angelZuletzt);
+    const [vonA, bisA] = c.anz || [1, n > 4 ? 4 : 3];
+    const moeglich = [1, 2, 3, 4, 5, 6].filter(x => x >= vonA && x <= Math.min(platz - 1, bisA) && x !== G.angelZuletzt);
     const nZiel = pick(moeglich); G.angelZuletzt = nZiel;
     const andereL = L ? distractLetters(L, 3) : [];
     const fische = Array.from({ length: n }, (_, i) => {
@@ -577,7 +578,7 @@ function taskRAngeln(t, used) {
       `<div class="rangelplatz"><div class="rteich" id="rteich"><svg class="rpflanzen" viewBox="0 0 100 100" preserveAspectRatio="none">${pflanzen}</svg>
         <div class="rblasen"><i></i><i></i><i></i><i></i></div>
         <div class="rdeko stern">${R_SEESTERN}</div><div class="rdeko stern2">${R_SEESTERN}</div>
-        <div class="rteichinnen" id="rt" style="grid-template-columns:repeat(${n > 4 ? 3 : 2},1fr)"></div></div>
+        <div class="rteichinnen${n > 6 ? " vier" : ""}" id="rt" style="grid-template-columns:repeat(${n > 6 ? 4 : n > 4 ? 3 : 2},1fr)"></div></div>
        <div class="reimer" id="reimer"><div class="reimerfische" id="reimerf"></div><div class="reimerbild"><div class="reimerhinten">${R_EIMER_HINTEN}</div><div class="reimervorne">${R_EIMER_VORNE}</div></div><div class="reimerzahl" id="reimerz">0 / ${nZiel}</div></div></div>`;
     let rest = nZiel, gefangen = 0, busy = false;
     const inDenEimer = async d => {
@@ -621,13 +622,19 @@ function taskRAngeln(t, used) {
           const mini = document.createElement("div"); mini.className = "rmini"; mini.innerHTML = R_FISCH(rCol(b.f));
           mini.style.setProperty("--r", `${(Math.random() * 40 - 20).toFixed(0)}deg`);
           $("#reimerf").appendChild(mini);
-          // ab dem vierten Fisch rutschen alle in den Eimer – nur die Köpfe schauen heraus
-          $("#reimerf").classList.toggle("voll", gefangen >= 4);
+          // alle gesuchten gefangen: die Fische fallen in den Eimer – nur die Köpfe schauen heraus
+          if (gefangen >= nZiel) {
+            const ef = $("#reimerf");
+            ef.style.setProperty("--step", `${Math.min(2.6, 9 / Math.max(1, gefangen - 1)).toFixed(2)}`);
+            ef.style.setProperty("--mh", gefangen > 4 ? "4.4" : "5");
+            await sleep(350);
+            ef.classList.add("voll");
+          }
           $("#reimerz").textContent = `${gefangen} / ${nZiel}`;
           const eimer = $("#reimer"); eimer.classList.remove("hops"); void eimer.offsetWidth; eimer.classList.add("hops");
           SFX.select();
           if (rest <= 0) {
-            await sleep(400);
+            await sleep(800);
             if (t !== G.token) return;
             SFX.success();
             await say(`${pick(PRAISE)} ${R_MSG.angeln.alle}`);

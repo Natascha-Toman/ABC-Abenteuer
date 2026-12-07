@@ -11,11 +11,14 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   werden.
 - Dunkler Hintergrund: Beim Start leuchtet nicht mehr kurz der helle Hintergrund auf – das Programm merkt sich
   den dunklen Hintergrund und zeigt ihn sofort.
-- Fische angeln: Ab dem vierten Fisch fallen die Fische jetzt wirklich in den Eimer (nur die Köpfe schauen
-  heraus) statt dahinter. Der Eimer ist dafür neu gezeichnet.
+- Fische angeln: Die Fische fallen jetzt wirklich in den Eimer (nur die Köpfe schauen heraus) statt dahinter.
+  Der Eimer ist dafür neu gezeichnet.
 
 **Verbessert**
 - Fische angeln: Der alte Stiefel taucht nur noch ab und zu auf (unregelmäßig), nicht mehr bei jeder Aufgabe.
+- Fische angeln: Sobald alle gesuchten Fische gefangen sind, fallen sie zusammen in den Eimer (bisher erst ab
+  dem vierten Fisch).
+- Fische angeln, Stufe 3: Gesucht werden jetzt 3 bis 6 Fische; dafür schwimmen 8 Fische im Teich.
 
 
 ## 5.0 – 06.12.2026
