@@ -932,7 +932,8 @@ function gazeEl() {
   if (Native.paused) {
     // Pause: nur ▶️ reagiert. Die Lupe erscheint nur, wenn der Blick wirklich auf ▶️ liegt.
     const p0 = smoothPos(), now = performance.now();
-    const tb = activeTopbar(), pb = tb && tb.querySelector(".pausebtn");
+    // ▶️ in der Leiste oben – oder in Ebenen ohne Leiste (Buchstaben entdecken, Malen) der eigene Knopf oben links
+    const tb = activeTopbar(), ly = gazeLayer(), pb = (tb && tb.querySelector(".pausebtn")) || (ly && ly.querySelector(".pausebtn"));
     if (!pb || !pb.offsetParent || p0.x < 0) { Lens.since = 0; setLens(false); return null; }
     const r = pb.getBoundingClientRect();
     const d = Math.hypot(Math.max(r.left - p0.x, 0, p0.x - r.right), Math.max(r.top - p0.y, 0, p0.y - r.bottom));
@@ -987,7 +988,7 @@ function nearestGaze(x, y, snap, skipTopbar) {
 }
 // Zwei Verweilzeiten: Knöpfe oben (🏠 🔊 ⏸️ …) und große Kacheln (Antworten, Menü …)
 function dwellTime(el) {
-  if (el.closest(".topbar")) return S.dwellMs;
+  if (el.closest(".topbar") || el.classList.contains("pausebtn")) return S.dwellMs;
   if (el.dataset.fast) return S.dwellMs * 0.8;           // Ballons fliegen weg – etwas schneller
   return (S.dwellBigMs || 1800) * (el.dataset.slow ? 1.6 : 1);
 }
