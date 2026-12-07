@@ -906,14 +906,41 @@ body.modus-reise #settings .nurabc, body.modus-profi #settings .nurabc, body:not
 .rfeld { display: grid; gap: calc(2 * var(--u)) calc(2.5 * var(--w)); align-content: center; }
 .rfeld .rkarte { width: calc(17 * var(--u)); height: calc(15 * var(--u)); font-size: calc(10 * var(--u)); }
 .rfeld .rkarte.done { opacity: 1; }
-/* Buchstaben malen */
-.rmal { flex: 3; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; gap: calc(5 * var(--w)); }
-.rmalfeld { height: 100%; aspect-ratio: 112 / 120; background: #fff; border-radius: var(--radius); box-shadow: 0 calc(.8 * var(--u)) 0 rgba(0,0,0,.12); padding: calc(1.5 * var(--u)); }
+/* Buchstaben ausmalen: links der große Buchstabe, rechts die Farbtöpfe und „Fertig“ */
+.rmal { flex: 3; min-height: 0; width: calc(94 * var(--w)); display: flex; align-items: stretch; justify-content: center; gap: calc(2.5 * var(--w)); }
+.rmalfeld { flex: 1; min-width: 0; background: #fff; border-radius: var(--radius); box-shadow: 0 calc(.8 * var(--u)) 0 rgba(0,0,0,.12); padding: calc(2 * var(--u)); transition: flex .6s, height .6s; }
 .rmalfeld svg { width: 100%; height: 100%; display: block; }
-.rmalfeld svg.fertig { animation: jump .6s; }
-.rmalbild { font-size: calc(26 * var(--u)); line-height: 1; width: calc(30 * var(--u)); text-align: center; opacity: 0; }
-.rmalbild.da { opacity: 1; animation: pop-in .5s; }
-body.dark .rmalbild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0 #fff) drop-shadow(calc(-1 * var(--o)) 0 0 #fff) drop-shadow(0 var(--o) 0 #fff) drop-shadow(0 calc(-1 * var(--o)) 0 #fff); }
+.rmalpalette { flex: none; display: grid; grid-template-columns: repeat(3, calc(11 * var(--u))); gap: calc(1.6 * var(--u)); align-content: center; }
+.gaze.rmtopf { width: calc(11 * var(--u)); height: calc(11 * var(--u)); border-radius: 50%; padding: calc(1 * var(--u)); background: #fff; }
+.gaze.rmtopf i { display: block; width: 100%; height: 100%; border-radius: 50%; box-shadow: inset 0 calc(-.6 * var(--u)) 0 rgba(0,0,0,.15); }
+.gaze.rmtopf i.bunt { background: conic-gradient(#ef4444, #ff9f43, #ffd43b, #3cb371, #4d96ff, #9b72cf, #ff7eb6, #ef4444); }
+.gaze.rmtopf.an { border-color: var(--ink); transform: scale(1.08); }
+body.dark .gaze.rmtopf.an { border-color: #fff; }
+.gaze.rmfertig { grid-column: 1 / -1; height: calc(12 * var(--u)); margin-top: calc(1.5 * var(--u)); display: flex; align-items: center; justify-content: center;
+  font-size: calc(5 * var(--u)); font-weight: 700; background: #3cb371; color: #fff; visibility: hidden; }
+.gaze.rmfertig span { white-space: nowrap; }
+.gaze.rmfertig.zeig { visibility: visible; animation: pop-in .4s; }
+/* nach „Fertig“: das ausgemalte Bild wird klein, daneben der Aufbau (groß) und das Bild dazu */
+.rmalerkl { display: none; }
+.rmal.erklaer .rmalpalette { display: none; }
+.rmal.erklaer .rmalfeld { flex: 0 0 calc(17 * var(--w)); align-self: flex-end; height: 50%; }
+.rmal.erklaer .rmalerkl { display: flex; flex: 1; min-width: 0; gap: calc(2.5 * var(--w)); animation: pop-in .4s; }
+.rmegross { flex: 1.1; min-width: 0; background: #fff; border-radius: var(--radius); box-shadow: 0 calc(.8 * var(--u)) 0 rgba(0,0,0,.12); padding: calc(2.5 * var(--u)); }
+.rmegross svg { width: 100%; height: 100%; display: block; overflow: visible; }
+#rmebase path { stroke: #2d3250; transition: stroke .3s; }
+.rmegross.hl #rmebase path { stroke: #d3d7e2; }
+.rmegross.hl #rmebase path.an { stroke: #ff7f2a; }
+#rmeh path { stroke: #ff7f2a; opacity: 0; transition: opacity .3s; }
+#rmeh path.an { opacity: 1; }
+#rmegeist path { stroke: #ff7f2a; fill: rgba(255,127,42,.15); opacity: 0; transition: opacity .3s; }
+#rmegeist path.an { opacity: 1; }
+#rmenr { transition: opacity .4s; }
+#rmenr.weg { opacity: 0; }
+.rmebild { flex: .9; min-width: 0; display: flex; align-items: center; justify-content: center; font-size: calc(30 * var(--u)); line-height: 1; opacity: 0; }
+.rmebild.da { opacity: 1; animation: pop-in .5s; }
+.rmebild > svg { width: 100%; height: auto; max-height: 100%; aspect-ratio: 1; }
+.rmebild .dreh { display: inline-block; transform: rotate(var(--dreh, 0deg)); }
+body.dark .rmebild { --o: calc(.3 * var(--u)); filter: drop-shadow(var(--o) 0 0 #fff) drop-shadow(calc(-1 * var(--o)) 0 0 #fff) drop-shadow(0 var(--o) 0 #fff) drop-shadow(0 calc(-1 * var(--o)) 0 #fff); }
 #stage:has(.rmal) .prompt, #stage:has(.rteich) .prompt, #stage:has(.rgleich) .prompt, #stage:has(.rmonsterspiel) .prompt { flex: 0 0 auto; }
 /* Laut für Laut */
 .slot.breit { width: calc(16 * var(--u)); }

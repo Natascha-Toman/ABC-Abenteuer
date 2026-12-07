@@ -36289,11 +36289,6 @@
 "text_orig": "Du hast alle gefunden!",
 "modell": "eleven_v4"
 },
-"satz/1625b5d77b": {
-"text": "Fang beim grünen Punkt an und fahr mit den Augen den Weg entlang.",
-"text_orig": "Fang beim grünen Punkt an und fahr mit den Augen den Weg entlang.",
-"modell": "eleven_v4"
-},
 "satz/7b0a6d3c19": {
 "text": "Mal weiter!",
 "text_orig": "Mal weiter!",
@@ -36327,11 +36322,6 @@
 "satz/500efb45e1": {
 "text": "Buchstaben finden",
 "text_orig": "Buchstaben finden",
-"modell": "eleven_v4"
-},
-"satz/7b3b01ef59": {
-"text": "Buchstaben malen",
-"text_orig": "Buchstaben malen",
 "modell": "eleven_v4"
 },
 "satz/d0f4439958": {
@@ -36629,114 +36619,19 @@
 "text_orig": "und kleines",
 "modell": "eleven_v4"
 },
-"satz/ff48336e45": {
-"text": "ist gerade wie eine Kerze.",
-"text_orig": "ist gerade wie eine Kerze.",
-"modell": "eleven_v4"
-},
-"satz/787c6b668b": {
-"text": "Mal den Buchstaben",
-"text_orig": "Mal den Buchstaben",
-"modell": "eleven_v4"
-},
-"satz/564ea57a95": {
-"text": "sieht aus wie ein Stiefel.",
-"text_orig": "sieht aus wie ein Stiefel.",
-"modell": "eleven_v4"
-},
 "satz/79f31794e6": {
 "text": "sieht aus wie ein Hammer.",
 "text_orig": "sieht aus wie ein Hammer.",
 "modell": "eleven_v4"
 },
-"satz/1c3f0dbb73": {
-"text": "sieht aus wie eine Fahne.",
-"text_orig": "sieht aus wie eine Fahne.",
-"modell": "eleven_v4"
-},
 "satz/cdb4a6f794": {
-"text": "sieht aus wie eine Leiter.",
-"text_orig": "sieht aus wie eine Leiter.",
-"modell": "eleven_v4"
-},
-"satz/000577f3c9": {
-"text": "sieht aus wie eine Gabel mit drei Zinken.",
-"text_orig": "sieht aus wie eine Gabel mit drei Zinken.",
-"modell": "eleven_v4"
-},
-"satz/274b0130c8": {
-"text": "sieht aus wie eine Eistüte.",
-"text_orig": "sieht aus wie eine Eistüte.",
-"modell": "eleven_v4"
-},
-"satz/d98c56d08d": {
-"text": "sieht aus wie eine offene Schere.",
-"text_orig": "sieht aus wie eine offene Schere.",
-"modell": "eleven_v4"
-},
-"satz/83a965655c": {
-"text": "sieht aus wie ein Blitz.",
-"text_orig": "sieht aus wie ein Blitz.",
-"modell": "eleven_v4"
-},
-"satz/d0ebf9cf7b": {
-"text": "Sag",
-"text_orig": "Sag",
-"modell": "eleven_v4"
-},
-"satz/5472f6816d": {
-"text": "Dein Mund ist dann ganz rund, genau wie das",
-"text_orig": "Dein Mund ist dann ganz rund, genau wie das",
-"modell": "eleven_v4"
-},
-"satz/bc82f0d78b": {
-"text": "ist rund wie der Mond, aber vorne offen.",
-"text_orig": "ist rund wie der Mond, aber vorne offen.",
-"modell": "eleven_v4"
-},
-"satz/50577bb699": {
-"text": "sieht aus wie ein Magnet.",
-"text_orig": "sieht aus wie ein Magnet.",
-"modell": "eleven_v4"
-},
-"satz/e5cf2d5a21": {
-"text": "sieht aus wie zwei Berge.",
-"text_orig": "sieht aus wie zwei Berge.",
-"modell": "eleven_v4"
-},
-"satz/7a0ccbcd27": {
-"text": "ist wellig wie Wasser.",
-"text_orig": "ist wellig wie Wasser.",
-"modell": "eleven_v4"
-},
-"satz/6995f884e9": {
-"text": "sieht aus wie ein Zelt.",
-"text_orig": "sieht aus wie ein Zelt.",
-"modell": "eleven_v4"
-},
-"satz/57c227b9e2": {
-"text": "sieht aus wie der Griff von einem Regenschirm.",
-"text_orig": "sieht aus wie der Griff von einem Regenschirm.",
-"modell": "eleven_v4"
-},
-"satz/826cc3f08d": {
-"text": "sieht aus wie ein Lolli.",
-"text_orig": "sieht aus wie ein Lolli.",
-"modell": "eleven_v4"
-},
-"satz/f51b1c71aa": {
-"text": "schlängelt sich wie eine Schlange.",
-"text_orig": "schlängelt sich wie eine Schlange.",
+"text": "sieht aus wie eine Leiter,",
+"text_orig": "sieht aus wie eine Leiter,",
 "modell": "eleven_v4"
 },
 "satz/facadfdfa4": {
 "text": "Das kleine",
 "text_orig": "Das kleine",
-"modell": "eleven_v4"
-},
-"satz/b238ba8194": {
-"text": "hat einen Punkt, wie eine Kerze mit Flamme.",
-"text_orig": "hat einen Punkt, wie eine Kerze mit Flamme.",
 "modell": "eleven_v4"
 },
 "satz/13f2713c24": {
@@ -36745,33 +36640,8 @@
 "modell": "eleven_v4"
 },
 "satz/75e98a3d33": {
-"text": "sieht aus wie ein Stuhl.",
-"text_orig": "sieht aus wie ein Stuhl.",
-"modell": "eleven_v4"
-},
-"satz/84389762d8": {
-"text": "sieht aus wie eine Brücke.",
-"text_orig": "sieht aus wie eine Brücke.",
-"modell": "eleven_v4"
-},
-"satz/7c897d5831": {
-"text": "hat zwei Bögen, wie zwei Brücken.",
-"text_orig": "hat zwei Bögen, wie zwei Brücken.",
-"modell": "eleven_v4"
-},
-"satz/545bb15859": {
-"text": "sieht aus wie eine Schüssel.",
-"text_orig": "sieht aus wie eine Schüssel.",
-"modell": "eleven_v4"
-},
-"satz/10f9bc621b": {
-"text": "ist rund wie ein Krapfen.",
-"text_orig": "ist rund wie ein Krapfen.",
-"modell": "eleven_v4"
-},
-"satz/d064de848b": {
-"text": "schlängelt sich wie eine kleine Schlange.",
-"text_orig": "schlängelt sich wie eine kleine Schlange.",
+"text": "sieht aus wie ein Stuhl",
+"text_orig": "sieht aus wie ein Stuhl",
 "modell": "eleven_v4"
 },
 "satz/6a6548c98a": {
@@ -38012,6 +37882,801 @@
 "satz/d9df4d0fcb": {
 "text": "Hoppla, ein alter Stiefel!",
 "text_orig": "Hoppla, ein alter Stiefel!",
+"modell": "eleven_v4"
+},
+"satz/1aa29b3d74": {
+"text": "Such dir rechts eine Farbe aus und mal den Buchstaben aus.",
+"text_orig": "Such dir rechts eine Farbe aus und mal den Buchstaben aus.",
+"modell": "eleven_v4"
+},
+"satz/407ba15044": {
+"text": "Wenn du fertig bist, schau auf Fertig.",
+"text_orig": "Wenn du fertig bist, schau auf Fertig.",
+"modell": "eleven_v4"
+},
+"satz/e7f8526032": {
+"text": "Buchstaben ausmalen",
+"text_orig": "Buchstaben ausmalen",
+"modell": "eleven_v4"
+},
+"satz/c6d59fa451": {
+"text": "Mal das große",
+"text_orig": "Mal das große",
+"modell": "eleven_v4"
+},
+"satz/ff0187bcd4": {
+"text": "aus!",
+"text_orig": "aus!",
+"modell": "eleven_v4"
+},
+"satz/242526489d": {
+"text": "Schau, so ist das große",
+"text_orig": "Schau, so ist das große",
+"modell": "eleven_v4"
+},
+"satz/d06cef63a8": {
+"text": "aufgebaut.",
+"text_orig": "aufgebaut.",
+"modell": "eleven_v4"
+},
+"satz/831d20dc5d": {
+"text": "Das große",
+"text_orig": "Das große",
+"modell": "eleven_v4"
+},
+"satz/9d7856edcf": {
+"text": "sieht aus wie ein spitzes Zelt.",
+"text_orig": "sieht aus wie ein spitzes Zelt.",
+"modell": "eleven_v4"
+},
+"satz/fd35ecd0dd": {
+"text": "In der Mitte hat es eine kleine Stange, die das Zelt zusammenhält.",
+"text_orig": "In der Mitte hat es eine kleine Stange, die das Zelt zusammenhält.",
+"modell": "eleven_v4"
+},
+"satz/36eb624af2": {
+"text": "hat einen langen, geraden Rücken",
+"text_orig": "hat einen langen, geraden Rücken",
+"modell": "eleven_v4"
+},
+"satz/b81d3cebed": {
+"text": "und zwei dicke Bäuche.",
+"text_orig": "und zwei dicke Bäuche.",
+"modell": "eleven_v4"
+},
+"satz/da5d53b25e": {
+"text": "Ein Bauch sitzt auf dem anderen.",
+"text_orig": "Ein Bauch sitzt auf dem anderen.",
+"modell": "eleven_v4"
+},
+"satz/862a6b4223": {
+"text": "sieht aus wie ein runder Keks,",
+"text_orig": "sieht aus wie ein runder Keks,",
+"modell": "eleven_v4"
+},
+"satz/652ff76269": {
+"text": "aus dem jemand auf der rechten Seite ein riesiges Stück herausgebissen hat.",
+"text_orig": "aus dem jemand auf der rechten Seite ein riesiges Stück herausgebissen hat.",
+"modell": "eleven_v4"
+},
+"satz/11b815a397": {
+"text": "sieht aus wie eine halbe Wassermelone.",
+"text_orig": "sieht aus wie eine halbe Wassermelone.",
+"modell": "eleven_v4"
+},
+"satz/93f38e82b8": {
+"text": "Ihre gerade Seite ist links",
+"text_orig": "Ihre gerade Seite ist links",
+"modell": "eleven_v4"
+},
+"satz/f20dd5284d": {
+"text": "und ihr dicker Bauch zeigt nach rechts.",
+"text_orig": "und ihr dicker Bauch zeigt nach rechts.",
+"modell": "eleven_v4"
+},
+"satz/becc034675": {
+"text": "sieht aus wie ein Kamm mit drei langen Zinken.",
+"text_orig": "sieht aus wie ein Kamm mit drei langen Zinken.",
+"modell": "eleven_v4"
+},
+"satz/1c4070c0e5": {
+"text": "Alle Zinken zeigen nach rechts.",
+"text_orig": "Alle Zinken zeigen nach rechts.",
+"modell": "eleven_v4"
+},
+"satz/56d82eb3a7": {
+"text": "sieht aus wie ein Wegweiser mit zwei Schildern.",
+"text_orig": "sieht aus wie ein Wegweiser mit zwei Schildern.",
+"modell": "eleven_v4"
+},
+"satz/55a55ee21f": {
+"text": "Beide zeigen nach rechts,",
+"text_orig": "Beide zeigen nach rechts,",
+"modell": "eleven_v4"
+},
+"satz/0c7ae80f21": {
+"text": "das obere ist etwas länger.",
+"text_orig": "das obere ist etwas länger.",
+"modell": "eleven_v4"
+},
+"satz/1e48cfefdc": {
+"text": "sieht aus wie ein Schneckenhaus,",
+"text_orig": "sieht aus wie ein Schneckenhaus,",
+"modell": "eleven_v4"
+},
+"satz/29283bff71": {
+"text": "das sich nach innen einrollt,",
+"text_orig": "das sich nach innen einrollt,",
+"modell": "eleven_v4"
+},
+"satz/f077c6c283": {
+"text": "aber noch ein kleines Stück offen ist.",
+"text_orig": "aber noch ein kleines Stück offen ist.",
+"modell": "eleven_v4"
+},
+"satz/8b35f9721d": {
+"text": "bei der nur noch die mittlere Sprosse übrig ist.",
+"text_orig": "bei der nur noch die mittlere Sprosse übrig ist.",
+"modell": "eleven_v4"
+},
+"satz/d71f27dd9d": {
+"text": "sieht aus wie ein Zauberstab, den du ganz gerade in die Luft hältst.",
+"text_orig": "sieht aus wie ein Zauberstab, den du ganz gerade in die Luft hältst.",
+"modell": "eleven_v4"
+},
+"satz/f45b5d3093": {
+"text": "sieht aus wie der Griff eines Regenschirms.",
+"text_orig": "sieht aus wie der Griff eines Regenschirms.",
+"modell": "eleven_v4"
+},
+"satz/92bd58fb4b": {
+"text": "Oben ist er lang und gerade,",
+"text_orig": "Oben ist er lang und gerade,",
+"modell": "eleven_v4"
+},
+"satz/f067e060d4": {
+"text": "unten biegt er sich nach links.",
+"text_orig": "unten biegt er sich nach links.",
+"modell": "eleven_v4"
+},
+"satz/d11684116c": {
+"text": "sieht aus wie ein Kind, das aufrecht steht",
+"text_orig": "sieht aus wie ein Kind, das aufrecht steht",
+"modell": "eleven_v4"
+},
+"satz/a1177e3aa5": {
+"text": "und einen Arm nach rechts oben",
+"text_orig": "und einen Arm nach rechts oben",
+"modell": "eleven_v4"
+},
+"satz/319335f18f": {
+"text": "und ein Bein nach rechts unten streckt.",
+"text_orig": "und ein Bein nach rechts unten streckt.",
+"modell": "eleven_v4"
+},
+"satz/d307e72fda": {
+"text": "sieht aus wie ein hoher Stiefel.",
+"text_orig": "sieht aus wie ein hoher Stiefel.",
+"modell": "eleven_v4"
+},
+"satz/a2afe7e88d": {
+"text": "Sein langer Schaft zeigt nach oben",
+"text_orig": "Sein langer Schaft zeigt nach oben",
+"modell": "eleven_v4"
+},
+"satz/3630b45032": {
+"text": "und seine Schuhspitze nach rechts.",
+"text_orig": "und seine Schuhspitze nach rechts.",
+"modell": "eleven_v4"
+},
+"satz/e4233ab5c4": {
+"text": "sieht aus wie zwei hohe Berggipfel.",
+"text_orig": "sieht aus wie zwei hohe Berggipfel.",
+"modell": "eleven_v4"
+},
+"satz/24b25a6fe3": {
+"text": "Zwischen den beiden Gipfeln liegt ein tiefes Tal.",
+"text_orig": "Zwischen den beiden Gipfeln liegt ein tiefes Tal.",
+"modell": "eleven_v4"
+},
+"satz/8cf4813946": {
+"text": "sieht aus wie eine Rutsche zwischen zwei hohen Türmen.",
+"text_orig": "sieht aus wie eine Rutsche zwischen zwei hohen Türmen.",
+"modell": "eleven_v4"
+},
+"satz/274802123a": {
+"text": "Vom linken Turm kannst du zum rechten hinunterrutschen.",
+"text_orig": "Vom linken Turm kannst du zum rechten hinunterrutschen.",
+"modell": "eleven_v4"
+},
+"satz/0be2837e57": {
+"text": "sieht aus wie ein Schwimmreifen.",
+"text_orig": "sieht aus wie ein Schwimmreifen.",
+"modell": "eleven_v4"
+},
+"satz/712f740977": {
+"text": "Es ist rundherum geschlossen",
+"text_orig": "Es ist rundherum geschlossen",
+"modell": "eleven_v4"
+},
+"satz/4bd30c6116": {
+"text": "und hat in der Mitte ein großes Loch.",
+"text_orig": "und hat in der Mitte ein großes Loch.",
+"modell": "eleven_v4"
+},
+"satz/4c1b5341e2": {
+"text": "sieht aus wie eine runde Fahne an einem langen Fahnenmast.",
+"text_orig": "sieht aus wie eine runde Fahne an einem langen Fahnenmast.",
+"modell": "eleven_v4"
+},
+"satz/b57de2fc96": {
+"text": "Die Fahne hängt ganz oben auf der rechten Seite.",
+"text_orig": "Die Fahne hängt ganz oben auf der rechten Seite.",
+"modell": "eleven_v4"
+},
+"satz/79b5a0ddb8": {
+"text": "sieht aus wie eine Lupe",
+"text_orig": "sieht aus wie eine Lupe",
+"modell": "eleven_v4"
+},
+"satz/e5a73a4484": {
+"text": "mit einem ganz kurzen Griff, der unten rechts herausschaut.",
+"text_orig": "mit einem ganz kurzen Griff, der unten rechts herausschaut.",
+"modell": "eleven_v4"
+},
+"satz/995ef56360": {
+"text": "hat einen geraden Rücken",
+"text_orig": "hat einen geraden Rücken",
+"modell": "eleven_v4"
+},
+"satz/8b49562c48": {
+"text": "und einen dicken Bauch ganz oben.",
+"text_orig": "und einen dicken Bauch ganz oben.",
+"modell": "eleven_v4"
+},
+"satz/95e6c48547": {
+"text": "Darunter streckt es ein Bein nach rechts, als wollte es losmarschieren.",
+"text_orig": "Darunter streckt es ein Bein nach rechts, als wollte es losmarschieren.",
+"modell": "eleven_v4"
+},
+"satz/1546aaab5b": {
+"text": "sieht aus wie eine Schlange, die sich hin und her schlängelt.",
+"text_orig": "sieht aus wie eine Schlange, die sich hin und her schlängelt.",
+"modell": "eleven_v4"
+},
+"satz/f289f67744": {
+"text": "Ihr Kopf zeigt nach rechts",
+"text_orig": "Ihr Kopf zeigt nach rechts",
+"modell": "eleven_v4"
+},
+"satz/ed00d9e24b": {
+"text": "und ihr Schwanz nach links.",
+"text_orig": "und ihr Schwanz nach links.",
+"modell": "eleven_v4"
+},
+"satz/d1a1434966": {
+"text": "Auf seinem langen Stiel",
+"text_orig": "Auf seinem langen Stiel",
+"modell": "eleven_v4"
+},
+"satz/253dff79a1": {
+"text": "sitzt oben ein breiter Hammerkopf.",
+"text_orig": "sitzt oben ein breiter Hammerkopf.",
+"modell": "eleven_v4"
+},
+"satz/1db04d9f82": {
+"text": "sieht aus wie ein Hufeisen.",
+"text_orig": "sieht aus wie ein Hufeisen.",
+"modell": "eleven_v4"
+},
+"satz/9acda4afef": {
+"text": "Unten ist es schön rund",
+"text_orig": "Unten ist es schön rund",
+"modell": "eleven_v4"
+},
+"satz/f186ccbd99": {
+"text": "und oben ist es offen.",
+"text_orig": "und oben ist es offen.",
+"modell": "eleven_v4"
+},
+"satz/0790d7e3d2": {
+"text": "sieht aus wie eine leere Eistüte.",
+"text_orig": "sieht aus wie eine leere Eistüte.",
+"modell": "eleven_v4"
+},
+"satz/267cd79ed8": {
+"text": "Oben ist viel Platz für das Eis",
+"text_orig": "Oben ist viel Platz für das Eis",
+"modell": "eleven_v4"
+},
+"satz/fe1c67add9": {
+"text": "und unten läuft sie ganz spitz zusammen.",
+"text_orig": "und unten läuft sie ganz spitz zusammen.",
+"modell": "eleven_v4"
+},
+"satz/edf9c7209f": {
+"text": "sieht aus wie ein gezackter Mund eines Halloween-Kürbisses.",
+"text_orig": "sieht aus wie ein gezackter Mund eines Halloween-Kürbisses.",
+"modell": "eleven_v4"
+},
+"satz/e51bd2ce1b": {
+"text": "Es hat zwei tiefe Spitzen",
+"text_orig": "Es hat zwei tiefe Spitzen",
+"modell": "eleven_v4"
+},
+"satz/91d44b8f96": {
+"text": "und dazwischen eine hohe Spitze.",
+"text_orig": "und dazwischen eine hohe Spitze.",
+"modell": "eleven_v4"
+},
+"satz/354c43ed0c": {
+"text": "sieht aus wie zwei Schwerter,",
+"text_orig": "sieht aus wie zwei Schwerter,",
+"modell": "eleven_v4"
+},
+"satz/678e722510": {
+"text": "die sich genau in der Mitte kreuzen.",
+"text_orig": "die sich genau in der Mitte kreuzen.",
+"modell": "eleven_v4"
+},
+"satz/da8c38daf7": {
+"text": "sieht aus wie ein Baum ohne Blätter.",
+"text_orig": "sieht aus wie ein Baum ohne Blätter.",
+"modell": "eleven_v4"
+},
+"satz/64dae0e04a": {
+"text": "Aus seinem Stamm",
+"text_orig": "Aus seinem Stamm",
+"modell": "eleven_v4"
+},
+"satz/e3a955fef0": {
+"text": "wachsen oben zwei große Äste auseinander.",
+"text_orig": "wachsen oben zwei große Äste auseinander.",
+"modell": "eleven_v4"
+},
+"satz/65122ca2d6": {
+"text": "sieht aus wie ein eckiger Blitz.",
+"text_orig": "sieht aus wie ein eckiger Blitz.",
+"modell": "eleven_v4"
+},
+"satz/c3f52ab28a": {
+"text": "Es saust erst nach rechts,",
+"text_orig": "Es saust erst nach rechts,",
+"modell": "eleven_v4"
+},
+"satz/9e51564dc5": {
+"text": "dann schräg nach links unten",
+"text_orig": "dann schräg nach links unten",
+"modell": "eleven_v4"
+},
+"satz/3c7fd60385": {
+"text": "und wieder nach rechts.",
+"text_orig": "und wieder nach rechts.",
+"modell": "eleven_v4"
+},
+"satz/44b9b5720c": {
+"text": "sieht aus wie ein spitzes Hausdach",
+"text_orig": "sieht aus wie ein spitzes Hausdach",
+"modell": "eleven_v4"
+},
+"satz/27d0f88211": {
+"text": "mit einer kleinen Stange darunter.",
+"text_orig": "mit einer kleinen Stange darunter.",
+"modell": "eleven_v4"
+},
+"satz/64130f95db": {
+"text": "Über dem Dach leuchten zwei Sterne nebeneinander.",
+"text_orig": "Über dem Dach leuchten zwei Sterne nebeneinander.",
+"modell": "eleven_v4"
+},
+"satz/46a95e683f": {
+"text": "sieht aus wie ein runder Bärenkopf.",
+"text_orig": "sieht aus wie ein runder Bärenkopf.",
+"modell": "eleven_v4"
+},
+"satz/73588cf53f": {
+"text": "Oben sitzen zwei kleine, runde Ohren.",
+"text_orig": "Oben sitzen zwei kleine, runde Ohren.",
+"modell": "eleven_v4"
+},
+"satz/630a107767": {
+"text": "sieht aus wie ein Korb,",
+"text_orig": "sieht aus wie ein Korb,",
+"modell": "eleven_v4"
+},
+"satz/4e29bf4c93": {
+"text": "über dem zwei kleine Bälle in der Luft schweben.",
+"text_orig": "über dem zwei kleine Bälle in der Luft schweben.",
+"modell": "eleven_v4"
+},
+"satz/19093278f5": {
+"text": "Mal das große scharfe",
+"text_orig": "Mal das große scharfe",
+"modell": "eleven_v4"
+},
+"satz/e175fc1ba7": {
+"text": "Schau, so ist das große scharfe",
+"text_orig": "Schau, so ist das große scharfe",
+"modell": "eleven_v4"
+},
+"satz/cd436d93cf": {
+"text": "Das große scharfe",
+"text_orig": "Das große scharfe",
+"modell": "eleven_v4"
+},
+"satz/b4e7b24242": {
+"text": "hat einen langen Rücken,",
+"text_orig": "hat einen langen Rücken,",
+"modell": "eleven_v4"
+},
+"satz/7c86028cb5": {
+"text": "eine kleine Haube auf dem Kopf",
+"text_orig": "eine kleine Haube auf dem Kopf",
+"modell": "eleven_v4"
+},
+"satz/ff2ec2d002": {
+"text": "und einen dicken, runden Bauch auf der rechten Seite.",
+"text_orig": "und einen dicken, runden Bauch auf der rechten Seite.",
+"modell": "eleven_v4"
+},
+"satz/a3eb0dc00c": {
+"text": "Schau, so ist das kleine",
+"text_orig": "Schau, so ist das kleine",
+"modell": "eleven_v4"
+},
+"satz/16bb03210f": {
+"text": "sieht aus wie ein runder Bauch mit einer Mütze auf dem Kopf.",
+"text_orig": "sieht aus wie ein runder Bauch mit einer Mütze auf dem Kopf.",
+"modell": "eleven_v4"
+},
+"satz/6cbab02d42": {
+"text": "Die Mütze reicht auf der rechten Seite bis zum Bauch hinunter.",
+"text_orig": "Die Mütze reicht auf der rechten Seite bis zum Bauch hinunter.",
+"modell": "eleven_v4"
+},
+"satz/2e169a4f29": {
+"text": "sieht aus wie ein Golfschläger.",
+"text_orig": "sieht aus wie ein Golfschläger.",
+"modell": "eleven_v4"
+},
+"satz/473ef21eed": {
+"text": "Sein langer Griff zeigt nach oben",
+"text_orig": "Sein langer Griff zeigt nach oben",
+"modell": "eleven_v4"
+},
+"satz/cd5bf1131a": {
+"text": "und sein runder Kopf sitzt unten rechts.",
+"text_orig": "und sein runder Kopf sitzt unten rechts.",
+"modell": "eleven_v4"
+},
+"satz/f6f5d49e9b": {
+"text": "sieht aus wie ein schmaler Mond,",
+"text_orig": "sieht aus wie ein schmaler Mond,",
+"modell": "eleven_v4"
+},
+"satz/d5d2761ca7": {
+"text": "der sich nach rechts öffnet.",
+"text_orig": "der sich nach rechts öffnet.",
+"modell": "eleven_v4"
+},
+"satz/03ffe02334": {
+"text": "sieht aus wie eine Kirsche mit einem besonders langen Stiel.",
+"text_orig": "sieht aus wie eine Kirsche mit einem besonders langen Stiel.",
+"modell": "eleven_v4"
+},
+"satz/949b555745": {
+"text": "Die Kirsche hängt links neben dem Stiel.",
+"text_orig": "Die Kirsche hängt links neben dem Stiel.",
+"modell": "eleven_v4"
+},
+"satz/a6b7e164f3": {
+"text": "sieht aus wie ein aufgerollter Gartenschlauch.",
+"text_orig": "sieht aus wie ein aufgerollter Gartenschlauch.",
+"modell": "eleven_v4"
+},
+"satz/5939f2c4e9": {
+"text": "Sein inneres Ende liegt gerade in der Mitte.",
+"text_orig": "Sein inneres Ende liegt gerade in der Mitte.",
+"modell": "eleven_v4"
+},
+"satz/f634c3e87a": {
+"text": "sieht aus wie eine hohe Straßenlaterne,",
+"text_orig": "sieht aus wie eine hohe Straßenlaterne,",
+"modell": "eleven_v4"
+},
+"satz/d40fe326c7": {
+"text": "die sich oben nach rechts biegt",
+"text_orig": "die sich oben nach rechts biegt",
+"modell": "eleven_v4"
+},
+"satz/280c06388f": {
+"text": "und in der Mitte zwei kleine Arme ausstreckt.",
+"text_orig": "und in der Mitte zwei kleine Arme ausstreckt.",
+"modell": "eleven_v4"
+},
+"satz/4d1c6f9997": {
+"text": "sieht aus wie ein kleiner Affe mit einem runden Körper.",
+"text_orig": "sieht aus wie ein kleiner Affe mit einem runden Körper.",
+"modell": "eleven_v4"
+},
+"satz/6036bb9abe": {
+"text": "Sein langer Schwanz hängt rechts herunter",
+"text_orig": "Sein langer Schwanz hängt rechts herunter",
+"modell": "eleven_v4"
+},
+"satz/27be88e74f": {
+"text": "und kringelt sich nach links.",
+"text_orig": "und kringelt sich nach links.",
+"modell": "eleven_v4"
+},
+"satz/e9d7443900": {
+"text": "mit einer besonders hohen Rückenlehne auf der linken Seite.",
+"text_orig": "mit einer besonders hohen Rückenlehne auf der linken Seite.",
+"modell": "eleven_v4"
+},
+"satz/e9d88b29ba": {
+"text": "sieht aus wie eine kleine Kerze.",
+"text_orig": "sieht aus wie eine kleine Kerze.",
+"modell": "eleven_v4"
+},
+"satz/0986f69b3c": {
+"text": "Über ihr schwebt eine winzige Flamme.",
+"text_orig": "Über ihr schwebt eine winzige Flamme.",
+"modell": "eleven_v4"
+},
+"satz/b359b008b0": {
+"text": "sieht aus wie ein Angelhaken.",
+"text_orig": "sieht aus wie ein Angelhaken.",
+"modell": "eleven_v4"
+},
+"satz/3a169415b8": {
+"text": "Über ihm schwebt ein kleiner, runder Schwimmer.",
+"text_orig": "Über ihm schwebt ein kleiner, runder Schwimmer.",
+"modell": "eleven_v4"
+},
+"satz/25ff10b444": {
+"text": "sieht aus wie ein Krokodil, das auf seinem Schwanz steht.",
+"text_orig": "sieht aus wie ein Krokodil, das auf seinem Schwanz steht.",
+"modell": "eleven_v4"
+},
+"satz/3195fb07cf": {
+"text": "Sein Maul ist nach rechts weit geöffnet.",
+"text_orig": "Sein Maul ist nach rechts weit geöffnet.",
+"modell": "eleven_v4"
+},
+"satz/b6828a81dd": {
+"text": "sieht aus wie ein langer Hockeyschläger.",
+"text_orig": "sieht aus wie ein langer Hockeyschläger.",
+"modell": "eleven_v4"
+},
+"satz/c179280071": {
+"text": "Ganz unten biegt er sich ein kleines Stück nach links.",
+"text_orig": "Ganz unten biegt er sich ein kleines Stück nach links.",
+"modell": "eleven_v4"
+},
+"satz/bb5a0ab7aa": {
+"text": "sieht aus wie ein <phoneme alphabet=\"ipa\" ph=\"kaˈmeːl\">Kamel</phoneme>",
+"text_orig": "sieht aus wie ein Kamel",
+"modell": "eleven_v4"
+},
+"satz/8dfd4c3942": {
+"text": "mit zwei runden Höckern",
+"text_orig": "mit zwei runden Höckern",
+"modell": "eleven_v4"
+},
+"satz/140eedebb9": {
+"text": "und drei sichtbaren Beinen.",
+"text_orig": "und drei sichtbaren Beinen.",
+"modell": "eleven_v4"
+},
+"satz/8c800231bf": {
+"text": "sieht aus wie ein kleiner Tunnel, durch den ein Spielzeugauto fahren könnte.",
+"text_orig": "sieht aus wie ein kleiner Tunnel, durch den ein Spielzeugauto fahren könnte.",
+"modell": "eleven_v4"
+},
+"satz/d5c9b77900": {
+"text": "Oben ist er schön rund.",
+"text_orig": "Oben ist er schön rund.",
+"modell": "eleven_v4"
+},
+"satz/952a7e38e3": {
+"text": "sieht aus wie ein Donut.",
+"text_orig": "sieht aus wie ein Donut.",
+"modell": "eleven_v4"
+},
+"satz/e3c81c80e1": {
+"text": "Es ist rund und hat in der Mitte ein Loch.",
+"text_orig": "Es ist rund und hat in der Mitte ein Loch.",
+"modell": "eleven_v4"
+},
+"satz/d353c5d3ce": {
+"text": "sieht aus wie ein Luftballon,",
+"text_orig": "sieht aus wie ein Luftballon,",
+"modell": "eleven_v4"
+},
+"satz/66fe60c423": {
+"text": "dessen lange Schnur an der linken Seite herunterhängt.",
+"text_orig": "dessen lange Schnur an der linken Seite herunterhängt.",
+"modell": "eleven_v4"
+},
+"satz/1728e048bc": {
+"text": "sieht aus wie eine Bratpfanne,",
+"text_orig": "sieht aus wie eine Bratpfanne,",
+"modell": "eleven_v4"
+},
+"satz/f2e6f075a7": {
+"text": "deren langer Griff auf der rechten Seite nach unten zeigt.",
+"text_orig": "deren langer Griff auf der rechten Seite nach unten zeigt.",
+"modell": "eleven_v4"
+},
+"satz/5a54dff1e9": {
+"text": "sieht aus wie ein Wasserhahn.",
+"text_orig": "sieht aus wie ein Wasserhahn.",
+"modell": "eleven_v4"
+},
+"satz/4a4c593c1d": {
+"text": "Oben biegt sich sein kurzer Hals nach rechts.",
+"text_orig": "Oben biegt sich sein kurzer Hals nach rechts.",
+"modell": "eleven_v4"
+},
+"satz/6325e55eac": {
+"text": "sieht aus wie ein Seepferdchen.",
+"text_orig": "sieht aus wie ein Seepferdchen.",
+"modell": "eleven_v4"
+},
+"satz/ec57388b40": {
+"text": "Sein Körper ist oben",
+"text_orig": "Sein Körper ist oben",
+"modell": "eleven_v4"
+},
+"satz/d6c86822a4": {
+"text": "und unten gebogen.",
+"text_orig": "und unten gebogen.",
+"modell": "eleven_v4"
+},
+"satz/4fad4dade2": {
+"text": "sieht aus wie ein <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme>, den man von der Seite betrachtet.",
+"text_orig": "sieht aus wie ein Roller, den man von der Seite betrachtet.",
+"modell": "eleven_v4"
+},
+"satz/b3838e7e7b": {
+"text": "Es hat eine lange Lenkstange",
+"text_orig": "Es hat eine lange Lenkstange",
+"modell": "eleven_v4"
+},
+"satz/d510bfe693": {
+"text": "und unten einen kleinen Fuß, der nach rechts zeigt.",
+"text_orig": "und unten einen kleinen Fuß, der nach rechts zeigt.",
+"modell": "eleven_v4"
+},
+"satz/4b404874b0": {
+"text": "sieht aus wie ein kleiner Magnet, dessen Öffnung nach oben zeigt.",
+"text_orig": "sieht aus wie ein kleiner Magnet, dessen Öffnung nach oben zeigt.",
+"modell": "eleven_v4"
+},
+"satz/3a5d19c1a6": {
+"text": "Rechts hat er noch ein kleines Füßchen.",
+"text_orig": "Rechts hat er noch ein kleines Füßchen.",
+"modell": "eleven_v4"
+},
+"satz/1be1eb7f38": {
+"text": "sieht aus wie eine geöffnete Schere, die mit ihren Spitzen nach oben zeigt.",
+"text_orig": "sieht aus wie eine geöffnete Schere, die mit ihren Spitzen nach oben zeigt.",
+"modell": "eleven_v4"
+},
+"satz/5b96aec820": {
+"text": "Unten treffen sich die beiden Schneiden.",
+"text_orig": "Unten treffen sich die beiden Schneiden.",
+"modell": "eleven_v4"
+},
+"satz/0434175703": {
+"text": "sieht aus wie eine Krone, die auf dem Kopf steht.",
+"text_orig": "sieht aus wie eine Krone, die auf dem Kopf steht.",
+"modell": "eleven_v4"
+},
+"satz/2057f95887": {
+"text": "Zwei ihrer Spitzen zeigen nach unten.",
+"text_orig": "Zwei ihrer Spitzen zeigen nach unten.",
+"modell": "eleven_v4"
+},
+"satz/19b4e2732e": {
+"text": "sieht aus wie die vier Flügel einer Windmühle,",
+"text_orig": "sieht aus wie die vier Flügel einer Windmühle,",
+"modell": "eleven_v4"
+},
+"satz/6c3cdd4cb5": {
+"text": "die sich in der Mitte treffen.",
+"text_orig": "die sich in der Mitte treffen.",
+"modell": "eleven_v4"
+},
+"satz/94dcba8b83": {
+"text": "sieht aus wie ein kleiner Flugdrachen mit zwei schrägen Armen.",
+"text_orig": "sieht aus wie ein kleiner Flugdrachen mit zwei schrägen Armen.",
+"modell": "eleven_v4"
+},
+"satz/367c1517e2": {
+"text": "Sein langer Schwanz hängt schräg nach links unten.",
+"text_orig": "Sein langer Schwanz hängt schräg nach links unten.",
+"modell": "eleven_v4"
+},
+"satz/a87fb985f0": {
+"text": "sieht aus wie eine kleine Straße mit zwei scharfen Kurven.",
+"text_orig": "sieht aus wie eine kleine Straße mit zwei scharfen Kurven.",
+"modell": "eleven_v4"
+},
+"satz/fed0107283": {
+"text": "Ein Spielzeugauto müsste hier ganz schön aufpassen!",
+"text_orig": "Ein Spielzeugauto müsste hier ganz schön aufpassen!",
+"modell": "eleven_v4"
+},
+"satz/8dc2bd16c0": {
+"text": "hat einen runden Bauch",
+"text_orig": "hat einen runden Bauch",
+"modell": "eleven_v4"
+},
+"satz/3c91678685": {
+"text": "mit einem kleinen Dach darüber.",
+"text_orig": "mit einem kleinen Dach darüber.",
+"modell": "eleven_v4"
+},
+"satz/5e0dba39e4": {
+"text": "Über dem Dach tanzen zwei kleine Glühwürmchen.",
+"text_orig": "Über dem Dach tanzen zwei kleine Glühwürmchen.",
+"modell": "eleven_v4"
+},
+"satz/d6b4c6441b": {
+"text": "sieht aus wie eine runde Bowlingkugel,",
+"text_orig": "sieht aus wie eine runde Bowlingkugel,",
+"modell": "eleven_v4"
+},
+"satz/d6eff05501": {
+"text": "über der zwei kleine Murmeln schweben.",
+"text_orig": "über der zwei kleine Murmeln schweben.",
+"modell": "eleven_v4"
+},
+"satz/941fca5072": {
+"text": "sieht aus wie eine kleine Badewanne.",
+"text_orig": "sieht aus wie eine kleine Badewanne.",
+"modell": "eleven_v4"
+},
+"satz/dcbb385023": {
+"text": "Über ihr schweben zwei Wassertropfen",
+"text_orig": "Über ihr schweben zwei Wassertropfen",
+"modell": "eleven_v4"
+},
+"satz/9050088039": {
+"text": "und rechts hat sie ein kleines Füßchen.",
+"text_orig": "und rechts hat sie ein kleines Füßchen.",
+"modell": "eleven_v4"
+},
+"satz/bde4f2dd96": {
+"text": "Mal das kleine scharfe",
+"text_orig": "Mal das kleine scharfe",
+"modell": "eleven_v4"
+},
+"satz/d75d3fec4f": {
+"text": "Schau, so ist das kleine scharfe",
+"text_orig": "Schau, so ist das kleine scharfe",
+"modell": "eleven_v4"
+},
+"satz/9593e81200": {
+"text": "Das kleine scharfe",
+"text_orig": "Das kleine scharfe",
+"modell": "eleven_v4"
+},
+"satz/a6e0dec821": {
+"text": "sieht aus wie ein Schwan",
+"text_orig": "sieht aus wie ein Schwan",
+"modell": "eleven_v4"
+},
+"satz/7f773ef5ef": {
+"text": "mit einem langen Hals",
+"text_orig": "mit einem langen Hals",
+"modell": "eleven_v4"
+},
+"satz/76b688a687": {
+"text": "und einem runden Bauch auf der rechten Seite.",
+"text_orig": "und einem runden Bauch auf der rechten Seite.",
 "modell": "eleven_v4"
 }
 }
