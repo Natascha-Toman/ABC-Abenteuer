@@ -248,6 +248,7 @@ body:not(.unten) #game.miteinst .gaze.okbtn, body:not(.unten) #game.miteinst .ga
 #explore .row { display: flex; align-items: center; gap: calc(5 * var(--w)); }
 #explore .btns { display: flex; gap: calc(4 * var(--w)); }
 #explore .btns .gaze { width: calc(25 * var(--u)); height: calc(20 * var(--u)); font-size: calc(10 * var(--u)); }
+#explore .btns svg.exico { width: 1.2em; height: 1.2em; vertical-align: -0.2em; }   /* eigene Symbole „Noch ein Bild“ / „So ist er gebaut“ */
 /* Aufbau/Geschichte und Ausmalen aus „Buchstaben entdecken“ */
 #malView { position: absolute; inset: 0; background: #fdf6e3; display: none; z-index: 210; }
 #malView.show { display: block; }

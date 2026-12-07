@@ -29,6 +29,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   mit Bild) und **🖍️ Ausmalen** (wie in der Entdeckungsreise), jeweils mit Zurück-Knopf.
   „Ausmalen“ ist dort nur Ausmalen (ohne Fertig/Aufbau). Bei Schrift „Groß und klein“ wechselt ein Knopf
   „zum kleinen b“ / „zum großen B“ zwischen beiden Formen (beim Ausmalen anstelle von „Fertig“).
+  Neue Symbole: „Noch ein Bild“ = zwei Bilder mit Pfeil (statt ➡️), „So ist der Buchstabe gebaut“ =
+  buntes A mit Strich-Nummern 1 2 3 (statt 📖).
 - Die Texte und Bilder zu den Buchstaben stehen jetzt für beide Bereiche gemeinsam in `web\buchstaben-geschichten.js`
   und lassen sich dort einfach austauschen (Emoji, eigene Zeichnung oder eigene Bilddatei in `web\buchstaben-bilder\`).
   Das K ist jetzt ein kleines Küken, das seinen Schnabel weit aufmacht. Beim Anschauen der Farbtöpfe sagt Emil
