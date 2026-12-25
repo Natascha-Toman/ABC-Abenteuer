@@ -6,6 +6,11 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 5.2 – 25.12.2026
 
 **Neu**
+- Buchstaben-Geschichten (Entdeckungsreise „Buchstaben ausmalen“ und ABC-Abenteuer „Buchstaben entdecken“): Alle 60
+  Buchstaben haben neue Geschichten (vom Affen im Spagat beim A bis zum Künstler mit Pfeifenputzer beim ß) und zu jeder
+  Geschichte ein eigenes, neu gezeichnetes Bild im Stil des Programms. Der beschriebene Teil des Buchstabens leuchtet
+  weiter orange; neue Leucht-Teile: Bögen beim S, Mittelwand beim m, Beine beim n, die drei Striche beim z.
+  150 neue Sprachaufnahmen.
 - Ballon-Jagd (Entdeckungsreise): eigene Einstellung **„Ballone pro Runde“** – wie „Aufgaben pro Runde“ (wie bisher)
   oder 8, 10 bzw. 15 Ballone bis zum Sticker, damit eine Runde länger dauern kann.
 - Fortschritt oben: Bei mehr als 5 Aufgaben (oder Ballonen) erscheint statt einer langen Sternreihe ein Stern mit
@@ -15,6 +20,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   bis 100) – in Entdeckungsreise und ABC-Abenteuer.
 
 **Behoben**
+- Aufbau des kleinen l: Der Bogen unten zeigte nach links, die Schrift im Programm biegt aber nach rechts – jetzt
+  passt der Aufbau zur Schrift.
 - Anfang und Ende: Bei einer falschen Antwort sagte Emil manchmal „Hmm, schau noch einmal. Hör genau: …“. Dort kommen
   jetzt nur noch Ermutigungen ohne „schau“, danach wie gewohnt „Hör genau: …“.
 - Buchstaben ausmalen: Eine Runde hatte immer 3 Buchstaben, egal was eingestellt war. Jetzt gilt die Einstellung
