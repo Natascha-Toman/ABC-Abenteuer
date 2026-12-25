@@ -19,6 +19,9 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   jetzt nur noch Ermutigungen ohne „schau“, danach wie gewohnt „Hör genau: …“.
 - Buchstaben ausmalen: Eine Runde hatte immer 3 Buchstaben, egal was eingestellt war. Jetzt gilt die Einstellung
   „Aufgaben pro Runde“.
+- Ballon-Jagd: Es kamen viel zu oft Ballone mit dem gesuchten Buchstaben (etwa 2 von 3, manchmal 6 und mehr
+  hintereinander). Jetzt sind es etwa 2 von 5, nie mehr als 2 gesuchte und nie mehr als 3 andere hintereinander; die
+  anderen Buchstaben kommen abwechselnd dran. Im Kreis sind am Anfang 2 oder 3 der 6 Ballone gesuchte.
 
 
 ## 5.1 – 07.12.2026

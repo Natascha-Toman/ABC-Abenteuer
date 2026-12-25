@@ -2233,12 +2233,24 @@ function runBalloon(t) {
   let winkel = 0;
 
   const BH = 27 * 10.8;   // Ballonhöhe
+  // Mischung (aufsteigende Ballone): je 5 Ballone ein „Päckchen“ mit 2 gesuchten und 3 anderen in zufälliger Reihenfolge.
+  // Höchstens 2 gesuchte und höchstens 3 andere hintereinander; die anderen Buchstaben kommen abwechselnd dran.
+  let paeckchen = [], ablenk = [], folgeT = 0, folgeA = 0;
+  function naechsterIstGesucht() {
+    if (!paeckchen.length) paeckchen = shuffle([true, true, false, false, false]);
+    const muss = folgeT >= 2 ? false : folgeA >= 3 ? true : null;   // Serien begrenzen
+    const i = muss === null ? 0 : paeckchen.indexOf(muss);
+    return { i, isT: i >= 0 ? paeckchen[i] : muss };
+  }
   function spawn() {
     const fw_ = field.clientWidth, fh = field.clientHeight;
-    const isT = sinceTarget >= 1 || Math.random() < 0.5;
-    const ch = isT ? L : pick(distract);
+    const { i, isT } = naechsterIstGesucht();
+    if (!ablenk.length) ablenk = shuffle(distract.slice());
+    const ch = isT ? L : ablenk[0];
     // Zwei gleiche Buchstaben nie auf gleicher Höhe nebeneinander (z. B. "S S")
     if (balloons.some(b => b.alive && b.ch === ch && b.y > fh - BH * 1.2)) return false;
+    if (i >= 0) paeckchen.splice(i, 1);                // erst jetzt verbrauchen (oben evtl. abgelehnt)
+    if (isT) { folgeT++; folgeA = 0; } else { folgeA++; folgeT = 0; ablenk.shift(); }
     sinceTarget = isT ? 0 : sinceTarget + 1;
     let x = 0;
     for (let k = 0; k < 15; k++) {
@@ -2298,8 +2310,9 @@ function runBalloon(t) {
   }
   if (kreis) {
     // kein Wegfliegen: alle Plätze sofort füllen; ein geplatzter Ballon wird kurz darauf ersetzt
-    const start = shuffle([...Array(NK).keys()]);
-    start.forEach(k => spawnKreis(k));
+    // am Anfang 2 oder 3 der 6 Ballone mit dem gesuchten Buchstaben, an zufälligen Plätzen
+    const start = shuffle([...Array(NK).keys()]), nT = Math.random() < 0.5 ? 2 : 3;
+    start.forEach((k, j) => spawnKreis(k, j < nT));
   }
   function hit(b) {
     if (!b.alive || done || t !== G.token) return;
