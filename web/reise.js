@@ -63,6 +63,9 @@ const R_ICON_PAARE = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><pat
   <rect x="4" y="22" width="38" height="56" rx="8" fill="#fff" stroke="#4d96ff" stroke-width="4"/><rect x="78" y="22" width="38" height="56" rx="8" fill="#fff" stroke="#4d96ff" stroke-width="4"/>
   <text x="23" y="63" font-size="36" font-weight="700" text-anchor="middle" fill="#ef6f6c" font-family="Andika, sans-serif">A</text>
   <text x="97" y="63" font-size="36" font-weight="700" text-anchor="middle" fill="#ef6f6c" font-family="Andika, sans-serif">A</text></svg>`;
+// Versteckte Wörter: Handschuh = Hand + Schuh
+const R_ICON_KOMPO = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="60" y="44" font-size="40" text-anchor="middle">🧤</text>
+  <text x="24" y="92" font-size="34" text-anchor="middle">✋</text><text x="60" y="88" font-size="30" font-weight="700" text-anchor="middle" fill="#ff9f43" font-family="Andika, sans-serif">+</text><text x="96" y="92" font-size="34" text-anchor="middle">👞</text></svg>`;
 const R_ICON_JN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="30" y="70" font-size="58" text-anchor="middle">👍</text><text x="90" y="70" font-size="58" text-anchor="middle">👎</text></svg>`;
 
 // Spiele der Entdeckungsreise (dazu kommen in app.js „Färb es ein“, „Ballon-Jagd“ und „Meine Sticker“)
@@ -73,11 +76,13 @@ const R_SPIELE = [
   { id: "r_angeln", ico: R_ICON_ANGEL, name: "Fische angeln" },
   { id: "r_finden", ico: "🔤", name: "Buchstaben finden" },
   { id: "r_malen",  ico: "🖍️", name: "Buchstaben ausmalen" },
+  { id: "r_renn",   ico: "🏎️", name: "Rennbahn bauen" },
 ];
 // neue Spiele im ABC-Abenteuer
 const R_ABC_SPIELE = {
   laut: { id: "laut", ico: R_ICON_SUPPE, name: "Buchstabensuppe", zeige: "Buchstaben&shy;suppe" },
-  jn:   { id: "jn", ico: R_ICON_JN, name: "Ja oder Nein?" },
+  jn:   { id: "jn", ico: R_ICON_JN, name: "Ja oder Nein?" },          // steht seit 5.2 im Lese-Profi (als erstes Spiel)
+  kompo: { id: "kompo", ico: R_ICON_KOMPO, name: "Versteckte Wörter", zeige: "Versteckte Wörter" },
 };
 
 const R_LV = {
@@ -98,6 +103,11 @@ const R_LV = {
   laut:     [null, { art: "suppe" }, { art: "salat" }, { art: "tasten" }],
   // Ja oder Nein?: Stufe 1 Bild + kurzer Satz, Stufe 2 kurze Sätze, Stufe 3 längere Sätze
   jn:       [null, { bild: true }, {}, {}],
+  // Rennbahn bauen: Stufe 1 ganze Strecke als Vorlage, 2 Bahnstücke zur Wahl, nur gerade Buchstaben; Stufe 2 Vorlage
+  // gestrichelt, 3 Stücke, dazu Kurven; Stufe 3 nur das nächste Stück gestrichelt, 4 Stücke (auch spiegelverkehrte)
+  r_renn:   [null, { n: 2, vorlage: "voll" }, { n: 3, vorlage: "strich" }, { n: 4, vorlage: "naechstes", aehnlich: true }],
+  // Versteckte Wörter: Stufe 1 drei Bilder, Stufe 2 vier Bilder (eines passt fast), Stufe 3 vier Wörter zum Lesen
+  kompo:    [null, { n: 3, art: "bild" }, { n: 4, art: "bild" }, { n: 4, art: "wort" }],
 };
 
 // ---- feste Ansagen ----
@@ -115,6 +125,10 @@ const R_MSG = {
   laut: { suppe: "Hol die Buchstaben aus der Suppe!", tasten: "Schreib die Buchstaben, die du hörst.",
     ansage: "Ich sage dir die Buchstaben nacheinander.", hoer: "Hör noch einmal:", brauchen: "Wir brauchen jetzt" },
   jn: { frage: "Stimmt das?", lies: "Lies den Satz. Stimmt das?", nochmal: "Lies den Satz noch einmal genau." },
+  renn: { bau: "Bau die Rennbahn!", frage: "Welches Bahnstück passt hier?", erklaer: "Schau, wo es blinkt. Dort kommt das nächste Bahnstück hin.",
+    falsch: "Dieses Stück passt hier nicht.", schau: "Schau, wie die Strecke hier weitergeht.", tipp: "Schau, dieses Stück passt.",
+    los: "Achtung, fertig, los!", fertig: "Geschafft! Das Auto ist über die ganze Rennbahn gefahren." },
+  kompo: { frage: "Welche zwei Wörter hörst du?", erklaer: "In diesem Wort verstecken sich zwei Wörter. Finde beide!", noch: "Ein Wort fehlt noch." },
 };
 
 // ---- Farben und Formen ----
@@ -291,6 +305,55 @@ const R_JN_BILD = ["Affe", "Apfel", "Ameise", "Ananas", "Auto", "Banane", "Baum"
   "Rakete", "Schaf", "Schuh", "Sonne", "Stern", "Tiger", "Tomate", "Uhr", "Vogel", "Wal", "Zebra", "Zug", "Ball", "Pferd", "Schwein", "Elefant", "Kamel", "Schnecke"];
 const rJnWoerter = () => WORDS.filter(w => !w.pl && w.e && R_EIN[w.g] && R_JN_BILD.includes(w.w));
 
+// ---- Zusammengesetzte Hauptwörter (Versteckte Wörter, Wörter-Puzzle) ----
+// "Wort Artikel Bild | Teil 1 | Teil 2 | falsch (passt fast) | falsch (passt gar nicht)"
+const R_KOMPO = [
+  "Handschuh der 🧤 | Hand die ✋ | Schuh der 👞 | Fuß der 🦶 | Mond der 🌙",
+  "Schneemann der ☃️ | Schnee der ❄️ | Mann der 👨 | Frau die 👩 | Ball der ⚽",
+  "Sonnenblume die 🌻 | Sonne die ☀️ | Blume die 🌷 | Mond der 🌙 | Auto das 🚗",
+  "Sonnenbrille die 🕶️ | Sonne die ☀️ | Brille die 👓 | Auge das 👁️ | Fisch der 🐟",
+  "Regenbogen der 🌈 | Regen der 🌧️ | Bogen der 🏹 | Wolke die ☁️ | Hund der 🐕",
+  "Eisbär der 🐻‍❄️ | Eis das 🧊 | Bär der 🐻 | Hund der 🐕 | Blume die 🌷",
+  "Wassermelone die 🍉 | Wasser das 💧 | Melone die 🍈 | Apfel der 🍎 | Schuh der 👞",
+  "Autobahn die 🛣️ | Auto das 🚗 | Bahn die 🚆 | Bus der 🚌 | Blume die 🌷",
+  "Spiegelei das 🍳 | Spiegel der 🪞 | Ei das 🥚 | Huhn das 🐔 | Auto das 🚗",
+  "Erdnuss die 🥜 | Erde die 🌍 | Nuss die 🌰 | Mond der 🌙 | Schuh der 👞",
+  "Polizeiauto das 🚓 | Polizei die 👮 | Auto das 🚗 | Bus der 🚌 | Blume die 🌷",
+  "Federball der 🏸 | Feder die 🪶 | Ball der ⚽ | Vogel der 🐦 | Hut der 🎩",
+  "Wasserhahn der 🚰 | Wasser das 💧 | Hahn der 🐓 | Huhn das 🐔 | Mond der 🌙",
+  "Schildkröte die 🐢 | Schild das 🛡️ | Kröte die 🐸 | Schnecke die 🐌 | Auto das 🚗",
+  "Seehund der 🦭 | See der 🏞️ | Hund der 🐕 | Katze die 🐈 | Brille die 👓",
+  "Spinnennetz das 🕸️ | Spinne die 🕷️ | Netz das 🥅 | Käfer der 🐞 | Hut der 🎩",
+  "Fußball der ⚽ | Fuß der 🦶 | Ball der 🏐 | Hand die ✋ | Mond der 🌙",
+  "Zahnrad das ⚙️ | Zahn der 🦷 | Rad das 🛞 | Mund der 👄 | Blume die 🌷",
+  "Blumentopf der 🪴 | Blume die 🌷 | Topf der 🍲 | Baum der 🌳 | Schuh der 👞",
+  "Tannenbaum der 🎄 | Tanne die 🌲 | Baum der 🌳 | Blume die 🌷 | Auto das 🚗",
+].map(z => {
+  const [k, ...r] = z.split("|").map(x => { const [w, g, e] = x.trim().split(" "); return { w, g, e }; });
+  return Object.assign(k, { t: r.slice(0, 2), f: r.slice(2) });
+});
+const rKompoErgibt = k => `${k.t[0].w} und ${k.t[1].w} zusammen ergibt ${k.w}.`;
+const rKompoNicht = (x, k) => `${x.w} hörst du nicht in ${k.w}.`;
+
+// ---- Rennbahn bauen: Buchstaben je Stufe und die Bahnstücke ----
+const R_RENN_STUFE = [null, [..."ILTVXHF"], [..."EANKZMWYCOUJDP"], [..."BRSGQ", ..."abcdehnopqru"]];
+const R_RENN_FORMEN = {
+  senk:  { s: "M50 12 L50 88", n: "Gerade Bahn" },
+  waag:  { s: "M12 50 L88 50", n: "Gerade Bahn" },
+  schrR: { s: "M22 12 L78 88", n: "Schräge Bahn" },
+  schrL: { s: "M78 12 L22 88", n: "Schräge Bahn" },
+  bogL:  { s: "M78 16 Q16 16 16 50 Q16 84 78 84", n: "Kurve" },
+  bogR:  { s: "M22 16 Q84 16 84 50 Q84 84 22 84", n: "Kurve" },
+  bogO:  { s: "M16 80 Q16 18 50 18 Q84 18 84 80", n: "Kurve" },
+  bogU:  { s: "M16 20 Q16 82 50 82 Q84 82 84 20", n: "Kurve" },
+  kreis: { s: "M50 14 Q14 14 14 50 Q14 86 50 86 Q86 86 86 50 Q86 14 50 14", n: "Runde Bahn" },
+  welle: { s: "M78 22 Q70 12 50 12 Q26 12 26 31 Q26 47 50 50 Q74 53 74 69 Q74 88 50 88 Q32 88 24 78", n: "Schlangen-Kurve" },
+};
+// spiegelverkehrtes Gegenstück (Stufe 3: das schwierige falsche Stück)
+const R_RENN_PARTNER = { senk: "waag", waag: "senk", schrR: "schrL", schrL: "schrR", bogL: "bogR", bogR: "bogL", bogO: "bogU", bogU: "bogO", kreis: "welle", welle: "kreis" };
+const rRennAuftrag = (k, sprechen) => `Bau eine Rennbahn für das ${rMalName(k, sprechen)}.`;
+const rRennFertig = (k, sprechen) => `Brumm! Das Auto ist über das ${rMalName(k, sprechen)} gefahren.`;
+
 // ---------------------------------------------------------------------
 //  Alle Ansagen (für stimmen/sammeln.js): { saetze: [...], woerter: [...], laute: { sch: "ʃː", … } }
 // ---------------------------------------------------------------------
@@ -319,7 +382,18 @@ function reiseTexte() {
   [2, 3].forEach(l => R_JN[l].forEach(x => { s.push(x.t); if (x.k) s.push(x.k); }));
   if (typeof WORDS !== "undefined") rJnWoerter().forEach(w => s.push(`Das ist ${R_EIN[w.g]} ${w.w}.`, `Denn das ist ${R_EIN[w.g]} ${w.w}.`));
   s.push(...R_JN_LOB);
-  return { saetze: s, woerter: R_LAUT.map(x => x.w), laute: R_GRAPH_IPA };
+  // Rennbahn bauen
+  R_RENN_STUFE.slice(1).flat().forEach(k => s.push(rRennAuftrag(k, true), rRennFertig(k, true)));
+  [...new Set(Object.values(R_RENN_FORMEN).map(f => f.n))].forEach(n => s.push(n));
+  // Versteckte Wörter und Wörter-Puzzle
+  const kw = [];
+  R_KOMPO.forEach(k => {
+    s.push(`Was hörst du in ${k.w}?`, rKompoErgibt(k), `Das ist ${k.g} ${k.w}!`, `Lege das Wort ${k.w}.`);
+    k.f.forEach(x => s.push(rKompoNicht(x, k)));
+    kw.push(k.w, ...k.t.map(x => x.w), ...k.f.map(x => x.w));
+  });
+  s.push("Silben", "Zusammengesetzte Wörter", "Wörter-Puzzle", "Möchtest du ein Wort aus Silben legen oder aus zwei Wörtern?");
+  return { saetze: s, woerter: [...new Set(R_LAUT.map(x => x.w).concat(kw))], laute: R_GRAPH_IPA };
 }
 
 // =====================================================================
@@ -1154,5 +1228,282 @@ function taskJN(t, used) {
   });
 }
 
-const R_TASKS = { r_farbe: taskRFarbe, r_form: taskRForm, r_gleich: taskRGleich, r_angeln: taskRAngeln, r_finden: taskRFinden, laut: taskLaut, jn: taskJN };
+// ---- 9) Rennbahn bauen (Entdeckungsreise): Bahnstück für Bahnstück einen Buchstaben legen, dann fährt ein Auto darüber ----
+// Die Striche des Buchstabens (BUCHSTABEN_STRICHE) werden in Bahnstücke zerlegt: jede Gerade ist ein Stück,
+// zusammenhängende Bögen sind ein Stück (kurze Geraden unter 34 am Bogen gehören dazu).
+function rRennTeile(k) {
+  const out = [];
+  const lang = s => Math.hypot(s.b[0] - s.a[0], s.b[1] - s.a[1]);
+  BUCHSTABEN_STRICHE[k].st.forEach((d, strich) => {
+    const tok = d.match(/[MLQ]|-?[\d.]+/g), segs = [];
+    let i = 0, cur = null;
+    const p = () => [+tok[i++], +tok[i++]];
+    while (i < tok.length) {
+      const c = tok[i++];
+      if (c === "M") cur = p();
+      else if (c === "L") { const b = p(); segs.push({ t: "L", a: cur, b }); cur = b; }
+      else if (c === "Q") { const q = p(), b = p(); segs.push({ t: "Q", a: cur, c: q, b }); cur = b; }
+    }
+    const gr = [];
+    segs.forEach(s => { const l = gr[gr.length - 1]; if (s.t === "Q" && l && l.kurve) l.segs.push(s); else gr.push({ kurve: s.t === "Q", segs: [s] }); });
+    for (let j = 0; j < gr.length; j++) {
+      const g = gr[j]; if (g.kurve || lang(g.segs[0]) >= 34) continue;
+      const vor = gr[j - 1] && gr[j - 1].kurve ? gr[j - 1] : null, nach = gr[j + 1] && gr[j + 1].kurve ? gr[j + 1] : null;
+      if (vor) vor.segs.push(...g.segs); else if (nach) nach.segs.unshift(...g.segs); else continue;
+      gr.splice(j, 1); j--;
+    }
+    gr.forEach(g => out.push({ strich, d: `M${g.segs[0].a.join(" ")} ` + g.segs.map(s => s.t === "L" ? `L${s.b.join(" ")}` : `Q${s.c.join(" ")} ${s.b.join(" ")}`).join(" "), art: rRennArt(g), pts: rRennPunkte(g.segs) }));
+  });
+  return out;
+}
+function rRennPunkte(segs) {
+  const pts = [];
+  segs.forEach(s => { for (let i = 0; i <= 10; i++) { const t = i / 10, u1 = 1 - t;
+    pts.push(s.t === "L" ? [s.a[0] + (s.b[0] - s.a[0]) * t, s.a[1] + (s.b[1] - s.a[1]) * t]
+      : [u1 * u1 * s.a[0] + 2 * u1 * t * s.c[0] + t * t * s.b[0], u1 * u1 * s.a[1] + 2 * u1 * t * s.c[1] + t * t * s.b[1]]); } });
+  return pts;
+}
+// welche Art Bahnstück: gerade (senkrecht, waagerecht, schräg) oder Bogen (nach links, rechts, oben, unten), Kreis, Schlange
+function rRennArt(g) {
+  if (!g.kurve) {
+    const s = g.segs[0], dx = s.b[0] - s.a[0], dy = s.b[1] - s.a[1];
+    return Math.abs(dx) < .15 * Math.abs(dy) ? "senk" : Math.abs(dy) < .15 * Math.abs(dx) ? "waag" : dx * dy > 0 ? "schrR" : "schrL";
+  }
+  const P = rRennPunkte(g.segs), A = P[0], E = P[P.length - 1];
+  if (Math.hypot(E[0] - A[0], E[1] - A[1]) < 12) return "kreis";
+  let plus = 0, minus = 0;
+  for (let i = 1; i < P.length - 1; i++) {
+    const v1 = [P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1]], v2 = [P[i + 1][0] - P[i][0], P[i + 1][1] - P[i][1]];
+    const x = v1[0] * v2[1] - v1[1] * v2[0]; if (x > 0) plus += x; else minus -= x;
+  }
+  if (Math.min(plus, minus) > .3 * Math.max(plus, minus)) return "welle";
+  const m = [(A[0] + E[0]) / 2, (A[1] + E[1]) / 2], ch = [E[0] - A[0], E[1] - A[1]], cl = Math.hypot(...ch) || 1;
+  let best = null, bd = -1;
+  P.forEach(q => { const dd = Math.abs((q[0] - A[0]) * ch[1] - (q[1] - A[1]) * ch[0]) / cl; if (dd > bd) { bd = dd; best = q; } });
+  const v = [best[0] - m[0], best[1] - m[1]];
+  return Math.abs(v[0]) > Math.abs(v[1]) ? (v[0] < 0 ? "bogL" : "bogR") : (v[1] < 0 ? "bogO" : "bogU");
+}
+// ein Stück Rennbahn: rot-weißer Rand, Asphalt, weiße Mittellinie
+const rRennBahn = (d, w, cls = "") => `<g class="rbbahn ${cls}"><path d="${d}" class="rbrand" style="stroke-width:${w + 5}"/><path d="${d}" class="rbrot" style="stroke-width:${w + 5}"/>` +
+  `<path d="${d}" class="rbasph" style="stroke-width:${w}"/><path d="${d}" class="rbmitte"/></g>`;
+// Rennauto von oben (fährt nach rechts)
+const R_AUTO = `<g class="rbautoform"><rect x="-10" y="-6.5" width="5" height="3" rx="1" fill="#222"/><rect x="4" y="-6.5" width="5" height="3" rx="1" fill="#222"/>
+  <rect x="-10" y="3.5" width="5" height="3" rx="1" fill="#222"/><rect x="4" y="3.5" width="5" height="3" rx="1" fill="#222"/>
+  <path d="M-12 -4.5 Q-12 -5.5 -10 -5.5 L7 -5.5 Q13 -5 13 0 Q13 5 7 5.5 L-10 5.5 Q-12 5.5 -12 4.5 Z" fill="#e53935" stroke="#8e1c1a" stroke-width=".8"/>
+  <path d="M1 -4 L5 -3.5 Q6.5 0 5 3.5 L1 4 Z" fill="#bfe3ff"/><rect x="-11" y="-1.2" width="23" height="2.4" fill="#fff" opacity=".85"/>
+  <rect x="-13.5" y="-5" width="2.5" height="10" rx="1" fill="#8e1c1a"/></g>`;
+// Motorgeräusch (erzeugt, keine Datei): an, Tempo, aus
+function rMotor() {
+  const nichts = { tempo() { }, aus() { } };
+  if (!S.sfx || S.muted) return nichts;
+  const c = audio(); if (!c) return nichts;
+  const v = vol01(), t0 = c.currentTime;
+  const o1 = c.createOscillator(), o2 = c.createOscillator(), f = c.createBiquadFilter(), g = c.createGain(), lfo = c.createOscillator(), lg = c.createGain();
+  o1.type = "sawtooth"; o2.type = "square"; f.type = "lowpass"; f.frequency.value = 650; f.Q.value = 2;
+  o1.frequency.setValueAtTime(55, t0); o1.frequency.exponentialRampToValueAtTime(170, t0 + .45); o1.frequency.exponentialRampToValueAtTime(115, t0 + .9);
+  o2.frequency.setValueAtTime(28, t0); o2.frequency.exponentialRampToValueAtTime(85, t0 + .45); o2.frequency.exponentialRampToValueAtTime(58, t0 + .9);
+  lfo.frequency.value = 22; lg.gain.value = .02 * v;
+  g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.06 * v + .0002, t0 + .12);
+  o1.connect(f); o2.connect(f); f.connect(g); lfo.connect(lg); lg.connect(g.gain); g.connect(c.destination);
+  [o1, o2, lfo].forEach(o => o.start(t0));
+  let an = true;
+  return {
+    tempo(x) { if (!an) return; const n = c.currentTime, fr = 95 + 60 * x; o1.frequency.setTargetAtTime(fr, n, .12); o2.frequency.setTargetAtTime(fr / 2, n, .12); },
+    aus() {
+      if (!an) return; an = false;
+      const n = c.currentTime;
+      g.gain.cancelScheduledValues(n); g.gain.setValueAtTime(Math.max(.0002, g.gain.value), n); g.gain.exponentialRampToValueAtTime(.0001, n + .5);
+      o1.frequency.cancelScheduledValues(n); o1.frequency.setValueAtTime(o1.frequency.value, n); o1.frequency.exponentialRampToValueAtTime(45, n + .5);
+      [o1, o2, lfo].forEach(o => o.stop(n + .6));
+    },
+  };
+}
+const rHupe = () => { tone(523, 0, .14, "square", .05); tone(659, 0, .14, "square", .04); tone(523, .2, .26, "square", .05); tone(659, .2, .26, "square", .04); };
+const rKlack = () => { noise(0, .05, .35); tone(180, 0, .07, "square", .05, 90); };
+
+function taskRRenn(t, used) {
+  return new Promise(resolve => {
+    const c = G.cfg;
+    const k = pickFresh(R_RENN_STUFE[G.level].map(w => ({ w })), used).w;
+    const teile = rRennTeile(k);
+    // Bildausschnitt: alle Punkte des Buchstabens mit Rand
+    const xs = teile.flatMap(p => p.pts.map(q => q[0])), ys = teile.flatMap(p => p.pts.map(q => q[1]));
+    const R = 16, x0 = Math.min(...xs) - R, y0 = Math.min(...ys) - R, bw = Math.max(...xs) - x0 + R, bh = Math.max(...ys) - y0 + R;
+    const W = 13;                                         // Breite der Fahrbahn
+    const stage = $("#stage");
+    stage.innerHTML = promptHTML(`<div class="rrenn"><div class="rrennschild">${esc(k)}</div>
+        <svg class="rrennbrett" id="rbb" viewBox="${x0} ${y0} ${bw} ${bh}" preserveAspectRatio="xMidYMid meet">
+          <g id="rbvor"></g><g id="rbgelegt"></g><g id="rbnext"></g><g id="rbpfeile"></g><g id="rbauto" style="opacity:0">${R_AUTO}</g></svg></div>`, esc(R_MSG.renn.bau))
+      + `<div class="options rrennwahl"></div>`;
+    const box = stage.querySelector(".options");
+    // Vorlage: Stufe 1 die ganze Strecke grau, Stufe 2 gestrichelt, Stufe 3 keine
+    if (c.vorlage === "voll") $("#rbvor").innerHTML = teile.map(p => `<path d="${p.d}" class="rbvorlage" style="stroke-width:${W + 5}"/>`).join("");
+    if (c.vorlage === "strich") $("#rbvor").innerHTML = teile.map(p => `<path d="${p.d}" class="rbvorlage strich"/>`).join("");
+    let pos = 0, errs = 0, busy = false, fehlerfrei = true;
+    const zeigeNaechstes = () => {
+      $("#rbnext").innerHTML = pos < teile.length ? `<path d="${teile[pos].d}" class="rbnaechstes" style="stroke-width:${W + 5}"/>` : "";
+    };
+    // Auswahl: das richtige Stück und falsche anderer Art (Stufe 3 zuerst das spiegelverkehrte)
+    const wahl = () => {
+      const art = teile[pos].art, alle = Object.keys(R_RENN_FORMEN).filter(a => a !== art);
+      let falsch;
+      if (c.aehnlich) falsch = [R_RENN_PARTNER[art], ...shuffle(alle.filter(a => a !== R_RENN_PARTNER[art]))];
+      else if (c.n === 2) {                               // Stufe 1: deutlich anders (gerade <-> Bogen)
+        const gerade = a => ["senk", "waag", "schrR", "schrL"].includes(a);
+        falsch = shuffle(alle.filter(a => gerade(a) !== gerade(art)));
+      } else falsch = shuffle(alle.filter(a => a !== R_RENN_PARTNER[art])).concat(R_RENN_PARTNER[art]);
+      const opts = shuffle([art, ...falsch.slice(0, c.n - 1)]);
+      box.innerHTML = "";
+      opts.forEach(a => {
+        const d = document.createElement("div");
+        d.className = "gaze opt rrennstk";
+        d.dataset.say = R_RENN_FORMEN[a].n;
+        d.innerHTML = `<svg viewBox="0 0 100 100" width="100%" height="100%">${rRennBahn(R_RENN_FORMEN[a].s, 15)}</svg>`;
+        d._art = a;
+        onSelect(d, () => waehle(d));
+        box.appendChild(d);
+      });
+    };
+    async function waehle(d) {
+      if (busy || t !== G.token || pos >= teile.length) return;
+      const teil = teile[pos];
+      if (d._art === teil.art) {
+        busy = true; errs = 0;
+        d.classList.add("correct"); rKlack();
+        $("#rbgelegt").insertAdjacentHTML("beforeend", rRennBahn(teil.d, W, "neu"));
+        pos++; zeigeNaechstes();
+        await sleep(450);
+        if (t !== G.token) return;
+        if (pos < teile.length) { wahl(); busy = false; return; }
+        // fertig gebaut: Rennpfeile zeigen die Richtung, dann fährt das Auto
+        box.innerHTML = "";
+        G.repeat = null;
+        await rRennFahren(t, teile, k);
+        if (t !== G.token) return;
+        resolve(fehlerfrei);
+      } else {
+        errs++; G.errors++; fehlerfrei = false;
+        SFX.wrong(); d.classList.add("wrong"); setTimeout(() => d.classList.remove("wrong"), 500);
+        if (errs >= 2) { const r = [...box.children].find(e => e._art === teil.art); if (r) r.classList.add("hint"); say(R_MSG.renn.tipp); }
+        else say(`${R_MSG.renn.falsch} ${R_MSG.renn.schau}`);
+      }
+    }
+    zeigeNaechstes(); wahl();
+    fitText(stage);
+    G.repeat = () => say(pos === 0 ? rRennAuftrag(k, true) : R_MSG.renn.frage);
+    (async () => {
+      await say(rRennAuftrag(k, true));
+      if (t === G.token && G.taskNo === 0 && G.level === 1 && pos === 0) await say(R_MSG.renn.erklaer);
+    })();
+  });
+}
+// Rennpfeile entlang der Strecke, dann fährt das Auto Stück für Stück (zwischen zwei Strichen springt es)
+async function rRennFahren(t, teile, k) {
+  const svg = $("#rbb"); if (!svg) return;
+  const ns = "http://www.w3.org/2000/svg";
+  const pfade = teile.map(p => { const e = document.createElementNS(ns, "path"); e.setAttribute("d", p.d); e.setAttribute("fill", "none"); e.style.visibility = "hidden"; svg.appendChild(e); return e; });
+  // Pfeile: alle 13 Einheiten ein Winkel in Fahrtrichtung, nacheinander aufleuchtend
+  let html = "", n = 0;
+  pfade.forEach(e => {
+    const L = e.getTotalLength();
+    for (let l = 7; l < L - 3; l += 13) {
+      const a = e.getPointAtLength(l), b = e.getPointAtLength(Math.min(L, l + 1));
+      const w = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
+      html += `<path d="M-2.6 -3.4 L1.8 0 L-2.6 3.4" class="rbpfeil" transform="translate(${a.x.toFixed(1)} ${a.y.toFixed(1)}) rotate(${w.toFixed(0)})" style="animation-delay:${(n++ * .05).toFixed(2)}s"/>`;
+    }
+  });
+  $("#rbpfeile").innerHTML = html;
+  await say(R_MSG.renn.los);
+  if (t !== G.token) return;
+  const auto = $("#rbauto"), motor = rMotor();
+  const setze = (e, l) => {
+    const L = e.getTotalLength(), a = e.getPointAtLength(Math.max(0, Math.min(L, l))), b = e.getPointAtLength(Math.min(L, l + 1)), a0 = l + 1 > L ? e.getPointAtLength(Math.max(0, L - 1)) : a;
+    const w = Math.atan2(b.y - a0.y, b.x - a0.x) * 180 / Math.PI;
+    auto.setAttribute("transform", `translate(${a.x.toFixed(2)} ${a.y.toFixed(2)}) rotate(${w.toFixed(1)})`);
+  };
+  const tempo = 75;                                       // Einheiten pro Sekunde
+  try {
+    for (let i = 0; i < pfade.length; i++) {
+      const e = pfade[i], L = e.getTotalLength();
+      const neuStart = i === 0 || teile[i].strich !== teile[i - 1].strich;
+      if (neuStart) { auto.style.opacity = 0; await sleep(i === 0 ? 50 : 220); setze(e, 0); auto.style.opacity = 1; motor.tempo(.3); await sleep(i === 0 ? 300 : 200); }
+      if (t !== G.token) return;
+      const start = performance.now();
+      await new Promise(done => {
+        const schritt = now => {
+          if (t !== G.token) return done();
+          const l = (now - start) / 1000 * tempo;
+          setze(e, l); motor.tempo(1);
+          if (l >= L) done(); else requestAnimationFrame(schritt);
+        };
+        requestAnimationFrame(schritt);
+      });
+      if (t !== G.token) return;
+    }
+  } finally { motor.aus(); }
+  rHupe(); SFX.success();
+  svg.classList.add("rbziel");
+  await say(`${rRennFertig(k, true)} ${pick(PRAISE)}`);
+}
+
+// ---- 10) Versteckte Wörter (ABC-Abenteuer): Welche zwei Wörter hörst du in „Handschuh“? ----
+function taskKompo(t, used) {
+  return new Promise(resolve => {
+    const c = G.cfg;
+    const k = pickFresh(R_KOMPO, used);
+    const falsch = c.n === 3 ? [k.f[1]] : k.f.slice();
+    const wort = c.art === "wort";
+    const opts = shuffle(k.t.map(x => Object.assign({ ok: true }, x)).concat(falsch.map(x => Object.assign({ ok: false }, x))));
+    const stage = $("#stage");
+    stage.innerHTML = promptHTML(`<div class="pcol rkompo"><div class="bigpic" style="font-size:${u(15)}">${k.e}</div><div class="bigword rkwort">${esc(fw(k.w))}</div>
+        <div class="rkteile"><div class="rkteil" id="rk0"></div><div class="rkplus">+</div><div class="rkteil" id="rk1"></div></div></div>`, esc(R_MSG.kompo.frage))
+      + `<div class="options"></div>`;
+    const box = stage.querySelector(".options");
+    let gefunden = 0, errs = 0, busy = false, fehlerfrei = true;
+    const els = opts.map(x => {
+      const d = document.createElement("div");
+      d.className = "gaze opt " + (wort ? "word" : "pic");
+      d.innerHTML = wort ? esc(fw(x.w)) : x.e;
+      if (wort) d.dataset.nosay = "1"; else d.dataset.say = x.w;
+      d._x = x;
+      onSelect(d, async () => {
+        if (busy || t !== G.token || d.classList.contains("correct")) return;
+        if (x.ok) {
+          busy = true; errs = 0;
+          d.classList.remove("hint"); d.classList.add("correct"); SFX.select();
+          const i = k.t.indexOf(k.t.find(y => y.w === x.w));
+          const slot = $("#rk" + i); slot.innerHTML = `<span class="rkbild">${x.e}</span><span>${esc(fw(x.w))}</span>`; slot.classList.add("voll");
+          gefunden++;
+          await say(x.w);
+          if (t !== G.token) return;
+          if (gefunden >= 2) {
+            SFX.success(); G.repeat = null;
+            els.forEach(e => { if (!e.classList.contains("correct")) e.classList.add("done"); });
+            stage.querySelector(".rkteile").classList.add("fertig");
+            if (fehlerfrei) stat(k.w[0], true);
+            await say(`${rKompoErgibt(k)} ${pick(PRAISE)}`);
+            if (t === G.token) resolve(true);
+            return;
+          }
+          busy = false;
+        } else {
+          errs++; G.errors++; fehlerfrei = false;
+          SFX.wrong(); d.classList.add("wrong"); setTimeout(() => d.classList.remove("wrong"), 500);
+          if (errs >= 2) { const r = els.find(e => e._x.ok && !e.classList.contains("correct")); if (r) r.classList.add("hint"); }
+          say(`${rKompoNicht(x, k)} Hör noch einmal: ${k.w}.`);
+        }
+      });
+      box.appendChild(d);
+      return d;
+    });
+    fitText(stage);
+    G.repeat = () => say(gefunden ? `${R_MSG.kompo.noch} ${k.w}.` : `Was hörst du in ${k.w}?`);
+    (async () => {
+      if (G.taskNo === 0) await say(R_MSG.kompo.erklaer);
+      if (t === G.token) await say(`Was hörst du in ${k.w}?`);
+    })();
+  });
+}
+
+const R_TASKS = { r_farbe: taskRFarbe, r_form: taskRForm, r_gleich: taskRGleich, r_angeln: taskRAngeln, r_finden: taskRFinden, laut: taskLaut, jn: taskJN, r_renn: taskRRenn, kompo: taskKompo };
 const R_RUN = { r_malen: runRMalen };

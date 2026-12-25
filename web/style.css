@@ -1142,3 +1142,48 @@ body.dark .reimerzahl { color: #fff; }
 .gaze.rfutterstk { width: calc(26 * var(--u)); height: calc(26 * var(--u)); }
 .gaze.rfutterstk .rform { font-size: calc(18 * var(--u)); }
 .gaze.rfutterstk.gefuttert { pointer-events: none; transition: transform .6s ease-in, opacity .6s ease-in; transform: translate(var(--fx), var(--fy)) scale(.2); opacity: 0; background: transparent; border-color: transparent; box-shadow: none; }
+
+/* ---------- Silben-Puzzle: Auswahl Silben / zusammengesetzte Wörter ---------- */
+.levels.pzwahl .gaze { width: calc(38 * var(--w)); }
+.levels.pzwahl .gaze:nth-child(1) { background: #e3efff; }
+.levels.pzwahl .gaze:nth-child(2) { background: #fff1c9; }
+.pzbsp { display: flex; gap: calc(.5 * var(--w)); }
+.pzbstein { color: #fff; font-size: calc(7 * var(--u)); padding: calc(.6 * var(--u)) calc(1.4 * var(--w)); border-radius: calc(1.6 * var(--u)); box-shadow: 0 calc(.5 * var(--u)) 0 rgba(0,0,0,.15); }
+
+/* ---------- Rennbahn bauen (Entdeckungsreise) ---------- */
+.rrenn { display: flex; align-items: center; gap: calc(2 * var(--w)); height: 100%; min-height: 0; padding: calc(1 * var(--u)) 0; box-sizing: border-box; }
+.rrennbrett { height: 100%; max-height: calc(60 * var(--u)); aspect-ratio: 1; width: auto; background: #9fd67a; border-radius: calc(3 * var(--u)); box-shadow: inset 0 0 0 calc(.6 * var(--u)) #7fbf5a; overflow: visible; }
+body.dark .rrennbrett { background: #5d9a46; box-shadow: inset 0 0 0 calc(.6 * var(--u)) #4c823a; }
+.rrennschild { font-size: calc(11 * var(--u)); font-weight: 700; color: var(--blue); background: #fff; border-radius: calc(2 * var(--u)); padding: 0 calc(1.6 * var(--w)); box-shadow: 0 calc(.5 * var(--u)) 0 rgba(0,0,0,.1); }
+.prompt:has(.rrenn) .bubble { max-width: calc(26 * var(--w)); }
+.rbbahn path, .rbvorlage, .rbnaechstes { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.rbrand { stroke: #fff; }
+.rbrot { stroke: #e53935; stroke-dasharray: 4 4; stroke-linecap: butt !important; }
+.rbasph { stroke: #59606c; }
+.rbmitte { stroke: #fff; stroke-width: 1.1; stroke-dasharray: 3.5 3.5; stroke-linecap: butt !important; }
+.rbbahn.neu { animation: rbneu .45s ease-out; transform-box: fill-box; transform-origin: center; }
+@keyframes rbneu { from { opacity: 0; transform: scale(1.25); } to { opacity: 1; transform: scale(1); } }
+.rbvorlage { stroke: rgba(255,255,255,.55); }
+.rbvorlage.strich { stroke: rgba(255,255,255,.9); stroke-width: 2.2; stroke-dasharray: 5 5; }
+.rbnaechstes { stroke: var(--orange); opacity: .8; stroke-dasharray: 7 5; animation: rbblink 1s ease-in-out infinite; }
+@keyframes rbblink { 0%,100% { opacity: .25; } 50% { opacity: .9; } }
+.rbpfeil { fill: none; stroke: #ffd600; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; animation: rbpfeil .5s ease-out both; }
+@keyframes rbpfeil { from { opacity: 0; stroke-width: 4; } to { opacity: 1; stroke-width: 1.8; } }
+#rbauto { transition: opacity .2s; }
+.rrennbrett.rbziel { animation: jump .6s; }
+.options.rrennwahl { height: calc(26 * var(--u)); }
+.options.rrennwahl .opt.rrennstk { flex: 0 1 calc(17 * var(--w)); background: #9fd67a; padding: calc(1.5 * var(--u)); }
+body.dark .options.rrennwahl .opt.rrennstk { background: #5d9a46; }
+.options.rrennwahl .opt.rrennstk svg { overflow: visible; }
+
+/* ---------- Versteckte Wörter (ABC-Abenteuer) ---------- */
+.rkompo { gap: calc(1 * var(--u)); }
+.rkwort { font-size: calc(9 * var(--u)); }
+.rkteile { display: flex; align-items: center; gap: calc(1.2 * var(--w)); }
+.rkteil { min-width: calc(18 * var(--w)); height: calc(9 * var(--u)); border: calc(.5 * var(--u)) dashed var(--soft); border-radius: calc(2 * var(--u)); display: flex; align-items: center; justify-content: center; gap: calc(.6 * var(--w));
+  font-size: calc(5.5 * var(--u)); font-weight: 700; padding: 0 calc(1 * var(--w)); }
+.rkteil.voll { border-style: solid; border-color: var(--green); background: #fff; animation: pop-in .3s; }
+body.dark .rkteil.voll { background: #2b3d66; }
+.rkteil .rkbild { font-size: calc(6 * var(--u)); line-height: 1; }
+.rkplus { font-size: calc(6 * var(--u)); font-weight: 700; color: var(--orange); }
+.rkteile.fertig .rkteil { animation: jump .6s; }

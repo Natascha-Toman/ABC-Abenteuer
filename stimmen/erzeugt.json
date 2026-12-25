@@ -36469,11 +36469,6 @@
 "text_orig": "Wir suchen einen Bogen.",
 "modell": "eleven_v4"
 },
-"satz/e0f21812a1": {
-"text": "Bogen",
-"text_orig": "Bogen",
-"modell": "eleven_v4"
-},
 "satz/d491aff48d": {
 "text": "Den Bogen findest du im Buchstaben",
 "text_orig": "Den Bogen findest du im Buchstaben",
@@ -40712,6 +40707,871 @@
 "satz/8cf8d270b7": {
 "text": "und wird schließlich von seinem eigenen Stiel gestoppt.",
 "text_orig": "und wird schließlich von seinem eigenen Stiel gestoppt.",
+"modell": "eleven_v4"
+},
+"wort/handschuh": {
+"text": "Handschuh.",
+"text_orig": "Handschuh.",
+"modell": "eleven_v4"
+},
+"wort/schnee": {
+"text": "Schnee.",
+"text_orig": "Schnee.",
+"modell": "eleven_v4"
+},
+"wort/mann": {
+"text": "Mann.",
+"text_orig": "Mann.",
+"modell": "eleven_v4"
+},
+"wort/frau": {
+"text": "Frau.",
+"text_orig": "Frau.",
+"modell": "eleven_v4"
+},
+"wort/sonnenbrille": {
+"text": "Sonnenbrille.",
+"text_orig": "Sonnenbrille.",
+"modell": "eleven_v4"
+},
+"wort/bogen": {
+"text": "Bogen.",
+"text_orig": "Bogen.",
+"modell": "eleven_v4"
+},
+"wort/eisbaer": {
+"text": "Eisbär.",
+"text_orig": "Eisbär.",
+"modell": "eleven_v4"
+},
+"wort/wassermelone": {
+"text": "Wassermelone.",
+"text_orig": "Wassermelone.",
+"modell": "eleven_v4"
+},
+"wort/autobahn": {
+"text": "Autobahn.",
+"text_orig": "Autobahn.",
+"modell": "eleven_v4"
+},
+"wort/bahn": {
+"text": "Bahn.",
+"text_orig": "Bahn.",
+"modell": "eleven_v4"
+},
+"wort/spiegelei": {
+"text": "Spiegelei.",
+"text_orig": "Spiegelei.",
+"modell": "eleven_v4"
+},
+"wort/erdnuss": {
+"text": "Erdnuss.",
+"text_orig": "Erdnuss.",
+"modell": "eleven_v4"
+},
+"wort/erde": {
+"text": "Erde.",
+"text_orig": "Erde.",
+"modell": "eleven_v4"
+},
+"wort/polizeiauto": {
+"text": "Polizeiauto.",
+"text_orig": "Polizeiauto.",
+"modell": "eleven_v4"
+},
+"wort/federball": {
+"text": "Federball.",
+"text_orig": "Federball.",
+"modell": "eleven_v4"
+},
+"wort/feder": {
+"text": "Feder.",
+"text_orig": "Feder.",
+"modell": "eleven_v4"
+},
+"wort/wasserhahn": {
+"text": "Wasserhahn.",
+"text_orig": "Wasserhahn.",
+"modell": "eleven_v4"
+},
+"wort/hahn": {
+"text": "Hahn.",
+"text_orig": "Hahn.",
+"modell": "eleven_v4"
+},
+"wort/schild": {
+"text": "Schild.",
+"text_orig": "Schild.",
+"modell": "eleven_v4"
+},
+"wort/kroete": {
+"text": "Kröte.",
+"text_orig": "Kröte.",
+"modell": "eleven_v4"
+},
+"wort/schnecke": {
+"text": "Schnecke.",
+"text_orig": "Schnecke.",
+"modell": "eleven_v4"
+},
+"wort/seehund": {
+"text": "Seehund.",
+"text_orig": "Seehund.",
+"modell": "eleven_v4"
+},
+"wort/see": {
+"text": "See.",
+"text_orig": "See.",
+"modell": "eleven_v4"
+},
+"wort/spinnennetz": {
+"text": "Spinnennetz.",
+"text_orig": "Spinnennetz.",
+"modell": "eleven_v4"
+},
+"wort/netz": {
+"text": "Netz.",
+"text_orig": "Netz.",
+"modell": "eleven_v4"
+},
+"wort/zahnrad": {
+"text": "Zahnrad.",
+"text_orig": "Zahnrad.",
+"modell": "eleven_v4"
+},
+"wort/blumentopf": {
+"text": "Blumentopf.",
+"text_orig": "Blumentopf.",
+"modell": "eleven_v4"
+},
+"wort/topf": {
+"text": "Topf.",
+"text_orig": "Topf.",
+"modell": "eleven_v4"
+},
+"wort/tannenbaum": {
+"text": "Tannenbaum.",
+"text_orig": "Tannenbaum.",
+"modell": "eleven_v4"
+},
+"satz/948b75f00f": {
+"text": "Bau die Rennbahn!",
+"text_orig": "Bau die Rennbahn!",
+"modell": "eleven_v4"
+},
+"satz/339de9ec43": {
+"text": "Welches Bahnstück passt hier?",
+"text_orig": "Welches Bahnstück passt hier?",
+"modell": "eleven_v4"
+},
+"satz/ba86dea63c": {
+"text": "Schau, wo es blinkt.",
+"text_orig": "Schau, wo es blinkt.",
+"modell": "eleven_v4"
+},
+"satz/4569b026ca": {
+"text": "Dort kommt das nächste Bahnstück hin.",
+"text_orig": "Dort kommt das nächste Bahnstück hin.",
+"modell": "eleven_v4"
+},
+"satz/c94151c98c": {
+"text": "Dieses Stück passt hier nicht.",
+"text_orig": "Dieses Stück passt hier nicht.",
+"modell": "eleven_v4"
+},
+"satz/fcad3e14ee": {
+"text": "Schau, wie die Strecke hier weitergeht.",
+"text_orig": "Schau, wie die Strecke hier weitergeht.",
+"modell": "eleven_v4"
+},
+"satz/177c64a219": {
+"text": "Schau, dieses Stück passt.",
+"text_orig": "Schau, dieses Stück passt.",
+"modell": "eleven_v4"
+},
+"satz/6b069d6b36": {
+"text": "Achtung, fertig, los!",
+"text_orig": "Achtung, fertig, los!",
+"modell": "eleven_v4"
+},
+"satz/2495324519": {
+"text": "Geschafft!",
+"text_orig": "Geschafft!",
+"modell": "eleven_v4"
+},
+"satz/0c2678532e": {
+"text": "Das Auto ist über die ganze Rennbahn gefahren.",
+"text_orig": "Das Auto ist über die ganze Rennbahn gefahren.",
+"modell": "eleven_v4"
+},
+"satz/e488130569": {
+"text": "Welche zwei Wörter hörst du?",
+"text_orig": "Welche zwei Wörter hörst du?",
+"modell": "eleven_v4"
+},
+"satz/96d37f9763": {
+"text": "In diesem Wort verstecken sich zwei Wörter.",
+"text_orig": "In diesem Wort verstecken sich zwei Wörter.",
+"modell": "eleven_v4"
+},
+"satz/a18c824a3d": {
+"text": "Finde beide!",
+"text_orig": "Finde beide!",
+"modell": "eleven_v4"
+},
+"satz/f1b6a24dec": {
+"text": "Ein Wort fehlt noch.",
+"text_orig": "Ein Wort fehlt noch.",
+"modell": "eleven_v4"
+},
+"satz/511fa82907": {
+"text": "Rennbahn bauen",
+"text_orig": "Rennbahn bauen",
+"modell": "eleven_v4"
+},
+"satz/7db1c063d0": {
+"text": "Versteckte Wörter",
+"text_orig": "Versteckte Wörter",
+"modell": "eleven_v4"
+},
+"satz/d86f9f1e81": {
+"text": "Bau eine Rennbahn für das große",
+"text_orig": "Bau eine Rennbahn für das große",
+"modell": "eleven_v4"
+},
+"satz/c10f6265a2": {
+"text": "Brumm!",
+"text_orig": "Brumm!",
+"modell": "eleven_v4"
+},
+"satz/65e67adf25": {
+"text": "Das Auto ist über das große",
+"text_orig": "Das Auto ist über das große",
+"modell": "eleven_v4"
+},
+"satz/68f1d56833": {
+"text": "gefahren.",
+"text_orig": "gefahren.",
+"modell": "eleven_v4"
+},
+"satz/219bea2c6e": {
+"text": "Bau eine Rennbahn für das kleine",
+"text_orig": "Bau eine Rennbahn für das kleine",
+"modell": "eleven_v4"
+},
+"satz/274bb301ef": {
+"text": "Das Auto ist über das kleine",
+"text_orig": "Das Auto ist über das kleine",
+"modell": "eleven_v4"
+},
+"satz/c29129f327": {
+"text": "Gerade Bahn",
+"text_orig": "Gerade Bahn",
+"modell": "eleven_v4"
+},
+"satz/76e40bf010": {
+"text": "Schräge Bahn",
+"text_orig": "Schräge Bahn",
+"modell": "eleven_v4"
+},
+"satz/dcf248142e": {
+"text": "Kurve",
+"text_orig": "Kurve",
+"modell": "eleven_v4"
+},
+"satz/85b3d58989": {
+"text": "Runde Bahn",
+"text_orig": "Runde Bahn",
+"modell": "eleven_v4"
+},
+"satz/592a2dbd7b": {
+"text": "Schlangen-Kurve",
+"text_orig": "Schlangen-Kurve",
+"modell": "eleven_v4"
+},
+"satz/bd5c285dc2": {
+"text": "Was hörst du in Handschuh?",
+"text_orig": "Was hörst du in Handschuh?",
+"modell": "eleven_v4"
+},
+"satz/68d02dfad5": {
+"text": "Hand und Schuh zusammen ergibt Handschuh.",
+"text_orig": "Hand und Schuh zusammen ergibt Handschuh.",
+"modell": "eleven_v4"
+},
+"satz/0dd3c3873f": {
+"text": "Das ist der Handschuh!",
+"text_orig": "Das ist der Handschuh!",
+"modell": "eleven_v4"
+},
+"satz/32fc02c4cc": {
+"text": "Lege das Wort Handschuh.",
+"text_orig": "Lege das Wort Handschuh.",
+"modell": "eleven_v4"
+},
+"satz/8e952c9182": {
+"text": "Fuß hörst du nicht in Handschuh.",
+"text_orig": "Fuß hörst du nicht in Handschuh.",
+"modell": "eleven_v4"
+},
+"satz/f72cbad05e": {
+"text": "Mond hörst du nicht in Handschuh.",
+"text_orig": "Mond hörst du nicht in Handschuh.",
+"modell": "eleven_v4"
+},
+"satz/ca9090881f": {
+"text": "Was hörst du in Schneemann?",
+"text_orig": "Was hörst du in Schneemann?",
+"modell": "eleven_v4"
+},
+"satz/060a3c93fb": {
+"text": "Schnee und Mann zusammen ergibt Schneemann.",
+"text_orig": "Schnee und Mann zusammen ergibt Schneemann.",
+"modell": "eleven_v4"
+},
+"satz/e7d363ea69": {
+"text": "Das ist der Schneemann!",
+"text_orig": "Das ist der Schneemann!",
+"modell": "eleven_v4"
+},
+"satz/ec5124ecd1": {
+"text": "Lege das Wort Schneemann.",
+"text_orig": "Lege das Wort Schneemann.",
+"modell": "eleven_v4"
+},
+"satz/c08069a9cf": {
+"text": "Frau hörst du nicht in Schneemann.",
+"text_orig": "Frau hörst du nicht in Schneemann.",
+"modell": "eleven_v4"
+},
+"satz/98a971f6b2": {
+"text": "Ball hörst du nicht in Schneemann.",
+"text_orig": "Ball hörst du nicht in Schneemann.",
+"modell": "eleven_v4"
+},
+"satz/26ff7cbfb2": {
+"text": "Was hörst du in Sonnenblume?",
+"text_orig": "Was hörst du in Sonnenblume?",
+"modell": "eleven_v4"
+},
+"satz/04f7f9296a": {
+"text": "Sonne und Blume zusammen ergibt Sonnenblume.",
+"text_orig": "Sonne und Blume zusammen ergibt Sonnenblume.",
+"modell": "eleven_v4"
+},
+"satz/af520c866c": {
+"text": "Mond hörst du nicht in Sonnenblume.",
+"text_orig": "Mond hörst du nicht in Sonnenblume.",
+"modell": "eleven_v4"
+},
+"satz/5d802ad1b9": {
+"text": "Auto hörst du nicht in Sonnenblume.",
+"text_orig": "Auto hörst du nicht in Sonnenblume.",
+"modell": "eleven_v4"
+},
+"satz/4e562144af": {
+"text": "Was hörst du in Sonnenbrille?",
+"text_orig": "Was hörst du in Sonnenbrille?",
+"modell": "eleven_v4"
+},
+"satz/9b08eb430b": {
+"text": "Sonne und Brille zusammen ergibt Sonnenbrille.",
+"text_orig": "Sonne und Brille zusammen ergibt Sonnenbrille.",
+"modell": "eleven_v4"
+},
+"satz/1943605eb4": {
+"text": "Das ist die Sonnenbrille!",
+"text_orig": "Das ist die Sonnenbrille!",
+"modell": "eleven_v4"
+},
+"satz/e2ef9aa743": {
+"text": "Lege das Wort Sonnenbrille.",
+"text_orig": "Lege das Wort Sonnenbrille.",
+"modell": "eleven_v4"
+},
+"satz/0e4dd185d4": {
+"text": "Auge hörst du nicht in Sonnenbrille.",
+"text_orig": "Auge hörst du nicht in Sonnenbrille.",
+"modell": "eleven_v4"
+},
+"satz/9cf535a4d2": {
+"text": "Fisch hörst du nicht in Sonnenbrille.",
+"text_orig": "Fisch hörst du nicht in Sonnenbrille.",
+"modell": "eleven_v4"
+},
+"satz/1b58f107a3": {
+"text": "Was hörst du in Regenbogen?",
+"text_orig": "Was hörst du in Regenbogen?",
+"modell": "eleven_v4"
+},
+"satz/71f300f9ec": {
+"text": "Regen und Bogen zusammen ergibt Regenbogen.",
+"text_orig": "Regen und Bogen zusammen ergibt Regenbogen.",
+"modell": "eleven_v4"
+},
+"satz/2b771064f4": {
+"text": "Wolke hörst du nicht in Regenbogen.",
+"text_orig": "Wolke hörst du nicht in Regenbogen.",
+"modell": "eleven_v4"
+},
+"satz/874d2e372b": {
+"text": "Hund hörst du nicht in Regenbogen.",
+"text_orig": "Hund hörst du nicht in Regenbogen.",
+"modell": "eleven_v4"
+},
+"satz/9c6001b376": {
+"text": "Was hörst du in Eisbär?",
+"text_orig": "Was hörst du in Eisbär?",
+"modell": "eleven_v4"
+},
+"satz/cb0086c0da": {
+"text": "Eis und Bär zusammen ergibt Eisbär.",
+"text_orig": "Eis und Bär zusammen ergibt Eisbär.",
+"modell": "eleven_v4"
+},
+"satz/a6e93fb35c": {
+"text": "Das ist der Eisbär!",
+"text_orig": "Das ist der Eisbär!",
+"modell": "eleven_v4"
+},
+"satz/e7e88ef64c": {
+"text": "Lege das Wort Eisbär.",
+"text_orig": "Lege das Wort Eisbär.",
+"modell": "eleven_v4"
+},
+"satz/981c2dd5fe": {
+"text": "Hund hörst du nicht in Eisbär.",
+"text_orig": "Hund hörst du nicht in Eisbär.",
+"modell": "eleven_v4"
+},
+"satz/d2a94b58f9": {
+"text": "Blume hörst du nicht in Eisbär.",
+"text_orig": "Blume hörst du nicht in Eisbär.",
+"modell": "eleven_v4"
+},
+"satz/7ec0492588": {
+"text": "Was hörst du in Wassermelone?",
+"text_orig": "Was hörst du in Wassermelone?",
+"modell": "eleven_v4"
+},
+"satz/fdff054351": {
+"text": "Wasser und Melone zusammen ergibt Wassermelone.",
+"text_orig": "Wasser und Melone zusammen ergibt Wassermelone.",
+"modell": "eleven_v4"
+},
+"satz/74dba9fd61": {
+"text": "Das ist die Wassermelone!",
+"text_orig": "Das ist die Wassermelone!",
+"modell": "eleven_v4"
+},
+"satz/bdc58e8c44": {
+"text": "Lege das Wort Wassermelone.",
+"text_orig": "Lege das Wort Wassermelone.",
+"modell": "eleven_v4"
+},
+"satz/0523c81b48": {
+"text": "Apfel hörst du nicht in Wassermelone.",
+"text_orig": "Apfel hörst du nicht in Wassermelone.",
+"modell": "eleven_v4"
+},
+"satz/6d04e2ffdf": {
+"text": "Schuh hörst du nicht in Wassermelone.",
+"text_orig": "Schuh hörst du nicht in Wassermelone.",
+"modell": "eleven_v4"
+},
+"satz/6bcb7c88ad": {
+"text": "Was hörst du in Autobahn?",
+"text_orig": "Was hörst du in Autobahn?",
+"modell": "eleven_v4"
+},
+"satz/9a53604304": {
+"text": "Auto und Bahn zusammen ergibt Autobahn.",
+"text_orig": "Auto und Bahn zusammen ergibt Autobahn.",
+"modell": "eleven_v4"
+},
+"satz/e92f30eaca": {
+"text": "Das ist die Autobahn!",
+"text_orig": "Das ist die Autobahn!",
+"modell": "eleven_v4"
+},
+"satz/4a3537df6e": {
+"text": "Lege das Wort Autobahn.",
+"text_orig": "Lege das Wort Autobahn.",
+"modell": "eleven_v4"
+},
+"satz/67fc669899": {
+"text": "Bus hörst du nicht in Autobahn.",
+"text_orig": "Bus hörst du nicht in Autobahn.",
+"modell": "eleven_v4"
+},
+"satz/c223d8a1d9": {
+"text": "Blume hörst du nicht in Autobahn.",
+"text_orig": "Blume hörst du nicht in Autobahn.",
+"modell": "eleven_v4"
+},
+"satz/27265bd7a0": {
+"text": "Was hörst du in Spiegelei?",
+"text_orig": "Was hörst du in Spiegelei?",
+"modell": "eleven_v4"
+},
+"satz/a188137869": {
+"text": "Spiegel und Ei zusammen ergibt Spiegelei.",
+"text_orig": "Spiegel und Ei zusammen ergibt Spiegelei.",
+"modell": "eleven_v4"
+},
+"satz/1326fc9551": {
+"text": "Das ist das Spiegelei!",
+"text_orig": "Das ist das Spiegelei!",
+"modell": "eleven_v4"
+},
+"satz/37d590ea2e": {
+"text": "Lege das Wort Spiegelei.",
+"text_orig": "Lege das Wort Spiegelei.",
+"modell": "eleven_v4"
+},
+"satz/ae99570ba7": {
+"text": "Huhn hörst du nicht in Spiegelei.",
+"text_orig": "Huhn hörst du nicht in Spiegelei.",
+"modell": "eleven_v4"
+},
+"satz/ffcac9c704": {
+"text": "Auto hörst du nicht in Spiegelei.",
+"text_orig": "Auto hörst du nicht in Spiegelei.",
+"modell": "eleven_v4"
+},
+"satz/2241032389": {
+"text": "Was hörst du in Erdnuss?",
+"text_orig": "Was hörst du in Erdnuss?",
+"modell": "eleven_v4"
+},
+"satz/dd9e3340dd": {
+"text": "Erde und Nuss zusammen ergibt Erdnuss.",
+"text_orig": "Erde und Nuss zusammen ergibt Erdnuss.",
+"modell": "eleven_v4"
+},
+"satz/b78964beef": {
+"text": "Das ist die Erdnuss!",
+"text_orig": "Das ist die Erdnuss!",
+"modell": "eleven_v4"
+},
+"satz/5e8cb2736a": {
+"text": "Lege das Wort Erdnuss.",
+"text_orig": "Lege das Wort Erdnuss.",
+"modell": "eleven_v4"
+},
+"satz/4e1ca6b38c": {
+"text": "Mond hörst du nicht in Erdnuss.",
+"text_orig": "Mond hörst du nicht in Erdnuss.",
+"modell": "eleven_v4"
+},
+"satz/80a8b3c6c6": {
+"text": "Schuh hörst du nicht in Erdnuss.",
+"text_orig": "Schuh hörst du nicht in Erdnuss.",
+"modell": "eleven_v4"
+},
+"satz/0e3b10f5d1": {
+"text": "Was hörst du in Polizeiauto?",
+"text_orig": "Was hörst du in Polizeiauto?",
+"modell": "eleven_v4"
+},
+"satz/590fa182f4": {
+"text": "Polizei und Auto zusammen ergibt Polizeiauto.",
+"text_orig": "Polizei und Auto zusammen ergibt Polizeiauto.",
+"modell": "eleven_v4"
+},
+"satz/35c68c3ad6": {
+"text": "Das ist das Polizeiauto!",
+"text_orig": "Das ist das Polizeiauto!",
+"modell": "eleven_v4"
+},
+"satz/8953722f6c": {
+"text": "Lege das Wort Polizeiauto.",
+"text_orig": "Lege das Wort Polizeiauto.",
+"modell": "eleven_v4"
+},
+"satz/8b66026726": {
+"text": "Bus hörst du nicht in Polizeiauto.",
+"text_orig": "Bus hörst du nicht in Polizeiauto.",
+"modell": "eleven_v4"
+},
+"satz/c7319b9df6": {
+"text": "Blume hörst du nicht in Polizeiauto.",
+"text_orig": "Blume hörst du nicht in Polizeiauto.",
+"modell": "eleven_v4"
+},
+"satz/d032f9971c": {
+"text": "Was hörst du in Federball?",
+"text_orig": "Was hörst du in Federball?",
+"modell": "eleven_v4"
+},
+"satz/eba4884032": {
+"text": "Feder und Ball zusammen ergibt Federball.",
+"text_orig": "Feder und Ball zusammen ergibt Federball.",
+"modell": "eleven_v4"
+},
+"satz/2d0829eeae": {
+"text": "Das ist der Federball!",
+"text_orig": "Das ist der Federball!",
+"modell": "eleven_v4"
+},
+"satz/3cfbdd93ab": {
+"text": "Lege das Wort Federball.",
+"text_orig": "Lege das Wort Federball.",
+"modell": "eleven_v4"
+},
+"satz/e4f73dbcd8": {
+"text": "Vogel hörst du nicht in Federball.",
+"text_orig": "Vogel hörst du nicht in Federball.",
+"modell": "eleven_v4"
+},
+"satz/a5e7ee7053": {
+"text": "Hut hörst du nicht in Federball.",
+"text_orig": "Hut hörst du nicht in Federball.",
+"modell": "eleven_v4"
+},
+"satz/593a8fbbe9": {
+"text": "Was hörst du in Wasserhahn?",
+"text_orig": "Was hörst du in Wasserhahn?",
+"modell": "eleven_v4"
+},
+"satz/eaddcee916": {
+"text": "Wasser und Hahn zusammen ergibt Wasserhahn.",
+"text_orig": "Wasser und Hahn zusammen ergibt Wasserhahn.",
+"modell": "eleven_v4"
+},
+"satz/be85852a45": {
+"text": "Das ist der Wasserhahn!",
+"text_orig": "Das ist der Wasserhahn!",
+"modell": "eleven_v4"
+},
+"satz/4a1b189324": {
+"text": "Lege das Wort Wasserhahn.",
+"text_orig": "Lege das Wort Wasserhahn.",
+"modell": "eleven_v4"
+},
+"satz/ac878d7009": {
+"text": "Huhn hörst du nicht in Wasserhahn.",
+"text_orig": "Huhn hörst du nicht in Wasserhahn.",
+"modell": "eleven_v4"
+},
+"satz/1b57f33f9f": {
+"text": "Mond hörst du nicht in Wasserhahn.",
+"text_orig": "Mond hörst du nicht in Wasserhahn.",
+"modell": "eleven_v4"
+},
+"satz/37081e2c3e": {
+"text": "Was hörst du in Schildkröte?",
+"text_orig": "Was hörst du in Schildkröte?",
+"modell": "eleven_v4"
+},
+"satz/4f1b4db9b6": {
+"text": "Schild und Kröte zusammen ergibt Schildkröte.",
+"text_orig": "Schild und Kröte zusammen ergibt Schildkröte.",
+"modell": "eleven_v4"
+},
+"satz/56272d0c07": {
+"text": "Schnecke hörst du nicht in Schildkröte.",
+"text_orig": "Schnecke hörst du nicht in Schildkröte.",
+"modell": "eleven_v4"
+},
+"satz/d65c87c720": {
+"text": "Auto hörst du nicht in Schildkröte.",
+"text_orig": "Auto hörst du nicht in Schildkröte.",
+"modell": "eleven_v4"
+},
+"satz/657228a412": {
+"text": "Was hörst du in Seehund?",
+"text_orig": "Was hörst du in Seehund?",
+"modell": "eleven_v4"
+},
+"satz/811c18b567": {
+"text": "See und Hund zusammen ergibt Seehund.",
+"text_orig": "See und Hund zusammen ergibt Seehund.",
+"modell": "eleven_v4"
+},
+"satz/ccc519ae9d": {
+"text": "Das ist der Seehund!",
+"text_orig": "Das ist der Seehund!",
+"modell": "eleven_v4"
+},
+"satz/c08da094cb": {
+"text": "Lege das Wort Seehund.",
+"text_orig": "Lege das Wort Seehund.",
+"modell": "eleven_v4"
+},
+"satz/2b60a97db7": {
+"text": "Katze hörst du nicht in Seehund.",
+"text_orig": "Katze hörst du nicht in Seehund.",
+"modell": "eleven_v4"
+},
+"satz/aa9c50c0c1": {
+"text": "Brille hörst du nicht in Seehund.",
+"text_orig": "Brille hörst du nicht in Seehund.",
+"modell": "eleven_v4"
+},
+"satz/eaa29c9c45": {
+"text": "Was hörst du in Spinnennetz?",
+"text_orig": "Was hörst du in Spinnennetz?",
+"modell": "eleven_v4"
+},
+"satz/4b9715bc3f": {
+"text": "Spinne und Netz zusammen ergibt Spinnennetz.",
+"text_orig": "Spinne und Netz zusammen ergibt Spinnennetz.",
+"modell": "eleven_v4"
+},
+"satz/8a91e8617c": {
+"text": "Das ist das Spinnennetz!",
+"text_orig": "Das ist das Spinnennetz!",
+"modell": "eleven_v4"
+},
+"satz/0cb8d26464": {
+"text": "Lege das Wort Spinnennetz.",
+"text_orig": "Lege das Wort Spinnennetz.",
+"modell": "eleven_v4"
+},
+"satz/cc6050b2d5": {
+"text": "Käfer hörst du nicht in Spinnennetz.",
+"text_orig": "Käfer hörst du nicht in Spinnennetz.",
+"modell": "eleven_v4"
+},
+"satz/0129a77123": {
+"text": "Hut hörst du nicht in Spinnennetz.",
+"text_orig": "Hut hörst du nicht in Spinnennetz.",
+"modell": "eleven_v4"
+},
+"satz/d8556abe32": {
+"text": "Was hörst du in Fußball?",
+"text_orig": "Was hörst du in Fußball?",
+"modell": "eleven_v4"
+},
+"satz/4aee8af6c8": {
+"text": "Fuß und Ball zusammen ergibt Fußball.",
+"text_orig": "Fuß und Ball zusammen ergibt Fußball.",
+"modell": "eleven_v4"
+},
+"satz/8477cb2fac": {
+"text": "Das ist der Fußball!",
+"text_orig": "Das ist der Fußball!",
+"modell": "eleven_v4"
+},
+"satz/de174db0e1": {
+"text": "Lege das Wort Fußball.",
+"text_orig": "Lege das Wort Fußball.",
+"modell": "eleven_v4"
+},
+"satz/3523ec0605": {
+"text": "Hand hörst du nicht in Fußball.",
+"text_orig": "Hand hörst du nicht in Fußball.",
+"modell": "eleven_v4"
+},
+"satz/a53af09621": {
+"text": "Mond hörst du nicht in Fußball.",
+"text_orig": "Mond hörst du nicht in Fußball.",
+"modell": "eleven_v4"
+},
+"satz/65b3eceb0d": {
+"text": "Was hörst du in Zahnrad?",
+"text_orig": "Was hörst du in Zahnrad?",
+"modell": "eleven_v4"
+},
+"satz/6ce8708305": {
+"text": "Zahn und Rad zusammen ergibt Zahnrad.",
+"text_orig": "Zahn und Rad zusammen ergibt Zahnrad.",
+"modell": "eleven_v4"
+},
+"satz/6723d90f3e": {
+"text": "Das ist das Zahnrad!",
+"text_orig": "Das ist das Zahnrad!",
+"modell": "eleven_v4"
+},
+"satz/c05c3577f7": {
+"text": "Lege das Wort Zahnrad.",
+"text_orig": "Lege das Wort Zahnrad.",
+"modell": "eleven_v4"
+},
+"satz/c599dd305d": {
+"text": "Mund hörst du nicht in Zahnrad.",
+"text_orig": "Mund hörst du nicht in Zahnrad.",
+"modell": "eleven_v4"
+},
+"satz/c55dfe7d87": {
+"text": "Blume hörst du nicht in Zahnrad.",
+"text_orig": "Blume hörst du nicht in Zahnrad.",
+"modell": "eleven_v4"
+},
+"satz/6676872f31": {
+"text": "Was hörst du in Blumentopf?",
+"text_orig": "Was hörst du in Blumentopf?",
+"modell": "eleven_v4"
+},
+"satz/e0dbac5499": {
+"text": "Blume und Topf zusammen ergibt Blumentopf.",
+"text_orig": "Blume und Topf zusammen ergibt Blumentopf.",
+"modell": "eleven_v4"
+},
+"satz/b904dc9662": {
+"text": "Das ist der Blumentopf!",
+"text_orig": "Das ist der Blumentopf!",
+"modell": "eleven_v4"
+},
+"satz/132153ee7a": {
+"text": "Lege das Wort Blumentopf.",
+"text_orig": "Lege das Wort Blumentopf.",
+"modell": "eleven_v4"
+},
+"satz/e80837eb8e": {
+"text": "Baum hörst du nicht in Blumentopf.",
+"text_orig": "Baum hörst du nicht in Blumentopf.",
+"modell": "eleven_v4"
+},
+"satz/38c8da4f50": {
+"text": "Schuh hörst du nicht in Blumentopf.",
+"text_orig": "Schuh hörst du nicht in Blumentopf.",
+"modell": "eleven_v4"
+},
+"satz/b079f4bc23": {
+"text": "Was hörst du in Tannenbaum?",
+"text_orig": "Was hörst du in Tannenbaum?",
+"modell": "eleven_v4"
+},
+"satz/13179f4520": {
+"text": "Tanne und Baum zusammen ergibt Tannenbaum.",
+"text_orig": "Tanne und Baum zusammen ergibt Tannenbaum.",
+"modell": "eleven_v4"
+},
+"satz/81634dd8d1": {
+"text": "Das ist der Tannenbaum!",
+"text_orig": "Das ist der Tannenbaum!",
+"modell": "eleven_v4"
+},
+"satz/c5e518bcdd": {
+"text": "Lege das Wort Tannenbaum.",
+"text_orig": "Lege das Wort Tannenbaum.",
+"modell": "eleven_v4"
+},
+"satz/f0df31985b": {
+"text": "Blume hörst du nicht in Tannenbaum.",
+"text_orig": "Blume hörst du nicht in Tannenbaum.",
+"modell": "eleven_v4"
+},
+"satz/fe16b71cc1": {
+"text": "Auto hörst du nicht in Tannenbaum.",
+"text_orig": "Auto hörst du nicht in Tannenbaum.",
+"modell": "eleven_v4"
+},
+"satz/d682061d74": {
+"text": "Zusammengesetzte Wörter",
+"text_orig": "Zusammengesetzte Wörter",
+"modell": "eleven_v4"
+},
+"satz/32996632cc": {
+"text": "Wörter-Puzzle",
+"text_orig": "Wörter-Puzzle",
+"modell": "eleven_v4"
+},
+"satz/5adb1bf622": {
+"text": "Möchtest du ein Wort aus Silben legen oder aus zwei Wörtern?",
+"text_orig": "Möchtest du ein Wort aus Silben legen oder aus zwei Wörtern?",
 "modell": "eleven_v4"
 }
 }

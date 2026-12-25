@@ -426,6 +426,9 @@ const LV = {
   puzzle:  [null, { minSyl: 2, maxSyl: 2, extra: 0, ghost: "first" },
                   { minSyl: 2, maxSyl: 3, extra: 1, ghost: "hint" },
                   { minSyl: 3, maxSyl: 4, extra: 2, ghost: "never", similar: true }],
+  // Wörter-Puzzle (Silben-Puzzle mit zusammengesetzten Wörtern: Schnee-mann): Stufe 1 mit Vorlage, Stufe 2 ein
+  // falsches Wort, Vorlage nach einem Fehler, Stufe 3 zwei falsche Wörter (gleicher Anfangsbuchstabe), keine Vorlage
+  puzzlek: [null, { extra: 0, ghost: "first" }, { extra: 1, ghost: "hint" }, { extra: 2, ghost: "never", similar: true }],
   balloon: [null, { speed: 0.8 }, { speed: 1.0 }, { speed: 1.4, similar: true }],
   // Farben: Stufe 1 wird das Wort vorgelesen, ab Stufe 2 selbst lesen
   color:   [null, { n: 2, colors: 6, readAloud: true, modes: ["paint", "pick"] },
@@ -1229,8 +1232,8 @@ const GAMES = [
   { id: "sent",    ico: "📜", name: "Sätze lesen" },
   { id: "syll",    ico: "👏", name: "Silben klatschen" },
   { id: "puzzle",  ico: "🧩", name: "Silben-Puzzle" },
+  R_ABC_SPIELE.kompo,
   R_ABC_SPIELE.laut,
-  R_ABC_SPIELE.jn,
   { id: "write",   ico: "✏️", name: "Wörter schreiben" },
   { id: "memory",  ico: ICON_MEMORY, name: "Memory" },
   { id: "album",   ico: "🏆", name: "Meine Sticker" },
@@ -1238,7 +1241,7 @@ const GAMES = [
 // Entdeckungsreise (für den Anfang): neue Spiele aus reise.js + „Ballon-Jagd“ und „Färb es ein“
 const R_SPIEL = id => R_SPIELE.find(g => g.id === id);
 const REISE_GAMES = [
-  ...["r_farbe", "r_form", "r_malen", "r_gleich", "r_finden"].map(R_SPIEL),
+  ...["r_farbe", "r_form", "r_malen", "r_renn", "r_gleich", "r_finden"].map(R_SPIEL),
   R_SPIEL("r_angeln"),
   { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },
   { id: "color",   ico: "🎨", name: "Färb es ein" },
@@ -1247,7 +1250,11 @@ const REISE_GAMES = [
 // Drei Modi: ABC-Abenteuer (GAMES), Lese-Profi (PROFI_GAMES aus profi.js), Entdeckungsreise (REISE_GAMES) – gleicher Aufbau, andere Spiele
 const MODES = { reise: "Entdeckungsreise", abc: "ABC-Abenteuer", profi: "Lese-Profi" };
 const currentGames = () => S.mode === "profi" && typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : S.mode === "reise" ? REISE_GAMES : GAMES;
-const gameName = id => (GAMES.concat(REISE_GAMES, typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : []).find(g => g.id === id) || {}).name || "";
+// „Ja oder Nein?“ ist seit 5.2 das erste Spiel im Lese-Profi (vorher ABC-Abenteuer)
+if (typeof PROFI_GAMES !== "undefined" && !PROFI_GAMES.some(g => g.id === "jn")) PROFI_GAMES.unshift(R_ABC_SPIELE.jn);
+// Spiele ohne eigene Kachel: Wörter-Puzzle (zusammengesetzte Wörter) wird über das Silben-Puzzle gewählt
+const EXTRA_GAMES = [{ id: "puzzlek", ico: "🧩", name: "Wörter-Puzzle" }];
+const gameName = id => (GAMES.concat(REISE_GAMES, EXTRA_GAMES, typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : []).find(g => g.id === id) || {}).name || "";
 function buildMenu() {
   const grid = $("#menuGrid");
   grid.innerHTML = "";
@@ -1256,7 +1263,7 @@ function buildMenu() {
     d.className = "gaze tile";
     d.dataset.say = g.name;
     d.innerHTML = `<div class="ico">${g.ico}</div><div>${g.zeige || g.name}</div><div class="stars">${LV[g.id] ? stars(maxLevel(g.id)) : ""}</div>`;
-    onSelect(d, () => g.id === "album" ? openAlbum() : openGame(g.id));
+    onSelect(d, () => g.id === "album" ? openAlbum() : g.id === "puzzle" ? showPuzzleWahl() : openGame(g.id));
     grid.appendChild(d);
   });
 }
@@ -1264,7 +1271,7 @@ function buildMenu() {
 // ---------------------------------------------------------------------
 //  Spielablauf
 // ---------------------------------------------------------------------
-const TASKS = { anlaut: taskAnlaut, hear: taskHear, read: taskRead, write: taskWrite, syll: taskSyll, color: taskColor, puzzle: taskPuzzle, sent: taskSent };
+const TASKS = { anlaut: taskAnlaut, hear: taskHear, read: taskRead, write: taskWrite, syll: taskSyll, color: taskColor, puzzle: taskPuzzle, puzzlek: taskPuzzle, sent: taskSent };
 Object.assign(TASKS, typeof PROFI_TASKS === "object" ? PROFI_TASKS : {}, typeof R_TASKS === "object" ? R_TASKS : {});
 
 // Dezenter ⚙-Knopf unten im Spiel (nur mit Maus, nicht mit den Augen): öffnet die Einstellungen gleich bei denen dieses Spiels
@@ -1295,6 +1302,26 @@ function oeffneSpielEinst() {
 function openGame(id) {
   if (LV[id] && (maxLevel(id) > 1 || id === "p_raetsel")) showLevelSelect(id);   // Sticker-Rätsel: immer zeigen, ab wie vielen Stickern die Stufen frei werden
   else startGame(id, 1);
+}
+// Silben-Puzzle: zuerst wählen – Wort aus Silben (To-ma-te) oder aus zwei Wörtern (Schnee-mann)
+function showPuzzleWahl() {
+  G.token++; G.game = "puzzle"; stopSpeech(); hideOverlays();
+  updateSpielEinst();
+  show("game");
+  updateSylHelpBtn();
+  setTitle("Silben-Puzzle");
+  $("#stage").innerHTML = `<div class="levels pzwahl" id="lv"></div>`;
+  const stein = (txt, i) => `<span class="pzbstein" style="background:${PIECE_COLORS[i % PIECE_COLORS.length]}">${esc(txt)}</span>`;
+  [["puzzle", ["To", "ma", "te"], "Silben"], ["puzzlek", ["Schnee", "mann"], "Zusammengesetzte Wörter"]].forEach(([id, teile, name]) => {
+    const d = document.createElement("div");
+    d.className = "gaze";
+    d.innerHTML = `<div class="pzbsp">${sylDisplay({ s: teile.join("-") }).map(stein).join("")}</div><div>${name}</div><div class="st">${stars(maxLevel(id))}</div>`;
+    d.dataset.say = name;
+    onSelect(d, () => openGame(id));
+    $("#lv").appendChild(d);
+  });
+  G.repeat = () => say("Möchtest du ein Wort aus Silben legen oder aus zwei Wörtern?");
+  G.repeat();
 }
 function showLevelSelect(id) {
   G.token++; G.game = id; stopSpeech(); hideOverlays();
@@ -1897,16 +1924,20 @@ async function playOneSyllable(w, i) {
 function taskPuzzle(t, used) {
   return new Promise(resolve => {
     const c = G.cfg;
+    // Wörter-Puzzle: zusammengesetzte Wörter aus zwei Wörtern (Schnee-mann), sonst Silben (To-ma-te)
+    const kompo = G.game === "puzzlek";
+    // Steine so, wie sie im Wort stehen: Sonnen-blume, Erd-nuss (gesprochen werden die Wörter Sonne, Blume)
+    const KW = kompo ? R_KOMPO.map(k => { const n = k.t[1].w.length; return { w: k.w, g: k.g, e: k.e, s: `${k.w.slice(0, -n)}-${k.w.slice(-n)}`, k }; }) : null;
     const nSyl = w => w.s.split("-").length;
     const fits = w => nSyl(w) >= c.minSyl && nSyl(w) <= c.maxSyl && w.s.split("-").join("") === w.w;
-    let pool = WORDS.filter(fits);
-    const known = poolByLevel(pool, 6);
+    let pool = kompo ? KW : WORDS.filter(fits);
+    const known = kompo ? [] : poolByLevel(pool, 6);
     if (known.length >= 4) pool = known;
     const w = pickFresh(pool, used);
     const parts = sylDisplay(w);
     // falsche Steine: Silben anderer Wörter (Stufe 3: möglichst mit gleichem Anfangsbuchstaben)
     const low = new Set(parts.map(p => p.toLowerCase()));
-    let cand = [...new Set(WORDS.filter(x => x !== w && nSyl(x) > 1).flatMap(x => sylDisplay(x)))]
+    let cand = [...new Set((kompo ? KW : WORDS).filter(x => x !== w && nSyl(x) > 1).flatMap(x => sylDisplay(x)))]
       .filter(p => !low.has(p.toLowerCase()) && p.length >= 2);
     cand = shuffle(cand);
     if (c.similar) {
@@ -1952,7 +1983,7 @@ function taskPuzzle(t, used) {
         pos++; errs = 0;
         drawSlots();
         setTimeout(() => { d.style.visibility = "hidden"; }, 250);
-        await playOneSyllable(w, pos - 1);
+        if (kompo) await say(w.k.t[pos - 1].w); else await playOneSyllable(w, pos - 1);
         if (t !== G.token) return;
         if (pos >= parts.length) {
           G.repeat = null;
@@ -1961,7 +1992,7 @@ function taskPuzzle(t, used) {
           els.forEach(e => { if (!e.classList.contains("placed")) e.classList.add("done"); });
           $("#pzslots").classList.add("complete");
           await sleep(300);
-          await saySyllables(w);
+          if (kompo) await say(rKompoErgibt(w.k)); else await saySyllables(w);
           if (t !== G.token) return;
           await say(`${pick(PRAISE)} Das ist ${art(w)}!`);
           if (t === G.token) resolve(true);
@@ -3183,7 +3214,7 @@ function renderStats() {
        <div class="note">Buchstaben mit niedriger Quote werden in den Spielen automatisch etwas häufiger geübt. Gesammelte Sticker: ${stickers.length} (ABC-Abenteuer und Entdeckungsreise), ${stickersProfi.length} (Lese-Profi)</div>`
     : `<div class="note">Noch keine Daten.</div>`;
   $("#levelInfo").innerHTML = `<table><tr><th>Spiel</th><th>freigeschaltet</th></tr>` +
-    GAMES.concat(REISE_GAMES).filter(g => LV[g.id]).map(g => `<tr><td>${g.ico} ${g.name}</td><td>${stars(maxLevel(g.id))}</td></tr>`).join("") + `</table>`;
+    GAMES.concat(EXTRA_GAMES, REISE_GAMES).filter(g => LV[g.id]).map(g => `<tr><td>${g.ico} ${g.name}</td><td>${stars(maxLevel(g.id))}</td></tr>`).join("") + `</table>`;
 }
 function bindSettings() {
   const sel = (id, key, num) => { const el = $(id); el.value = String(S[key]); el.onchange = () => { S[key] = num ? +el.value : el.value; saveS(); }; };
