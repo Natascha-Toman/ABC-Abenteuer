@@ -730,7 +730,7 @@ function taskRFinden(t, used) {
 //         selbst „Fertig“ sagen – danach zeigt Emil, wie der Buchstabe aufgebaut ist und wie er aussieht ----
 async function runRMalen(t) {
   const set = R_MAL_STUFE[G.level] || R_MAL_STUFE[1];
-  const ziel = 3, used = new Set();
+  const ziel = S.round || 3, used = new Set();          // „Aufgaben pro Runde“ aus den Einstellungen
   setProgress(0, ziel);
   for (let i = 0; i < ziel; i++) {
     await waitTalkClosed(t);

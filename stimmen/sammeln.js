@@ -109,7 +109,7 @@
     "Silben-Puzzle", "Memory", "Ballon-Jagd", "Färb es ein", "Meine Sticker",
     "Stufe 1, leicht", "Stufe 2, mittel", "Stufe 3, schwer", "Stufe 2 ist noch gesperrt", "Stufe 3 ist noch gesperrt",
   ].forEach(t => add(1, t));
-  for (let n = 2; n <= 100; n++) add(1, `Du hast schon ${n} Sticker gesammelt!`);
+  for (let n = 2; n <= 500; n++) add(1, `Du hast schon ${n} Sticker gesammelt!`);
   PRAISE.forEach(t => add(1, t));
   ENCOURAGE.forEach(t => t.split(/(?<=[.!?])\s+/).forEach(x => add(1, x)));
   // Mitteil-Tafel: keine Tondateien – dort spricht immer die Windows-Stimme (Wunsch der Nutzerin)

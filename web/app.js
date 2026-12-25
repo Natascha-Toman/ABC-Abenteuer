@@ -97,7 +97,7 @@ fit();
 //  Speicher & Einstellungen
 // ---------------------------------------------------------------------
 // Programmversion – bei größeren Änderungen erhöhen (erscheint auf dem Startbildschirm, in den Einstellungen und in der Anleitung)
-const APP_VERSION = "5.1", APP_DATE = "07.12.2026";
+const APP_VERSION = "5.2", APP_DATE = "25.12.2026";
 // Farben für die Blick-/Verweil-Markierung: gut sichtbar, aber nicht grell (Werte als R, G, B)
 const LOOK_COLORS = { blau: "77, 150, 255", tuerkis: "38, 166, 154", gruen: "67, 160, 71", orange: "245, 140, 40", lila: "142, 108, 200", rosa: "224, 104, 150" };
 const SETTINGS_VERSION = 8;
@@ -107,7 +107,7 @@ const DEFAULTS = {
   dwellMs: 1200, dwellBigMs: 1800, dot: false, hideCursor: false, mouseGuard: true,
   voice: "", rate: 0.85, hoverSay: true, sfx: true, muted: false, knopfUnten: false, modeBtn: false,
   round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", mode: "abc", diktatMax: 0, allLevels: false,
-  manualNext: false, balloonSpeed: 1, balloonMove: "steigen", malArt: "pinsel", malFarben: true, malSeite: "links", autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
+  manualNext: false, balloonSpeed: 1, balloonMove: "steigen", balloonGoal: 0, malArt: "pinsel", malFarben: true, malSeite: "links", autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
   volume: 100, unlockRounds: 3, confirm: true, lautStufe: 1, lautLaenge: "auto",
   letters: DEFAULT_LETTERS.slice(), talk: DEFAULT_TALK, talkKb: "abc", talkKbOpen: false, kbSpeak: "both", letterVoice: "laut",
 };
@@ -237,7 +237,7 @@ function sanitizeSettings(o) {
   const oneOf = (k, list) => { if (!list.includes(o[k])) o[k] = DEFAULTS[k]; };
   num("dwellMs", 400, 4000, true); num("dwellBigMs", 400, 4000, true);
   num("rate", 0.5, 1.3); num("volume", 10, 100, true); num("unlockRounds", 1, 5, true);
-  oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]); oneOf("balloonMove", ["steigen", "kreis"]); oneOf("malArt", ["pinsel", "buntstift", "acryl", "sticker", "alle"]); oneOf("malSeite", ["links", "rechts"]);
+  oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]); oneOf("balloonMove", ["steigen", "kreis"]); oneOf("balloonGoal", [0, 10, 15, 20, 30]); oneOf("malArt", ["pinsel", "buntstift", "acryl", "sticker", "alle"]); oneOf("malSeite", ["links", "rechts"]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
   oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi", "reise"]); num("lautStufe", 1, 5, true); oneOf("lautLaenge", ["auto", "3", "4", "5", "6", "7"]);
   ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm", "knopfUnten", "modeBtn", "malFarben"]
@@ -1509,6 +1509,8 @@ function taskAnlaut(t, used) {
   if (mode === "endlaut") { const r = anlautEnd(t, used, c); if (r) return r; }
   return anlautPic2Letter(t, used, c);
 }
+// Ermutigung vor „Hör genau: …“ – ohne „schau noch einmal“ (passt nicht zum Hinhören)
+const ermutigHoer = () => pick(ENCOURAGE.filter(x => !/schau/i.test(x)));
 // Bild -> Anfangsbuchstabe
 function anlautPic2Letter(t, used, c) {
   const L = nextLetter(used);
@@ -1523,7 +1525,7 @@ function anlautPic2Letter(t, used, c) {
     bubble: "Womit fängt das Wort an?", letter: L,
     options: opts.map(x => ({ html: flStart(x), say: LN(x), correct: x === L })),
     speak: () => say(`Womit ${fv} ${art(w)} an?`),
-    onWrong: () => `${pick(ENCOURAGE)} Hör genau: ${art(w)}.`,
+    onWrong: () => `${ermutigHoer()} Hör genau: ${art(w)}.`,
     onRight: async () => { $("#aq").textContent = word[0]; await say(`${pick(PRAISE)} ${cap(art(w))} ${fv} mit dem Buchstaben ${LN(L)} an.`); },
   });
 }
@@ -1568,7 +1570,7 @@ function anlautEnd(t, used, c) {
     bubble: "Welcher Buchstabe fehlt am Ende?", letter: L,
     options: opts.map(x => ({ html: flEnd(x), say: LN(x), correct: x === L })),
     speak: () => say(`Welcher Buchstabe fehlt am Ende? Womit ${hv} ${art(w)} auf?`),
-    onWrong: () => `${pick(ENCOURAGE)} Hör genau: ${w.w}.`,
+    onWrong: () => `${ermutigHoer()} Hör genau: ${w.w}.`,
     onRight: async () => { $("#aq").textContent = word[word.length - 1]; await say(`${pick(PRAISE)} ${cap(art(w))} ${hv} mit dem Buchstaben ${LN(L)} auf.`); },
   });
 }
@@ -2195,7 +2197,7 @@ function runBalloon(t) {
   G.balloonRead = false;
   const L = nextLetter(new Set());
   const w = pick(anlautWords(L));
-  const goal = S.round;
+  const goal = S.balloonGoal || S.round;               // eigene Rundenlänge (0 = wie „Aufgaben pro Runde“)
   const distract = distractLetters(L, 3, { similar: c.similar });
   let count = 0, done = false;
   $("#stage").innerHTML = `<div class="prompt" style="flex:0 0 auto">
@@ -3161,7 +3163,7 @@ function bindSettings() {
   rt.value = S.rate; vr.textContent = S.rate.toFixed(2);
   rt.oninput = () => { S.rate = +rt.value; vr.textContent = S.rate.toFixed(2); saveS(); };
 
-  sel("#setRound", "round", true); sel("#setCase", "letterCase", false); sel("#setBalloonSpeed", "balloonSpeed", true); sel("#setBalloonMove", "balloonMove", false); sel("#setMalArt", "malArt", false); sel("#setMalSeite", "malSeite", false);
+  sel("#setRound", "round", true); sel("#setCase", "letterCase", false); sel("#setBalloonSpeed", "balloonSpeed", true); sel("#setBalloonMove", "balloonMove", false); sel("#setBalloonGoal", "balloonGoal", true); sel("#setMalArt", "malArt", false); sel("#setMalSeite", "malSeite", false);
   sel("#setLautStufe", "lautStufe", true); sel("#setLautLaenge", "lautLaenge", false);
   $("#btnLautReset").onclick = () => { save("lautStand", { len: 3, ok: 0 }); toast("Die Buchstabensuppe beginnt wieder mit 3 Buchstaben."); };
   sel("#setTalkKb", "talkKb", false); sel("#setKbSpeak", "kbSpeak", false); sel("#setLetterVoice", "letterVoice", false); sel("#setLookColor", "lookColor", false); sel("#setDiktatMax", "diktatMax", true);

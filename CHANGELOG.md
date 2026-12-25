@@ -3,6 +3,21 @@
 Alle wichtigen Änderungen, die neueste Version steht oben.
 
 
+## 5.2 – 25.12.2026
+
+**Neu**
+- Ballon-Jagd (Entdeckungsreise): eigene Einstellung **„Ballone pro Runde“** – wie „Aufgaben pro Runde“ (wie bisher)
+  oder 10, 15, 20 bzw. 30 Ballone bis zum Sticker, damit eine Runde länger dauern kann.
+- Sticker-Album: Emil sagt jetzt bis **500 Sticker** mit eigener Tondatei an, wie viele schon gesammelt sind (bisher
+  bis 100) – in Entdeckungsreise und ABC-Abenteuer.
+
+**Behoben**
+- Anfang und Ende: Bei einer falschen Antwort sagte Emil manchmal „Hmm, schau noch einmal. Hör genau: …“. Dort kommen
+  jetzt nur noch Ermutigungen ohne „schau“, danach wie gewohnt „Hör genau: …“.
+- Buchstaben ausmalen: Eine Runde hatte immer 3 Buchstaben, egal was eingestellt war. Jetzt gilt die Einstellung
+  „Aufgaben pro Runde“.
+
+
 ## 5.1 – 07.12.2026
 
 **Behoben**
