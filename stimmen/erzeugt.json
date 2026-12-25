@@ -39969,11 +39969,6 @@
 "text_orig": "Ein Bär hat zwei riesige Honigtöpfe gefunden.",
 "modell": "eleven_v4"
 },
-"satz/e9f0d26da2": {
-"text": "Er stapelt sie übereinander und bindet sie rechts an einen langen Stock.",
-"text_orig": "Er stapelt sie übereinander und bindet sie rechts an einen langen Stock.",
-"modell": "eleven_v4"
-},
 "satz/eba74365a4": {
 "text": "Ein Clown hat einen riesigen runden Keks gebacken.",
 "text_orig": "Ein Clown hat einen riesigen runden Keks gebacken.",
@@ -40369,21 +40364,6 @@
 "text_orig": "der gerade nach oben ragt.",
 "modell": "eleven_v4"
 },
-"satz/c43b057d8e": {
-"text": "Ein Elefant rollt seinen Rüssel zu einer kleinen Schnecke zusammen.",
-"text_orig": "Ein Elefant rollt seinen Rüssel zu einer kleinen Schnecke zusammen.",
-"modell": "eleven_v4"
-},
-"satz/fe800be805": {
-"text": "Die Spitze seines Rüssels liegt gerade in der Mitte,",
-"text_orig": "Die Spitze seines Rüssels liegt gerade in der Mitte,",
-"modell": "eleven_v4"
-},
-"satz/566b20a830": {
-"text": "während die Rundung rechts offen bleibt.",
-"text_orig": "während die Rundung rechts offen bleibt.",
-"modell": "eleven_v4"
-},
 "satz/6efe1a52e2": {
 "text": "Ein Flamingo beugt seinen langen Hals nach rechts.",
 "text_orig": "Ein Flamingo beugt seinen langen Hals nach rechts.",
@@ -40427,16 +40407,6 @@
 "satz/8ec64bb781": {
 "text": "Direkt über dem Halm schwebt eine runde Pollenkugel.",
 "text_orig": "Direkt über dem Halm schwebt eine runde Pollenkugel.",
-"modell": "eleven_v4"
-},
-"satz/e0e6788056": {
-"text": "Ein kleiner Junge hängt einen langen gebogenen Haken auf.",
-"text_orig": "Ein kleiner Junge hängt einen langen gebogenen Haken auf.",
-"modell": "eleven_v4"
-},
-"satz/74f3fa0c11": {
-"text": "Genau darüber befestigt er eine kleine runde Perle.",
-"text_orig": "Genau darüber befestigt er eine kleine runde Perle.",
 "modell": "eleven_v4"
 },
 "satz/eb3783f8cc": {
@@ -40644,16 +40614,6 @@
 "text_orig": "Der Weg führt erst nach rechts,",
 "modell": "eleven_v4"
 },
-"satz/940d5b5016": {
-"text": "Ein kleiner Apfel",
-"text_orig": "Ein kleiner Apfel",
-"modell": "eleven_v4"
-},
-"satz/716501eb17": {
-"text": "rollt neben einen kurzen Stiel und bleibt dort liegen.",
-"text_orig": "rollt neben einen kurzen Stiel und bleibt dort liegen.",
-"modell": "eleven_v4"
-},
 "satz/43dac484fc": {
 "text": "Über ihm tanzen zwei kleine Glühwürmchen.",
 "text_orig": "Über ihm tanzen zwei kleine Glühwürmchen.",
@@ -40702,6 +40662,56 @@
 "satz/1db26c2975": {
 "text": "Schau, so ist das scharfe Es aufgebaut.",
 "text_orig": "Schau, so ist das scharfe Es aufgebaut.",
+"modell": "eleven_v4"
+},
+"satz/6d94752f40": {
+"text": "Er stapelt sie übereinander und bindet sie links an einen langen Stock.",
+"text_orig": "Er stapelt sie übereinander und bindet sie links an einen langen Stock.",
+"modell": "eleven_v4"
+},
+"satz/f1c23a3c95": {
+"text": "Ein kleiner Elefant sitzt fröhlich auf der Wiese.",
+"text_orig": "Ein kleiner Elefant sitzt fröhlich auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/60b7eb856d": {
+"text": "Er streckt seinen Rüssel aus und rollt ihn zu einer Schnecke zusammen.",
+"text_orig": "Er streckt seinen Rüssel aus und rollt ihn zu einer Schnecke zusammen.",
+"modell": "eleven_v4"
+},
+"satz/10d03605d1": {
+"text": "In der Mitte macht der Rüssel einen geraden Strich,",
+"text_orig": "In der Mitte macht der Rüssel einen geraden Strich,",
+"modell": "eleven_v4"
+},
+"satz/d39e0f5a48": {
+"text": "und rechts unten bleibt die Rundung offen.",
+"text_orig": "und rechts unten bleibt die Rundung offen.",
+"modell": "eleven_v4"
+},
+"satz/86742ae622": {
+"text": "Ein kleiner Junge hat einen langen Haken gefunden.",
+"text_orig": "Ein kleiner Junge hat einen langen Haken gefunden.",
+"modell": "eleven_v4"
+},
+"satz/6116d9f9b2": {
+"text": "Unten ist der Haken nach links gebogen, und dort hält der Junge ihn gut fest.",
+"text_orig": "Unten ist der Haken nach links gebogen, und dort hält der Junge ihn gut fest.",
+"modell": "eleven_v4"
+},
+"satz/375215f151": {
+"text": "Über dem Haken schwebt eine kleine runde Perle.",
+"text_orig": "Über dem Haken schwebt eine kleine runde Perle.",
+"modell": "eleven_v4"
+},
+"satz/fc36c1bfee": {
+"text": "Ein kleiner Apfel rollt einen Hang hinunter",
+"text_orig": "Ein kleiner Apfel rollt einen Hang hinunter",
+"modell": "eleven_v4"
+},
+"satz/8cf8d270b7": {
+"text": "und wird schließlich von seinem eigenen Stiel gestoppt.",
+"text_orig": "und wird schließlich von seinem eigenen Stiel gestoppt.",
 "modell": "eleven_v4"
 }
 }

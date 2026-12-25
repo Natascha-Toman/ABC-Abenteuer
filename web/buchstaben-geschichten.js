@@ -40,7 +40,7 @@ const BUCHSTABEN_GESCHICHTEN = {
   ] },
   B: { bild: "gross-B.webp", text: [   // leuchten kann: Striche 1–3
     ["Ein Bär hat zwei riesige Honigtöpfe gefunden.", "2 3"],
-    ["Er stapelt sie übereinander und bindet sie rechts an einen langen Stock.", "1"],
+    ["Er stapelt sie übereinander und bindet sie links an einen langen Stock.", "1"],
   ] },
   C: { bild: "gross-C.webp", text: [   // leuchten kann: Strich 1, gestrichelt: biss
     ["Ein Clown hat einen riesigen runden Keks gebacken.", "alles"],
@@ -187,9 +187,10 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["der gerade nach oben ragt.", "2"],
   ] },
   e: { bild: "klein-e.webp", text: [   // leuchten kann: Strich 1, Teile: innen
-    ["Ein Elefant rollt seinen Rüssel zu einer kleinen Schnecke zusammen.", "alles"],
-    ["Die Spitze seines Rüssels liegt gerade in der Mitte,", "innen"],
-    ["während die Rundung rechts offen bleibt.", "alles"],
+    ["Ein kleiner Elefant sitzt fröhlich auf der Wiese.", "nichts"],
+    ["Er streckt seinen Rüssel aus und rollt ihn zu einer Schnecke zusammen.", "alles"],
+    ["In der Mitte macht der Rüssel einen geraden Strich,", "innen"],
+    ["und rechts unten bleibt die Rundung offen.", "alles"],
   ] },
   f: { bild: "klein-f.webp", text: [   // leuchten kann: Striche 1–2, Teile: bogen
     ["Ein Flamingo beugt seinen langen Hals nach rechts.", "bogen"],
@@ -210,8 +211,9 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Direkt über dem Halm schwebt eine runde Pollenkugel.", "2"],
   ] },
   j: { bild: "klein-j.webp", text: [   // leuchten kann: Striche 1–2
-    ["Ein kleiner Junge hängt einen langen gebogenen Haken auf.", "1"],
-    ["Genau darüber befestigt er eine kleine runde Perle.", "2"],
+    ["Ein kleiner Junge hat einen langen Haken gefunden.", "1"],
+    ["Unten ist der Haken nach links gebogen, und dort hält der Junge ihn gut fest.", "1"],
+    ["Über dem Haken schwebt eine kleine runde Perle.", "2"],
   ] },
   k: { bild: "klein-k.webp", text: [   // leuchten kann: Striche 1–3
     ["Ein Koala klettert an einem geraden Baumstamm hinauf.", "1"],
@@ -289,8 +291,8 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["und wieder nach rechts.", "u"],
   ] },
   "ä": { bild: "klein-ae.webp", text: [   // leuchten kann: Striche 1–4
-    ["Ein kleiner Apfel", "2"],
-    ["rollt neben einen kurzen Stiel und bleibt dort liegen.", "1"],
+    ["Ein kleiner Apfel rollt einen Hang hinunter", "2"],
+    ["und wird schließlich von seinem eigenen Stiel gestoppt.", "1"],
     ["Über ihm tanzen zwei kleine Glühwürmchen.", "3 4"],
   ] },
   "ö": { bild: "klein-oe.webp", text: [   // leuchten kann: Striche 1–3

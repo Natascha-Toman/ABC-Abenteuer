@@ -10,7 +10,9 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Buchstaben haben neue Geschichten (vom Affen im Spagat beim A bis zum Künstler mit Pfeifenputzer beim ß) und zu jeder
   Geschichte ein eigenes Bild (web\buchstaben-bilder, leicht nachgeschärft, auf einer hellen Karte). Der beschriebene
   Teil des Buchstabens leuchtet weiter orange; neue Leucht-Teile: Bögen beim S, Mittelwand beim m, Beine beim n, die drei
-  Striche beim z. 150 neue Sprachaufnahmen.
+  Striche beim z. 150 neue Sprachaufnahmen. A–K, a–k, Ä und ä haben neu erzeugte, scharfe Bilder (768 Bildpunkte,
+  durchsichtiger Hintergrund); neue Geschichten für e (Elefant) und j (Junge mit Haken), geänderter Text bei B („links
+  an einen langen Stock“) und ä (Apfel rollt den Hang hinunter).
 - ß: Emil sagt immer den Namen „scharfes S“ – nie den s-Laut (auch nicht in den Laut-Spielen) und nie „große“ oder
   „kleine“. Das große ẞ gibt es nicht mehr (Buchstaben ausmalen Stufe 2 ohne ẞ).
 - Ballon-Jagd (Entdeckungsreise): eigene Einstellung **„Ballone pro Runde“** – wie „Aufgaben pro Runde“ (wie bisher)
