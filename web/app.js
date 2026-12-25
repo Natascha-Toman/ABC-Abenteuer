@@ -2233,23 +2233,20 @@ function runBalloon(t) {
   let winkel = 0;
 
   const BH = 27 * 10.8;   // Ballonhöhe
-  // Mischung (aufsteigende Ballone): je 5 Ballone ein „Päckchen“ mit 2 gesuchten und 3 anderen in zufälliger Reihenfolge.
-  // Höchstens 2 gesuchte und höchstens 3 andere hintereinander; die anderen Buchstaben kommen abwechselnd dran.
-  let paeckchen = [], ablenk = [], folgeT = 0, folgeA = 0;
-  function naechsterIstGesucht() {
-    if (!paeckchen.length) paeckchen = shuffle([true, true, false, false, false]);
-    const muss = folgeT >= 2 ? false : folgeA >= 3 ? true : null;   // Serien begrenzen
-    const i = muss === null ? 0 : paeckchen.indexOf(muss);
-    return { i, isT: i >= 0 ? paeckchen[i] : muss };
-  }
+  // Mischung (aufsteigende Ballone): echter Zufall – etwa 2 von 5 Ballonen sind gesuchte, damit es spannend bleibt.
+  // Nur grobe Grenzen: höchstens 4 gesuchte hintereinander (dann auch mal 4 gleichzeitig zu sehen) und höchstens
+  // 5 andere hintereinander (damit niemand zu lange warten muss). Die anderen Buchstaben kommen abwechselnd dran.
+  let ablenk = [], folgeT = 0, folgeA = 0, naechster = null;
   function spawn() {
     const fw_ = field.clientWidth, fh = field.clientHeight;
-    const { i, isT } = naechsterIstGesucht();
+    // einmal gewürfelt bleibt es dabei, bis der Ballon Platz hat (sonst kämen nie zwei gesuchte nacheinander)
+    if (naechster === null) naechster = folgeT >= 4 ? false : folgeA >= 5 ? true : Math.random() < 0.4;
+    const isT = naechster;
     if (!ablenk.length) ablenk = shuffle(distract.slice());
     const ch = isT ? L : ablenk[0];
     // Zwei gleiche Buchstaben nie auf gleicher Höhe nebeneinander (z. B. "S S")
     if (balloons.some(b => b.alive && b.ch === ch && b.y > fh - BH * 1.2)) return false;
-    if (i >= 0) paeckchen.splice(i, 1);                // erst jetzt verbrauchen (oben evtl. abgelehnt)
+    naechster = null;
     if (isT) { folgeT++; folgeA = 0; } else { folgeA++; folgeT = 0; ablenk.shift(); }
     sinceTarget = isT ? 0 : sinceTarget + 1;
     let x = 0;
@@ -2289,16 +2286,24 @@ function runBalloon(t) {
     setzeKreis(b);
   }
   // Nach dem Platzen: an derselben Stelle nicht automatisch wieder der gesuchte Buchstabe.
-  // Fehlt dann ein gesuchter Ballon, tauscht ein anderer Ballon (an einer anderen Stelle) seinen Buchstaben.
+  // Fehlt dann ein gesuchter Ballon, tauscht erst nach einer zufälligen Wartezeit (1,5–4 s) ein anderer Ballon
+  // (an einer anderen Stelle) seinen Buchstaben – so kommt der gesuchte nicht jedes Mal sofort nach.
+  let tauschWartet = false;
   function nachfuellenKreis(k) {
     const ziele = balloons.filter(b => b.alive && b.ch === L).length;
-    if (ziele > 0) { spawnKreis(k, Math.random() < 0.3); return; }
+    if (ziele > 0) { spawnKreis(k, ziele < 4 && Math.random() < 0.35); return; }
     spawnKreis(k, false);
-    const andere = balloons.filter(b => b.alive && b.k !== k && b.ch !== L);
-    if (!andere.length) return;
-    const x = pick(andere);
-    x.alive = false; x.el.classList.add("weg");
-    setTimeout(() => { x.el.remove(); if (t === G.token && !done) spawnKreis(x.k, true); }, 500);
+    if (tauschWartet) return;
+    tauschWartet = true;
+    setTimeout(() => {
+      tauschWartet = false;
+      if (t !== G.token || done || balloons.some(b => b.alive && b.ch === L)) return;
+      const andere = balloons.filter(b => b.alive && b.ch !== L);
+      if (!andere.length) return;
+      const x = pick(andere);
+      x.alive = false; x.el.classList.add("weg");
+      setTimeout(() => { x.el.remove(); if (t === G.token && !done) spawnKreis(x.k, true); }, 500);
+    }, 1500 + Math.random() * 2500);
   }
   function setzeKreis(b) {
     const fw_ = field.clientWidth, fh = field.clientHeight;
@@ -2310,8 +2315,8 @@ function runBalloon(t) {
   }
   if (kreis) {
     // kein Wegfliegen: alle Plätze sofort füllen; ein geplatzter Ballon wird kurz darauf ersetzt
-    // am Anfang 2 oder 3 der 6 Ballone mit dem gesuchten Buchstaben, an zufälligen Plätzen
-    const start = shuffle([...Array(NK).keys()]), nT = Math.random() < 0.5 ? 2 : 3;
+    // am Anfang 2, 3 oder (seltener) 4 der 6 Ballone mit dem gesuchten Buchstaben, an zufälligen Plätzen
+    const start = shuffle([...Array(NK).keys()]), nT = pick([2, 2, 3, 3, 4]);
     start.forEach((k, j) => spawnKreis(k, j < nT));
   }
   function hit(b) {
