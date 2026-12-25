@@ -1183,7 +1183,15 @@ body.dark .options.rrennwahl .opt.rrennstk { background: #5d9a46; }
 .rkteil { min-width: calc(18 * var(--w)); height: calc(9 * var(--u)); border: calc(.5 * var(--u)) dashed var(--soft); border-radius: calc(2 * var(--u)); display: flex; align-items: center; justify-content: center; gap: calc(.6 * var(--w));
   font-size: calc(5.5 * var(--u)); font-weight: 700; padding: 0 calc(1 * var(--w)); }
 .rkteil.voll { border-style: solid; border-color: var(--green); background: #fff; animation: pop-in .3s; }
-body.dark .rkteil.voll { background: #2b3d66; }
+/* Dunkelmodus: Felder hell mit dunkler Schrift, leere Felder mit hellem Rand */
+body.dark .rkteil { border-color: rgba(255,255,255,.55); color: var(--ink); }
+body.dark .rkteil.voll { background: #fff; }
+body.dark .rkplus { color: #ffb15c; }
+/* Auflösung: Teile in den Farben ihrer Felder, Fugen-n orange unterstrichen, weggefallenes e durchgestrichen */
+#rk0.voll { border-color: #4d96ff; } #rk1.voll { border-color: #2e9e44; }
+.rkwort .rka { color: #1f6fd9; } .rkwort .rkb { color: #2e9e44; }
+.rkwort .rkfuge { color: var(--orange); text-decoration: underline; text-decoration-thickness: calc(.5 * var(--u)); text-underline-offset: calc(.8 * var(--u)); }
+.rkweg { color: #e53935; text-decoration-thickness: calc(.5 * var(--u)); }
 .rkteil .rkbild { font-size: calc(6 * var(--u)); line-height: 1; }
 .rkplus { font-size: calc(6 * var(--u)); font-weight: 700; color: var(--orange); }
 .rkteile.fertig .rkteil { animation: jump .6s; }

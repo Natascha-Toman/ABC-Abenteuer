@@ -8,13 +8,16 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 **Neu**
 - **Rennbahn bauen** (Entdeckungsreise, neu): Aus Bahnstücken (gerade, schräg, Kurve, rund, Schlangen-Kurve) wird ein
   Buchstabe gelegt, Stück für Stück in Schreibrichtung. Danach zeigen gelbe Rennpfeile die Richtung, und ein Rennauto
-  fährt mit Motorgeräusch über den Buchstaben und hupt am Ziel. Stufe 1 mit ganzer Vorlage, 2 Stücke, gerade Buchstaben;
-  Stufe 2 Vorlage gestrichelt, 3 Stücke, auch Bögen; Stufe 3 ohne Vorlage, 4 Stücke inkl. spiegelverkehrtem, auch kleine
-  Buchstaben.
+  fährt mit Rennwagen-Klang (hochdrehend, mit Gangwechseln) über den Buchstaben, im Ziel eine Fanfare („Ziel! Das
+  Rennauto ist über das große T gefahren.“ – ohne erneuten Aussprache-Hinweis). Stufe 1 mit ganzer Vorlage, 2 Stücke,
+  gerade Buchstaben; Stufe 2 Vorlage gestrichelt, 3 Stücke, auch Bögen; Stufe 3 ohne Vorlage und ohne Blinken, das Kind
+  sucht selbst, welches Stück noch fehlt (Reihenfolge frei), 5 Stücke inkl. spiegelverkehrtem, auch kleine Buchstaben.
 - **Silben-Puzzle**: Zuerst Auswahl „Silben“ (To-ma-te) oder „Zusammengesetzte Wörter“ (Schnee-mann, eigenes
   Wörter-Puzzle mit eigenen Stufen; 20 Wörter, Steine wie geschrieben: Sonnen-blume, Erd-nuss).
 - **Versteckte Wörter** (ABC-Abenteuer, neu): „Was hörst du in Handschuh?“ – die zwei Wörter (Hand, Schuh) als Bilder
-  finden (Stufe 1: 3 Bilder, Stufe 2: 4 Bilder mit einem fast passenden, Stufe 3: geschriebene Wörter).
+  finden (Stufe 1: 3 Bilder, Stufe 2: 4 Bilder mit einem fast passenden, Stufe 3: geschriebene Wörter). Klare
+  Auflösung am Ende: Teile im Wort farbig, Fugen-n orange („Tanne und Baum zusammen ergibt Tannenbaum. Dazwischen kommt
+  noch ein N.“), weggefallenes e durchgestrichen (Erd(e)nuss). Felder auch im Dunkelmodus gut lesbar.
 - **Ja oder Nein?** steht jetzt als erstes Spiel im Lese-Profi (nicht mehr im ABC-Abenteuer).
 - 173 neue Sprachaufnahmen, neue Symbole (u. a. 🏎️ 🧤 🦭 🛞).
 - Buchstaben-Geschichten (Entdeckungsreise „Buchstaben ausmalen“ und ABC-Abenteuer „Buchstaben entdecken“): Alle 59

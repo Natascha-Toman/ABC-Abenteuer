@@ -1992,7 +1992,7 @@ function taskPuzzle(t, used) {
           els.forEach(e => { if (!e.classList.contains("placed")) e.classList.add("done"); });
           $("#pzslots").classList.add("complete");
           await sleep(300);
-          if (kompo) await say(rKompoErgibt(w.k)); else await saySyllables(w);
+          if (kompo) await say(rKompoErgibt(w.k), "talk", 1, { noName: true }); else await saySyllables(w);
           if (t !== G.token) return;
           await say(`${pick(PRAISE)} Das ist ${art(w)}!`);
           if (t === G.token) resolve(true);

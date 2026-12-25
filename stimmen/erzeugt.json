@@ -40939,16 +40939,6 @@
 "text_orig": "Bau eine Rennbahn für das große",
 "modell": "eleven_v4"
 },
-"satz/c10f6265a2": {
-"text": "Brumm!",
-"text_orig": "Brumm!",
-"modell": "eleven_v4"
-},
-"satz/65e67adf25": {
-"text": "Das Auto ist über das große",
-"text_orig": "Das Auto ist über das große",
-"modell": "eleven_v4"
-},
 "satz/68f1d56833": {
 "text": "gefahren.",
 "text_orig": "gefahren.",
@@ -40957,11 +40947,6 @@
 "satz/219bea2c6e": {
 "text": "Bau eine Rennbahn für das kleine",
 "text_orig": "Bau eine Rennbahn für das kleine",
-"modell": "eleven_v4"
-},
-"satz/274bb301ef": {
-"text": "Das Auto ist über das kleine",
-"text_orig": "Das Auto ist über das kleine",
 "modell": "eleven_v4"
 },
 "satz/c29129f327": {
@@ -41572,6 +41557,36 @@
 "satz/5adb1bf622": {
 "text": "Möchtest du ein Wort aus Silben legen oder aus zwei Wörtern?",
 "text_orig": "Möchtest du ein Wort aus Silben legen oder aus zwei Wörtern?",
+"modell": "eleven_v4"
+},
+"satz/41c7f22284": {
+"text": "Welches Stück fehlt noch?",
+"text_orig": "Welches Stück fehlt noch?",
+"modell": "eleven_v4"
+},
+"satz/e379d2db26": {
+"text": "Ziel!",
+"text_orig": "Ziel!",
+"modell": "eleven_v4"
+},
+"satz/638ed0512b": {
+"text": "Das Rennauto ist über das große",
+"text_orig": "Das Rennauto ist über das große",
+"modell": "eleven_v4"
+},
+"satz/92bf38320c": {
+"text": "Das Rennauto ist über das kleine",
+"text_orig": "Das Rennauto ist über das kleine",
+"modell": "eleven_v4"
+},
+"satz/dacb96ce4d": {
+"text": "Dazwischen kommt noch ein",
+"text_orig": "Dazwischen kommt noch ein",
+"modell": "eleven_v4"
+},
+"satz/5b0045bb41": {
+"text": "am Ende von Erde fällt weg.",
+"text_orig": "am Ende von Erde fällt weg.",
 "modell": "eleven_v4"
 }
 }
