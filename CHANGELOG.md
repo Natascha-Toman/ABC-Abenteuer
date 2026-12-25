@@ -8,7 +8,7 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 **Neu**
 - Buchstaben-Geschichten (Entdeckungsreise „Buchstaben ausmalen“ und ABC-Abenteuer „Buchstaben entdecken“): Alle 59
   Buchstaben haben neue Geschichten (vom Affen im Spagat beim A bis zum Künstler mit Pfeifenputzer beim ß) und zu jeder
-  Geschichte ein eigenes Bild in hoher Auflösung (web\buchstaben-bilder, im Dunkelmodus auf heller Karte). Der beschriebene
+  Geschichte ein eigenes Bild (web\buchstaben-bilder, leicht nachgeschärft, auf einer hellen Karte). Der beschriebene
   Teil des Buchstabens leuchtet weiter orange; neue Leucht-Teile: Bögen beim S, Mittelwand beim m, Beine beim n, die drei
   Striche beim z. 150 neue Sprachaufnahmen.
 - ß: Emil sagt immer den Namen „scharfes S“ – nie den s-Laut (auch nicht in den Laut-Spielen) und nie „große“ oder
