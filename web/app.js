@@ -237,7 +237,7 @@ function sanitizeSettings(o) {
   const oneOf = (k, list) => { if (!list.includes(o[k])) o[k] = DEFAULTS[k]; };
   num("dwellMs", 400, 4000, true); num("dwellBigMs", 400, 4000, true);
   num("rate", 0.5, 1.3); num("volume", 10, 100, true); num("unlockRounds", 1, 5, true);
-  oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]); oneOf("balloonMove", ["steigen", "kreis"]); oneOf("balloonGoal", [0, 10, 15, 20, 30]); oneOf("malArt", ["pinsel", "buntstift", "acryl", "sticker", "alle"]); oneOf("malSeite", ["links", "rechts"]);
+  oneOf("round", [3, 4, 5, 6, 8, 10]); oneOf("diktatMax", [0, 8, 15, 25, 40]); oneOf("balloonSpeed", [0.4, 0.65, 1, 1.4]); oneOf("balloonMove", ["steigen", "kreis"]); oneOf("balloonGoal", [0, 8, 10, 15]); oneOf("malArt", ["pinsel", "buntstift", "acryl", "sticker", "alle"]); oneOf("malSeite", ["links", "rechts"]);
   oneOf("letterCase", ["upper", "mixed", "lower"]); oneOf("eyeClickLock", ["td", "eyes", "always", false]);
   oneOf("talkKb", ["abc", "qwertz"]); oneOf("kbSpeak", ["both", "letters", "words", "sentence", "none"]); oneOf("letterVoice", ["laut", "name"]); oneOf("lookColor", ["blau", "tuerkis", "gruen", "orange", "lila", "rosa"]); oneOf("mode", ["abc", "profi", "reise"]); num("lautStufe", 1, 5, true); oneOf("lautLaenge", ["auto", "3", "4", "5", "6", "7"]);
   ["dwell", "dot", "hideCursor", "mouseGuard", "hoverSay", "sfx", "muted", "sylColor", "sylHelp", "dark", "allLevels", "manualNext", "autoFull", "speechPause", "lens", "talkKbOpen", "confirm", "knopfUnten", "modeBtn", "malFarben"]
@@ -1166,6 +1166,20 @@ const G = { token: 0, game: null, level: 1, cfg: {}, repeat: null, errors: 0, la
 function setProgress(n, total) {
   // wie auf der Startseite: Sterne in einer hellen Pille (Stufe gelb, Fortschritt weiß), nur größer
   let h = LV[G.game] ? `<span class="pill lvl">${stars(G.level)}</span>` : "";
+  // mehr als 5 Aufgaben: statt einer langen Sternreihe ein Stern, ein Balken und „3 / 10“ – passt auf jeden Bildschirm
+  if (total > 5) {
+    const alt = $("#progress .pill.lang"), breite = `${Math.round(n / total * 100)}%`;
+    if (alt && +alt.dataset.total === total) {          // gleiche Runde: nur weiterschieben (Balken wächst sichtbar)
+      alt.querySelector(".pbar i").style.width = breite;
+      alt.querySelector(".pzahl").textContent = `${n} / ${total}`;
+      const st = alt.querySelector(".star");
+      if (n > 0) { st.classList.remove("got"); void st.offsetWidth; st.classList.add("got"); }
+      return;
+    }
+    $("#progress").innerHTML = h + `<span class="pill lang" data-total="${total}"><span class="star${n > 0 ? " got" : ""}">⭐</span>` +
+      `<span class="pbar"><i style="width:${breite}"></i></span><span class="pzahl">${n} / ${total}</span></span>`;
+    return;
+  }
   let p = "";
   for (let i = 0; i < total; i++) p += `<span class="star${i < n ? " got" : ""}">⭐</span>`;
   $("#progress").innerHTML = h + (total ? `<span class="pill">${p}</span>` : "");

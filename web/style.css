@@ -127,6 +127,13 @@ img.emo { width: 1.1em; height: 1.1em; vertical-align: -0.18em; display: inline-
 /* leichter Schlagschatten, damit sich die Sterne vom Hintergrund abheben */
 img.emo[src$="/2b50.svg"] { filter: drop-shadow(0 .05em .045em rgba(0,0,0,.35)); }   /* alle Sterne ⭐ im Programm */
 .progress .star:not(.got) img.emo { filter: grayscale(1); opacity: .3; }
+/* mehr als 5 Aufgaben: Stern + Balken + „3 / 10“ (schrumpft mit, ragt nie aus dem Bildschirm) */
+.progress { min-width: 0; }
+.progress .pill.lang { flex: 0 1 calc(44 * var(--w)); min-width: 0; gap: calc(1.2 * var(--w)); }
+.progress .pbar { flex: 1 1 auto; min-width: calc(5 * var(--w)); height: calc(2.8 * var(--u)); background: rgba(0,0,0,.1); border-radius: 99px; overflow: hidden; }
+.progress .pbar i { display: block; height: 100%; background: linear-gradient(90deg, #ffd43b, #ffb703); border-radius: 99px; transition: width .6s ease-out; }
+.progress .pzahl { font-weight: 700; font-size: calc(4.2 * var(--u)); white-space: nowrap; }
+body.dark .progress .pbar { background: rgba(255,255,255,.22); }
 
 /* ---------- Menü ---------- */
 #menu .grid {

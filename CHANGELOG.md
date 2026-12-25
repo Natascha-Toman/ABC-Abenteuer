@@ -7,7 +7,10 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 
 **Neu**
 - Ballon-Jagd (Entdeckungsreise): eigene Einstellung **„Ballone pro Runde“** – wie „Aufgaben pro Runde“ (wie bisher)
-  oder 10, 15, 20 bzw. 30 Ballone bis zum Sticker, damit eine Runde länger dauern kann.
+  oder 8, 10 bzw. 15 Ballone bis zum Sticker, damit eine Runde länger dauern kann.
+- Fortschritt oben: Bei mehr als 5 Aufgaben (oder Ballonen) erscheint statt einer langen Sternreihe ein Stern mit
+  Fortschrittsbalken und Zahl („3 / 10“). Die Anzeige passt sich jeder Bildschirmgröße an und ragt nicht mehr aus dem
+  Bild – in allen Spielen.
 - Sticker-Album: Emil sagt jetzt bis **500 Sticker** mit eigener Tondatei an, wie viele schon gesammelt sind (bisher
   bis 100) – in Entdeckungsreise und ABC-Abenteuer.
 
