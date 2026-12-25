@@ -25,6 +25,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Im Kreis sind am Anfang 2, 3 oder 4 der 6 Ballone gesuchte; nach dem Platzen kommt mal ein gesuchter nach, mal nicht,
   und alle 5–9 Sekunden verschwinden 2 oder 3 Ballone gleichzeitig und kommen mit neuen Buchstaben wieder.
 - Fortschrittsbalken: Zu Beginn einer neuen Runde ist der Stern wieder grau (blieb gelb).
+- Stufen-Anzeige: Nach „Nächste Stufe“ blieb oben bei mehr als 5 Aufgaben immer die alte Stufe stehen (z. B. ein
+  Stern) – jetzt zeigt die gelbe Pille die richtige Stufe.
 
 
 ## 5.1 – 07.12.2026

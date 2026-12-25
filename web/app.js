@@ -1170,6 +1170,9 @@ function setProgress(n, total) {
   if (total > 5) {
     const alt = $("#progress .pill.lang"), breite = `${Math.round(n / total * 100)}%`;
     if (alt && +alt.dataset.total === total) {          // gleiche Runde: nur weiterschieben (Balken wächst sichtbar)
+      const lv = $("#progress .pill.lvl");               // Stufe trotzdem neu zeigen („Nächste Stufe“ startet mit gleicher Länge)
+      if (lv) lv.remove();
+      if (h) alt.insertAdjacentHTML("beforebegin", h);
       alt.querySelector(".pbar i").style.width = breite;
       alt.querySelector(".pzahl").textContent = `${n} / ${total}`;
       const st = alt.querySelector(".star");
