@@ -40,3 +40,5 @@ stimmen/silben-auswahl.html
 
 .env
 .env.*
+# Originalgrafiken der Buchstaben-Geschichten (groß; im Programm stehen verkleinerte .webp-Dateien)
+grafiken-original/

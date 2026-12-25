@@ -6,7 +6,7 @@
 //
 //  SO ÄNDERN SIE TEXTE UND BILDER (nur im ersten Teil, BUCHSTABEN_GESCHICHTEN):
 //
-//    A: { bild: "gross-A.png", text: [
+//    A: { bild: "gross-A.webp", text: [
 //      ["Ein Affe versucht, einen Spagat zu machen.", "1"],
 //      ["Damit seine Knie nicht einknicken, klemmt er sich einen Stock zwischen die Knie.", "2"],
 //    ] },
@@ -34,275 +34,275 @@
 
 const BUCHSTABEN_GESCHICHTEN = {
   // ---------------- große Buchstaben ----------------
-  A: { bild: "gross-A.png", text: [   // leuchten kann: Striche 1–2
+  A: { bild: "gross-A.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein Affe versucht, einen Spagat zu machen.", "1"],
     ["Damit seine Knie nicht einknicken, klemmt er sich einen Stock zwischen die Knie.", "2"],
   ] },
-  B: { bild: "gross-B.png", text: [   // leuchten kann: Striche 1–3
+  B: { bild: "gross-B.webp", text: [   // leuchten kann: Striche 1–3
     ["Ein Bär hat zwei riesige Honigtöpfe gefunden.", "2 3"],
     ["Er stapelt sie übereinander und bindet sie rechts an einen langen Stock.", "1"],
   ] },
-  C: { bild: "gross-C.png", text: [   // leuchten kann: Strich 1, gestrichelt: biss
+  C: { bild: "gross-C.webp", text: [   // leuchten kann: Strich 1, gestrichelt: biss
     ["Ein Clown hat einen riesigen runden Keks gebacken.", "alles"],
     ["Weil er so hungrig ist, beißt er auf der rechten Seite ein großes Stück heraus.", "biss"],
   ] },
-  D: { bild: "gross-D.png", text: [   // leuchten kann: Striche 1–2
+  D: { bild: "gross-D.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein Delfin springt in einem großen Bogen aus dem Wasser und taucht wieder ein.", "2"],
     ["Links neben ihm ragt ein gerader Holzpfahl aus dem Wasser.", "1"],
   ] },
-  E: { bild: "gross-E.png", text: [   // leuchten kann: Striche 1–4
+  E: { bild: "gross-E.webp", text: [   // leuchten kann: Striche 1–4
     ["Ein Eichhörnchen baut ein Klettergerüst", "alles"],
     ["aus einem Baumstamm", "1"],
     ["und drei Ästen.", "2 3 4"],
     ["Alle drei Äste zeigen nach rechts.", "2 3 4"],
   ] },
-  F: { bild: "gross-F.png", text: [   // leuchten kann: Striche 1–3
+  F: { bild: "gross-F.webp", text: [   // leuchten kann: Striche 1–3
     ["Ein Fuchs möchte seinen Freunden den Weg zeigen.", "alles"],
     ["Er befestigt zwei Schilder", "2 3"],
     ["an einem hohen Pfosten,", "1"],
     ["die beide nach rechts zeigen.", "2 3"],
   ] },
-  G: { bild: "gross-G.png", text: [   // leuchten kann: Striche 1–2, gestrichelt: offen
+  G: { bild: "gross-G.webp", text: [   // leuchten kann: Striche 1–2, gestrichelt: offen
     ["Eine Gans möchte einen Teich umrunden.", "1"],
     ["Kurz bevor sie wieder am Anfang ankommt,", "offen"],
     ["biegt sie nach innen ab, um ein Stück Brot zu holen.", "2"],
   ] },
-  H: { bild: "gross-H.png", text: [   // leuchten kann: Striche 1–3
+  H: { bild: "gross-H.webp", text: [   // leuchten kann: Striche 1–3
     ["Ein Hase hoppelt fröhlich über eine kleine Holzbrücke.", "alles"],
     ["Zwei hohe Holzpfosten", "1 2"],
     ["sind in der Mitte durch ein Brett verbunden.", "3"],
   ] },
-  I: { bild: "gross-I.png", text: [   // leuchten kann: Strich 1
+  I: { bild: "gross-I.webp", text: [   // leuchten kann: Strich 1
     ["Ein Igel möchte zaubern lernen.", "alles"],
     ["Stolz hält er seinen langen Zauberstab ganz gerade in die Luft.", "1"],
   ] },
-  J: { bild: "gross-J.png", text: [   // leuchten kann: Strich 1, Teile: oben, unten
+  J: { bild: "gross-J.webp", text: [   // leuchten kann: Strich 1, Teile: oben, unten
     ["Ein Jaguar angelt mit einem riesigen Angelhaken.", "alles"],
     ["Der Haken hängt gerade nach unten", "oben"],
     ["und biegt sich am Ende nach links.", "unten"],
   ] },
-  K: { bild: "gross-K.png", text: [   // leuchten kann: Striche 1–3
+  K: { bild: "gross-K.webp", text: [   // leuchten kann: Striche 1–3
     ["Ein Känguru übt einen lustigen Tanz.", "alles"],
     ["Es macht seinen Rücken ganz gerade", "1"],
     ["und streckt einen Arm nach rechts oben", "2"],
     ["und ein Bein nach rechts unten.", "3"],
   ] },
-  L: { bild: "gross-L.png", text: [   // leuchten kann: Strich 1, Teile: schaft, spitze
+  L: { bild: "gross-L.webp", text: [   // leuchten kann: Strich 1, Teile: schaft, spitze
     ["Ein Lama zieht einen riesigen Gummistiefel an.", "alles"],
     ["Der Stiefel reicht weit nach oben", "schaft"],
     ["und seine Spitze zeigt nach rechts.", "spitze"],
   ] },
-  M: { bild: "gross-M.png", text: [   // leuchten kann: Strich 1, Teile: gipfel, tal
+  M: { bild: "gross-M.webp", text: [   // leuchten kann: Strich 1, Teile: gipfel, tal
     ["Zwei Mäuse bauen aus Papier zwei spitze Berge.", "gipfel"],
     ["Zwischen den Bergen entsteht ein tiefes Tal, in dem sie ihren Käse verstecken.", "tal"],
   ] },
-  N: { bild: "gross-N.png", text: [   // leuchten kann: Strich 1, Teile: tuerme, rutsche
+  N: { bild: "gross-N.webp", text: [   // leuchten kann: Strich 1, Teile: tuerme, rutsche
     ["Ein Nashorn baut eine Rutsche zwischen zwei hohen Türmen.", "tuerme"],
     ["Vom linken Turm rutscht es bis zum Fuß des rechten Turms hinunter.", "rutsche"],
   ] },
-  O: { bild: "gross-O.png", text: [   // leuchten kann: Strich 1, gestrichelt: loch
+  O: { bild: "gross-O.webp", text: [   // leuchten kann: Strich 1, gestrichelt: loch
     ["Ein Otter hat einen riesigen Schwimmreifen gefunden.", "alles"],
     ["Er steckt seinen Kopf durch das runde Loch in der Mitte.", "loch"],
   ] },
-  P: { bild: "gross-P.png", text: [   // leuchten kann: Striche 1–2
+  P: { bild: "gross-P.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein Pinguin veranstaltet ein Fest und bastelt eine runde Fahne.", "2"],
     ["Er befestigt sie ganz oben rechts an einer langen Stange.", "1"],
   ] },
-  Q: { bild: "gross-Q.png", text: [   // leuchten kann: Striche 1–2
+  Q: { bild: "gross-Q.webp", text: [   // leuchten kann: Striche 1–2
     ["Eine Qualle pustet eine riesige Seifenblase.", "1"],
     ["Unten rechts schaut ein kurzer Fangarm aus der Blase heraus.", "2"],
   ] },
-  R: { bild: "gross-R.png", text: [   // leuchten kann: Striche 1–3
+  R: { bild: "gross-R.webp", text: [   // leuchten kann: Striche 1–3
     ["Ein Roboter hat einen langen geraden Rücken", "1"],
     ["und einen runden Bauch ganz oben.", "2"],
     ["Jetzt streckt er ein Bein schräg nach rechts unten aus, um loszumarschieren.", "3"],
   ] },
-  S: { bild: "gross-S.png", text: [   // leuchten kann: Strich 1, Teile: kopf, schwanz, obenbogen, untenbogen
+  S: { bild: "gross-S.webp", text: [   // leuchten kann: Strich 1, Teile: kopf, schwanz, obenbogen, untenbogen
     ["Eine Schlange tanzt zu ihrer Lieblingsmusik.", "alles"],
     ["Dabei biegt sie ihren Körper oben nach links", "obenbogen"],
     ["und unten nach rechts.", "untenbogen"],
   ] },
-  T: { bild: "gross-T.png", text: [   // leuchten kann: Striche 1–2
+  T: { bild: "gross-T.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein Tiger balanciert ein langes Brett auf seinem Kopf.", "1"],
     ["Dabei macht er sich ganz groß und gerade, damit das Brett nicht herunterfällt.", "2"],
   ] },
-  U: { bild: "gross-U.png", text: [   // leuchten kann: Strich 1, Teile: unten, gestrichelt: offen
+  U: { bild: "gross-U.webp", text: [   // leuchten kann: Strich 1, Teile: unten, gestrichelt: offen
     ["Ein Uhu baut sich eine gemütliche Schaukel.", "alles"],
     ["Dafür biegt er ein langes Stück Holz unten rund", "unten"],
     ["und lässt es oben offen.", "offen"],
   ] },
-  V: { bild: "gross-V.png", text: [   // leuchten kann: Strich 1, Teile: spitze, gestrichelt: oben
+  V: { bild: "gross-V.webp", text: [   // leuchten kann: Strich 1, Teile: spitze, gestrichelt: oben
     ["Ein Vogelbaby öffnet seinen Schnabel ganz weit und schaut nach oben.", "alles"],
     ["Es wartet darauf, gefüttert zu werden.", "oben"],
   ] },
-  W: { bild: "gross-W.png", text: [   // leuchten kann: Strich 1, Teile: tief, hoch
+  W: { bild: "gross-W.webp", text: [   // leuchten kann: Strich 1, Teile: tief, hoch
     ["Ein Wolf faltet einen langen Papierstreifen.", "alles"],
     ["Er faltet ihn so, dass zwei spitze Täler nebeneinander entstehen.", "tief"],
   ] },
-  X: { bild: "gross-X.png", text: [   // leuchten kann: Striche 1–2, Teile: mitte
+  X: { bild: "gross-X.webp", text: [   // leuchten kann: Striche 1–2, Teile: mitte
     ["Ein Pirat hat zwei Schwerter gefunden.", "1 2"],
     ["Er hält sie so vor sich, dass sie sich genau in der Mitte kreuzen.", "mitte"],
   ] },
-  Y: { bild: "gross-Y.png", text: [   // leuchten kann: Striche 1–2, Teile: stamm, aeste
+  Y: { bild: "gross-Y.webp", text: [   // leuchten kann: Striche 1–2, Teile: stamm, aeste
     ["Ein Yeti findet einen besonderen Baum.", "alles"],
     ["Sein Stamm", "stamm"],
     ["teilt sich oben in zwei große Äste, auf die sich der Yeti setzen kann.", "aeste"],
   ] },
-  Z: { bild: "gross-Z.png", text: [   // leuchten kann: Strich 1, Teile: o, schraeg, u
+  Z: { bild: "gross-Z.webp", text: [   // leuchten kann: Strich 1, Teile: o, schraeg, u
     ["Ein Zebra rast mit seinem Roller über eine Straße.", "alles"],
     ["Es fährt erst nach rechts,", "o"],
     ["dann schräg nach links unten", "schraeg"],
     ["und wieder nach rechts.", "u"],
   ] },
-  "Ä": { bild: "gross-AE.png", text: [   // leuchten kann: Striche 1–4
+  "Ä": { bild: "gross-AE.webp", text: [   // leuchten kann: Striche 1–4
     ["Ein Äffchen baut aus zwei Stangen", "1"],
     ["und einem kleinen Brett ein spitzes Zelt.", "2"],
     ["Über dem Zelt schweben zwei kleine Luftballons.", "3 4"],
   ] },
-  "Ö": { bild: "gross-OE.png", text: [   // leuchten kann: Striche 1–3
+  "Ö": { bild: "gross-OE.webp", text: [   // leuchten kann: Striche 1–3
     ["Ein Ölkäfer rollt in unserer Fantasie einen großen runden Reifen vor sich her.", "1"],
     ["Über dem Reifen schweben zwei kleine Seifenblasen.", "2 3"],
   ] },
-  "Ü": { bild: "gross-UE.png", text: [   // leuchten kann: Striche 1–3
+  "Ü": { bild: "gross-UE.webp", text: [   // leuchten kann: Striche 1–3
     ["Eine kleine Fee hat einen Zauberkessel gebogen, der oben offen und unten rund ist.", "1"],
     ["Über ihm schweben zwei leuchtende Zauberkugeln.", "2 3"],
   ] },
 
   // ---------------- kleine Buchstaben ----------------
-  a: { bild: "klein-a.png", text: [   // leuchten kann: Striche 1–2
+  a: { bild: "klein-a.webp", text: [   // leuchten kann: Striche 1–2
     ["Eine kleine Ameise schleppt ein riesiges Jojo auf ihrem Rücken.", "1"],
     ["Die Schnur hängt rechts ein kleines Stück herunter und biegt sich am Ende leicht nach rechts.", "2"],
   ] },
-  b: { bild: "klein-b.png", text: [   // leuchten kann: Striche 1–2
+  b: { bild: "klein-b.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein Biber hat einen langen Ast gefunden.", "1"],
     ["Unten rechts befestigt er ein rundes Holzrad, damit er den Ast leichter transportieren kann.", "2"],
   ] },
-  c: { bild: "klein-c.png", text: [   // leuchten kann: Strich 1, gestrichelt: offen
+  c: { bild: "klein-c.webp", text: [   // leuchten kann: Strich 1, gestrichelt: offen
     ["Ein Chamäleon kuschelt sich in sein rundes Bett.", "alles"],
     ["Auf der rechten Seite lässt es eine Öffnung frei, damit es hinausschauen kann.", "offen"],
   ] },
-  d: { bild: "klein-d.png", text: [   // leuchten kann: Striche 1–2
+  d: { bild: "klein-d.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein Dachs möchte Musik machen.", "alles"],
     ["Er stellt seine runde Trommel links neben einen langen Trommelstock,", "1"],
     ["der gerade nach oben ragt.", "2"],
   ] },
-  e: { bild: "klein-e.png", text: [   // leuchten kann: Strich 1, Teile: innen
+  e: { bild: "klein-e.webp", text: [   // leuchten kann: Strich 1, Teile: innen
     ["Ein Elefant rollt seinen Rüssel zu einer kleinen Schnecke zusammen.", "alles"],
     ["Die Spitze seines Rüssels liegt gerade in der Mitte,", "innen"],
     ["während die Rundung rechts offen bleibt.", "alles"],
   ] },
-  f: { bild: "klein-f.png", text: [   // leuchten kann: Striche 1–2, Teile: bogen
+  f: { bild: "klein-f.webp", text: [   // leuchten kann: Striche 1–2, Teile: bogen
     ["Ein Flamingo beugt seinen langen Hals nach rechts.", "bogen"],
     ["Weil ihm kalt ist, trägt er einen Schal, dessen Enden links und rechts abstehen.", "2"],
   ] },
-  g: { bild: "klein-g.png", text: [   // leuchten kann: Striche 1–2, Teile: schwanz, kringel
+  g: { bild: "klein-g.webp", text: [   // leuchten kann: Striche 1–2, Teile: schwanz, kringel
     ["Ein Gecko hält sich mit seinem runden Körper an einer Wand fest.", "1"],
     ["Sein langer Schwanz hängt rechts herunter", "schwanz"],
     ["und kringelt sich unten nach links.", "kringel"],
   ] },
-  h: { bild: "klein-h.png", text: [   // leuchten kann: Striche 1–2
+  h: { bild: "klein-h.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein Hund baut sich einen gemütlichen Stuhl.", "alles"],
     ["Links bekommt der Stuhl eine hohe Rückenlehne", "1"],
     ["und rechts ein rund gebogenes Bein.", "2"],
   ] },
-  i: { bild: "klein-i.png", text: [   // leuchten kann: Striche 1–2
+  i: { bild: "klein-i.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein kleines Insekt balanciert auf einem kurzen Grashalm.", "1"],
     ["Direkt über dem Halm schwebt eine runde Pollenkugel.", "2"],
   ] },
-  j: { bild: "klein-j.png", text: [   // leuchten kann: Striche 1–2
+  j: { bild: "klein-j.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein kleiner Junge hängt einen langen gebogenen Haken auf.", "1"],
     ["Genau darüber befestigt er eine kleine runde Perle.", "2"],
   ] },
-  k: { bild: "klein-k.png", text: [   // leuchten kann: Striche 1–3
+  k: { bild: "klein-k.webp", text: [   // leuchten kann: Striche 1–3
     ["Ein Koala klettert an einem geraden Baumstamm hinauf.", "1"],
     ["Rechts wachsen zwei schräge Zweige,", "2 3"],
     ["einer nach oben", "2"],
     ["und einer nach unten.", "3"],
   ] },
-  l: { bild: "klein-l.png", text: [   // leuchten kann: Strich 1, Teile: unten
+  l: { bild: "klein-l.webp", text: [   // leuchten kann: Strich 1, Teile: unten
     ["Ein Löwe saust eine steile Rutschbahn hinunter.", "alles"],
     ["Ganz unten macht die Rutsche einen kleinen Bogen nach rechts, damit er sanft landen kann.", "unten"],
   ] },
-  m: { bild: "klein-m.png", text: [   // leuchten kann: Striche 1–3, Teile: hoecker, beine, wand
+  m: { bild: "klein-m.webp", text: [   // leuchten kann: Striche 1–3, Teile: hoecker, beine, wand
     ["Ein Maulwurf baut zwei runde Tunnel direkt nebeneinander.", "hoecker"],
     ["Die beiden Tunnel teilen sich in der Mitte eine Wand.", "wand"],
   ] },
-  n: { bild: "klein-n.png", text: [   // leuchten kann: Striche 1–2, Teile: bogen, beine
+  n: { bild: "klein-n.webp", text: [   // leuchten kann: Striche 1–2, Teile: bogen, beine
     ["Ein Nilpferd baut sich aus einem gebogenen Brett ein kleines Versteck.", "alles"],
     ["Das Brett steht links und rechts auf dem Boden", "beine"],
     ["und ist oben schön rund.", "bogen"],
   ] },
-  o: { bild: "klein-o.png", text: [   // leuchten kann: Strich 1, gestrichelt: loch
+  o: { bild: "klein-o.webp", text: [   // leuchten kann: Strich 1, gestrichelt: loch
     ["Ein Oktopus hat einen leckeren Donut gefunden.", "alles"],
     ["Er steckt neugierig einen seiner Arme durch das Loch in der Mitte.", "loch"],
   ] },
-  p: { bild: "klein-p.png", text: [   // leuchten kann: Striche 1–2
+  p: { bild: "klein-p.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein Panda möchte einen Luftballon verschenken.", "2"],
     ["Er bindet die lange Schnur links an den runden Ballon und lässt sie gerade nach unten hängen.", "1"],
   ] },
-  q: { bild: "klein-q.png", text: [   // leuchten kann: Striche 1–2
+  q: { bild: "klein-q.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein Quokka findet eine runde Bratpfanne.", "alles"],
     ["Es hält sie so, dass die Pfanne oben links sitzt", "1"],
     ["und ihr langer Griff rechts nach unten zeigt.", "2"],
   ] },
-  r: { bild: "klein-r.png", text: [   // leuchten kann: Striche 1–2
+  r: { bild: "klein-r.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein Reh entdeckt eine kleine Pflanze.", "alles"],
     ["Aus ihrem kurzen geraden Stängel", "1"],
     ["wächst oben ein kleines, nach rechts gebogenes Blatt.", "2"],
   ] },
-  s: { bild: "klein-s.png", text: [   // leuchten kann: Strich 1, Teile: oben, unten
+  s: { bild: "klein-s.webp", text: [   // leuchten kann: Strich 1, Teile: oben, unten
     ["Eine Spinne hat eine lange Nudel gefunden.", "alles"],
     ["Sie legt die Nudel in zwei lustige Kurven,", "oben"],
     ["damit sie besser auf ihren Teller passt.", "unten"],
   ] },
-  t: { bild: "klein-t.png", text: [   // leuchten kann: Striche 1–2, Teile: stange, fuss
+  t: { bild: "klein-t.webp", text: [   // leuchten kann: Striche 1–2, Teile: stange, fuss
     ["Ein Taucher hat einen besonderen Anker gefunden.", "alles"],
     ["Er hat zwei kleine Arme weiter oben", "2"],
     ["und biegt sich ganz unten nach rechts.", "fuss"],
   ] },
-  u: { bild: "klein-u.png", text: [   // leuchten kann: Striche 1–2, Teile: fuss
+  u: { bild: "klein-u.webp", text: [   // leuchten kann: Striche 1–2, Teile: fuss
     ["Ein U-Boot-Kapitän biegt ein kleines Rohr zu einem runden Bogen.", "1"],
     ["Rechts lässt er ein kurzes Stück gerade nach unten stehen.", "fuss"],
   ] },
-  v: { bild: "klein-v.png", text: [   // leuchten kann: Strich 1, Teile: spitzen, unten
+  v: { bild: "klein-v.webp", text: [   // leuchten kann: Strich 1, Teile: spitzen, unten
     ["Ein Vampir hat zwei lange Pommes auf seinem Teller.", "alles"],
     ["Er legt sie so zusammen, dass sie sich unten berühren", "unten"],
     ["und oben auseinanderstehen.", "spitzen"],
   ] },
-  w: { bild: "klein-w.png", text: [   // leuchten kann: Strich 1, Teile: spitzen
+  w: { bild: "klein-w.webp", text: [   // leuchten kann: Strich 1, Teile: spitzen
     ["Eine Wachtel hat ein Ei ausgebrütet, aus dem gerade ein Küken schlüpft.", "alles"],
     ["Der gezackte Rand der leeren Eierschale hat zwei Spitzen, die nach unten zeigen.", "spitzen"],
   ] },
-  x: { bild: "klein-x.png", text: [   // leuchten kann: Striche 1–2, Teile: mitte
+  x: { bild: "klein-x.webp", text: [   // leuchten kann: Striche 1–2, Teile: mitte
     ["Ein kleiner Drache baut eine Windmühle.", "alles"],
     ["Er legt zwei Holzstäbchen übereinander,", "1 2"],
     ["sodass sie sich genau in der Mitte kreuzen.", "mitte"],
   ] },
-  y: { bild: "klein-y.png", text: [   // leuchten kann: Striche 1–2, Teile: arme, schwanz
+  y: { bild: "klein-y.webp", text: [   // leuchten kann: Striche 1–2, Teile: arme, schwanz
     ["Ein Yak lässt zwei kleine Bäche zusammenfließen.", "arme"],
     ["Gemeinsam fließen sie als ein langer Bach schräg nach links unten weiter.", "schwanz"],
   ] },
-  z: { bild: "klein-z.png", text: [   // leuchten kann: Strich 1, Teile: kurven, o, schraeg, u
+  z: { bild: "klein-z.webp", text: [   // leuchten kann: Strich 1, Teile: kurven, o, schraeg, u
     ["Eine Ziege hüpft über einen schmalen Bergweg.", "alles"],
     ["Der Weg führt erst nach rechts,", "o"],
     ["dann schräg nach links unten", "schraeg"],
     ["und wieder nach rechts.", "u"],
   ] },
-  "ä": { bild: "klein-ae.png", text: [   // leuchten kann: Striche 1–4
+  "ä": { bild: "klein-ae.webp", text: [   // leuchten kann: Striche 1–4
     ["Ein kleiner Apfel", "2"],
     ["rollt neben einen kurzen Stiel und bleibt dort liegen.", "1"],
     ["Über ihm tanzen zwei kleine Glühwürmchen.", "3 4"],
   ] },
-  "ö": { bild: "klein-oe.png", text: [   // leuchten kann: Striche 1–3
+  "ö": { bild: "klein-oe.webp", text: [   // leuchten kann: Striche 1–3
     ["Eine kleine Eule findet einen runden Knopf.", "1"],
     ["In unserer Zauberwelt lässt sie zwei kleine Perlen genau darüber schweben.", "2 3"],
   ] },
-  "ü": { bild: "klein-ue.png", text: [   // leuchten kann: Striche 1–4, Teile: fuss
+  "ü": { bild: "klein-ue.webp", text: [   // leuchten kann: Striche 1–4, Teile: fuss
     ["Ein kleiner Fisch springt in eine gebogene Badewanne", "1"],
     ["mit einem kurzen Füßchen rechts.", "fuss"],
     ["Dabei spritzen zwei runde Wassertropfen nach oben.", "3 4"],
   ] },
-  "ß": { bild: "klein-ss.png", text: [   // leuchten kann: Strich 1, Teile: hals, bauch
+  "ß": { bild: "klein-ss.webp", text: [   // leuchten kann: Strich 1, Teile: hals, bauch
     ["Ein kleiner Künstler biegt einen langen Pfeifenputzer.", "alles"],
     ["Oben macht er einen kleinen Bogen nach rechts", "hals"],
     ["und darunter einen großen runden Bauch.", "bauch"],
