@@ -146,11 +146,12 @@ function rFormSVG(f, col) {
 }
 
 // ---- Buchstaben ausmalen: Texte, Bilder und Striche stehen in buchstaben-geschichten.js (gemeinsam mit „Buchstaben entdecken“) ----
-const R_MAL_STUFE = [null, [..."AEFHIKLMNTVWXYZ"], [..."BCDGJOPQRSUÄÖÜẞ"], [..."abcdefghijklmnopqrstuvwxyzäöüß"]];
+const R_MAL_STUFE = [null, [..."AEFHIKLMNTVWXYZ"], [..."BCDGJOPQRSUÄÖÜ"], [..."abcdefghijklmnopqrstuvwxyzäöüß"]];   // ß nur klein (es gibt kein großes ß)
 const R_MAL_FARBEN = Object.entries(R_FARBE_HEX);               // Farbtöpfe (dazu „bunt“)
 const rMalKlein = k => k !== k.toUpperCase() || k === "ß";
-// so wird der Buchstabe genannt (gesprochen: großer Buchstabe -> Buchstaben-Tondatei; ß = „scharfe S“)
-const rMalName = (k, sprechen) => k === "ẞ" ? "große scharfe S" : k === "ß" ? "kleine scharfe S"
+// so wird der Buchstabe genannt (gesprochen: großer Buchstabe -> Buchstaben-Tondatei)
+// ß: immer der Buchstabenname „scharfe S“, nie der Laut und ohne „groß/klein“ (es gibt kein großes ß)
+const rMalName = (k, sprechen) => k === "ẞ" || k === "ß" ? (sprechen ? "scharfe Es" : "scharfe S")
   : `${rMalKlein(k) ? "kleine" : "große"} ${sprechen ? k.toUpperCase() : k}`;
 const rMalAuftrag = (k, sprechen) => `Hier ist das ${rMalName(k, sprechen)}.`;
 const R_MAL_STICKER = ["⭐", "❤️", "🌸", "🦋", "🍓", "🐞", "🌈", "🍎"];
@@ -328,7 +329,8 @@ const rCol = f => R_FARBE_HEX[f] || "#999";
 // Laut oder Lautzeichen (sch, au …) als Tondatei sprechen
 // (immer als Laut, auch wenn „Buchstaben sprechen als Name“ eingestellt ist – hier geht es ums Hören der Laute)
 function rLautTeil(g) {
-  const k = slugW(g === "ß" ? "s" : g);                 // ß klingt wie s
+  if (g === "ß" || g === "ẞ") return szName();          // ß: immer der Name „scharfes S“, nie der Laut
+  const k = slugW(g);
   return AU_SET.laut.has(k) ? { clip: lautPath(k), text: g } : { tts: g };
 }
 // Buchstabe so, wie er eingestellt ist (groß / klein)

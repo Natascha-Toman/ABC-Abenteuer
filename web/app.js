@@ -506,7 +506,10 @@ function wortClip(t) {
   return /^[A-Za-zÄÖÜäöüß-]+$/.test(t) && AU_SET.wort.has(slugW(t)) ? `audio/wort/${slugW(t)}.mp3` : null;
 }
 // Buchstabe: zum Lesenlernen als Laut ("l", "k"), auf Wunsch als Name ("el", "ka") – Einstellung "Buchstaben sprechen als"
+// ß wird nie als Laut gesprochen, sondern immer mit seinem Namen „scharfes S“ (Tondatei)
+const szName = () => { const c = satzClip("scharfes S") || wortClip("scharfes S"); return c ? { clip: c, text: "scharfes S" } : { tts: "scharfes S" }; };
 function letterClip(L) {
+  if (L === "ß" || L === "ẞ") return szName().clip || null;
   const k = slugW(L);
   if (S.letterVoice !== "name" && AU_SET.laut.has(k)) return lautPath(k);
   if (AU_SET.name.has(k)) return namePath(k);
@@ -518,7 +521,7 @@ function letterClip(L) {
 // Selbstlaute (Name = Laut) nie; bei „Buchstaben entdecken“ nie (opts.noName).
 const AMBIG = new Set("BPDTGKCZMNYFV");
 const AMBIG_SAY = "Manchmal wird dieser Buchstabe aber auch so ausgesprochen:";
-const LETTER_RE = /(^|[\s„"(])([A-ZÄÖÜ])(?=$|[\s.,!?:;“")])/g;
+const LETTER_RE = /(^|[\s„"(])([A-ZÄÖÜßẞ])(?=$|[\s.,!?:;“")])/g;
 function speechParts(text, noName = false) {
   const whole = satzClip(text);
   if (whole) return [{ clip: whole, text }];

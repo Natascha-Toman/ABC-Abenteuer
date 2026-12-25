@@ -37859,11 +37859,6 @@
 "text_orig": "und wieder nach rechts.",
 "modell": "eleven_v4"
 },
-"satz/e175fc1ba7": {
-"text": "Schau, so ist das große scharfe",
-"text_orig": "Schau, so ist das große scharfe",
-"modell": "eleven_v4"
-},
 "satz/a3eb0dc00c": {
 "text": "Schau, so ist das kleine",
 "text_orig": "Schau, so ist das kleine",
@@ -37872,11 +37867,6 @@
 "satz/6036bb9abe": {
 "text": "Sein langer Schwanz hängt rechts herunter",
 "text_orig": "Sein langer Schwanz hängt rechts herunter",
-"modell": "eleven_v4"
-},
-"satz/d75d3fec4f": {
-"text": "Schau, so ist das kleine scharfe",
-"text_orig": "Schau, so ist das kleine scharfe",
 "modell": "eleven_v4"
 },
 "satz/5322311245": {
@@ -37904,19 +37894,9 @@
 "text_orig": "Hier ist das große",
 "modell": "eleven_v4"
 },
-"satz/3487c2b115": {
-"text": "Hier ist das große scharfe",
-"text_orig": "Hier ist das große scharfe",
-"modell": "eleven_v4"
-},
 "satz/7d56a18685": {
 "text": "Hier ist das kleine",
 "text_orig": "Hier ist das kleine",
-"modell": "eleven_v4"
-},
-"satz/9a7ded524d": {
-"text": "Hier ist das kleine scharfe",
-"text_orig": "Hier ist das kleine scharfe",
 "modell": "eleven_v4"
 },
 "satz/fcfff307ad": {
@@ -40339,16 +40319,6 @@
 "text_orig": "Über ihm schweben zwei leuchtende Zauberkugeln.",
 "modell": "eleven_v4"
 },
-"satz/bd9812d293": {
-"text": "Ein Zauberer biegt einen langen Draht.",
-"text_orig": "Ein Zauberer biegt einen langen Draht.",
-"modell": "eleven_v4"
-},
-"satz/1a342189f6": {
-"text": "Oben formt er eine kleine Haube mit einem Knick",
-"text_orig": "Oben formt er eine kleine Haube mit einem Knick",
-"modell": "eleven_v4"
-},
 "satz/59eab9faac": {
 "text": "und darunter einen großen runden Bauch.",
 "text_orig": "und darunter einen großen runden Bauch.",
@@ -40722,6 +40692,16 @@
 "satz/4841291d00": {
 "text": "Oben macht er einen kleinen Bogen nach rechts",
 "text_orig": "Oben macht er einen kleinen Bogen nach rechts",
+"modell": "eleven_v4"
+},
+"satz/1ff938dda7": {
+"text": "Hier ist das scharfe Es.",
+"text_orig": "Hier ist das scharfe Es.",
+"modell": "eleven_v4"
+},
+"satz/1db26c2975": {
+"text": "Schau, so ist das scharfe Es aufgebaut.",
+"text_orig": "Schau, so ist das scharfe Es aufgebaut.",
 "modell": "eleven_v4"
 }
 }

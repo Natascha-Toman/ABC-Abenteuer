@@ -6,11 +6,13 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 5.2 – 25.12.2026
 
 **Neu**
-- Buchstaben-Geschichten (Entdeckungsreise „Buchstaben ausmalen“ und ABC-Abenteuer „Buchstaben entdecken“): Alle 60
+- Buchstaben-Geschichten (Entdeckungsreise „Buchstaben ausmalen“ und ABC-Abenteuer „Buchstaben entdecken“): Alle 59
   Buchstaben haben neue Geschichten (vom Affen im Spagat beim A bis zum Künstler mit Pfeifenputzer beim ß) und zu jeder
-  Geschichte ein eigenes, neu gezeichnetes Bild im Stil des Programms. Der beschriebene Teil des Buchstabens leuchtet
-  weiter orange; neue Leucht-Teile: Bögen beim S, Mittelwand beim m, Beine beim n, die drei Striche beim z.
-  150 neue Sprachaufnahmen.
+  Geschichte ein eigenes Bild (Bilddateien in web\buchstaben-bilder, im Dunkelmodus auf heller Karte). Der beschriebene
+  Teil des Buchstabens leuchtet weiter orange; neue Leucht-Teile: Bögen beim S, Mittelwand beim m, Beine beim n, die drei
+  Striche beim z. 150 neue Sprachaufnahmen.
+- ß: Emil sagt immer den Namen „scharfes S“ – nie den s-Laut (auch nicht in den Laut-Spielen) und nie „große“ oder
+  „kleine“. Das große ẞ gibt es nicht mehr (Buchstaben ausmalen Stufe 2 ohne ẞ).
 - Ballon-Jagd (Entdeckungsreise): eigene Einstellung **„Ballone pro Runde“** – wie „Aufgaben pro Runde“ (wie bisher)
   oder 8, 10 bzw. 15 Ballone bis zum Sticker, damit eine Runde länger dauern kann.
 - Fortschritt oben: Bei mehr als 5 Aufgaben (oder Ballonen) erscheint statt einer langen Sternreihe ein Stern mit

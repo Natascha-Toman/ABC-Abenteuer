@@ -1,2 +1,3 @@
-Eigene Bilder für die Buchstaben-Geschichten hier ablegen (z. B. zelt.png)
-und in buchstaben-geschichten.js bei bild: "zelt.png" eintragen.
+Bilder für die Buchstaben-Geschichten (gross-A.png … gross-UE.png, klein-a.png … klein-ss.png).
+Ein Bild austauschen: neue Datei mit demselben Namen hier ablegen.
+Ein anderes Bild verwenden: Datei hier ablegen und in buchstaben-geschichten.js bei bild: "name.png" eintragen.

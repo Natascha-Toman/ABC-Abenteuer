@@ -275,6 +275,9 @@ body.dark #malView { background: #1e2d52; }
 .gaze.malwechsel.oben b { font-size: calc(8 * var(--u)); }
 .rmalrechts:has(.malwechsel) .rmfertig { display: none; }
 .rmebild img.rmdatei { width: 100%; height: 100%; object-fit: contain; }
+/* Dunkelmodus: Bilddateien auf heller Karte (innen liegende weiße Flächen wirken sonst hart) */
+body.dark .rmebild img.rmdatei { background: #fdf6e3; border-radius: calc(3 * var(--u)); padding: calc(1 * var(--u)); box-sizing: border-box; }
+body.dark .rmebild:has(img.rmdatei) { filter: none; }
 
 /* Belohnung */
 #reward { position: absolute; inset: 0; background: rgba(43,45,66,.78); display: none; align-items: center; justify-content: center; flex-direction: column; z-index: 300; color: #fff; gap: calc(3 * var(--u)); }
