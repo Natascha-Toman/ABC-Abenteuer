@@ -20,10 +20,11 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Buchstaben ausmalen: Eine Runde hatte immer 3 Buchstaben, egal was eingestellt war. Jetzt gilt die Einstellung
   „Aufgaben pro Runde“.
 - Ballon-Jagd: Es kamen viel zu oft Ballone mit dem gesuchten Buchstaben (etwa 2 von 3, manchmal 6 und mehr
-  hintereinander). Jetzt entscheidet der Zufall – etwa 2 von 5 sind gesuchte, mal kommen bis zu 4 gesuchte
-  hintereinander (dann auch mehrere gleichzeitig zu sehen), mal bis zu 5 andere; vorhersehbar ist es nicht mehr. Die
-  anderen Buchstaben kommen abwechselnd dran. Im Kreis sind am Anfang 2, 3 oder 4 der 6 Ballone gesuchte; nach dem
-  Platzen kommt nur manchmal ein gesuchter nach, und wenn keiner mehr da ist, erst nach ein paar Sekunden.
+  hintereinander, aber immer im gleichen Muster). Jetzt entscheidet der Zufall – etwa 3 von 5 sind gesuchte, mal
+  kommen bis zu 4 gesuchte hintereinander, aber nie mehr als 2 andere. Die anderen Buchstaben kommen abwechselnd dran.
+  Im Kreis sind am Anfang 2, 3 oder 4 der 6 Ballone gesuchte; nach dem Platzen kommt mal ein gesuchter nach, mal nicht,
+  und alle 5–9 Sekunden verschwinden 2 oder 3 Ballone gleichzeitig und kommen mit neuen Buchstaben wieder.
+- Fortschrittsbalken: Zu Beginn einer neuen Runde ist der Stern wieder grau (blieb gelb).
 
 
 ## 5.1 – 07.12.2026
