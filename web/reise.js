@@ -126,7 +126,7 @@ const R_MSG = {
     ansage: "Ich sage dir die Buchstaben nacheinander.", hoer: "Hör noch einmal:", brauchen: "Wir brauchen jetzt" },
   jn: { frage: "Stimmt das?", lies: "Lies den Satz. Stimmt das?", nochmal: "Lies den Satz noch einmal genau." },
   renn: { bau: "Bau die Rennbahn!", frage: "Welches Bahnstück passt hier?", erklaer: "Schau, wo es blinkt. Dort kommt das nächste Bahnstück hin.",
-    frei: "Welches Stück fehlt noch?", stamm: "Fang mit dem geraden Strich an.", falsch: "Dieses Stück passt hier nicht.", schau: "Schau, wie die Strecke hier weitergeht.", tipp: "Schau, dieses Stück passt.",
+    frei: "Welches Stück fehlt noch?", stamm: "Fang mit dem geraden Strich an.", rund: "Fang mit der runden Bahn an.", falsch: "Dieses Stück passt hier nicht.", schau: "Schau, wie die Strecke hier weitergeht.", tipp: "Schau, dieses Stück passt.",
     los: "Achtung, fertig, los!", fertig: "Geschafft! Das Auto ist über die ganze Rennbahn gefahren." },
   kompo: { frage: "Welche zwei Wörter hörst du?", erklaer: "In diesem Wort verstecken sich zwei Wörter. Finde beide!", noch: "Ein Wort fehlt noch." },
 };
@@ -1252,6 +1252,7 @@ const R_RENN_EIGEN = {
   d: ["M74 10 L74 110", "M74 50 L48 50 Q22 50 22 80 Q22 110 48 110 L74 110"],
   q: ["M72 50 L72 148", "M72 50 L46 50 Q22 50 22 80 Q22 110 46 110 L72 110"],
 };
+const R_RENN_RUND_ZUERST = ["a"];
 function rRennTeile(k) {
   const out = [];
   const lang = s => Math.hypot(s.b[0] - s.a[0], s.b[1] - s.a[1]);
@@ -1276,13 +1277,16 @@ function rRennTeile(k) {
     gr.forEach(g => out.push({ strich, d: `M${g.segs[0].a.join(" ")} ` + g.segs.map(s => s.t === "L" ? `L${s.b.join(" ")}` : `Q${s.c.join(" ")} ${s.b.join(" ")}`).join(" "), art: rRennArt(g), pts: rRennPunkte(g.segs) }));
   });
   // kleine Buchstaben mit senkrechtem Stamm (a, d, q …): der Stamm (längster senkrechter Strich) kommt immer zuerst
-  // (große wie T und Y bleiben in Schreibreihenfolge)
-  if (out.length > 1 && out[0].art !== "senk" && k !== k.toUpperCase()) {
+  // (große wie T und Y bleiben in Schreibreihenfolge; beim kleinen a kommt zuerst die Rundung – Wunsch der Nutzerin)
+  if (out.length > 1 && out[0].art !== "senk" && k !== k.toUpperCase() && !R_RENN_RUND_ZUERST.includes(k)) {
     const lg = p => Math.hypot(p.pts[p.pts.length - 1][0] - p.pts[0][0], p.pts[p.pts.length - 1][1] - p.pts[0][1]);
     const st = out.filter(p => p.art === "senk").sort((x, y) => lg(y) - lg(x))[0];
     if (st) { out.splice(out.indexOf(st), 1); out.unshift(st); }
   }
-  out.forEach(p => { p.stamm = false; }); if (out[0].art === "senk" && out.length > 1) out[0].stamm = true;
+  // „erst“: dieses Stück muss auch in Stufe 3 zuerst gelegt werden (Stamm, beim a die Rundung)
+  out.forEach(p => { p.stamm = false; p.erst = false; });
+  if (out.length > 1 && out[0].art === "senk") out[0].stamm = out[0].erst = true;
+  if (out.length > 1 && R_RENN_RUND_ZUERST.includes(k)) out[0].erst = true;
   return out;
 }
 function rRennPunkte(segs) {
@@ -1321,43 +1325,51 @@ const R_AUTO = `<g class="rbautoform"><rect x="-10" y="-6.5" width="5" height="3
   <path d="M-12 -4.5 Q-12 -5.5 -10 -5.5 L7 -5.5 Q13 -5 13 0 Q13 5 7 5.5 L-10 5.5 Q-12 5.5 -12 4.5 Z" fill="#e53935" stroke="#8e1c1a" stroke-width=".8"/>
   <path d="M1 -4 L5 -3.5 Q6.5 0 5 3.5 L1 4 Z" fill="#bfe3ff"/><circle cx="-4" cy="0" r="2.6" fill="#fff"/>
   <rect x="-13.5" y="-5" width="2.5" height="10" rx="1" fill="#8e1c1a"/></g>`;
-// dezentes Motorgeräusch beim Fahren (erzeugt, keine Datei): leises, tiefes Summen, etwas höher bei mehr Tempo
+// Geräusche der Rennbahn: echte Aufnahmen (audio/geraeusche, mit ElevenLabs-Geräuscherzeugung gemacht) statt künstlicher Töne
+const R_GERAEUSCH = {};
+function rGeraeusch(name) {
+  const c = audio(); if (!c) return Promise.resolve(null);
+  if (!R_GERAEUSCH[name]) R_GERAEUSCH[name] = fetch(`audio/geraeusche/${name}.mp3`).then(r => r.ok ? r.arrayBuffer() : Promise.reject())
+    .then(b => new Promise((ok, no) => c.decodeAudioData(b, ok, no))).catch(() => null);
+  return R_GERAEUSCH[name];
+}
+// dezentes Motorgeräusch beim Fahren (Schleife), in Kurven etwas tiefer/langsamer
 function rMotor() {
   const nichts = { tempo() { }, aus() { } };
   if (!S.sfx || S.muted) return nichts;
   const c = audio(); if (!c) return nichts;
-  const v = vol01(), t0 = c.currentTime;
-  const o1 = c.createOscillator(), o2 = c.createOscillator(), lp = c.createBiquadFilter(), g = c.createGain();
-  o1.type = "triangle"; o2.type = "sine"; lp.type = "lowpass"; lp.frequency.value = 420;
-  o1.frequency.setValueAtTime(70, t0); o2.frequency.setValueAtTime(140, t0);
-  o1.connect(lp); o2.connect(lp); lp.connect(g); g.connect(c.destination);
-  g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.045 * v + .0002, t0 + .4);
-  [o1, o2].forEach(o => o.start(t0));
-  let an = true;
+  let an = true, src = null, g = null, rate = 1;
+  rGeraeusch("motor").then(buf => {
+    if (!buf || !an) return;
+    const t0 = c.currentTime;
+    src = c.createBufferSource(); src.buffer = buf; src.loop = true;
+    src.loopStart = .08; src.loopEnd = Math.max(.2, buf.duration - .08);   // Ränder der mp3 auslassen (sonst klickt die Schleife)
+    src.playbackRate.value = rate;
+    g = c.createGain(); g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.35 * vol01() + .0002, t0 + .4);
+    src.connect(g); g.connect(c.destination); src.start(t0, .08);
+  });
   return {
-    tempo(x) { if (!an) return; const n = c.currentTime, f = 70 + 30 * x; o1.frequency.setTargetAtTime(f, n, .25); o2.frequency.setTargetAtTime(2 * f, n, .25); },
+    tempo(x) { rate = .82 + .18 * x; if (src) src.playbackRate.setTargetAtTime(rate, c.currentTime, .2); },
     aus() {
       if (!an) return; an = false;
+      if (!src) return;
       const n = c.currentTime;
-      g.gain.cancelScheduledValues(n); g.gain.setValueAtTime(Math.max(.0002, g.gain.value), n); g.gain.exponentialRampToValueAtTime(.0001, n + .5);
-      [o1, o2].forEach(o => o.stop(n + .6));
+      g.gain.cancelScheduledValues(n); g.gain.setValueAtTime(Math.max(.0002, g.gain.value), n); g.gain.exponentialRampToValueAtTime(.0001, n + .6);
+      src.stop(n + .7);
     },
   };
 }
-// leises Quietschen der Reifen/Bremse in einer Kurve
+// leises Quietschen der Reifen in einer Kurve
 function rQuietsch(dauer = .45) {
   if (!S.sfx || S.muted) return;
   const c = audio(); if (!c) return;
-  const v = vol01(), t0 = c.currentTime;
-  const g = c.createGain(), bp = c.createBiquadFilter(), lfo = c.createOscillator(), lg = c.createGain();
-  bp.type = "bandpass"; bp.frequency.value = 2300; bp.Q.value = 6;
-  lfo.frequency.value = 28; lg.gain.value = 45;
-  [2150, 2210].forEach(f => {
-    const o = c.createOscillator(); o.type = "sawtooth"; o.frequency.setValueAtTime(f, t0); o.frequency.linearRampToValueAtTime(f - 160, t0 + dauer);
-    lfo.connect(lg); lg.connect(o.frequency); o.connect(bp); o.start(t0); o.stop(t0 + dauer + .05);
+  rGeraeusch("quietschen").then(buf => {
+    if (!buf) return;
+    const t0 = c.currentTime, d = Math.min(buf.duration, dauer + .25);
+    const src = c.createBufferSource(), g = c.createGain(); src.buffer = buf;
+    g.gain.setValueAtTime(.22 * vol01() + .0002, t0); g.gain.setValueAtTime(.22 * vol01() + .0002, t0 + d - .15); g.gain.exponentialRampToValueAtTime(.0001, t0 + d);
+    src.connect(g); g.connect(c.destination); src.start(t0); src.stop(t0 + d + .02);
   });
-  g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.03 * v + .0002, t0 + .05); g.gain.exponentialRampToValueAtTime(.0001, t0 + dauer);
-  bp.connect(g); g.connect(c.destination); lfo.start(t0); lfo.stop(t0 + dauer + .05);
 }
 const rKlack = () => { noise(0, .05, .35); tone(180, 0, .07, "square", .05, 90); };
 
@@ -1366,6 +1378,7 @@ function taskRRenn(t, used) {
     const c = G.cfg;
     const k = pickFresh(R_RENN_STUFE[G.level].map(w => ({ w })), used).w;
     const teile = rRennTeile(k);
+    rGeraeusch("motor"); rGeraeusch("quietschen");        // Geräusche schon vorladen
     // Bildausschnitt: alle Punkte des Buchstabens mit Rand
     const xs = teile.flatMap(p => p.pts.map(q => q[0])), ys = teile.flatMap(p => p.pts.map(q => q[1]));
     const R = 16, x0 = Math.min(...xs) - R, y0 = Math.min(...ys) - R, bw = Math.max(...xs) - x0 + R, bh = Math.max(...ys) - y0 + R;
@@ -1382,7 +1395,7 @@ function taskRRenn(t, used) {
     // Stufe 3 (frei): keine Vorlage, nichts blinkt – das Kind sucht selbst, welches Stück noch fehlt (Reihenfolge egal)
     let pos = 0, errs = 0, busy = false, fehlerfrei = true;
     const gelegt = new Set();
-    const offen = () => teile[0].stamm && !gelegt.has(0) ? [0] : teile.map((p, i) => i).filter(i => !gelegt.has(i));   // der Stamm kommt immer zuerst
+    const offen = () => teile[0].erst && !gelegt.has(0) ? [0] : teile.map((p, i) => i).filter(i => !gelegt.has(i));   // der Stamm kommt immer zuerst
     const zeigeNaechstes = (i = c.frei ? -1 : pos) => {
       $("#rbnext").innerHTML = i >= 0 && i < teile.length ? `<path d="${teile[i].d}" class="rbnaechstes" style="stroke-width:${W + 5}"/>` : "";
     };
@@ -1435,7 +1448,7 @@ function taskRRenn(t, used) {
           if (c.frei) zeigeNaechstes(offen().find(i => teile[i].art === ziel));   // Stufe 3: jetzt doch zeigen, wo es hinkommt
           say(R_MSG.renn.tipp);
         }
-        else say(c.frei ? `${R_MSG.renn.falsch} ${teile[0].stamm && !gelegt.has(0) ? R_MSG.renn.stamm : R_MSG.renn.frei}` : `${R_MSG.renn.falsch} ${R_MSG.renn.schau}`);
+        else say(c.frei ? `${R_MSG.renn.falsch} ${teile[0].erst && !gelegt.has(0) ? (teile[0].stamm ? R_MSG.renn.stamm : R_MSG.renn.rund) : R_MSG.renn.frei}` : `${R_MSG.renn.falsch} ${R_MSG.renn.schau}`);
       }
     }
     zeigeNaechstes(); wahl();
@@ -1468,10 +1481,42 @@ async function rRennFahren(t, teile, k) {
   if (t !== G.token) return;
   const motor = rMotor();
   const auto = $("#rbauto");
+  let ax = 0, ay = 0, aw = 0;                             // wo das Auto steht und wohin es schaut (Grad)
+  const stelle = (x, y, w) => { ax = x; ay = y; aw = w; auto.setAttribute("transform", `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${w.toFixed(1)})`); };
   const setze = (e, l) => {
     const L = e.getTotalLength(), a = e.getPointAtLength(Math.max(0, Math.min(L, l))), b = e.getPointAtLength(Math.min(L, l + 1)), a0 = l + 1 > L ? e.getPointAtLength(Math.max(0, L - 1)) : a;
-    const w = Math.atan2(b.y - a0.y, b.x - a0.x) * 180 / Math.PI;
-    auto.setAttribute("transform", `translate(${a.x.toFixed(2)} ${a.y.toFixed(2)}) rotate(${w.toFixed(1)})`);
+    stelle(a.x, a.y, Math.atan2(b.y - a0.y, b.x - a0.x) * 180 / Math.PI);
+  };
+  // eine Bewegung über die Zeit: f(0..1) setzt das Auto
+  const animiere = (dauer, f) => new Promise(done => {
+    const start = performance.now();
+    const schritt = now => {
+      if (t !== G.token) return done();
+      const x = Math.min(1, (now - start) / dauer); f(x * x * (3 - 2 * x));
+      if (x >= 1) done(); else requestAnimationFrame(schritt);
+    };
+    requestAnimationFrame(schritt);
+  });
+  const winkelDiff = (von, nach) => ((nach - von) % 360 + 540) % 360 - 180;
+  const drehe = async w => { const w0 = aw, d = winkelDiff(w0, w); if (Math.abs(d) > 3) await animiere(160 + Math.abs(d) * 3, x => stelle(ax, ay, w0 + d * x)); };
+  // zum Anfang des nächsten Strichs: erst auf der gefahrenen Strecke zurücksetzen, dann (falls nötig) gerade hinüber –
+  // rückwärts, wenn das Auto danach in die Richtung weiterfährt, in die es gerade schaut
+  const umsetzen = async (letzt, ziel) => {
+    const L = letzt.getTotalLength(), S = ziel.getPointAtLength(0), ab = l => { const p = letzt.getPointAtLength(l); return Math.hypot(p.x - S.x, p.y - S.y); };
+    let lr = L; while (lr > 0 && ab(Math.max(0, lr - 1)) < ab(lr) - .01) lr = Math.max(0, lr - 1);
+    if (L - lr > 3) { const zurueck = (L - lr) / 55 * 1000; motor.tempo(.4); await animiere(zurueck, x => setze(letzt, L - (L - lr) * x)); }
+    if (t !== G.token) return;
+    const P = { x: ax, y: ay }, dx = S.x - P.x, dy = S.y - P.y, weit = Math.hypot(dx, dy);
+    const wNeu = (() => { const b = ziel.getPointAtLength(1); return Math.atan2(b.y - S.y, b.x - S.x) * 180 / Math.PI; })();
+    if (weit > 2) {
+      const wHin = Math.atan2(dy, dx) * 180 / Math.PI;
+      const rueck = Math.abs(winkelDiff(wNeu, wHin)) > 100;   // Ziel liegt hinter der neuen Fahrtrichtung: rückwärts hinsetzen
+      await drehe(rueck ? wNeu : wHin); if (t !== G.token) return;
+      motor.tempo(.4);
+      await animiere(weit / (rueck ? 55 : 80) * 1000, x => stelle(P.x + dx * x, P.y + dy * x, aw));
+      if (t !== G.token) return;
+    }
+    await drehe(wNeu);
   };
   const tempo = 100;                                      // Einheiten pro Sekunde (in Kurven langsamer)
   const kurve = p => /^bog|kreis|welle/.test(p.art);
@@ -1480,8 +1525,9 @@ async function rRennFahren(t, teile, k) {
   try {
     for (let i = 0; i < pfade.length; i++) {
       const e = pfade[i], L = e.getTotalLength();
-      const neuStart = i === 0 || teile[i].strich !== teile[i - 1].strich;
-      if (neuStart) { auto.style.opacity = 0; await sleep(i === 0 ? 50 : 220); setze(e, 0); auto.style.opacity = 1; await sleep(i === 0 ? 250 : 150); }
+      const neuStart = i === 0 || (() => { const v = pfade[i - 1], a = v.getPointAtLength(v.getTotalLength()), b = e.getPointAtLength(0); return Math.hypot(a.x - b.x, a.y - b.y) > 2; })();
+      if (i === 0) { setze(e, 0); auto.style.opacity = 1; await sleep(250); }
+      else if (neuStart) { await umsetzen(pfade[i - 1], e); await sleep(120); }   // nicht springen: zurücksetzen und hinfahren
       if (t !== G.token) return;
       // in eine Kurve oder um eine scharfe Ecke: bremsen und leise quietschen
       let ecke = false;
