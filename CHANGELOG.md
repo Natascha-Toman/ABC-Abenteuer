@@ -10,10 +10,13 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Strich – auch in Stufe 3 („Fang mit dem geraden Strich an.“). Beim kleinen a kommt zuerst die Rundung, dann der
   Strich („Fang mit der runden Bahn an.“). Bei b, d, p und q wird nur ein Halbkreis an den Strich gelegt, kein ganzer
   Kreis.
-- Rennbahn bauen, Fahren: Das Auto springt nicht mehr an den Anfang des nächsten Strichs. Es setzt auf der Strecke
-  zurück (rückwärts) und fährt dann hinüber, z. B. beim b vom Fuß des Strichs rückwärts hoch bis zum Bauch.
-- Rennbahn bauen, Geräusche: echte Geräusch-Aufnahmen statt künstlicher Töne – ein dezentes Motorgeräusch (in Kurven
-  etwas langsamer) und ein leises Reifenquietschen in Kurven und an scharfen Ecken. Am Ende sagt Emil „Super!“ (oder
+- Rennbahn bauen, Fahren: Liegt der Anfang des nächsten Strichs auf der gerade gefahrenen Strecke (b, d, T, E …),
+  setzt das Auto rückwärts dorthin zurück, z. B. beim b vom Fuß des Strichs hoch bis zum Bauch. Wo Rückwärtsfahren
+  keinen Sinn ergibt (X, H, a …), wird es wie am Start neu aufgesetzt.
+- Rennbahn bauen: Das Auto ist jetzt ein Formel-1-Rennwagen von oben (Heck- und Frontflügel, freistehende Räder, Fahrer
+  mit gelbem Helm) – passend zum Rennwagen im Menü. Der Rennwagen im Menü steht jetzt mittig auf seiner Kachel.
+- Rennbahn bauen, Geräusche: echte Formel-1-Geräusche statt künstlicher Töne – ein leise gestellter F1-Motor (in Kurven
+  etwas langsamer) und in Kurven und an scharfen Ecken Bremsen, Runterschalten und kurzes Reifenquietschen. Am Ende sagt Emil „Super!“ (oder
   „Toll gemacht!“, „Klasse!“, „Prima!“) statt „Ziel!“ – ohne Fanfare.
 
 ## 5.2 – 25.12.2026

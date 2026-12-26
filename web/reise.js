@@ -63,6 +63,8 @@ const R_ICON_PAARE = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><pat
   <rect x="4" y="22" width="38" height="56" rx="8" fill="#fff" stroke="#4d96ff" stroke-width="4"/><rect x="78" y="22" width="38" height="56" rx="8" fill="#fff" stroke="#4d96ff" stroke-width="4"/>
   <text x="23" y="63" font-size="36" font-weight="700" text-anchor="middle" fill="#ef6f6c" font-family="Andika, sans-serif">A</text>
   <text x="97" y="63" font-size="36" font-weight="700" text-anchor="middle" fill="#ef6f6c" font-family="Andika, sans-serif">A</text></svg>`;
+// Rennbahn: das Noto-🏎️ sitzt im Bild ganz unten – hier auf die Mitte geschoben (Inhalt reicht von y 67 bis 124)
+const R_ICON_RENN = `<svg viewBox="0 31 128 128" width="1em" height="1em"><image href="emoji/1f3ce.svg" x="0" y="0" width="128" height="128"/></svg>`;
 // Versteckte Wörter: Handschuh = Hand + Schuh
 const R_ICON_KOMPO = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="60" y="44" font-size="40" text-anchor="middle">🧤</text>
   <text x="24" y="92" font-size="34" text-anchor="middle">✋</text><text x="60" y="88" font-size="30" font-weight="700" text-anchor="middle" fill="#ff9f43" font-family="Andika, sans-serif">+</text><text x="96" y="92" font-size="34" text-anchor="middle">👞</text></svg>`;
@@ -76,7 +78,7 @@ const R_SPIELE = [
   { id: "r_angeln", ico: R_ICON_ANGEL, name: "Fische angeln" },
   { id: "r_finden", ico: "🔤", name: "Buchstaben finden" },
   { id: "r_malen",  ico: "🖍️", name: "Buchstaben ausmalen" },
-  { id: "r_renn",   ico: "🏎️", name: "Rennbahn bauen" },
+  { id: "r_renn",   ico: R_ICON_RENN, name: "Rennbahn bauen" },
 ];
 // neue Spiele im ABC-Abenteuer
 const R_ABC_SPIELE = {
@@ -1319,12 +1321,17 @@ function rRennArt(g) {
 // ein Stück Rennbahn: rot-weißer Rand, Asphalt, weiße Mittellinie
 const rRennBahn = (d, w, cls = "") => `<g class="rbbahn ${cls}"><path d="${d}" class="rbrand" style="stroke-width:${w + 5}"/><path d="${d}" class="rbrot" style="stroke-width:${w + 5}"/>` +
   `<path d="${d}" class="rbasph" style="stroke-width:${w}"/><path d="${d}" class="rbmitte"/></g>`;
-// Rennauto von oben (fährt nach rechts)
-const R_AUTO = `<g class="rbautoform"><rect x="-10" y="-6.5" width="5" height="3" rx="1" fill="#222"/><rect x="4" y="-6.5" width="5" height="3" rx="1" fill="#222"/>
-  <rect x="-10" y="3.5" width="5" height="3" rx="1" fill="#222"/><rect x="4" y="3.5" width="5" height="3" rx="1" fill="#222"/>
-  <path d="M-12 -4.5 Q-12 -5.5 -10 -5.5 L7 -5.5 Q13 -5 13 0 Q13 5 7 5.5 L-10 5.5 Q-12 5.5 -12 4.5 Z" fill="#e53935" stroke="#8e1c1a" stroke-width=".8"/>
-  <path d="M1 -4 L5 -3.5 Q6.5 0 5 3.5 L1 4 Z" fill="#bfe3ff"/><circle cx="-4" cy="0" r="2.6" fill="#fff"/>
-  <rect x="-13.5" y="-5" width="2.5" height="10" rx="1" fill="#8e1c1a"/></g>`;
+// Formel-1-Rennwagen von oben (fährt nach rechts), Farben wie das 🏎️ im Menü: Heckflügel, freistehende Räder,
+// schmale Nase mit Frontflügel, Cockpit mit gelbem Helm
+const R_AUTO = `<g class="rbautoform">
+  <path d="M3 -1.8 L6.8 -5.2 M3 1.8 L6.8 5.2 M-6 -3.5 L-7.6 -5.2 M-6 3.5 L-7.6 5.2" stroke="#636866" stroke-width=".8"/>
+  <rect x="-10.8" y="-7.6" width="6.2" height="3.6" rx="1.3" fill="#2b2b2b"/><rect x="-10.8" y="4" width="6.2" height="3.6" rx="1.3" fill="#2b2b2b"/>
+  <rect x="4.4" y="-7" width="4.8" height="3.1" rx="1.1" fill="#2b2b2b"/><rect x="4.4" y="3.9" width="4.8" height="3.1" rx="1.1" fill="#2b2b2b"/>
+  <path d="M-11.5 -2.4 L-8.5 -4.2 L1 -4.2 Q3.2 -4 4.2 -1.8 L13 -1.1 Q14.6 0 13 1.1 L4.2 1.8 Q3.2 4 1 4.2 L-8.5 4.2 L-11.5 2.4 Z" fill="#FF2A23" stroke="#8C1D0B" stroke-width=".6"/>
+  <path d="M-10.5 -1.6 L-3 -2.1 L-3 2.1 L-10.5 1.6 Z" fill="#CF1A35"/>
+  <ellipse cx="-.4" cy="0" rx="3.1" ry="2" fill="#4C4038"/><circle cx="-.9" cy="0" r="1.5" fill="#F8A128"/>
+  <rect x="12.4" y="-6.6" width="2.7" height="13.2" rx=".9" fill="#B50D22"/>
+  <rect x="-14.6" y="-6.4" width="3.2" height="12.8" rx=".9" fill="#8C1D0B"/></g>`;
 // Geräusche der Rennbahn: echte Aufnahmen (audio/geraeusche, mit ElevenLabs-Geräuscherzeugung gemacht) statt künstlicher Töne
 const R_GERAEUSCH = {};
 function rGeraeusch(name) {
@@ -1345,7 +1352,7 @@ function rMotor() {
     src = c.createBufferSource(); src.buffer = buf; src.loop = true;
     src.loopStart = .08; src.loopEnd = Math.max(.2, buf.duration - .08);   // Ränder der mp3 auslassen (sonst klickt die Schleife)
     src.playbackRate.value = rate;
-    g = c.createGain(); g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.35 * vol01() + .0002, t0 + .4);
+    g = c.createGain(); g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.25 * vol01() + .0002, t0 + .4);   // F1-Motor, aber dezent leise
     src.connect(g); g.connect(c.destination); src.start(t0, .08);
   });
   return {
@@ -1365,7 +1372,7 @@ function rQuietsch(dauer = .45) {
   const c = audio(); if (!c) return;
   rGeraeusch("quietschen").then(buf => {
     if (!buf) return;
-    const t0 = c.currentTime, d = Math.min(buf.duration, dauer + .25);
+    const t0 = c.currentTime, d = Math.min(buf.duration, dauer + .7);   // Bremsen + Runterschalten + kurzes Quietschen
     const src = c.createBufferSource(), g = c.createGain(); src.buffer = buf;
     g.gain.setValueAtTime(.22 * vol01() + .0002, t0); g.gain.setValueAtTime(.22 * vol01() + .0002, t0 + d - .15); g.gain.exponentialRampToValueAtTime(.0001, t0 + d);
     src.connect(g); g.connect(c.destination); src.start(t0); src.stop(t0 + d + .02);
@@ -1499,23 +1506,27 @@ async function rRennFahren(t, teile, k) {
   });
   const winkelDiff = (von, nach) => ((nach - von) % 360 + 540) % 360 - 180;
   const drehe = async w => { const w0 = aw, d = winkelDiff(w0, w); if (Math.abs(d) > 3) await animiere(160 + Math.abs(d) * 3, x => stelle(ax, ay, w0 + d * x)); };
-  // zum Anfang des nächsten Strichs: erst auf der gefahrenen Strecke zurücksetzen, dann (falls nötig) gerade hinüber –
-  // rückwärts, wenn das Auto danach in die Richtung weiterfährt, in die es gerade schaut
+  // zum Anfang des nächsten Strichs: Rückwärts nur, wenn es Sinn ergibt – der neue Anfang liegt auf der gerade
+  // gefahrenen Strecke (b, d, T, E …) oder gerade hinter dem Auto in einer Linie (Punkt vom i).
+  // Sonst (X, H, a …) wird das Auto wie beim Start neu aufgesetzt (kurz ausblenden, am Anfang wieder einblenden).
   const umsetzen = async (letzt, ziel) => {
     const L = letzt.getTotalLength(), S = ziel.getPointAtLength(0), ab = l => { const p = letzt.getPointAtLength(l); return Math.hypot(p.x - S.x, p.y - S.y); };
-    let lr = L; while (lr > 0 && ab(Math.max(0, lr - 1)) < ab(lr) - .01) lr = Math.max(0, lr - 1);
-    if (L - lr > 3) { const zurueck = (L - lr) / 55 * 1000; motor.tempo(.4); await animiere(zurueck, x => setze(letzt, L - (L - lr) * x)); }
-    if (t !== G.token) return;
-    const P = { x: ax, y: ay }, dx = S.x - P.x, dy = S.y - P.y, weit = Math.hypot(dx, dy);
     const wNeu = (() => { const b = ziel.getPointAtLength(1); return Math.atan2(b.y - S.y, b.x - S.x) * 180 / Math.PI; })();
-    if (weit > 2) {
-      const wHin = Math.atan2(dy, dx) * 180 / Math.PI;
-      const rueck = Math.abs(winkelDiff(wNeu, wHin)) > 100;   // Ziel liegt hinter der neuen Fahrtrichtung: rückwärts hinsetzen
-      await drehe(rueck ? wNeu : wHin); if (t !== G.token) return;
-      motor.tempo(.4);
-      await animiere(weit / (rueck ? 55 : 80) * 1000, x => stelle(P.x + dx * x, P.y + dy * x, aw));
-      if (t !== G.token) return;
+    let lr = L; while (lr > 0 && ab(Math.max(0, lr - 1)) < ab(lr) - .01) lr = Math.max(0, lr - 1);
+    const Q = letzt.getPointAtLength(lr), b1 = letzt.getPointAtLength(Math.min(L, lr + 1)), b0 = letzt.getPointAtLength(Math.max(0, lr - 1));
+    const wQ = Math.atan2(b1.y - b0.y, b1.x - b0.x) * 180 / Math.PI;        // Blickrichtung des Autos dort
+    const rest = Math.hypot(S.x - Q.x, S.y - Q.y), wRest = Math.atan2(S.y - Q.y, S.x - Q.x) * 180 / Math.PI;
+    const aufStrecke = rest <= 3;
+    const inLinie = rest > 3 && rest < 40 && Math.abs(winkelDiff(wQ + 180, wRest)) < 20 && Math.abs(winkelDiff(wQ, wNeu)) < 20;
+    if (!aufStrecke && !inLinie) {                        // neu aufsetzen
+      auto.style.opacity = 0; motor.tempo(.3); await sleep(300); if (t !== G.token) return;
+      stelle(S.x, S.y, wNeu); auto.style.opacity = 1; await sleep(250); return;
     }
+    motor.tempo(.4);
+    if (L - lr > 3) await animiere((L - lr) / 55 * 1000, x => setze(letzt, L - (L - lr) * x));
+    if (t !== G.token) return;
+    if (rest > 2) { const P = { x: ax, y: ay }, dx = S.x - P.x, dy = S.y - P.y; await animiere(rest / 55 * 1000, x => stelle(P.x + dx * x, P.y + dy * x, aw)); }
+    if (t !== G.token) return;
     await drehe(wNeu);
   };
   const tempo = 100;                                      // Einheiten pro Sekunde (in Kurven langsamer)
