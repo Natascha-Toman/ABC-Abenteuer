@@ -8,8 +8,10 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 **Verbessert**
 - Buchstaben-Geschichten (Buchstaben ausmalen, Buchstaben entdecken): alle 59 Geschichten neu – lustiger, kürzer und
   ohne schwere Wörter, mit denselben Tieren und Figuren; jede endet mit einem Ausruf („Geschafft!“, „Platsch!“,
-  „Törööö!“ …). Der beschriebene Teil leuchtet weiter orange. Emil liest die Geschichten lebhaft vor (eigene
-  Stimm-Einstellung nur für die Geschichten). Zum Anhören und Prüfen: stimmen\geschichten-anhoeren.html.
+  „Törööö!“ …). Der beschriebene Teil leuchtet weiter orange. Emil liest die Geschichten warm erzählend vor, wie man
+  Kindern vorliest (eigene Stimm-Einstellung nur für die Geschichten). Geräusch-Wörter spricht Emil nicht: Bei „Törööö!“
+  trompetet ein Elefant, bei „Ssssss!“ zischt die Schlange, bei „Platsch!“ spritzt Wasser usw. (18 Geräusche); das Wort
+  steht trotzdem zum Mitlesen in der Sprechblase. Zum Anhören und Prüfen: stimmen\geschichten-anhoeren.html.
 - Rennbahn bauen: Kleine Buchstaben mit senkrechtem Strich (b, d, h, n, p, q, r, u) beginnen in Stufe 1 und 2 mit
   diesem Strich, beim kleinen a kommt zuerst die Rundung. In Stufe 3 ist die Reihenfolge frei: Jedes Stück, das noch
   fehlt, wird angenommen, und unter den Stücken zur Wahl können auch mehrere passende sein. Bei b, d, p und q wird nur

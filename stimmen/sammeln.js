@@ -248,6 +248,7 @@
   if (typeof R_MAL !== "undefined" && typeof rMalTeil === "function" && typeof rTeile === "function") {
     const leb = new Set();
     Object.entries(R_MAL).forEach(([k, def]) => def.d.forEach(([x]) => rTeile(rMalTeil(k, x, true)).forEach(t => leb.add(key(t)))));
+    ["fertig", "geschafft"].forEach(t => leb.delete(t));   // kommen auch anderswo im Programm vor – bleiben wie bisher
     out.satz.forEach(x => { if (leb.has(key(x.text))) x.lebhaft = true; });
   }
 

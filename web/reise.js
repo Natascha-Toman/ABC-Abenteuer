@@ -389,7 +389,7 @@ function reiseTexte() {
     "Angle alle Fische mit dem Buchstaben A!", "Großes A und kleines A.");
   // Buchstaben ausmalen (Farbtöpfe, Auftrag, Aufbau und die Beschreibung in ihren Teilen)
   s.push("Bunt", "Fertig", ...R_MAL_WERKZEUGE.map(w => w[2]));
-  Object.entries(R_MAL).forEach(([k, def]) => { s.push(rMalAuftrag(k, true), rMalAufbau(k, true), ...def.d.map(([x]) => rMalTeil(k, x, true))); });
+  Object.entries(R_MAL).forEach(([k, def]) => { s.push(rMalAuftrag(k, true), rMalAufbau(k, true), ...def.d.filter(z => !z[2]).map(([x]) => rMalTeil(k, x, true))); });
   // Finde Paare (Bilder): „Das ist der Hund!“ gibt es schon für alle Wörter
   // Laut für Laut
   R_LAUT.forEach(x => s.push(`Hör genau: ${x.w}.`));
@@ -1035,9 +1035,11 @@ function rMalBuchstabe(t, k, opts = {}) {
         if (bub && txt) bub.textContent = txt;
       };
       const parts = [];
-      def.d.forEach(([txt, refs]) => parts.push({ fn: () => zeige(refs, rMalTeil(k, txt, false)) }, ...speechParts(rMalTeil(k, txt, true), true), { pause: 250 }));
+      // Zeile mit Geräusch (3. Feld): Text in der Sprechblase, statt Emil spielt das Geräusch
+      def.d.forEach(([txt, refs, ton]) => parts.push({ fn: () => zeige(refs, rMalTeil(k, txt, false)) },
+        ...(ton ? [{ clip: `audio/geraeusche/${ton}.mp3`, text: "" }] : speechParts(rMalTeil(k, txt, true), true)), { pause: 250 }));
       parts.push({ fn: () => zeige(undefined) });
-      const ganz = def.d.map(([x]) => rMalTeil(k, x, true)).join(" ");
+      const ganz = def.d.filter(z => !z[2]).map(([x]) => rMalTeil(k, x, true)).join(" ");
       G.repeat = () => say(ganz, "talk", 1, { parts, noName: true });
       await G.repeat();
       if (aus()) return;

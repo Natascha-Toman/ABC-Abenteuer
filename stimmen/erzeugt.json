@@ -37848,7 +37848,7 @@
 "text": "dann schräg nach links unten,",
 "text_orig": "dann schräg nach links unten,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/a3eb0dc00c": {
 "text": "Schau, so ist das kleine",
@@ -39943,35 +39943,38 @@
 "satz/93e148beea": {
 "text": "Über dem Reifen schweben zwei kleine Seifenblasen.",
 "text_orig": "Über dem Reifen schweben zwei kleine Seifenblasen.",
-"modell": "eleven_v4"
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
 },
 "satz/ae1c331f91": {
 "text": "Ein kleines Insekt balanciert auf einem kurzen Grashalm.",
 "text_orig": "Ein kleines Insekt balanciert auf einem kurzen Grashalm.",
-"modell": "eleven_v4"
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
 },
 "satz/0daf200dfe": {
 "text": "Rechts wachsen zwei schräge Zweige:",
 "text_orig": "Rechts wachsen zwei schräge Zweige:",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/9019bc4f22": {
 "text": "einer nach oben,",
 "text_orig": "einer nach oben,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/4c1e6ff104": {
 "text": "Rechts lässt er ein kurzes Stück gerade nach unten stehen.",
 "text_orig": "Rechts lässt er ein kurzes Stück gerade nach unten stehen.",
-"modell": "eleven_v4"
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
 },
 "satz/4841291d00": {
 "text": "Oben macht er einen kleinen Bogen nach rechts,",
 "text_orig": "Oben macht er einen kleinen Bogen nach rechts,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/1ff938dda7": {
 "text": "Hier ist das scharfe Es.",
@@ -40862,1350 +40865,1248 @@
 "text": "Der Affe übt den Spagat.",
 "text_orig": "Der Affe übt den Spagat.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/8d129964ba": {
 "text": "Er stellt seine Beine ganz weit auseinander:",
 "text_orig": "Er stellt seine Beine ganz weit auseinander:",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/fc0b4b1f0b": {
 "text": "oben eng, unten breit, wie ein spitzes Zelt.",
 "text_orig": "oben eng, unten breit, wie ein spitzes Zelt.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/c64065c06c": {
 "text": "Damit seine Knie nicht einknicken, klemmt er einen Stock zwischen die Beine.",
 "text_orig": "Damit seine Knie nicht einknicken, klemmt er einen Stock zwischen die Beine.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/d7e8b034e7": {
 "text": "Der Bär hat zwei dicke Honigtöpfe gefunden.",
 "text_orig": "Der Bär hat zwei dicke Honigtöpfe gefunden.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/b1ec639ae4": {
 "text": "Er stapelt sie übereinander und bindet sie an einen langen Stock.",
 "text_orig": "Er stapelt sie übereinander und bindet sie an einen langen Stock.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/2adf8fd6f7": {
 "text": "Links der Stock,",
 "text_orig": "Links der Stock,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/7adb3e8f66": {
 "text": "rechts zwei runde Bäuche voller Honig.",
 "text_orig": "rechts zwei runde Bäuche voller Honig.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/d2f710ce74": {
 "text": "Mmmh!",
 "text_orig": "Mmmh!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/0d5b33b25f": {
 "text": "Der Clown hat einen riesigen runden Keks gebacken.",
 "text_orig": "Der Clown hat einen riesigen runden Keks gebacken.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/c20b1f1acd": {
 "text": "Er hat so großen Hunger, dass er rechts ein großes Stück abbeißt.",
 "text_orig": "Er hat so großen Hunger, dass er rechts ein großes Stück abbeißt.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/d31572bfcb": {
-"text": "Mampf!",
-"text_orig": "Mampf!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/1a66f7986d": {
 "text": "Jetzt ist der Keks rechts offen.",
 "text_orig": "Jetzt ist der Keks rechts offen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/a53a9a68ee": {
 "text": "Der Delfin springt oben an einem geraden Holzpfahl ab.",
 "text_orig": "Der Delfin springt oben an einem geraden Holzpfahl ab.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/b40f12ab94": {
 "text": "Er macht rechts einen großen runden Bogen und landet unten wieder am Pfahl.",
 "text_orig": "Er macht rechts einen großen runden Bogen und landet unten wieder am Pfahl.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/5e8c5aaa04": {
-"text": "Platsch!",
-"text_orig": "Platsch!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/39866c63b1": {
 "text": "Das Eichhörnchen baut sich einen Kletterbaum.",
 "text_orig": "Das Eichhörnchen baut sich einen Kletterbaum.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/78f434623f": {
 "text": "An einen geraden Stamm",
 "text_orig": "An einen geraden Stamm",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/716a9b7d35": {
 "text": "steckt es drei Äste:",
 "text_orig": "steckt es drei Äste:",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/9e42b149d8": {
 "text": "oben, in der Mitte und unten.",
 "text_orig": "oben, in der Mitte und unten.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/67b9255837": {
 "text": "Alle zeigen nach rechts.",
 "text_orig": "Alle zeigen nach rechts.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/a2891c1618": {
 "text": "Hui, jetzt wird geturnt!",
 "text_orig": "Hui, jetzt wird geturnt!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/f0f722ff02": {
 "text": "Der Fuchs zeigt seinen Freunden den Weg.",
 "text_orig": "Der Fuchs zeigt seinen Freunden den Weg.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/dcc4a45532": {
 "text": "An einen hohen Pfosten",
 "text_orig": "An einen hohen Pfosten",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/d13f5fea32": {
 "text": "nagelt er zwei Schilder:",
 "text_orig": "nagelt er zwei Schilder:",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/f924bf89c8": {
 "text": "eins ganz oben, eins in der Mitte.",
 "text_orig": "eins ganz oben, eins in der Mitte.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/55a55ee21f": {
 "text": "Beide zeigen nach rechts.",
 "text_orig": "Beide zeigen nach rechts.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/481e09c5b8": {
 "text": "Da lang!",
 "text_orig": "Da lang!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/cc419d7173": {
 "text": "Die Gans watschelt einmal rund um den Teich.",
 "text_orig": "Die Gans watschelt einmal rund um den Teich.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/7629598afc": {
 "text": "Kurz bevor sie wieder am Anfang ist, sieht sie ein Stück Brot.",
 "text_orig": "Kurz bevor sie wieder am Anfang ist, sieht sie ein Stück Brot.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/0e505861a5": {
 "text": "Schnell biegt sie nach innen ab.",
 "text_orig": "Schnell biegt sie nach innen ab.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/257b0a4856": {
 "text": "Schnapp!",
 "text_orig": "Schnapp!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/b923dc8de2": {
 "text": "Der Hase baut eine Brücke.",
 "text_orig": "Der Hase baut eine Brücke.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/59055401b4": {
 "text": "Er stellt zwei hohe Pfosten auf",
 "text_orig": "Er stellt zwei hohe Pfosten auf",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/40181c465f": {
 "text": "und legt in der Mitte ein Brett dazwischen.",
 "text_orig": "und legt in der Mitte ein Brett dazwischen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/aca1d51d9c": {
 "text": "Hopp, hopp, hopp, schon hoppelt er drüber!",
 "text_orig": "Hopp, hopp, hopp, schon hoppelt er drüber!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/787d829753": {
 "text": "Der Igel will zaubern lernen.",
 "text_orig": "Der Igel will zaubern lernen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/f77c40990a": {
 "text": "Er hält seinen langen Zauberstab ganz gerade nach oben.",
 "text_orig": "Er hält seinen langen Zauberstab ganz gerade nach oben.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/74d5c926d6": {
 "text": "Simsalabim!",
 "text_orig": "Simsalabim!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/474248de74": {
 "text": "Nichts passiert.",
 "text_orig": "Nichts passiert.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/33cfe56277": {
 "text": "Aber der Stab steht schön gerade!",
 "text_orig": "Aber der Stab steht schön gerade!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/7dba952e32": {
 "text": "Der Jaguar geht angeln.",
 "text_orig": "Der Jaguar geht angeln.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/35abaa6647": {
 "text": "Sein Haken hängt gerade nach unten.",
 "text_orig": "Sein Haken hängt gerade nach unten.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/b8f1c936a5": {
 "text": "Am Ende ist er nach links gebogen.",
 "text_orig": "Am Ende ist er nach links gebogen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/10170ceebd": {
 "text": "Ob ein Fisch anbeißt?",
 "text_orig": "Ob ein Fisch anbeißt?",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/3fc43ccf77": {
 "text": "Zapp!",
 "text_orig": "Zapp!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/1d13db4ebc": {
 "text": "Das Känguru tanzt.",
 "text_orig": "Das Känguru tanzt.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/60442db0fc": {
 "text": "Es steht ganz gerade.",
 "text_orig": "Es steht ganz gerade.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/a589172370": {
 "text": "Einen Arm streckt es schräg nach rechts oben,",
 "text_orig": "Einen Arm streckt es schräg nach rechts oben,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/ba9e73cb07": {
 "text": "ein Bein schräg nach rechts unten.",
 "text_orig": "ein Bein schräg nach rechts unten.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5564cb4898": {
 "text": "Tadaa!",
 "text_orig": "Tadaa!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/9a3152080f": {
 "text": "Das Lama zieht einen riesigen Gummistiefel an.",
 "text_orig": "Das Lama zieht einen riesigen Gummistiefel an.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/fd9f85374d": {
 "text": "Der Stiefel geht ganz hoch hinauf.",
 "text_orig": "Der Stiefel geht ganz hoch hinauf.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/a4d2b4728a": {
 "text": "Unten zeigt die Spitze nach rechts.",
 "text_orig": "Unten zeigt die Spitze nach rechts.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/3820f3f40e": {
 "text": "Matsch, matsch, ab in die Pfütze!",
 "text_orig": "Matsch, matsch, ab in die Pfütze!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/c1f0558cbb": {
 "text": "Zwei Mäuse falten aus Papier zwei spitze Berge.",
 "text_orig": "Zwei Mäuse falten aus Papier zwei spitze Berge.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/693d96b07d": {
 "text": "Zwischen den Bergen ist ein tiefes Tal.",
 "text_orig": "Zwischen den Bergen ist ein tiefes Tal.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/070d814eaa": {
 "text": "Da verstecken sie ihren Käse.",
 "text_orig": "Da verstecken sie ihren Käse.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/64c20d4009": {
 "text": "Pssst!",
 "text_orig": "Pssst!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/6e385e0a33": {
 "text": "Das Nashorn baut eine Rutsche zwischen zwei Türmen.",
 "text_orig": "Das Nashorn baut eine Rutsche zwischen zwei Türmen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/1bc7ccc56f": {
 "text": "Es klettert auf den linken Turm und rutscht schräg hinunter bis ganz unten an den rechten Turm.",
 "text_orig": "Es klettert auf den linken Turm und rutscht schräg hinunter bis ganz unten an den rechten Turm.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/de44daf98f": {
-"text": "Wuuusch!",
-"text_orig": "Wuuusch!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/42cae8cc95": {
 "text": "Der Otter findet einen großen, runden Schwimmreifen.",
 "text_orig": "Der Otter findet einen großen, runden Schwimmreifen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/2e2d594a27": {
 "text": "Er steckt den Kopf durch das Loch in der Mitte.",
 "text_orig": "Er steckt den Kopf durch das Loch in der Mitte.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5c1d388d6a": {
 "text": "Kuckuck!",
 "text_orig": "Kuckuck!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/45f2d742e0": {
 "text": "Der Pinguin feiert ein Fest.",
 "text_orig": "Der Pinguin feiert ein Fest.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/df2319d524": {
 "text": "Er bastelt eine runde Fahne",
 "text_orig": "Er bastelt eine runde Fahne",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5b99e84ef9": {
 "text": "und hängt sie ganz oben rechts an eine lange Stange.",
 "text_orig": "und hängt sie ganz oben rechts an eine lange Stange.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/84beb18831": {
 "text": "Party!",
 "text_orig": "Party!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/18305ceb28": {
 "text": "Die Qualle pustet eine riesige runde Seifenblase.",
 "text_orig": "Die Qualle pustet eine riesige runde Seifenblase.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/27b4cc4a25": {
 "text": "Unten rechts guckt ein kleiner Arm aus der Blase heraus.",
 "text_orig": "Unten rechts guckt ein kleiner Arm aus der Blase heraus.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/31542d155f": {
 "text": "Kitzel, kitzel!",
 "text_orig": "Kitzel, kitzel!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/d6c433dcf7": {
 "text": "Der Roboter hat einen langen, geraden Rücken",
 "text_orig": "Der Roboter hat einen langen, geraden Rücken",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/2e6a79e2c6": {
 "text": "und oben einen runden Bauch.",
 "text_orig": "und oben einen runden Bauch.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5af55ad205": {
 "text": "Jetzt streckt er ein Bein schräg nach rechts unten.",
 "text_orig": "Jetzt streckt er ein Bein schräg nach rechts unten.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/1bb44f24be": {
 "text": "Piep, piep, los geht's!",
 "text_orig": "Piep, piep, los geht's!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/134977dade": {
 "text": "Die Schlange tanzt zu ihrer Lieblingsmusik.",
 "text_orig": "Die Schlange tanzt zu ihrer Lieblingsmusik.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/620e3895e3": {
 "text": "Oben biegt sie sich nach links,",
 "text_orig": "Oben biegt sie sich nach links,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/13c1e3ffa6": {
 "text": "unten nach rechts.",
 "text_orig": "unten nach rechts.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/1e3633c9d2": {
-"text": "Ssssss!",
-"text_orig": "Ssssss!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/6b5558df3a": {
 "text": "Der Tiger balanciert ein langes Brett auf dem Kopf.",
 "text_orig": "Der Tiger balanciert ein langes Brett auf dem Kopf.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5e0c8653f7": {
 "text": "Er macht sich ganz groß und gerade.",
 "text_orig": "Er macht sich ganz groß und gerade.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/67719f9f4b": {
 "text": "Bloß nicht wackeln!",
 "text_orig": "Bloß nicht wackeln!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/dbed06fe89": {
 "text": "Der Uhu baut sich eine Schaukel.",
 "text_orig": "Der Uhu baut sich eine Schaukel.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/f767b529bf": {
 "text": "Unten ist sie rund,",
 "text_orig": "Unten ist sie rund,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/fbc86a8f37": {
 "text": "oben ist sie offen.",
 "text_orig": "oben ist sie offen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/fa9e6606ae": {
 "text": "Hin und her, hin und her!",
 "text_orig": "Hin und her, hin und her!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/9c1b90d2f3": {
 "text": "Das Vogelbaby hat Hunger.",
 "text_orig": "Das Vogelbaby hat Hunger.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/78e9fc9b46": {
 "text": "Es reißt seinen Schnabel weit auf und schaut nach oben.",
 "text_orig": "Es reißt seinen Schnabel weit auf und schaut nach oben.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/dea70a3944": {
 "text": "Unten spitz,",
 "text_orig": "Unten spitz,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/3e45f092a9": {
 "text": "oben weit offen.",
 "text_orig": "oben weit offen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/05d5962214": {
 "text": "Futter, bitte!",
 "text_orig": "Futter, bitte!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/3bc26db979": {
 "text": "Der Wolf faltet einen langen Papierstreifen:",
 "text_orig": "Der Wolf faltet einen langen Papierstreifen:",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/bb52498ddc": {
 "text": "runter, rauf, runter, rauf.",
 "text_orig": "runter, rauf, runter, rauf.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/0399a8aa9c": {
 "text": "So entstehen zwei spitze Täler nebeneinander.",
 "text_orig": "So entstehen zwei spitze Täler nebeneinander.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/85e206a51c": {
 "text": "Der Pirat hat zwei Schwerter gefunden.",
 "text_orig": "Der Pirat hat zwei Schwerter gefunden.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/22426b6ec3": {
 "text": "Er hält sie so, dass sie sich genau in der Mitte kreuzen.",
 "text_orig": "Er hält sie so, dass sie sich genau in der Mitte kreuzen.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/b767a342c9": {
-"text": "Klirr!",
-"text_orig": "Klirr!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/43a35309f7": {
 "text": "Der Yeti findet einen lustigen Baum.",
 "text_orig": "Der Yeti findet einen lustigen Baum.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/be2fc74a71": {
 "text": "Der Stamm ist gerade,",
 "text_orig": "Der Stamm ist gerade,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/86afe7a546": {
 "text": "oben teilt er sich in zwei Äste.",
 "text_orig": "oben teilt er sich in zwei Äste.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/d896a93dde": {
 "text": "Der Yeti setzt sich genau in die Mitte.",
 "text_orig": "Der Yeti setzt sich genau in die Mitte.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/c62eeccebd": {
 "text": "Gemütlich!",
 "text_orig": "Gemütlich!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/8eb8bcd8db": {
 "text": "Das Zebra flitzt mit dem <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> los:",
 "text_orig": "Das Zebra flitzt mit dem Roller los:",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/ba99136033": {
 "text": "erst nach rechts,",
 "text_orig": "erst nach rechts,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/4f761cdc8b": {
 "text": "dann wieder nach rechts.",
 "text_orig": "dann wieder nach rechts.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/7523056bef": {
 "text": "Zack, zack, zack!",
 "text_orig": "Zack, zack, zack!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/934f3e1984": {
 "text": "Das Äffchen baut ein spitzes Zelt aus zwei Stangen",
 "text_orig": "Das Äffchen baut ein spitzes Zelt aus zwei Stangen",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/212768eb28": {
 "text": "und einem kleinen Brett.",
 "text_orig": "und einem kleinen Brett.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/2e8b927a9f": {
 "text": "Über dem Zelt fliegen zwei kleine Luftballons.",
 "text_orig": "Über dem Zelt fliegen zwei kleine Luftballons.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/2b047825cc": {
 "text": "Juhu!",
 "text_orig": "Juhu!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/62498e30da": {
 "text": "Der Ölkäfer rollt einen großen runden Reifen vor sich her.",
 "text_orig": "Der Ölkäfer rollt einen großen runden Reifen vor sich her.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/39355fcfe0": {
-"text": "Plopp, plopp!",
-"text_orig": "Plopp, plopp!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/e182f0eaac": {
 "text": "Die kleine Fee biegt einen Zauberkessel:",
 "text_orig": "Die kleine Fee biegt einen Zauberkessel:",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/7d1aa5303f": {
 "text": "unten rund, oben offen.",
 "text_orig": "unten rund, oben offen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/22e41ba3af": {
 "text": "Über dem Kessel leuchten zwei Zauberkugeln.",
 "text_orig": "Über dem Kessel leuchten zwei Zauberkugeln.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/ff44d5422c": {
 "text": "Hokuspokus!",
 "text_orig": "Hokuspokus!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/49ee316cd2": {
 "text": "Die kleine Ameise trägt ein riesiges Jojo auf dem Rücken.",
 "text_orig": "Die kleine Ameise trägt ein riesiges Jojo auf dem Rücken.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/b63d0ae774": {
 "text": "Rechts hängt ein kurzes Stück Schnur herunter.",
 "text_orig": "Rechts hängt ein kurzes Stück Schnur herunter.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/4789eeab85": {
 "text": "Unten ist es ein bisschen nach rechts gebogen.",
 "text_orig": "Unten ist es ein bisschen nach rechts gebogen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/48d7792f1b": {
 "text": "Ganz schön schwer!",
 "text_orig": "Ganz schön schwer!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/ef9b3c5a8b": {
 "text": "Der Biber hat einen langen Ast gefunden.",
 "text_orig": "Der Biber hat einen langen Ast gefunden.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/f7037691a4": {
 "text": "Unten rechts macht er ein rundes Rad dran.",
 "text_orig": "Unten rechts macht er ein rundes Rad dran.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/812a215c47": {
 "text": "Jetzt kann er den Ast hinter sich herziehen.",
 "text_orig": "Jetzt kann er den Ast hinter sich herziehen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5eb9eeb0c6": {
 "text": "Rumpel, rumpel!",
 "text_orig": "Rumpel, rumpel!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5d6acb806f": {
 "text": "Das Chamäleon kuschelt sich in sein rundes Bett.",
 "text_orig": "Das Chamäleon kuschelt sich in sein rundes Bett.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/91b14ae1d5": {
 "text": "Rechts lässt es ein Loch frei.",
 "text_orig": "Rechts lässt es ein Loch frei.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/117b79e633": {
 "text": "So kann es hinausgucken.",
 "text_orig": "So kann es hinausgucken.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/8ab22b5843": {
 "text": "Guten Morgen!",
 "text_orig": "Guten Morgen!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/216dbd1505": {
 "text": "Der Dachs macht Musik.",
 "text_orig": "Der Dachs macht Musik.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/1d43e5a9ae": {
 "text": "Links steht seine runde Trommel,",
 "text_orig": "Links steht seine runde Trommel,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/2e165d002f": {
 "text": "rechts ein langer Stock, der hoch hinauf ragt.",
 "text_orig": "rechts ein langer Stock, der hoch hinauf ragt.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/59e52de708": {
-"text": "Bumm, bumm!",
-"text_orig": "Bumm, bumm!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/ac7e43f51f": {
 "text": "Der kleine Elefant rollt seinen Rüssel zu einer Schnecke zusammen.",
 "text_orig": "Der kleine Elefant rollt seinen Rüssel zu einer Schnecke zusammen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/28274245ce": {
 "text": "In der Mitte ist ein gerader Strich,",
 "text_orig": "In der Mitte ist ein gerader Strich,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/6703e64a88": {
 "text": "rechts unten bleibt der Rüssel offen.",
 "text_orig": "rechts unten bleibt der Rüssel offen.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/78b5172954": {
-"text": "Törööö!",
-"text_orig": "Törööö!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/aac00e910f": {
 "text": "Der Flamingo beugt seinen langen Hals nach rechts.",
 "text_orig": "Der Flamingo beugt seinen langen Hals nach rechts.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/ae97c87a77": {
 "text": "Ihm ist kalt!",
 "text_orig": "Ihm ist kalt!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/1903c4a61a": {
 "text": "Darum trägt er einen Schal.",
 "text_orig": "Darum trägt er einen Schal.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/f3c3f4038b": {
 "text": "Ein Ende zeigt nach links, eins nach rechts.",
 "text_orig": "Ein Ende zeigt nach links, eins nach rechts.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/7c64da0162": {
-"text": "Brrr!",
-"text_orig": "Brrr!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/a62245f9ca": {
 "text": "Der Gecko klebt mit seinem runden Bauch an der Wand.",
 "text_orig": "Der Gecko klebt mit seinem runden Bauch an der Wand.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/58f5d7c8dc": {
 "text": "Rechts hängt sein langer Schwanz herunter.",
 "text_orig": "Rechts hängt sein langer Schwanz herunter.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/1aa4152174": {
 "text": "Unten ringelt er sich nach links.",
 "text_orig": "Unten ringelt er sich nach links.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/4435547fb1": {
 "text": "Gut festhalten!",
 "text_orig": "Gut festhalten!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/b4cc0f62c4": {
 "text": "Der Hund baut sich einen Stuhl.",
 "text_orig": "Der Hund baut sich einen Stuhl.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/4b87cc54d5": {
 "text": "Links ist eine hohe Lehne,",
 "text_orig": "Links ist eine hohe Lehne,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/c2578f832e": {
 "text": "rechts ein runder Bogen als Bein.",
 "text_orig": "rechts ein runder Bogen als Bein.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/afe2cb234d": {
 "text": "Hinsetzen, wuff, wie gemütlich!",
 "text_orig": "Hinsetzen, wuff, wie gemütlich!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/077af27f9b": {
 "text": "Direkt über dem Halm schwebt eine kleine gelbe Kugel.",
 "text_orig": "Direkt über dem Halm schwebt eine kleine gelbe Kugel.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/92e71d45c0": {
-"text": "Hatschi!",
-"text_orig": "Hatschi!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/a97fceb3da": {
 "text": "Der Junge hat einen langen Haken gefunden.",
 "text_orig": "Der Junge hat einen langen Haken gefunden.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/2a51d50c32": {
 "text": "Unten ist der Haken nach links gebogen.",
 "text_orig": "Unten ist der Haken nach links gebogen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5eaa2f8321": {
 "text": "Genau darüber hängt eine kleine runde Perle.",
 "text_orig": "Genau darüber hängt eine kleine runde Perle.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/3b1d5db250": {
 "text": "Wie schön sie glitzert!",
 "text_orig": "Wie schön sie glitzert!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/91aae98a9e": {
 "text": "Der Koala klettert an einem geraden Baumstamm hoch.",
 "text_orig": "Der Koala klettert an einem geraden Baumstamm hoch.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/745fa1e98b": {
 "text": "einer nach unten.",
 "text_orig": "einer nach unten.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/79a6670978": {
 "text": "Lecker Blätter!",
 "text_orig": "Lecker Blätter!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/e3432836b3": {
 "text": "Der Löwe saust eine hohe, steile Rutsche hinunter.",
 "text_orig": "Der Löwe saust eine hohe, steile Rutsche hinunter.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/1129abdcac": {
 "text": "Ganz unten macht die Rutsche einen kleinen Bogen nach rechts.",
 "text_orig": "Ganz unten macht die Rutsche einen kleinen Bogen nach rechts.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/cd4d7fda69": {
 "text": "So landet er ganz weich.",
 "text_orig": "So landet er ganz weich.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/2eaf68c4c9": {
 "text": "Juhuuu!",
 "text_orig": "Juhuuu!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/2664ebcbde": {
 "text": "Der Maulwurf gräbt zwei runde Tunnel direkt nebeneinander.",
 "text_orig": "Der Maulwurf gräbt zwei runde Tunnel direkt nebeneinander.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/995932c161": {
 "text": "Links ist eine gerade Wand,",
 "text_orig": "Links ist eine gerade Wand,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/ccf3ac5832": {
 "text": "und in der Mitte teilen sich die Tunnel eine Wand.",
 "text_orig": "und in der Mitte teilen sich die Tunnel eine Wand.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/07258de25f": {
 "text": "Buddel, buddel!",
 "text_orig": "Buddel, buddel!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/d2d1b3f8e2": {
 "text": "Das Nilpferd baut sich ein kleines Versteck.",
 "text_orig": "Das Nilpferd baut sich ein kleines Versteck.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/4511d126fd": {
 "text": "Es biegt ein Brett oben schön rund.",
 "text_orig": "Es biegt ein Brett oben schön rund.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/0597de5f94": {
 "text": "Links und rechts steht das Brett auf dem Boden.",
 "text_orig": "Links und rechts steht das Brett auf dem Boden.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/72ea0d85e6": {
 "text": "Passt das Nilpferd da hinein?",
 "text_orig": "Passt das Nilpferd da hinein?",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/df713a64c6": {
 "text": "Der Oktopus findet einen leckeren Donut.",
 "text_orig": "Der Oktopus findet einen leckeren Donut.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/f8d3062afd": {
 "text": "Neugierig steckt er einen Arm durch das Loch in der Mitte.",
 "text_orig": "Neugierig steckt er einen Arm durch das Loch in der Mitte.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/c5f19b3037": {
 "text": "Der Panda hat einen runden Luftballon.",
 "text_orig": "Der Panda hat einen runden Luftballon.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5a541a0115": {
 "text": "Links hängt die lange Schnur gerade nach unten.",
 "text_orig": "Links hängt die lange Schnur gerade nach unten.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/808f80b9c0": {
 "text": "Den Ballon will er verschenken.",
 "text_orig": "Den Ballon will er verschenken.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/e659625e6c": {
 "text": "Für dich!",
 "text_orig": "Für dich!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/8e55a5b93d": {
 "text": "Das Quokka hat eine runde Pfanne gefunden.",
 "text_orig": "Das Quokka hat eine runde Pfanne gefunden.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/c2a1e733c5": {
 "text": "Die Pfanne ist oben links,",
 "text_orig": "Die Pfanne ist oben links,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/02995c14a0": {
 "text": "der lange Griff zeigt rechts gerade nach unten.",
 "text_orig": "der lange Griff zeigt rechts gerade nach unten.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/28b6abf22a": {
-"text": "Brutzel, brutzel!",
-"text_orig": "Brutzel, brutzel!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/c5f1bff9e9": {
 "text": "Das Reh findet eine kleine Pflanze.",
 "text_orig": "Das Reh findet eine kleine Pflanze.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/4745410ec5": {
 "text": "Sie hat einen kurzen geraden Stängel.",
 "text_orig": "Sie hat einen kurzen geraden Stängel.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/f69646cfb0": {
 "text": "Oben wächst ein kleines Blatt nach rechts.",
 "text_orig": "Oben wächst ein kleines Blatt nach rechts.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/2bf83d3b85": {
 "text": "Mjam!",
 "text_orig": "Mjam!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/e47fd0f722": {
 "text": "Die Spinne hat eine lange Nudel gefunden.",
 "text_orig": "Die Spinne hat eine lange Nudel gefunden.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5852146e93": {
 "text": "Sie legt sie in zwei Kurven auf den Teller:",
 "text_orig": "Sie legt sie in zwei Kurven auf den Teller:",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/f96f8f6a7a": {
 "text": "oben nach links,",
 "text_orig": "oben nach links,",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/9389de987f": {
-"text": "Schlürf!",
-"text_orig": "Schlürf!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/b638256395": {
 "text": "Der Taucher findet einen lustigen Anker.",
 "text_orig": "Der Taucher findet einen lustigen Anker.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/3b1f5c7a7a": {
 "text": "Oben hat er zwei kleine Arme.",
 "text_orig": "Oben hat er zwei kleine Arme.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/02b705b345": {
 "text": "Ganz unten ist er nach rechts gebogen.",
 "text_orig": "Ganz unten ist er nach rechts gebogen.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/1c6729f830": {
-"text": "Blubb, blubb!",
-"text_orig": "Blubb, blubb!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/beb2c7325d": {
 "text": "Der U-Boot-Kapitän biegt ein kleines Rohr unten rund.",
 "text_orig": "Der U-Boot-Kapitän biegt ein kleines Rohr unten rund.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/16f196e450": {
 "text": "Ahoi!",
 "text_orig": "Ahoi!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/4368450f1c": {
 "text": "Der Vampir hat zwei lange Pommes.",
 "text_orig": "Der Vampir hat zwei lange Pommes.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/26152d525e": {
 "text": "Unten berühren sie sich,",
 "text_orig": "Unten berühren sie sich,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/0a63af698d": {
 "text": "oben gehen sie auseinander.",
 "text_orig": "oben gehen sie auseinander.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/ccfa7be0d7": {
 "text": "Mampf, das ist ein lieber Vampir!",
 "text_orig": "Mampf, das ist ein lieber Vampir!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/34cd2f63d5": {
 "text": "Aus dem Ei der Wachtel schlüpft ein Küken.",
 "text_orig": "Aus dem Ei der Wachtel schlüpft ein Küken.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/f967bb87a2": {
-"text": "Knacks!",
-"text_orig": "Knacks!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/688c39005c": {
 "text": "Der Rand der Eierschale hat zwei Spitzen, die nach unten zeigen.",
 "text_orig": "Der Rand der Eierschale hat zwei Spitzen, die nach unten zeigen.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/d155fbf3a2": {
-"text": "Piep!",
-"text_orig": "Piep!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/6629022ddc": {
 "text": "Der kleine Drache baut eine Windmühle.",
 "text_orig": "Der kleine Drache baut eine Windmühle.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/af00946a28": {
 "text": "Er legt zwei Stäbe so übereinander,",
 "text_orig": "Er legt zwei Stäbe so übereinander,",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/0d4a7847bb": {
 "text": "dass sie sich in der Mitte kreuzen.",
 "text_orig": "dass sie sich in der Mitte kreuzen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/effcd338bc": {
 "text": "Er pustet, und die Mühle dreht sich!",
 "text_orig": "Er pustet, und die Mühle dreht sich!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/c7fbe844ea": {
 "text": "Zwei kleine Bäche fließen zusammen.",
 "text_orig": "Zwei kleine Bäche fließen zusammen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/08510572f3": {
 "text": "Als ein langer Bach fließen sie schräg nach links unten weiter.",
 "text_orig": "Als ein langer Bach fließen sie schräg nach links unten weiter.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/4342a756bf": {
 "text": "Das Yak trinkt daraus.",
 "text_orig": "Das Yak trinkt daraus.",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/73f10f5545": {
-"text": "Schlabber!",
-"text_orig": "Schlabber!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/48766ef936": {
 "text": "Die Ziege hüpft über einen schmalen Bergweg:",
 "text_orig": "Die Ziege hüpft über einen schmalen Bergweg:",
 "modell": "eleven_v4",
-"lebhaft": true
-},
-"satz/19c36fb060": {
-"text": "Mäh!",
-"text_orig": "Mäh!",
-"modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/6ef9658b82": {
 "text": "Ein kleiner Apfel rollt einen Hügel hinunter.",
 "text_orig": "Ein kleiner Apfel rollt einen Hügel hinunter.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/5a3e61a3e4": {
 "text": "Hoppla, sein eigener Stiel bremst ihn!",
 "text_orig": "Hoppla, sein eigener Stiel bremst ihn!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/27bc95e4e8": {
 "text": "Über ihm tanzen zwei Glühwürmchen.",
 "text_orig": "Über ihm tanzen zwei Glühwürmchen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/d2c901b54c": {
 "text": "Die kleine Eule findet einen runden Knopf.",
 "text_orig": "Die kleine Eule findet einen runden Knopf.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/7721107b78": {
 "text": "Über dem Knopf schweben zwei kleine Perlen.",
 "text_orig": "Über dem Knopf schweben zwei kleine Perlen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/cc9ee7bfbf": {
 "text": "Huch, wie geht das denn?",
 "text_orig": "Huch, wie geht das denn?",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/d01dbb2b62": {
 "text": "Ein kleiner Fisch springt in eine runde Badewanne.",
 "text_orig": "Ein kleiner Fisch springt in eine runde Badewanne.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/6eadff1334": {
 "text": "Rechts hat sie ein kurzes Füßchen.",
 "text_orig": "Rechts hat sie ein kurzes Füßchen.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/309fc4e829": {
 "text": "Zwei Wassertropfen spritzen nach oben.",
 "text_orig": "Zwei Wassertropfen spritzen nach oben.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/0dceebd195": {
 "text": "Der kleine Künstler biegt einen langen Draht.",
 "text_orig": "Der kleine Künstler biegt einen langen Draht.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/dbf79b8a9c": {
 "text": "darunter einen großen runden Bauch.",
 "text_orig": "darunter einen großen runden Bauch.",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 },
 "satz/0bcc143f8b": {
 "text": "Fertig ist das Kunstwerk!",
 "text_orig": "Fertig ist das Kunstwerk!",
 "modell": "eleven_v4",
-"lebhaft": true
+"lebhaft": "[warmly] "
 }
 }

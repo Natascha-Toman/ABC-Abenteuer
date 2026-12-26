@@ -30,9 +30,9 @@ DONE = os.path.join(ST, "erzeugt.json")          # welche Datei mit welchem Text
 VOICE = "mmOXzpKbn8xfIqiOB9FO"
 FORMAT = "mp3_44100_64"
 API = "https://api.elevenlabs.io"
-# Buchstaben-Geschichten liest Emil lebhaft vor: weniger gleichförmig, mehr Ausdruck
-LEBHAFT = {"stability": 0.3, "similarity_boost": 0.8, "style": 0.65, "use_speaker_boost": True}
-LEBHAFT_TAG = "[excited] "                     # Ausdrucks-Anweisung, wird nicht mitgesprochen (getestet 26.12.2026)
+# Buchstaben-Geschichten liest Emil warm erzählend vor, wie man Kindern vorliest (Fassung 2, von der Nutzerin gewählt 26.12.2026).
+# Die Anweisung in [ ] wird nicht mitgesprochen. Ändert man sie, werden alle Geschichtensätze neu erzeugt.
+LEBHAFT_TAG = "[warmly] "
 LEBHAFT_IDS = set()
 EDGE = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe", r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"]
 
@@ -295,7 +295,8 @@ def main():
     elif alt:
         print(f"{len(alt)} Tondateien werden nicht mehr gebraucht (werden mit --los gelöscht).")
     todo = [(i, t, g) for i, t, g in jobs
-            if g <= a.bis_gruppe and (i in a.neu or done.get(i, {}).get("text") != t or not vorhanden(i, t))]
+            if g <= a.bis_gruppe and (i in a.neu or done.get(i, {}).get("text") != t or not vorhanden(i, t)
+                                      or (i in LEBHAFT_IDS and done.get(i, {}).get("lebhaft") != LEBHAFT_TAG))]
     zeichen = sum(len(t) for _, t, _ in todo)
     print(f"{len(jobs)} Tondateien insgesamt, davon {len(todo)} zu erzeugen ({zeichen} Zeichen).")
     anhoerseite(jobs, orig)
@@ -341,7 +342,7 @@ def main():
             i, t, g = job
             if i.startswith("silben/"): return silben(job)
             body = {"text": t, "model_id": modell, "language_code": "de"}
-            if i in LEBHAFT_IDS: body.update(text=LEBHAFT_TAG + t, voice_settings=LEBHAFT)
+            if i in LEBHAFT_IDS: body["text"] = LEBHAFT_TAG + t
             try:
                 mp3 = api(f"/v1/text-to-speech/{VOICE}?output_format={FORMAT}", key, body, raw=True)
             except RuntimeError as e:
@@ -358,7 +359,7 @@ def main():
                 i, t, g = job
                 with lock:
                     done[i] = {"text": t, "text_orig": satz_orig.get(i, t), "modell": modell}
-                    if i in LEBHAFT_IDS: done[i]["lebhaft"] = True
+                    if i in LEBHAFT_IDS: done[i]["lebhaft"] = LEBHAFT_TAG
                     n += 1
                     if n % 50 == 0:
                         json.dump(done, open(DONE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
