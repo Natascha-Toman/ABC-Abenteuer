@@ -41710,8 +41710,7 @@
 "satz/cd4d7fda69": {
 "text": "So landet er ganz weich.",
 "text_orig": "So landet er ganz weich.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
+"modell": "eleven_v4"
 },
 "satz/2eaf68c4c9": {
 "text": "Juhuuu!",
@@ -42024,15 +42023,15 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/dd66443b4d": {
-"text": "Links geht es gerade hinunter,",
-"text_orig": "Links geht es gerade hinunter,",
+"satz/7a1b18c496": {
+"text": "Drei gerade Wände halten sie fest:",
+"text_orig": "Drei gerade Wände halten sie fest:",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/73b0ca1365": {
-"text": "und in der Mitte teilen sich die beiden Tunnel eine Wand.",
-"text_orig": "und in der Mitte teilen sich die beiden Tunnel eine Wand.",
+"satz/57c2e50188": {
+"text": "links, in der Mitte und rechts.",
+"text_orig": "links, in der Mitte und rechts.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 }

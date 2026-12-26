@@ -277,8 +277,7 @@ const BUCHSTABEN_GESCHICHTEN = {
   ] },
   m: { bild: "klein-m.webp", text: [   // leuchten kann: Striche 1–3, Teile: hoecker, beine, wand
     ["Der Maulwurf gräbt zwei runde Tunnel direkt nebeneinander.", "hoecker"],
-    ["Links geht es gerade hinunter,", "1"],
-    ["und in der Mitte teilen sich die beiden Tunnel eine Wand.", "wand"],
+    ["Drei gerade Wände halten sie fest: links, in der Mitte und rechts.", "beine"],
   ] },
   n: { bild: "klein-n.webp", text: [   // leuchten kann: Striche 1–2, Teile: bogen, beine
     ["Das Nilpferd baut sich ein kleines Versteck.", "alles"],
@@ -369,7 +368,7 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Ein kleiner Fisch springt in eine runde Badewanne.", "1"],
     ["Rechts hat sie ein kurzes Füßchen.", "fuss"],
     ["Zwei Wassertropfen spritzen nach oben.", "3 4"],
-    ["Platsch!", "alles", "platsch-leise"],
+    ["Plopp, plopp!", "alles", "plopp"],
   ] },
   "ß": { bild: "klein-ss.webp", text: [   // leuchten kann: Strich 1, Teile: hals, bauch
     ["Der kleine Künstler biegt einen langen Draht.", "alles"],
