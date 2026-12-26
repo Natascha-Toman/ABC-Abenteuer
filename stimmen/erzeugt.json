@@ -40933,18 +40933,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/a53a9a68ee": {
-"text": "Der Delfin springt oben an einem geraden Holzpfahl ab.",
-"text_orig": "Der Delfin springt oben an einem geraden Holzpfahl ab.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/b40f12ab94": {
-"text": "Er macht rechts einen großen runden Bogen und landet unten wieder am Pfahl.",
-"text_orig": "Er macht rechts einen großen runden Bogen und landet unten wieder am Pfahl.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/39866c63b1": {
 "text": "Das Eichhörnchen baut sich einen Kletterbaum.",
 "text_orig": "Das Eichhörnchen baut sich einen Kletterbaum.",
@@ -41041,27 +41029,9 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/b923dc8de2": {
-"text": "Der Hase baut eine Brücke.",
-"text_orig": "Der Hase baut eine Brücke.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/59055401b4": {
 "text": "Er stellt zwei hohe Pfosten auf",
 "text_orig": "Er stellt zwei hohe Pfosten auf",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/40181c465f": {
-"text": "und legt in der Mitte ein Brett dazwischen.",
-"text_orig": "und legt in der Mitte ein Brett dazwischen.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/aca1d51d9c": {
-"text": "Hopp, hopp, hopp, schon hoppelt er drüber!",
-"text_orig": "Hopp, hopp, hopp, schon hoppelt er drüber!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -41491,12 +41461,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/4789eeab85": {
-"text": "Unten ist es ein bisschen nach rechts gebogen.",
-"text_orig": "Unten ist es ein bisschen nach rechts gebogen.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/48d7792f1b": {
 "text": "Ganz schön schwer!",
 "text_orig": "Ganz schön schwer!",
@@ -41530,18 +41494,6 @@
 "satz/5d6acb806f": {
 "text": "Das Chamäleon kuschelt sich in sein rundes Bett.",
 "text_orig": "Das Chamäleon kuschelt sich in sein rundes Bett.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/91b14ae1d5": {
-"text": "Rechts lässt es ein Loch frei.",
-"text_orig": "Rechts lässt es ein Loch frei.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/117b79e633": {
-"text": "So kann es hinausgucken.",
-"text_orig": "So kann es hinausgucken.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -42032,6 +41984,42 @@
 "satz/57c2e50188": {
 "text": "links, in der Mitte und rechts.",
 "text_orig": "links, in der Mitte und rechts.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/e68b400403": {
+"text": "Der Delfin springt neben einem geraden Holzpfahl aus dem Wasser.",
+"text_orig": "Der Delfin springt neben einem geraden Holzpfahl aus dem Wasser.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/f6b7082caf": {
+"text": "Rechts am Pfahl hängt ein halber Schwimmring wie ein großer runder Bogen.",
+"text_orig": "Rechts am Pfahl hängt ein halber Schwimmring wie ein großer runder Bogen.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/59d095f7ef": {
+"text": "Der Hase baut sich ein Hindernis.",
+"text_orig": "Der Hase baut sich ein Hindernis.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/e2b825d700": {
+"text": "und legt in der Mitte eine Stange dazwischen.",
+"text_orig": "und legt in der Mitte eine Stange dazwischen.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/2accd52013": {
+"text": "Hopp, hopp, hopp, schon springt er drüber!",
+"text_orig": "Hopp, hopp, hopp, schon springt er drüber!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/982a850a58": {
+"text": "Rechts ist sein Bett halb offen, damit es hinausschauen kann.",
+"text_orig": "Rechts ist sein Bett halb offen, damit es hinausschauen kann.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 }

@@ -13,7 +13,9 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   trompetet ein Elefant, bei „Ssssss!“ zischt die Schlange, beim D schnattert der Delfin usw. (17 Geräusche); das Wort
   steht trotzdem zum Mitlesen in der Sprechblase. Zum Anhören und Prüfen: stimmen\geschichten-anhoeren.html.
   Nach dem Anhören durch die Nutzerin gekürzt (überflüssige Ausrufe wie „Party!“, „Gemütlich!“ gestrichen), einzelne
-  Geräusche leiser, „geturnt“ wird deutsch gesprochen.
+  Geräusche leiser, „geturnt“ wird deutsch gesprochen. D und H passen zu den neuen Bildern (Delfin mit Holzpfahl und
+  halbem Schwimmring, Hase baut sich ein Hindernis). Neue, scharfe Bilder auch für E, I, b, c, f, h, l, m, n, o, ö, p,
+  q, r, s, ß und t.
 - Rennbahn bauen: Kleine Buchstaben mit senkrechtem Strich (b, d, h, n, p, q, r, u) beginnen in Stufe 1 und 2 mit
   diesem Strich, beim kleinen a kommt zuerst die Rundung. In Stufe 3 ist die Reihenfolge frei: Jedes Stück, das noch
   fehlt, wird angenommen, und unter den Stücken zur Wahl können auch mehrere passende sein. Bei b, d, p und q wird nur

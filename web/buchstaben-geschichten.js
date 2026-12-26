@@ -56,8 +56,8 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Jetzt ist der Keks rechts offen.", "biss"],
   ] },
   D: { bild: "gross-D.webp", text: [   // leuchten kann: Striche 1–2
-    ["Der Delfin springt oben an einem geraden Holzpfahl ab.", "1"],
-    ["Er macht rechts einen großen runden Bogen und landet unten wieder am Pfahl.", "2"],
+    ["Der Delfin springt neben einem geraden Holzpfahl aus dem Wasser.", "1"],
+    ["Rechts am Pfahl hängt ein halber Schwimmring wie ein großer runder Bogen.", "2"],
     ["", "alles", "delfin"],
   ] },
   E: { bild: "gross-E.webp", text: [   // leuchten kann: Striche 1–4
@@ -81,10 +81,10 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Schnapp!", "alles"],
   ] },
   H: { bild: "gross-H.webp", text: [   // leuchten kann: Striche 1–3
-    ["Der Hase baut eine Brücke.", "alles"],
+    ["Der Hase baut sich ein Hindernis.", "alles"],
     ["Er stellt zwei hohe Pfosten auf", "1 2"],
-    ["und legt in der Mitte ein Brett dazwischen.", "3"],
-    ["Hopp, hopp, hopp, schon hoppelt er drüber!", "alles"],
+    ["und legt in der Mitte eine Stange dazwischen.", "3"],
+    ["Hopp, hopp, hopp, schon springt er drüber!", "alles"],
   ] },
   I: { bild: "gross-I.webp", text: [   // leuchten kann: Strich 1
     ["Der Igel will zaubern lernen.", "nichts"],
@@ -208,7 +208,6 @@ const BUCHSTABEN_GESCHICHTEN = {
   a: { bild: "klein-a.webp", text: [   // leuchten kann: Striche 1–2
     ["Die kleine Ameise trägt ein riesiges Jojo auf dem Rücken.", "1"],
     ["Rechts hängt ein kurzes Stück Schnur herunter.", "2"],
-    ["Unten ist es ein bisschen nach rechts gebogen.", "2"],
     ["Ganz schön schwer!", "alles"],
   ] },
   b: { bild: "klein-b.webp", text: [   // leuchten kann: Striche 1–2
@@ -219,8 +218,7 @@ const BUCHSTABEN_GESCHICHTEN = {
   ] },
   c: { bild: "klein-c.webp", text: [   // leuchten kann: Strich 1, gestrichelt: offen
     ["Das Chamäleon kuschelt sich in sein rundes Bett.", "alles"],
-    ["Rechts lässt es ein Loch frei.", "offen"],
-    ["So kann es hinausgucken.", "offen"],
+    ["Rechts ist sein Bett halb offen, damit es hinausschauen kann.", "offen"],
   ] },
   d: { bild: "klein-d.webp", text: [   // leuchten kann: Striche 1–2
     ["Der Dachs macht Musik.", "nichts"],
