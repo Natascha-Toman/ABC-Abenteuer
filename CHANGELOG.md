@@ -10,7 +10,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Kapitel für Entdeckungsreise, ABC-Abenteuer und Lese-Profi, jedes Spiel mit Kurzbeschreibung, Bild und Stufen-Tabelle)
   sowie Einrichten und Hilfe (alle Einstellungen in der Reihenfolge des Programms, mit Standardwert). Alle 60 Bilder
   sind neue, aktuelle Bildschirmfotos. „📖 Anleitung“ in den Einstellungen springt direkt zum Kapitel des Bereichs,
-  der gerade aktiv ist.
+  der gerade aktiv ist. Neu: „Welcher Bereich passt zu meinem Kind?“, kürzere Spielbeschreibungen ohne technische
+  Einzelheiten, eigene Wörter als Kapitel „Für Fortgeschrittene“ mit Warnhinweis (Kopie machen, Update überschreibt).
 - Buchstaben-Geschichten J und j neu: Der Jaguar hat einen Regenschirm (Stock und Griff bilden das J), der Junge
   angelt (Schwimmer = Punkt, Schnur mit Haken = Strich) – so geht es nicht mehr zweimal um einen Haken.
 - Buchstaben entdecken, „So ist der Buchstabe gebaut“: Emil neben der Sprechblase ist jetzt ein Knopf (🦉 mit
