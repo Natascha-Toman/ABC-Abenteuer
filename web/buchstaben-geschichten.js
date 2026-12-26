@@ -122,7 +122,6 @@ const BUCHSTABEN_GESCHICHTEN = {
   N: { bild: "gross-N.webp", text: [   // leuchten kann: Strich 1, Teile: tuerme, rutsche
     ["Das Nashorn baut eine Rutsche zwischen zwei Türmen.", "tuerme"],
     ["Es klettert auf den linken Turm und rutscht schräg hinunter bis ganz unten an den rechten Turm.", "rutsche"],
-    ["Wuuusch!", "alles", "rutschen"],
   ] },
   O: { bild: "gross-O.webp", text: [   // leuchten kann: Strich 1, gestrichelt: loch
     ["Der Otter findet einen großen, runden Schwimmreifen.", "alles"],
