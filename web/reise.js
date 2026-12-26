@@ -1342,10 +1342,9 @@ function rGeraeusch(name) {
   return R_GERAEUSCH[name];
 }
 // dezentes Motorgeräusch beim Fahren (Schleife), in Kurven etwas tiefer/langsamer;
-// beim Rückwärtsfahren (motor.rueck(true/false)) klingt derselbe Motor tiefer und langsamer (Auswahl A der Nutzerin-
-// Anhörseite stimmen/rueckwaerts-auswahl.html). Soll stattdessen eine eigene Datei laufen: R_RENN_RUECK = "dateiname"
-// (in audio/geraeusche), dann tritt der Motor zurück und die Datei läuft als Schleife.
-const R_RENN_RUECK = null;
+// beim Rückwärtsfahren (motor.rueck(true/false)) tritt der Motor zurück und R_RENN_RUECK (audio/geraeusche) läuft als
+// Schleife – ausgesucht auf der Anhörseite stimmen/rueckwaerts-auswahl.html. Mit null klingt nur derselbe Motor tiefer.
+const R_RENN_RUECK = "rueckwaerts";   // Auswahl B der Nutzerin: tiefer Motor mit leisem Getriebe-Surren
 const R_RENN_LAUT = { motor: .14, rueck: .2, quietschen: .12 };   // Lautstärken der Rennbahn-Geräusche (Nutzerin: leise)
 function rMotor() {
   const nichts = { tempo() { }, rueck() { }, aus() { } };
