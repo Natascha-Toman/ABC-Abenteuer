@@ -40976,7 +40976,7 @@
 "lebhaft": "[warmly] "
 },
 "satz/a2891c1618": {
-"text": "Hui, jetzt wird geturnt!",
+"text": "Hui, jetzt wird <phoneme alphabet=\"ipa\" ph=\"ɡəˈtʊʁnt\">geturnt</phoneme>!",
 "text_orig": "Hui, jetzt wird geturnt!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
@@ -41119,12 +41119,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/3fc43ccf77": {
-"text": "Zapp!",
-"text_orig": "Zapp!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/1d13db4ebc": {
 "text": "Das Känguru tanzt.",
 "text_orig": "Das Känguru tanzt.",
@@ -41251,12 +41245,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/84beb18831": {
-"text": "Party!",
-"text_orig": "Party!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/18305ceb28": {
 "text": "Die Qualle pustet eine riesige runde Seifenblase.",
 "text_orig": "Die Qualle pustet eine riesige runde Seifenblase.",
@@ -41266,12 +41254,6 @@
 "satz/27b4cc4a25": {
 "text": "Unten rechts guckt ein kleiner Arm aus der Blase heraus.",
 "text_orig": "Unten rechts guckt ein kleiner Arm aus der Blase heraus.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/31542d155f": {
-"text": "Kitzel, kitzel!",
-"text_orig": "Kitzel, kitzel!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -41290,12 +41272,6 @@
 "satz/5af55ad205": {
 "text": "Jetzt streckt er ein Bein schräg nach rechts unten.",
 "text_orig": "Jetzt streckt er ein Bein schräg nach rechts unten.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/1bb44f24be": {
-"text": "Piep, piep, los geht's!",
-"text_orig": "Piep, piep, los geht's!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -41350,12 +41326,6 @@
 "satz/fbc86a8f37": {
 "text": "oben ist sie offen.",
 "text_orig": "oben ist sie offen.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/fa9e6606ae": {
-"text": "Hin und her, hin und her!",
-"text_orig": "Hin und her, hin und her!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -41443,12 +41413,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/c62eeccebd": {
-"text": "Gemütlich!",
-"text_orig": "Gemütlich!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/8eb8bcd8db": {
 "text": "Das Zebra flitzt mit dem <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> los:",
 "text_orig": "Das Zebra flitzt mit dem Roller los:",
@@ -41491,27 +41455,15 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/2b047825cc": {
-"text": "Juhu!",
-"text_orig": "Juhu!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/62498e30da": {
 "text": "Der Ölkäfer rollt einen großen runden Reifen vor sich her.",
 "text_orig": "Der Ölkäfer rollt einen großen runden Reifen vor sich her.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/e182f0eaac": {
-"text": "Die kleine Fee biegt einen Zauberkessel:",
-"text_orig": "Die kleine Fee biegt einen Zauberkessel:",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/7d1aa5303f": {
-"text": "unten rund, oben offen.",
-"text_orig": "unten rund, oben offen.",
+"text": "Unten rund, oben offen.",
+"text_orig": "Unten rund, oben offen.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -41590,12 +41542,6 @@
 "satz/117b79e633": {
 "text": "So kann es hinausgucken.",
 "text_orig": "So kann es hinausgucken.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/8ab22b5843": {
-"text": "Guten Morgen!",
-"text_orig": "Guten Morgen!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -41701,12 +41647,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/afe2cb234d": {
-"text": "Hinsetzen, wuff, wie gemütlich!",
-"text_orig": "Hinsetzen, wuff, wie gemütlich!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/077af27f9b": {
 "text": "Direkt über dem Halm schwebt eine kleine gelbe Kugel.",
 "text_orig": "Direkt über dem Halm schwebt eine kleine gelbe Kugel.",
@@ -41785,24 +41725,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/995932c161": {
-"text": "Links ist eine gerade Wand,",
-"text_orig": "Links ist eine gerade Wand,",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/ccf3ac5832": {
-"text": "und in der Mitte teilen sich die Tunnel eine Wand.",
-"text_orig": "und in der Mitte teilen sich die Tunnel eine Wand.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/07258de25f": {
-"text": "Buddel, buddel!",
-"text_orig": "Buddel, buddel!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/d2d1b3f8e2": {
 "text": "Das Nilpferd baut sich ein kleines Versteck.",
 "text_orig": "Das Nilpferd baut sich ein kleines Versteck.",
@@ -41857,12 +41779,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/e659625e6c": {
-"text": "Für dich!",
-"text_orig": "Für dich!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/8e55a5b93d": {
 "text": "Das Quokka hat eine runde Pfanne gefunden.",
 "text_orig": "Das Quokka hat eine runde Pfanne gefunden.",
@@ -41896,12 +41812,6 @@
 "satz/f69646cfb0": {
 "text": "Oben wächst ein kleines Blatt nach rechts.",
 "text_orig": "Oben wächst ein kleines Blatt nach rechts.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/2bf83d3b85": {
-"text": "Mjam!",
-"text_orig": "Mjam!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -41962,8 +41872,7 @@
 "satz/26152d525e": {
 "text": "Unten berühren sie sich,",
 "text_orig": "Unten berühren sie sich,",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
+"modell": "eleven_v4"
 },
 "satz/0a63af698d": {
 "text": "oben gehen sie auseinander.",
@@ -42106,6 +42015,24 @@
 "satz/0bcc143f8b": {
 "text": "Fertig ist das Kunstwerk!",
 "text_orig": "Fertig ist das Kunstwerk!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/d5806a694b": {
+"text": "Die kleine Fee hat einen Zauberkessel.",
+"text_orig": "Die kleine Fee hat einen Zauberkessel.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/dd66443b4d": {
+"text": "Links geht es gerade hinunter,",
+"text_orig": "Links geht es gerade hinunter,",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/73b0ca1365": {
+"text": "und in der Mitte teilen sich die beiden Tunnel eine Wand.",
+"text_orig": "und in der Mitte teilen sich die beiden Tunnel eine Wand.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 }

@@ -296,7 +296,8 @@ def main():
         print(f"{len(alt)} Tondateien werden nicht mehr gebraucht (werden mit --los gelöscht).")
     todo = [(i, t, g) for i, t, g in jobs
             if g <= a.bis_gruppe and (i in a.neu or done.get(i, {}).get("text") != t or not vorhanden(i, t)
-                                      or (i in LEBHAFT_IDS and done.get(i, {}).get("lebhaft") != LEBHAFT_TAG))]
+                                      or (i in LEBHAFT_IDS and done.get(i, {}).get("lebhaft") != LEBHAFT_TAG)
+                                      or (i not in LEBHAFT_IDS and done.get(i, {}).get("lebhaft")))]
     zeichen = sum(len(t) for _, t, _ in todo)
     print(f"{len(jobs)} Tondateien insgesamt, davon {len(todo)} zu erzeugen ({zeichen} Zeichen).")
     anhoerseite(jobs, orig)
@@ -360,6 +361,7 @@ def main():
                 with lock:
                     done[i] = {"text": t, "text_orig": satz_orig.get(i, t), "modell": modell}
                     if i in LEBHAFT_IDS: done[i]["lebhaft"] = LEBHAFT_TAG
+                    else: done[i].pop("lebhaft", None)
                     n += 1
                     if n % 50 == 0:
                         json.dump(done, open(DONE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

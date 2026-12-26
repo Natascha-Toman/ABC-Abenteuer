@@ -58,7 +58,7 @@ const BUCHSTABEN_GESCHICHTEN = {
   D: { bild: "gross-D.webp", text: [   // leuchten kann: Striche 1–2
     ["Der Delfin springt oben an einem geraden Holzpfahl ab.", "1"],
     ["Er macht rechts einen großen runden Bogen und landet unten wieder am Pfahl.", "2"],
-    ["Platsch!", "alles", "platsch"],
+    ["", "alles", "delfin"],
   ] },
   E: { bild: "gross-E.webp", text: [   // leuchten kann: Striche 1–4
     ["Das Eichhörnchen baut sich einen Kletterbaum.", "alles"],
@@ -98,7 +98,7 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Sein Haken hängt gerade nach unten.", "oben"],
     ["Am Ende ist er nach links gebogen.", "unten"],
     ["Ob ein Fisch anbeißt?", "nichts"],
-    ["Zapp!", "alles"],
+    ["Platsch!", "alles", "platsch-kurz"],
   ] },
   K: { bild: "gross-K.webp", text: [   // leuchten kann: Striche 1–3
     ["Das Känguru tanzt.", "alles"],
@@ -122,7 +122,7 @@ const BUCHSTABEN_GESCHICHTEN = {
   N: { bild: "gross-N.webp", text: [   // leuchten kann: Strich 1, Teile: tuerme, rutsche
     ["Das Nashorn baut eine Rutsche zwischen zwei Türmen.", "tuerme"],
     ["Es klettert auf den linken Turm und rutscht schräg hinunter bis ganz unten an den rechten Turm.", "rutsche"],
-    ["Wuuusch!", "alles", "wusch"],
+    ["Wuuusch!", "alles", "rutschen"],
   ] },
   O: { bild: "gross-O.webp", text: [   // leuchten kann: Strich 1, gestrichelt: loch
     ["Der Otter findet einen großen, runden Schwimmreifen.", "alles"],
@@ -133,18 +133,15 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Der Pinguin feiert ein Fest.", "nichts"],
     ["Er bastelt eine runde Fahne", "2"],
     ["und hängt sie ganz oben rechts an eine lange Stange.", "1"],
-    ["Party!", "alles"],
   ] },
   Q: { bild: "gross-Q.webp", text: [   // leuchten kann: Striche 1–2
     ["Die Qualle pustet eine riesige runde Seifenblase.", "1"],
     ["Unten rechts guckt ein kleiner Arm aus der Blase heraus.", "2"],
-    ["Kitzel, kitzel!", "alles"],
   ] },
   R: { bild: "gross-R.webp", text: [   // leuchten kann: Striche 1–3
     ["Der Roboter hat einen langen, geraden Rücken", "1"],
     ["und oben einen runden Bauch.", "2"],
     ["Jetzt streckt er ein Bein schräg nach rechts unten.", "3"],
-    ["Piep, piep, los geht's!", "alles"],
   ] },
   S: { bild: "gross-S.webp", text: [   // leuchten kann: Strich 1, Teile: kopf, schwanz, obenbogen, untenbogen
     ["Die Schlange tanzt zu ihrer Lieblingsmusik.", "alles"],
@@ -161,7 +158,6 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Der Uhu baut sich eine Schaukel.", "alles"],
     ["Unten ist sie rund,", "unten"],
     ["oben ist sie offen.", "offen"],
-    ["Hin und her, hin und her!", "alles"],
   ] },
   V: { bild: "gross-V.webp", text: [   // leuchten kann: Strich 1, Teile: spitze, gestrichelt: oben
     ["Das Vogelbaby hat Hunger.", "nichts"],
@@ -173,7 +169,6 @@ const BUCHSTABEN_GESCHICHTEN = {
   W: { bild: "gross-W.webp", text: [   // leuchten kann: Strich 1, Teile: tief, hoch
     ["Der Wolf faltet einen langen Papierstreifen: runter, rauf, runter, rauf.", "alles"],
     ["So entstehen zwei spitze Täler nebeneinander.", "tief"],
-    ["Fertig!", "alles"],
   ] },
   X: { bild: "gross-X.webp", text: [   // leuchten kann: Striche 1–2, Teile: mitte
     ["Der Pirat hat zwei Schwerter gefunden.", "1 2"],
@@ -185,7 +180,6 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Der Stamm ist gerade,", "stamm"],
     ["oben teilt er sich in zwei Äste.", "aeste"],
     ["Der Yeti setzt sich genau in die Mitte.", "alles"],
-    ["Gemütlich!", "alles"],
   ] },
   Z: { bild: "gross-Z.webp", text: [   // leuchten kann: Strich 1, Teile: o, schraeg, u
     ["Das Zebra flitzt mit dem Roller los:", "alles"],
@@ -198,7 +192,6 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Das Äffchen baut ein spitzes Zelt aus zwei Stangen", "1"],
     ["und einem kleinen Brett.", "2"],
     ["Über dem Zelt fliegen zwei kleine Luftballons.", "3 4"],
-    ["Juhu!", "alles"],
   ] },
   "Ö": { bild: "gross-OE.webp", text: [   // leuchten kann: Striche 1–3
     ["Der Ölkäfer rollt einen großen runden Reifen vor sich her.", "1"],
@@ -206,7 +199,8 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Plopp, plopp!", "2 3", "plopp"],
   ] },
   "Ü": { bild: "gross-UE.webp", text: [   // leuchten kann: Striche 1–3
-    ["Die kleine Fee biegt einen Zauberkessel: unten rund, oben offen.", "1"],
+    ["Die kleine Fee hat einen Zauberkessel.", "1"],
+    ["Unten rund, oben offen.", "1"],
     ["Über dem Kessel leuchten zwei Zauberkugeln.", "2 3"],
     ["Hokuspokus!", "alles"],
   ] },
@@ -228,13 +222,12 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Das Chamäleon kuschelt sich in sein rundes Bett.", "alles"],
     ["Rechts lässt es ein Loch frei.", "offen"],
     ["So kann es hinausgucken.", "offen"],
-    ["Guten Morgen!", "alles"],
   ] },
   d: { bild: "klein-d.webp", text: [   // leuchten kann: Striche 1–2
     ["Der Dachs macht Musik.", "nichts"],
     ["Links steht seine runde Trommel,", "1"],
     ["rechts ein langer Stock, der hoch hinauf ragt.", "2"],
-    ["Bumm, bumm!", "alles", "trommel"],
+    ["Bumm, bumm! Bumm, bumm!", "alles", "trommel"],
   ] },
   e: { bild: "klein-e.webp", text: [   // leuchten kann: Strich 1, Teile: innen
     ["Der kleine Elefant rollt seinen Rüssel zu einer Schnecke zusammen.", "alles"],
@@ -247,7 +240,6 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Ihm ist kalt!", "nichts"],
     ["Darum trägt er einen Schal.", "2"],
     ["Ein Ende zeigt nach links, eins nach rechts.", "2"],
-    ["Brrr!", "alles", "zaehneklappern"],
   ] },
   g: { bild: "klein-g.webp", text: [   // leuchten kann: Striche 1–2, Teile: schwanz, kringel
     ["Der Gecko klebt mit seinem runden Bauch an der Wand.", "1"],
@@ -259,12 +251,11 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Der Hund baut sich einen Stuhl.", "alles"],
     ["Links ist eine hohe Lehne,", "1"],
     ["rechts ein runder Bogen als Bein.", "2"],
-    ["Hinsetzen, wuff, wie gemütlich!", "alles"],
+    ["Wuff!", "alles", "wuff"],
   ] },
   i: { bild: "klein-i.webp", text: [   // leuchten kann: Striche 1–2
     ["Ein kleines Insekt balanciert auf einem kurzen Grashalm.", "1"],
     ["Direkt über dem Halm schwebt eine kleine gelbe Kugel.", "2"],
-    ["Hatschi!", "alles", "hatschi"],
   ] },
   j: { bild: "klein-j.webp", text: [   // leuchten kann: Striche 1–2
     ["Der Junge hat einen langen Haken gefunden.", "1"],
@@ -287,9 +278,8 @@ const BUCHSTABEN_GESCHICHTEN = {
   ] },
   m: { bild: "klein-m.webp", text: [   // leuchten kann: Striche 1–3, Teile: hoecker, beine, wand
     ["Der Maulwurf gräbt zwei runde Tunnel direkt nebeneinander.", "hoecker"],
-    ["Links ist eine gerade Wand,", "1"],
-    ["und in der Mitte teilen sich die Tunnel eine Wand.", "wand"],
-    ["Buddel, buddel!", "alles"],
+    ["Links geht es gerade hinunter,", "1"],
+    ["und in der Mitte teilen sich die beiden Tunnel eine Wand.", "wand"],
   ] },
   n: { bild: "klein-n.webp", text: [   // leuchten kann: Striche 1–2, Teile: bogen, beine
     ["Das Nilpferd baut sich ein kleines Versteck.", "alles"],
@@ -306,19 +296,16 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Der Panda hat einen runden Luftballon.", "2"],
     ["Links hängt die lange Schnur gerade nach unten.", "1"],
     ["Den Ballon will er verschenken.", "alles"],
-    ["Für dich!", "alles"],
   ] },
   q: { bild: "klein-q.webp", text: [   // leuchten kann: Striche 1–2
     ["Das Quokka hat eine runde Pfanne gefunden.", "1"],
     ["Die Pfanne ist oben links,", "1"],
     ["der lange Griff zeigt rechts gerade nach unten.", "2"],
-    ["Brutzel, brutzel!", "alles", "brutzel"],
   ] },
   r: { bild: "klein-r.webp", text: [   // leuchten kann: Striche 1–2
     ["Das Reh findet eine kleine Pflanze.", "alles"],
     ["Sie hat einen kurzen geraden Stängel.", "1"],
     ["Oben wächst ein kleines Blatt nach rechts.", "2"],
-    ["Mjam!", "alles"],
   ] },
   s: { bild: "klein-s.webp", text: [   // leuchten kann: Strich 1, Teile: oben, unten
     ["Die Spinne hat eine lange Nudel gefunden.", "alles"],
@@ -380,10 +367,10 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Huch, wie geht das denn?", "alles"],
   ] },
   "ü": { bild: "klein-ue.webp", text: [   // leuchten kann: Striche 1–4, Teile: fuss
-    ["Platsch!", "nichts", "platsch"],
     ["Ein kleiner Fisch springt in eine runde Badewanne.", "1"],
     ["Rechts hat sie ein kurzes Füßchen.", "fuss"],
     ["Zwei Wassertropfen spritzen nach oben.", "3 4"],
+    ["Platsch!", "alles", "platsch-leise"],
   ] },
   "ß": { bild: "klein-ss.webp", text: [   // leuchten kann: Strich 1, Teile: hals, bauch
     ["Der kleine Künstler biegt einen langen Draht.", "alles"],

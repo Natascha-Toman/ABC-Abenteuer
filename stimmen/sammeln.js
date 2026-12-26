@@ -37,8 +37,8 @@
   const FRUIT_ORANGE = '<phoneme alphabet="ipa" ph="oˈʁɑ̃ːʒə">Orange</phoneme>';
   const wordPh = t => t.replace(/\b(Rose)\b/g, w => `<phoneme alphabet="ipa" ph="${WORD_IPA[w]}">${w}</phoneme>`);
   // nur in Sätzen (Wörter und Silben haben schon ausgewählte Aufnahmen): Kamel und Roller klangen falsch (27.11.2026)
-  const SATZ_IPA = { Kamel: "kaˈmeːl", Roller: "ˈʁɔlɐ", Quark: "kvaʁk" };
-  const satzPh = t => wordPh(t).replace(/\b(Kamel|Roller|Quark)\b/g, w => `<phoneme alphabet="ipa" ph="${SATZ_IPA[w]}">${w}</phoneme>`);
+  const SATZ_IPA = { Kamel: "kaˈmeːl", Roller: "ˈʁɔlɐ", Quark: "kvaʁk", geturnt: "ɡəˈtʊʁnt" };   // geturnt klang englisch (26.12.2026)
+  const satzPh = t => wordPh(t).replace(/\b(Kamel|Roller|Quark|geturnt)\b/g, w => `<phoneme alphabet="ipa" ph="${SATZ_IPA[w]}">${w}</phoneme>`);
 
   const out = { laut: {}, name: {}, wort: {}, silben: {}, satz: [] };
   const seen = new Set();
@@ -249,6 +249,7 @@
     const leb = new Set();
     Object.entries(R_MAL).forEach(([k, def]) => def.d.forEach(([x]) => rTeile(rMalTeil(k, x, true)).forEach(t => leb.add(key(t)))));
     ["fertig", "geschafft"].forEach(t => leb.delete(t));   // kommen auch anderswo im Programm vor – bleiben wie bisher
+    ["unten berühren sie sich"].forEach(t => leb.delete(t));  // Wunsch der Nutzerin: ohne Vorlese-Anweisung (klang zu gefühlvoll)
     out.satz.forEach(x => { if (leb.has(key(x.text))) x.lebhaft = true; });
   }
 
