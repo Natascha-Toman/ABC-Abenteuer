@@ -1063,7 +1063,8 @@ function rMalBuchstabe(t, k, opts = {}) {
       } else letzt = now;
     };
     G.repeat = () => say(`${rMalAuftrag(k, true)}${toepfeAn ? " " + (istSticker() ? R_MSG.malen.sticker : R_MSG.malen.farbe) : ""}`, "talk", 1, { noName: true });
-    if (nurErkl) { abschluss(); return; }
+    // nur Aufbau + Geschichte: bis die Geschichte beginnt, wiederholt der Emil-Knopf den Aufbau (nicht den Mal-Auftrag)
+    if (nurErkl) { G.repeat = () => say(rMalAufbau(k, true), "talk", 1, { noName: true }); abschluss(); return; }
     G.repeat();
     takt = setInterval(loop, 40);
   });

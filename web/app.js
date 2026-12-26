@@ -2145,6 +2145,12 @@ function exMal(nurErklaeren, k = exMalBuchstabe()) {
   EX.mal = { ctl, vorher };
   $("#malView").classList.add("show");
   rMalBuchstabe(G.token, k, { ziel: $("#malBox"), ctl, nurErklaeren, nurMalen: !nurErklaeren });
+  // Emil neben der Sprechblase = Knopf „Noch einmal vorlesen“ (kein Platz für einen eigenen Knopf)
+  const emil = nurErklaeren && $("#malBox .prompt .mascot");
+  if (emil) {
+    emil.classList.add("gaze", "saybtn", "malnochmal"); emil.dataset.nosay = "1"; emil.title = "Noch einmal vorlesen";
+    onSelect(emil, () => { if (G.repeat && EX.mal && EX.mal.ctl === ctl) { stopSpeech(); G.repeat(); } });
+  }
   const klein = k !== k.toUpperCase(), ander = klein ? k.toUpperCase() : k.toLowerCase();
   if (S.letterCase === "mixed" && ander !== k && R_MAL[ander]) {
     const b = document.createElement("div");

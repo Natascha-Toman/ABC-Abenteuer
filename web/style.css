@@ -267,6 +267,10 @@ body.dark #malView { background: #1e2d52; }
 .topbtn.ovpause { position: absolute; left: calc(2 * var(--w)); top: calc(2 * var(--u)); z-index: 3; }
 #malView .gaze.malzurueck { position: absolute; left: calc(3.5 * var(--w) + 13 * var(--u)); top: calc(2 * var(--u)); width: calc(16 * var(--u)); height: calc(13 * var(--u)); font-size: calc(7 * var(--u)); display: flex; align-items: center; justify-content: center; z-index: 2; background: #fff; }
 .rmal.nurerkl .rmalfeld { display: none; }
+/* „So ist der Buchstabe gebaut“: Emil neben der Sprechblase ist ein Knopf – liest die Geschichte noch einmal vor */
+#malView .prompt .mascot.malnochmal { width: calc(14 * var(--u)); height: calc(14 * var(--u)); display: flex; align-items: center; justify-content: center;
+  background: #fff6c4; border-radius: var(--radius); box-shadow: 0 calc(.6 * var(--u)) 0 rgba(0,0,0,.12); flex-shrink: 0; }
+body.dark #malView .prompt .mascot.malnochmal { background: #fff6c4; }
 /* Wechsel zum großen/kleinen Buchstaben (Buchstaben entdecken) */
 .gaze.malwechsel { width: 100%; height: calc(24 * var(--u)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(.5 * var(--u));
   background: #fff; font-size: calc(3.6 * var(--u)); font-weight: 700; line-height: 1.1; }

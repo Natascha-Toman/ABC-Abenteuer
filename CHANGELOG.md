@@ -6,6 +6,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 5.3 – 26.12.2026
 
 **Verbessert**
+- Buchstaben entdecken, „So ist der Buchstabe gebaut“: Emil neben der Sprechblase ist jetzt ein Knopf (🦉 mit
+  Kreispfeil) und liest die Geschichte noch einmal vor (vorher ging das nicht, weil die Leiste verdeckt ist).
 - Buchstaben-Geschichten (Buchstaben ausmalen, Buchstaben entdecken): alle 59 Geschichten neu – lustiger, kürzer und
   ohne schwere Wörter, mit denselben Tieren und Figuren; jede endet mit einem Ausruf („Geschafft!“, „Platsch!“,
   „Törööö!“ …). Der beschriebene Teil leuchtet weiter orange. Emil liest die Geschichten warm erzählend vor, wie man
