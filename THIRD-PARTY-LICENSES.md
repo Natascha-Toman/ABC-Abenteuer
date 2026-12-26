@@ -137,7 +137,7 @@ bezahlten ElevenLabs-Abo, das die Weitergabe der erzeugten Tondateien erlaubt
 - Die Tondateien fallen **nicht** unter die MIT-Lizenz dieses Projekts. Wer das Programm
   verändert und neue Tondateien braucht, erzeugt sie mit einem eigenen ElevenLabs-Zugang
   oder ersetzt sie durch eigene Aufnahmen (gleiche Dateinamen, MP3).
-- Die zwei Geräusche der Rennbahn (`files/audio/geraeusche/motor.mp3`, `quietschen.mp3`) wurden
+- Die drei Geräusche der Rennbahn (`files/audio/geraeusche/motor.mp3`, `rueckwaerts.mp3`, `quietschen.mp3`) wurden
   ebenfalls mit ElevenLabs erzeugt (Geräusch-Erzeugung „Sound Effects“), gleiche Bedingungen.
 - Das Rennwagen-Symbol im Menü ist das Noto-Emoji 🏎️ (`files/emoji/1f3ce.svg`), nur im Bildausschnitt
   verschoben (siehe Abschnitt Noto Emoji).

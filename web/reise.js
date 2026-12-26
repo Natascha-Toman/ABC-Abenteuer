@@ -1323,7 +1323,8 @@ const rRennBahn = (d, w, cls = "") => `<g class="rbbahn ${cls}"><path d="${d}" c
   `<path d="${d}" class="rbasph" style="stroke-width:${w}"/><path d="${d}" class="rbmitte"/></g>`;
 // Formel-1-Rennwagen von oben (fährt nach rechts), Farben wie das 🏎️ im Menü: Heckflügel, freistehende Räder,
 // schmale Nase mit Frontflügel, Cockpit mit gelbem Helm
-const R_AUTO = `<g class="rbautoform">
+// verkleinert (scale .55), damit der Wagen nirgends aus der Fahrbahn ragt – auch nicht an den runden Enden
+const R_AUTO = `<g class="rbautoform" transform="scale(.55)">
   <path d="M3 -1.8 L6.8 -5.2 M3 1.8 L6.8 5.2 M-6 -3.5 L-7.6 -5.2 M-6 3.5 L-7.6 5.2" stroke="#636866" stroke-width=".8"/>
   <rect x="-10.8" y="-7.6" width="6.2" height="3.6" rx="1.3" fill="#2b2b2b"/><rect x="-10.8" y="4" width="6.2" height="3.6" rx="1.3" fill="#2b2b2b"/>
   <rect x="4.4" y="-7" width="4.8" height="3.1" rx="1.1" fill="#2b2b2b"/><rect x="4.4" y="3.9" width="4.8" height="3.1" rx="1.1" fill="#2b2b2b"/>
@@ -1340,29 +1341,40 @@ function rGeraeusch(name) {
     .then(b => new Promise((ok, no) => c.decodeAudioData(b, ok, no))).catch(() => null);
   return R_GERAEUSCH[name];
 }
-// dezentes Motorgeräusch beim Fahren (Schleife), in Kurven etwas tiefer/langsamer
+// dezentes Motorgeräusch beim Fahren (Schleife), in Kurven etwas tiefer/langsamer;
+// beim Rückwärtsfahren ein eigenes, helleres Surren (motor.rueck(true/false)), der Motor tritt dann zurück
+const R_RENN_LAUT = { motor: .14, rueck: .2, quietschen: .12 };   // Lautstärken der Rennbahn-Geräusche (Nutzerin: leise)
 function rMotor() {
-  const nichts = { tempo() { }, aus() { } };
+  const nichts = { tempo() { }, rueck() { }, aus() { } };
   if (!S.sfx || S.muted) return nichts;
   const c = audio(); if (!c) return nichts;
-  let an = true, src = null, g = null, rate = 1;
-  rGeraeusch("motor").then(buf => {
-    if (!buf || !an) return;
-    const t0 = c.currentTime;
-    src = c.createBufferSource(); src.buffer = buf; src.loop = true;
-    src.loopStart = .08; src.loopEnd = Math.max(.2, buf.duration - .08);   // Ränder der mp3 auslassen (sonst klickt die Schleife)
-    src.playbackRate.value = rate;
-    g = c.createGain(); g.gain.setValueAtTime(.0001, t0); g.gain.exponentialRampToValueAtTime(.25 * vol01() + .0002, t0 + .4);   // F1-Motor, aber dezent leise
-    src.connect(g); g.connect(c.destination); src.start(t0, .08);
-  });
+  let an = true, rate = 1, rueckAn = false;
+  const schleife = (name, start) => {
+    const s = { src: null, g: null };
+    s.fertig = rGeraeusch(name).then(buf => {
+      if (!buf || !an) return;
+      const t0 = c.currentTime;
+      s.src = c.createBufferSource(); s.src.buffer = buf; s.src.loop = true;
+      s.src.loopStart = .08; s.src.loopEnd = Math.max(.2, buf.duration - .08);   // Ränder der mp3 auslassen (sonst klickt die Schleife)
+      s.g = c.createGain(); s.g.gain.setValueAtTime(.0001, t0);
+      if (start) s.g.gain.exponentialRampToValueAtTime(start + .0002, t0 + .4);
+      s.src.connect(s.g); s.g.connect(c.destination); s.src.start(t0, .08);
+    });
+    s.auf = (ziel, zeit = .25) => { if (!s.g) return; const n = c.currentTime; s.g.gain.cancelScheduledValues(n); s.g.gain.setValueAtTime(Math.max(.0001, s.g.gain.value), n); s.g.gain.exponentialRampToValueAtTime(ziel + .0001, n + zeit); };
+    return s;
+  };
+  const v = vol01(), m = schleife("motor", R_RENN_LAUT.motor * v), r = schleife("rueckwaerts", 0);
+  m.fertig.then(() => { if (m.src) m.src.playbackRate.value = rate; });
   return {
-    tempo(x) { rate = .82 + .18 * x; if (src) src.playbackRate.setTargetAtTime(rate, c.currentTime, .2); },
+    tempo(x) { rate = .82 + .18 * x; if (m.src) m.src.playbackRate.setTargetAtTime(rate, c.currentTime, .2); },
+    rueck(ja) {
+      if (!an || ja === rueckAn) return; rueckAn = ja;
+      m.auf(R_RENN_LAUT.motor * v * (ja ? .35 : 1)); r.auf(ja ? R_RENN_LAUT.rueck * v : 0);
+    },
     aus() {
       if (!an) return; an = false;
-      if (!src) return;
       const n = c.currentTime;
-      g.gain.cancelScheduledValues(n); g.gain.setValueAtTime(Math.max(.0002, g.gain.value), n); g.gain.exponentialRampToValueAtTime(.0001, n + .6);
-      src.stop(n + .7);
+      [m, r].forEach(s => { if (!s.src) return; s.auf(0, .6); s.src.stop(n + .7); });
     },
   };
 }
@@ -1374,7 +1386,7 @@ function rQuietsch(dauer = .45) {
     if (!buf) return;
     const t0 = c.currentTime, d = Math.min(buf.duration, dauer + .7);   // Bremsen + Runterschalten + kurzes Quietschen
     const src = c.createBufferSource(), g = c.createGain(); src.buffer = buf;
-    g.gain.setValueAtTime(.22 * vol01() + .0002, t0); g.gain.setValueAtTime(.22 * vol01() + .0002, t0 + d - .15); g.gain.exponentialRampToValueAtTime(.0001, t0 + d);
+    g.gain.setValueAtTime(R_RENN_LAUT.quietschen * vol01() + .0002, t0); g.gain.setValueAtTime(R_RENN_LAUT.quietschen * vol01() + .0002, t0 + d - .15); g.gain.exponentialRampToValueAtTime(.0001, t0 + d);
     src.connect(g); g.connect(c.destination); src.start(t0); src.stop(t0 + d + .02);
   });
 }
@@ -1385,7 +1397,7 @@ function taskRRenn(t, used) {
     const c = G.cfg;
     const k = pickFresh(R_RENN_STUFE[G.level].map(w => ({ w })), used).w;
     const teile = rRennTeile(k);
-    rGeraeusch("motor"); rGeraeusch("quietschen");        // Geräusche schon vorladen
+    rGeraeusch("motor"); rGeraeusch("rueckwaerts"); rGeraeusch("quietschen");        // Geräusche schon vorladen
     // Bildausschnitt: alle Punkte des Buchstabens mit Rand
     const xs = teile.flatMap(p => p.pts.map(q => q[0])), ys = teile.flatMap(p => p.pts.map(q => q[1]));
     const R = 16, x0 = Math.min(...xs) - R, y0 = Math.min(...ys) - R, bw = Math.max(...xs) - x0 + R, bh = Math.max(...ys) - y0 + R;
@@ -1522,10 +1534,11 @@ async function rRennFahren(t, teile, k) {
       auto.style.opacity = 0; motor.tempo(.3); await sleep(300); if (t !== G.token) return;
       stelle(S.x, S.y, wNeu); auto.style.opacity = 1; await sleep(250); return;
     }
-    motor.tempo(.4);
+    motor.tempo(.4); motor.rueck(true);
     if (L - lr > 3) await animiere((L - lr) / 55 * 1000, x => setze(letzt, L - (L - lr) * x));
     if (t !== G.token) return;
     if (rest > 2) { const P = { x: ax, y: ay }, dx = S.x - P.x, dy = S.y - P.y; await animiere(rest / 55 * 1000, x => stelle(P.x + dx * x, P.y + dy * x, aw)); }
+    motor.rueck(false);
     if (t !== G.token) return;
     await drehe(wNeu);
   };

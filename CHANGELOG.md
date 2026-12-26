@@ -15,8 +15,10 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   keinen Sinn ergibt (X, H, a …), wird es wie am Start neu aufgesetzt.
 - Rennbahn bauen: Das Auto ist jetzt ein Formel-1-Rennwagen von oben (Heck- und Frontflügel, freistehende Räder, Fahrer
   mit gelbem Helm) – passend zum Rennwagen im Menü. Der Rennwagen im Menü steht jetzt mittig auf seiner Kachel.
-- Rennbahn bauen, Geräusche: echte Formel-1-Geräusche statt künstlicher Töne – ein leise gestellter F1-Motor (in Kurven
-  etwas langsamer) und in Kurven und an scharfen Ecken Bremsen, Runterschalten und kurzes Reifenquietschen. Am Ende sagt Emil „Super!“ (oder
+- Rennbahn bauen, Geräusche: echte Geräusch-Aufnahmen statt künstlicher Töne, alle leise gestellt – ein tiefer, brummender
+  Rennmotor (in Kurven etwas langsamer), beim Rückwärtsfahren ein eigenes, helles Surren, in Kurven und an scharfen
+  Ecken Bremsen, Runterschalten und kurzes Reifenquietschen.
+- Rennbahn bauen: Der Rennwagen ist kleiner und ragt nicht mehr aus der Fahrbahn, auch nicht an den Enden. Am Ende sagt Emil „Super!“ (oder
   „Toll gemacht!“, „Klasse!“, „Prima!“) statt „Ziel!“ – ohne Fanfare.
 
 ## 5.2 – 25.12.2026
