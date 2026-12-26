@@ -347,7 +347,7 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Schlabber!", "alles", "schlabber"],
   ] },
   z: { bild: "klein-z.webp", text: [   // leuchten kann: Strich 1, Teile: kurven, o, schraeg, u
-    ["Die Ziege hüpft über einen schmalen Bergweg:", "alles"],
+    ["Die Ziege hüpft einen schmalen Bergweg hinab:", "alles"],
     ["erst nach rechts,", "o"],
     ["dann schräg nach links unten,", "schraeg"],
     ["dann wieder nach rechts.", "u"],

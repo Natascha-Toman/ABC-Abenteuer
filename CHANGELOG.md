@@ -3,6 +3,13 @@
 Alle wichtigen Änderungen, die neueste Version steht oben.
 
 
+## 5.4 – 27.12.2026
+
+**Verbessert**
+- Neue Bilder zu den Buchstaben-Geschichten von J, j, u, ü, v, w, x und y.
+- Geschichte zum kleinen z: Die Ziege hüpft den schmalen Bergweg jetzt hinab.
+
+
 ## 5.3 – 26.12.2026
 
 **Verbessert**

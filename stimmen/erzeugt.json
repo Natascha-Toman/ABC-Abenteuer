@@ -41855,12 +41855,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/48766ef936": {
-"text": "Die Ziege hüpft über einen schmalen Bergweg:",
-"text_orig": "Die Ziege hüpft über einen schmalen Bergweg:",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/6ef9658b82": {
 "text": "Ein kleiner Apfel rollt einen Hügel hinunter.",
 "text_orig": "Ein kleiner Apfel rollt einen Hügel hinunter.",
@@ -42026,6 +42020,12 @@
 "satz/ed8aa42aa5": {
 "text": "Oben schwimmt ein kleiner runder Schwimmer.",
 "text_orig": "Oben schwimmt ein kleiner runder Schwimmer.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/050fb54cd8": {
+"text": "Die Ziege hüpft einen schmalen Bergweg hinab:",
+"text_orig": "Die Ziege hüpft einen schmalen Bergweg hinab:",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 }
