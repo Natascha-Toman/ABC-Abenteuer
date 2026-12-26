@@ -6,9 +6,11 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 5.3 – 26.12.2026
 
 **Verbessert**
-- Anleitung neu gegliedert: Jeder Spielbereich hat ein eigenes Kapitel (6. Entdeckungsreise, 7. ABC-Abenteuer,
-  8. Lese-Profi), jedes Spiel einen eigenen Abschnitt; oben im Kapitel eine Liste aller Spiele zum Anklicken.
-  „Anleitung öffnen“ in den Einstellungen springt direkt zum Kapitel des Bereichs, der gerade aktiv ist.
+- Anleitung ganz neu aufgebaut, in drei Teilen: Erste Schritte (mit Schnellstart in fünf Schritten), Spielen (je ein
+  Kapitel für Entdeckungsreise, ABC-Abenteuer und Lese-Profi, jedes Spiel mit Kurzbeschreibung, Bild und Stufen-Tabelle)
+  sowie Einrichten und Hilfe (alle Einstellungen in der Reihenfolge des Programms, mit Standardwert). Alle 60 Bilder
+  sind neue, aktuelle Bildschirmfotos. „📖 Anleitung“ in den Einstellungen springt direkt zum Kapitel des Bereichs,
+  der gerade aktiv ist.
 - Buchstaben-Geschichten J und j neu: Der Jaguar hat einen Regenschirm (Stock und Griff bilden das J), der Junge
   angelt (Schwimmer = Punkt, Schnur mit Haken = Strich) – so geht es nicht mehr zweimal um einen Haken.
 - Buchstaben entdecken, „So ist der Buchstabe gebaut“: Emil neben der Sprechblase ist jetzt ein Knopf (🦉 mit
