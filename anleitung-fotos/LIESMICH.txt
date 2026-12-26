@@ -1,0 +1,7 @@
+Bildschirmfotos für die Anleitung neu machen
+============================================
+1. python fotos-machen.py "start,menu,r-farbe"      (Namen siehe _doc.js; alle: jede Zeile "name": in _doc.js)
+   -> Edge (headless) öffnet das Programm aus ..\web, stellt den Zustand her und speichert anl_neu\<name>.png
+2. python fotos-uebernehmen.py
+   -> speichert alle Bilder, die Anleitung-Vorlage.html verwendet, als JPG in ..\anleitung-bilder
+Die Spiele wählen Wörter zufällig – Bildunterschriften darum allgemein halten.
