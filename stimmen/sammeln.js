@@ -244,5 +244,12 @@
     Object.entries(r.laute).forEach(([g, ipa]) => { if (!out.laut[slug(g)]) out.laut[slug(g)] = ph(ipa, g); });
   }
 
+  // Buchstaben-Geschichten: Emil liest sie lebhaft vor (eigene Stimm-Einstellung in stimmen-erzeugen.py)
+  if (typeof R_MAL !== "undefined" && typeof rMalTeil === "function" && typeof rTeile === "function") {
+    const leb = new Set();
+    Object.entries(R_MAL).forEach(([k, def]) => def.d.forEach(([x]) => rTeile(rMalTeil(k, x, true)).forEach(t => leb.add(key(t)))));
+    out.satz.forEach(x => { if (leb.has(key(x.text))) x.lebhaft = true; });
+  }
+
   document.getElementById("out").textContent = "SAMMLUNG:" + JSON.stringify(out);
 })();

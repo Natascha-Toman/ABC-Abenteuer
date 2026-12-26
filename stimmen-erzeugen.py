@@ -30,6 +30,10 @@ DONE = os.path.join(ST, "erzeugt.json")          # welche Datei mit welchem Text
 VOICE = "mmOXzpKbn8xfIqiOB9FO"
 FORMAT = "mp3_44100_64"
 API = "https://api.elevenlabs.io"
+# Buchstaben-Geschichten liest Emil lebhaft vor: weniger gleichförmig, mehr Ausdruck
+LEBHAFT = {"stability": 0.3, "similarity_boost": 0.8, "style": 0.65, "use_speaker_boost": True}
+LEBHAFT_TAG = "[excited] "                     # Ausdrucks-Anweisung, wird nicht mitgesprochen (getestet 26.12.2026)
+LEBHAFT_IDS = set()
 EDGE = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe", r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"]
 
 
@@ -63,6 +67,7 @@ def auftraege(s):
     for x in s["satz"]:
         h = hashlib.sha1(satz_key(x["text"]).encode("utf-8")).hexdigest()[:10]
         jobs.append(("satz/" + h, x.get("say", x["text"]), x["gruppe"]))
+        if x.get("lebhaft"): LEBHAFT_IDS.add("satz/" + h)
     # eigene Anpassungen: "id = Text" (id wie in stimmen\anhoeren.html angezeigt)
     over = {}
     f = os.path.join(ST, "texte-anpassen.txt")
@@ -336,6 +341,7 @@ def main():
             i, t, g = job
             if i.startswith("silben/"): return silben(job)
             body = {"text": t, "model_id": modell, "language_code": "de"}
+            if i in LEBHAFT_IDS: body.update(text=LEBHAFT_TAG + t, voice_settings=LEBHAFT)
             try:
                 mp3 = api(f"/v1/text-to-speech/{VOICE}?output_format={FORMAT}", key, body, raw=True)
             except RuntimeError as e:
@@ -352,6 +358,7 @@ def main():
                 i, t, g = job
                 with lock:
                     done[i] = {"text": t, "text_orig": satz_orig.get(i, t), "modell": modell}
+                    if i in LEBHAFT_IDS: done[i]["lebhaft"] = True
                     n += 1
                     if n % 50 == 0:
                         json.dump(done, open(DONE, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

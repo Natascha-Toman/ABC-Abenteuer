@@ -37845,23 +37845,14 @@
 "modell": "eleven_v4"
 },
 "satz/9e51564dc5": {
-"text": "dann schräg nach links unten",
-"text_orig": "dann schräg nach links unten",
-"modell": "eleven_v4"
-},
-"satz/3c7fd60385": {
-"text": "und wieder nach rechts.",
-"text_orig": "und wieder nach rechts.",
-"modell": "eleven_v4"
+"text": "dann schräg nach links unten,",
+"text_orig": "dann schräg nach links unten,",
+"modell": "eleven_v4",
+"lebhaft": true
 },
 "satz/a3eb0dc00c": {
 "text": "Schau, so ist das kleine",
 "text_orig": "Schau, so ist das kleine",
-"modell": "eleven_v4"
-},
-"satz/6036bb9abe": {
-"text": "Sein langer Schwanz hängt rechts herunter",
-"text_orig": "Sein langer Schwanz hängt rechts herunter",
 "modell": "eleven_v4"
 },
 "satz/5322311245": {
@@ -39949,449 +39940,9 @@
 "text_orig": "Du hast schon 500 Sticker gesammelt!",
 "modell": "eleven_v4"
 },
-"satz/155089f894": {
-"text": "Ein Affe versucht, einen Spagat zu machen.",
-"text_orig": "Ein Affe versucht, einen Spagat zu machen.",
-"modell": "eleven_v4"
-},
-"satz/59c3cccfed": {
-"text": "Damit seine Knie nicht einknicken, klemmt er sich einen Stock zwischen die Knie.",
-"text_orig": "Damit seine Knie nicht einknicken, klemmt er sich einen Stock zwischen die Knie.",
-"modell": "eleven_v4"
-},
-"satz/5f85567055": {
-"text": "Ein Bär hat zwei riesige Honigtöpfe gefunden.",
-"text_orig": "Ein Bär hat zwei riesige Honigtöpfe gefunden.",
-"modell": "eleven_v4"
-},
-"satz/eba74365a4": {
-"text": "Ein Clown hat einen riesigen runden Keks gebacken.",
-"text_orig": "Ein Clown hat einen riesigen runden Keks gebacken.",
-"modell": "eleven_v4"
-},
-"satz/be84680a0e": {
-"text": "Weil er so hungrig ist, beißt er auf der rechten Seite ein großes Stück heraus.",
-"text_orig": "Weil er so hungrig ist, beißt er auf der rechten Seite ein großes Stück heraus.",
-"modell": "eleven_v4"
-},
-"satz/a6c36f0599": {
-"text": "Ein Delfin springt in einem großen Bogen aus dem Wasser und taucht wieder ein.",
-"text_orig": "Ein Delfin springt in einem großen Bogen aus dem Wasser und taucht wieder ein.",
-"modell": "eleven_v4"
-},
-"satz/1ae5115f44": {
-"text": "Links neben ihm ragt ein gerader Holzpfahl aus dem Wasser.",
-"text_orig": "Links neben ihm ragt ein gerader Holzpfahl aus dem Wasser.",
-"modell": "eleven_v4"
-},
-"satz/f39734ecf8": {
-"text": "Ein Eichhörnchen baut ein Klettergerüst",
-"text_orig": "Ein Eichhörnchen baut ein Klettergerüst",
-"modell": "eleven_v4"
-},
-"satz/d2d88a1919": {
-"text": "aus einem Baumstamm",
-"text_orig": "aus einem Baumstamm",
-"modell": "eleven_v4"
-},
-"satz/b66716bbcd": {
-"text": "und drei Ästen.",
-"text_orig": "und drei Ästen.",
-"modell": "eleven_v4"
-},
-"satz/d764ea36d0": {
-"text": "Alle drei Äste zeigen nach rechts.",
-"text_orig": "Alle drei Äste zeigen nach rechts.",
-"modell": "eleven_v4"
-},
-"satz/a9de2885c2": {
-"text": "Ein Fuchs möchte seinen Freunden den Weg zeigen.",
-"text_orig": "Ein Fuchs möchte seinen Freunden den Weg zeigen.",
-"modell": "eleven_v4"
-},
-"satz/9772da47df": {
-"text": "Er befestigt zwei Schilder",
-"text_orig": "Er befestigt zwei Schilder",
-"modell": "eleven_v4"
-},
-"satz/6d045c6f29": {
-"text": "an einem hohen Pfosten,",
-"text_orig": "an einem hohen Pfosten,",
-"modell": "eleven_v4"
-},
-"satz/dfd122748c": {
-"text": "die beide nach rechts zeigen.",
-"text_orig": "die beide nach rechts zeigen.",
-"modell": "eleven_v4"
-},
-"satz/d935e28113": {
-"text": "Eine Gans möchte einen Teich umrunden.",
-"text_orig": "Eine Gans möchte einen Teich umrunden.",
-"modell": "eleven_v4"
-},
-"satz/a20b8bbd2a": {
-"text": "Kurz bevor sie wieder am Anfang ankommt,",
-"text_orig": "Kurz bevor sie wieder am Anfang ankommt,",
-"modell": "eleven_v4"
-},
-"satz/35cdadae75": {
-"text": "biegt sie nach innen ab, um ein Stück Brot zu holen.",
-"text_orig": "biegt sie nach innen ab, um ein Stück Brot zu holen.",
-"modell": "eleven_v4"
-},
-"satz/046fe769a7": {
-"text": "Ein Hase hoppelt fröhlich über eine kleine Holzbrücke.",
-"text_orig": "Ein Hase hoppelt fröhlich über eine kleine Holzbrücke.",
-"modell": "eleven_v4"
-},
-"satz/4c8906b59e": {
-"text": "Zwei hohe Holzpfosten",
-"text_orig": "Zwei hohe Holzpfosten",
-"modell": "eleven_v4"
-},
-"satz/e14dbe0e4d": {
-"text": "sind in der Mitte durch ein Brett verbunden.",
-"text_orig": "sind in der Mitte durch ein Brett verbunden.",
-"modell": "eleven_v4"
-},
-"satz/64150c8d34": {
-"text": "Ein Igel möchte zaubern lernen.",
-"text_orig": "Ein Igel möchte zaubern lernen.",
-"modell": "eleven_v4"
-},
-"satz/f67d0ea0f0": {
-"text": "Stolz hält er seinen langen Zauberstab ganz gerade in die Luft.",
-"text_orig": "Stolz hält er seinen langen Zauberstab ganz gerade in die Luft.",
-"modell": "eleven_v4"
-},
-"satz/7568aab284": {
-"text": "Ein Jaguar angelt mit einem riesigen Angelhaken.",
-"text_orig": "Ein Jaguar angelt mit einem riesigen Angelhaken.",
-"modell": "eleven_v4"
-},
-"satz/56bb1df98d": {
-"text": "Der Haken hängt gerade nach unten",
-"text_orig": "Der Haken hängt gerade nach unten",
-"modell": "eleven_v4"
-},
-"satz/bcb8592d50": {
-"text": "und biegt sich am Ende nach links.",
-"text_orig": "und biegt sich am Ende nach links.",
-"modell": "eleven_v4"
-},
-"satz/99d0cdf615": {
-"text": "Ein Känguru übt einen lustigen Tanz.",
-"text_orig": "Ein Känguru übt einen lustigen Tanz.",
-"modell": "eleven_v4"
-},
-"satz/d03bcafc59": {
-"text": "Es macht seinen Rücken ganz gerade",
-"text_orig": "Es macht seinen Rücken ganz gerade",
-"modell": "eleven_v4"
-},
-"satz/6c075c34e4": {
-"text": "und streckt einen Arm nach rechts oben",
-"text_orig": "und streckt einen Arm nach rechts oben",
-"modell": "eleven_v4"
-},
-"satz/ddc3f6ddcf": {
-"text": "und ein Bein nach rechts unten.",
-"text_orig": "und ein Bein nach rechts unten.",
-"modell": "eleven_v4"
-},
-"satz/56d6e4d48f": {
-"text": "Ein Lama zieht einen riesigen Gummistiefel an.",
-"text_orig": "Ein Lama zieht einen riesigen Gummistiefel an.",
-"modell": "eleven_v4"
-},
-"satz/d4004e6c9c": {
-"text": "Der Stiefel reicht weit nach oben",
-"text_orig": "Der Stiefel reicht weit nach oben",
-"modell": "eleven_v4"
-},
-"satz/c8b28c171e": {
-"text": "und seine Spitze zeigt nach rechts.",
-"text_orig": "und seine Spitze zeigt nach rechts.",
-"modell": "eleven_v4"
-},
-"satz/fa3a01eb5d": {
-"text": "Zwei Mäuse bauen aus Papier zwei spitze Berge.",
-"text_orig": "Zwei Mäuse bauen aus Papier zwei spitze Berge.",
-"modell": "eleven_v4"
-},
-"satz/5ff1d71d96": {
-"text": "Zwischen den Bergen entsteht ein tiefes Tal, in dem sie ihren Käse verstecken.",
-"text_orig": "Zwischen den Bergen entsteht ein tiefes Tal, in dem sie ihren Käse verstecken.",
-"modell": "eleven_v4"
-},
-"satz/b9f13c070e": {
-"text": "Ein Nashorn baut eine Rutsche zwischen zwei hohen Türmen.",
-"text_orig": "Ein Nashorn baut eine Rutsche zwischen zwei hohen Türmen.",
-"modell": "eleven_v4"
-},
-"satz/681c62d5e0": {
-"text": "Vom linken Turm rutscht es bis zum Fuß des rechten Turms hinunter.",
-"text_orig": "Vom linken Turm rutscht es bis zum Fuß des rechten Turms hinunter.",
-"modell": "eleven_v4"
-},
-"satz/31a1f7df68": {
-"text": "Ein Otter hat einen riesigen Schwimmreifen gefunden.",
-"text_orig": "Ein Otter hat einen riesigen Schwimmreifen gefunden.",
-"modell": "eleven_v4"
-},
-"satz/d6f29188cc": {
-"text": "Er steckt seinen Kopf durch das runde Loch in der Mitte.",
-"text_orig": "Er steckt seinen Kopf durch das runde Loch in der Mitte.",
-"modell": "eleven_v4"
-},
-"satz/a9444ace94": {
-"text": "Ein Pinguin veranstaltet ein Fest und bastelt eine runde Fahne.",
-"text_orig": "Ein Pinguin veranstaltet ein Fest und bastelt eine runde Fahne.",
-"modell": "eleven_v4"
-},
-"satz/e2bf7d5308": {
-"text": "Er befestigt sie ganz oben rechts an einer langen Stange.",
-"text_orig": "Er befestigt sie ganz oben rechts an einer langen Stange.",
-"modell": "eleven_v4"
-},
-"satz/101fd5cb7c": {
-"text": "Eine Qualle pustet eine riesige Seifenblase.",
-"text_orig": "Eine Qualle pustet eine riesige Seifenblase.",
-"modell": "eleven_v4"
-},
-"satz/bc2a3aa094": {
-"text": "Unten rechts schaut ein kurzer Fangarm aus der Blase heraus.",
-"text_orig": "Unten rechts schaut ein kurzer Fangarm aus der Blase heraus.",
-"modell": "eleven_v4"
-},
-"satz/a1542b62f4": {
-"text": "Ein Roboter hat einen langen geraden Rücken",
-"text_orig": "Ein Roboter hat einen langen geraden Rücken",
-"modell": "eleven_v4"
-},
-"satz/d716ac64ca": {
-"text": "und einen runden Bauch ganz oben.",
-"text_orig": "und einen runden Bauch ganz oben.",
-"modell": "eleven_v4"
-},
-"satz/d43e3749f1": {
-"text": "Jetzt streckt er ein Bein schräg nach rechts unten aus, um loszumarschieren.",
-"text_orig": "Jetzt streckt er ein Bein schräg nach rechts unten aus, um loszumarschieren.",
-"modell": "eleven_v4"
-},
-"satz/45a31d48ab": {
-"text": "Eine Schlange tanzt zu ihrer Lieblingsmusik.",
-"text_orig": "Eine Schlange tanzt zu ihrer Lieblingsmusik.",
-"modell": "eleven_v4"
-},
-"satz/46f7866684": {
-"text": "Dabei biegt sie ihren Körper oben nach links",
-"text_orig": "Dabei biegt sie ihren Körper oben nach links",
-"modell": "eleven_v4"
-},
-"satz/df0c149e08": {
-"text": "und unten nach rechts.",
-"text_orig": "und unten nach rechts.",
-"modell": "eleven_v4"
-},
-"satz/3a5a00b4b7": {
-"text": "Ein Tiger balanciert ein langes Brett auf seinem Kopf.",
-"text_orig": "Ein Tiger balanciert ein langes Brett auf seinem Kopf.",
-"modell": "eleven_v4"
-},
-"satz/c9ca0cf846": {
-"text": "Dabei macht er sich ganz groß und gerade, damit das Brett nicht herunterfällt.",
-"text_orig": "Dabei macht er sich ganz groß und gerade, damit das Brett nicht herunterfällt.",
-"modell": "eleven_v4"
-},
-"satz/74dd78baee": {
-"text": "Ein Uhu baut sich eine gemütliche Schaukel.",
-"text_orig": "Ein Uhu baut sich eine gemütliche Schaukel.",
-"modell": "eleven_v4"
-},
-"satz/d5431d1c9b": {
-"text": "Dafür biegt er ein langes Stück Holz unten rund",
-"text_orig": "Dafür biegt er ein langes Stück Holz unten rund",
-"modell": "eleven_v4"
-},
-"satz/3d261b9b52": {
-"text": "und lässt es oben offen.",
-"text_orig": "und lässt es oben offen.",
-"modell": "eleven_v4"
-},
-"satz/2c43b0b850": {
-"text": "Ein Vogelbaby öffnet seinen Schnabel ganz weit und schaut nach oben.",
-"text_orig": "Ein Vogelbaby öffnet seinen Schnabel ganz weit und schaut nach oben.",
-"modell": "eleven_v4"
-},
-"satz/41a93d2119": {
-"text": "Es wartet darauf, gefüttert zu werden.",
-"text_orig": "Es wartet darauf, gefüttert zu werden.",
-"modell": "eleven_v4"
-},
-"satz/4a72dbee5b": {
-"text": "Ein Wolf faltet einen langen Papierstreifen.",
-"text_orig": "Ein Wolf faltet einen langen Papierstreifen.",
-"modell": "eleven_v4"
-},
-"satz/d293571cbf": {
-"text": "Er faltet ihn so, dass zwei spitze Täler nebeneinander entstehen.",
-"text_orig": "Er faltet ihn so, dass zwei spitze Täler nebeneinander entstehen.",
-"modell": "eleven_v4"
-},
-"satz/e3dea819d1": {
-"text": "Ein Pirat hat zwei Schwerter gefunden.",
-"text_orig": "Ein Pirat hat zwei Schwerter gefunden.",
-"modell": "eleven_v4"
-},
-"satz/3b740e0aa6": {
-"text": "Er hält sie so vor sich, dass sie sich genau in der Mitte kreuzen.",
-"text_orig": "Er hält sie so vor sich, dass sie sich genau in der Mitte kreuzen.",
-"modell": "eleven_v4"
-},
-"satz/549796b256": {
-"text": "Ein Yeti findet einen besonderen Baum.",
-"text_orig": "Ein Yeti findet einen besonderen Baum.",
-"modell": "eleven_v4"
-},
-"satz/66a2fc443a": {
-"text": "Sein Stamm",
-"text_orig": "Sein Stamm",
-"modell": "eleven_v4"
-},
-"satz/5e43a09f6c": {
-"text": "teilt sich oben in zwei große Äste, auf die sich der Yeti setzen kann.",
-"text_orig": "teilt sich oben in zwei große Äste, auf die sich der Yeti setzen kann.",
-"modell": "eleven_v4"
-},
-"satz/c2f500a0a2": {
-"text": "Ein Zebra rast mit seinem <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> über eine Straße.",
-"text_orig": "Ein Zebra rast mit seinem Roller über eine Straße.",
-"modell": "eleven_v4"
-},
-"satz/3935639df0": {
-"text": "Es fährt erst nach rechts,",
-"text_orig": "Es fährt erst nach rechts,",
-"modell": "eleven_v4"
-},
-"satz/b4a63a6257": {
-"text": "Ein Äffchen baut aus zwei Stangen",
-"text_orig": "Ein Äffchen baut aus zwei Stangen",
-"modell": "eleven_v4"
-},
-"satz/315aa301e6": {
-"text": "und einem kleinen Brett ein spitzes Zelt.",
-"text_orig": "und einem kleinen Brett ein spitzes Zelt.",
-"modell": "eleven_v4"
-},
-"satz/d1d703ddea": {
-"text": "Über dem Zelt schweben zwei kleine Luftballons.",
-"text_orig": "Über dem Zelt schweben zwei kleine Luftballons.",
-"modell": "eleven_v4"
-},
-"satz/f527ca64ef": {
-"text": "Ein Ölkäfer rollt in unserer Fantasie einen großen runden Reifen vor sich her.",
-"text_orig": "Ein Ölkäfer rollt in unserer Fantasie einen großen runden Reifen vor sich her.",
-"modell": "eleven_v4"
-},
 "satz/93e148beea": {
 "text": "Über dem Reifen schweben zwei kleine Seifenblasen.",
 "text_orig": "Über dem Reifen schweben zwei kleine Seifenblasen.",
-"modell": "eleven_v4"
-},
-"satz/96e7c64d45": {
-"text": "Eine kleine Fee hat einen Zauberkessel gebogen, der oben offen und unten rund ist.",
-"text_orig": "Eine kleine Fee hat einen Zauberkessel gebogen, der oben offen und unten rund ist.",
-"modell": "eleven_v4"
-},
-"satz/0f87c1e83f": {
-"text": "Über ihm schweben zwei leuchtende Zauberkugeln.",
-"text_orig": "Über ihm schweben zwei leuchtende Zauberkugeln.",
-"modell": "eleven_v4"
-},
-"satz/59eab9faac": {
-"text": "und darunter einen großen runden Bauch.",
-"text_orig": "und darunter einen großen runden Bauch.",
-"modell": "eleven_v4"
-},
-"satz/e59406b258": {
-"text": "Eine kleine Ameise schleppt ein riesiges Jojo auf ihrem Rücken.",
-"text_orig": "Eine kleine Ameise schleppt ein riesiges Jojo auf ihrem Rücken.",
-"modell": "eleven_v4"
-},
-"satz/259a4cbfd9": {
-"text": "Die Schnur hängt rechts ein kleines Stück herunter und biegt sich am Ende leicht nach rechts.",
-"text_orig": "Die Schnur hängt rechts ein kleines Stück herunter und biegt sich am Ende leicht nach rechts.",
-"modell": "eleven_v4"
-},
-"satz/551ab8ca73": {
-"text": "Ein Biber hat einen langen Ast gefunden.",
-"text_orig": "Ein Biber hat einen langen Ast gefunden.",
-"modell": "eleven_v4"
-},
-"satz/953489a163": {
-"text": "Unten rechts befestigt er ein rundes Holzrad, damit er den Ast leichter transportieren kann.",
-"text_orig": "Unten rechts befestigt er ein rundes Holzrad, damit er den Ast leichter transportieren kann.",
-"modell": "eleven_v4"
-},
-"satz/b685655aa6": {
-"text": "Ein Chamäleon kuschelt sich in sein rundes Bett.",
-"text_orig": "Ein Chamäleon kuschelt sich in sein rundes Bett.",
-"modell": "eleven_v4"
-},
-"satz/7086fdc719": {
-"text": "Auf der rechten Seite lässt es eine Öffnung frei, damit es hinausschauen kann.",
-"text_orig": "Auf der rechten Seite lässt es eine Öffnung frei, damit es hinausschauen kann.",
-"modell": "eleven_v4"
-},
-"satz/fab3b57b8c": {
-"text": "Ein Dachs möchte Musik machen.",
-"text_orig": "Ein Dachs möchte Musik machen.",
-"modell": "eleven_v4"
-},
-"satz/fc1a0fc8db": {
-"text": "Er stellt seine runde Trommel links neben einen langen Trommelstock,",
-"text_orig": "Er stellt seine runde Trommel links neben einen langen Trommelstock,",
-"modell": "eleven_v4"
-},
-"satz/155c903937": {
-"text": "der gerade nach oben ragt.",
-"text_orig": "der gerade nach oben ragt.",
-"modell": "eleven_v4"
-},
-"satz/6efe1a52e2": {
-"text": "Ein Flamingo beugt seinen langen Hals nach rechts.",
-"text_orig": "Ein Flamingo beugt seinen langen Hals nach rechts.",
-"modell": "eleven_v4"
-},
-"satz/6c178fae30": {
-"text": "Weil ihm kalt ist, trägt er einen Schal, dessen Enden links und rechts abstehen.",
-"text_orig": "Weil ihm kalt ist, trägt er einen Schal, dessen Enden links und rechts abstehen.",
-"modell": "eleven_v4"
-},
-"satz/86eed856d9": {
-"text": "Ein Gecko hält sich mit seinem runden Körper an einer Wand fest.",
-"text_orig": "Ein Gecko hält sich mit seinem runden Körper an einer Wand fest.",
-"modell": "eleven_v4"
-},
-"satz/6f6c5f0391": {
-"text": "und kringelt sich unten nach links.",
-"text_orig": "und kringelt sich unten nach links.",
-"modell": "eleven_v4"
-},
-"satz/38ac5ebc1f": {
-"text": "Ein Hund baut sich einen gemütlichen Stuhl.",
-"text_orig": "Ein Hund baut sich einen gemütlichen Stuhl.",
-"modell": "eleven_v4"
-},
-"satz/e569b18a5d": {
-"text": "Links bekommt der Stuhl eine hohe Rückenlehne",
-"text_orig": "Links bekommt der Stuhl eine hohe Rückenlehne",
-"modell": "eleven_v4"
-},
-"satz/3481dccb8c": {
-"text": "und rechts ein rund gebogenes Bein.",
-"text_orig": "und rechts ein rund gebogenes Bein.",
 "modell": "eleven_v4"
 },
 "satz/ae1c331f91": {
@@ -40399,255 +39950,28 @@
 "text_orig": "Ein kleines Insekt balanciert auf einem kurzen Grashalm.",
 "modell": "eleven_v4"
 },
-"satz/8ec64bb781": {
-"text": "Direkt über dem Halm schwebt eine runde Pollenkugel.",
-"text_orig": "Direkt über dem Halm schwebt eine runde Pollenkugel.",
-"modell": "eleven_v4"
-},
-"satz/eb3783f8cc": {
-"text": "Ein Koala klettert an einem geraden Baumstamm hinauf.",
-"text_orig": "Ein Koala klettert an einem geraden Baumstamm hinauf.",
-"modell": "eleven_v4"
-},
 "satz/0daf200dfe": {
-"text": "Rechts wachsen zwei schräge Zweige,",
-"text_orig": "Rechts wachsen zwei schräge Zweige,",
-"modell": "eleven_v4"
+"text": "Rechts wachsen zwei schräge Zweige:",
+"text_orig": "Rechts wachsen zwei schräge Zweige:",
+"modell": "eleven_v4",
+"lebhaft": true
 },
 "satz/9019bc4f22": {
-"text": "einer nach oben",
-"text_orig": "einer nach oben",
-"modell": "eleven_v4"
-},
-"satz/a4c491d2ad": {
-"text": "und einer nach unten.",
-"text_orig": "und einer nach unten.",
-"modell": "eleven_v4"
-},
-"satz/187f722b5d": {
-"text": "Ein Löwe saust eine steile Rutschbahn hinunter.",
-"text_orig": "Ein Löwe saust eine steile Rutschbahn hinunter.",
-"modell": "eleven_v4"
-},
-"satz/a4e0caa4fe": {
-"text": "Ganz unten macht die Rutsche einen kleinen Bogen nach rechts, damit er sanft landen kann.",
-"text_orig": "Ganz unten macht die Rutsche einen kleinen Bogen nach rechts, damit er sanft landen kann.",
-"modell": "eleven_v4"
-},
-"satz/ab4227a677": {
-"text": "Ein Maulwurf baut zwei runde Tunnel direkt nebeneinander.",
-"text_orig": "Ein Maulwurf baut zwei runde Tunnel direkt nebeneinander.",
-"modell": "eleven_v4"
-},
-"satz/e36e1ee698": {
-"text": "Die beiden Tunnel teilen sich in der Mitte eine Wand.",
-"text_orig": "Die beiden Tunnel teilen sich in der Mitte eine Wand.",
-"modell": "eleven_v4"
-},
-"satz/bf23d8aec8": {
-"text": "Ein Nilpferd baut sich aus einem gebogenen Brett ein kleines Versteck.",
-"text_orig": "Ein Nilpferd baut sich aus einem gebogenen Brett ein kleines Versteck.",
-"modell": "eleven_v4"
-},
-"satz/0805479929": {
-"text": "Das Brett steht links und rechts auf dem Boden",
-"text_orig": "Das Brett steht links und rechts auf dem Boden",
-"modell": "eleven_v4"
-},
-"satz/97cf02446f": {
-"text": "und ist oben schön rund.",
-"text_orig": "und ist oben schön rund.",
-"modell": "eleven_v4"
-},
-"satz/5036aa4c5c": {
-"text": "Ein Oktopus hat einen leckeren Donut gefunden.",
-"text_orig": "Ein Oktopus hat einen leckeren Donut gefunden.",
-"modell": "eleven_v4"
-},
-"satz/f35474c10c": {
-"text": "Er steckt neugierig einen seiner Arme durch das Loch in der Mitte.",
-"text_orig": "Er steckt neugierig einen seiner Arme durch das Loch in der Mitte.",
-"modell": "eleven_v4"
-},
-"satz/e096c26096": {
-"text": "Ein Panda möchte einen Luftballon verschenken.",
-"text_orig": "Ein Panda möchte einen Luftballon verschenken.",
-"modell": "eleven_v4"
-},
-"satz/c8144471f5": {
-"text": "Er bindet die lange Schnur links an den runden Ballon und lässt sie gerade nach unten hängen.",
-"text_orig": "Er bindet die lange Schnur links an den runden Ballon und lässt sie gerade nach unten hängen.",
-"modell": "eleven_v4"
-},
-"satz/b34efd2cd2": {
-"text": "Ein Quokka findet eine runde Bratpfanne.",
-"text_orig": "Ein Quokka findet eine runde Bratpfanne.",
-"modell": "eleven_v4"
-},
-"satz/619461b5f3": {
-"text": "Es hält sie so, dass die Pfanne oben links sitzt",
-"text_orig": "Es hält sie so, dass die Pfanne oben links sitzt",
-"modell": "eleven_v4"
-},
-"satz/1338fee571": {
-"text": "und ihr langer Griff rechts nach unten zeigt.",
-"text_orig": "und ihr langer Griff rechts nach unten zeigt.",
-"modell": "eleven_v4"
-},
-"satz/17ffc86296": {
-"text": "Ein Reh entdeckt eine kleine Pflanze.",
-"text_orig": "Ein Reh entdeckt eine kleine Pflanze.",
-"modell": "eleven_v4"
-},
-"satz/731f61f0f7": {
-"text": "Aus ihrem kurzen geraden Stängel",
-"text_orig": "Aus ihrem kurzen geraden Stängel",
-"modell": "eleven_v4"
-},
-"satz/1f756ff550": {
-"text": "wächst oben ein kleines, nach rechts gebogenes Blatt.",
-"text_orig": "wächst oben ein kleines, nach rechts gebogenes Blatt.",
-"modell": "eleven_v4"
-},
-"satz/1294104cc7": {
-"text": "Eine Spinne hat eine lange Nudel gefunden.",
-"text_orig": "Eine Spinne hat eine lange Nudel gefunden.",
-"modell": "eleven_v4"
-},
-"satz/97cb97d890": {
-"text": "Sie legt die Nudel in zwei lustige Kurven,",
-"text_orig": "Sie legt die Nudel in zwei lustige Kurven,",
-"modell": "eleven_v4"
-},
-"satz/91a58567e6": {
-"text": "damit sie besser auf ihren Teller passt.",
-"text_orig": "damit sie besser auf ihren Teller passt.",
-"modell": "eleven_v4"
-},
-"satz/1282b42f1d": {
-"text": "Ein Taucher hat einen besonderen Anker gefunden.",
-"text_orig": "Ein Taucher hat einen besonderen Anker gefunden.",
-"modell": "eleven_v4"
-},
-"satz/9ebcb4ba8b": {
-"text": "Er hat zwei kleine Arme weiter oben",
-"text_orig": "Er hat zwei kleine Arme weiter oben",
-"modell": "eleven_v4"
-},
-"satz/0323c55e9c": {
-"text": "und biegt sich ganz unten nach rechts.",
-"text_orig": "und biegt sich ganz unten nach rechts.",
-"modell": "eleven_v4"
-},
-"satz/fd4386087a": {
-"text": "Ein U-Boot-Kapitän biegt ein kleines Rohr zu einem runden Bogen.",
-"text_orig": "Ein U-Boot-Kapitän biegt ein kleines Rohr zu einem runden Bogen.",
-"modell": "eleven_v4"
+"text": "einer nach oben,",
+"text_orig": "einer nach oben,",
+"modell": "eleven_v4",
+"lebhaft": true
 },
 "satz/4c1e6ff104": {
 "text": "Rechts lässt er ein kurzes Stück gerade nach unten stehen.",
 "text_orig": "Rechts lässt er ein kurzes Stück gerade nach unten stehen.",
 "modell": "eleven_v4"
 },
-"satz/d0a531fdc7": {
-"text": "Ein Vampir hat zwei lange Pommes auf seinem Teller.",
-"text_orig": "Ein Vampir hat zwei lange Pommes auf seinem Teller.",
-"modell": "eleven_v4"
-},
-"satz/038622521c": {
-"text": "Er legt sie so zusammen, dass sie sich unten berühren",
-"text_orig": "Er legt sie so zusammen, dass sie sich unten berühren",
-"modell": "eleven_v4"
-},
-"satz/d83d283fbb": {
-"text": "und oben auseinanderstehen.",
-"text_orig": "und oben auseinanderstehen.",
-"modell": "eleven_v4"
-},
-"satz/264488b94a": {
-"text": "Eine Wachtel hat ein Ei ausgebrütet, aus dem gerade ein Küken schlüpft.",
-"text_orig": "Eine Wachtel hat ein Ei ausgebrütet, aus dem gerade ein Küken schlüpft.",
-"modell": "eleven_v4"
-},
-"satz/a519f63b89": {
-"text": "Der gezackte Rand der leeren Eierschale hat zwei Spitzen, die nach unten zeigen.",
-"text_orig": "Der gezackte Rand der leeren Eierschale hat zwei Spitzen, die nach unten zeigen.",
-"modell": "eleven_v4"
-},
-"satz/49be14afa5": {
-"text": "Ein kleiner Drache baut eine Windmühle.",
-"text_orig": "Ein kleiner Drache baut eine Windmühle.",
-"modell": "eleven_v4"
-},
-"satz/d58209965d": {
-"text": "Er legt zwei Holzstäbchen übereinander,",
-"text_orig": "Er legt zwei Holzstäbchen übereinander,",
-"modell": "eleven_v4"
-},
-"satz/eca7880da5": {
-"text": "sodass sie sich genau in der Mitte kreuzen.",
-"text_orig": "sodass sie sich genau in der Mitte kreuzen.",
-"modell": "eleven_v4"
-},
-"satz/b02dfd49a0": {
-"text": "Ein Yak lässt zwei kleine Bäche zusammenfließen.",
-"text_orig": "Ein Yak lässt zwei kleine Bäche zusammenfließen.",
-"modell": "eleven_v4"
-},
-"satz/e1ac23af61": {
-"text": "Gemeinsam fließen sie als ein langer Bach schräg nach links unten weiter.",
-"text_orig": "Gemeinsam fließen sie als ein langer Bach schräg nach links unten weiter.",
-"modell": "eleven_v4"
-},
-"satz/9a9cadbe97": {
-"text": "Eine Ziege hüpft über einen schmalen Bergweg.",
-"text_orig": "Eine Ziege hüpft über einen schmalen Bergweg.",
-"modell": "eleven_v4"
-},
-"satz/76fd96a856": {
-"text": "Der Weg führt erst nach rechts,",
-"text_orig": "Der Weg führt erst nach rechts,",
-"modell": "eleven_v4"
-},
-"satz/43dac484fc": {
-"text": "Über ihm tanzen zwei kleine Glühwürmchen.",
-"text_orig": "Über ihm tanzen zwei kleine Glühwürmchen.",
-"modell": "eleven_v4"
-},
-"satz/2047d95703": {
-"text": "Eine kleine Eule findet einen runden Knopf.",
-"text_orig": "Eine kleine Eule findet einen runden Knopf.",
-"modell": "eleven_v4"
-},
-"satz/436436ede3": {
-"text": "In unserer Zauberwelt lässt sie zwei kleine Perlen genau darüber schweben.",
-"text_orig": "In unserer Zauberwelt lässt sie zwei kleine Perlen genau darüber schweben.",
-"modell": "eleven_v4"
-},
-"satz/a0451b1ac3": {
-"text": "Ein kleiner Fisch springt in eine gebogene Badewanne",
-"text_orig": "Ein kleiner Fisch springt in eine gebogene Badewanne",
-"modell": "eleven_v4"
-},
-"satz/ea9ba1b7c3": {
-"text": "mit einem kurzen Füßchen rechts.",
-"text_orig": "mit einem kurzen Füßchen rechts.",
-"modell": "eleven_v4"
-},
-"satz/90eb287291": {
-"text": "Dabei spritzen zwei runde Wassertropfen nach oben.",
-"text_orig": "Dabei spritzen zwei runde Wassertropfen nach oben.",
-"modell": "eleven_v4"
-},
-"satz/e71f73239c": {
-"text": "Ein kleiner Künstler biegt einen langen Pfeifenputzer.",
-"text_orig": "Ein kleiner Künstler biegt einen langen Pfeifenputzer.",
-"modell": "eleven_v4"
-},
 "satz/4841291d00": {
-"text": "Oben macht er einen kleinen Bogen nach rechts",
-"text_orig": "Oben macht er einen kleinen Bogen nach rechts",
-"modell": "eleven_v4"
+"text": "Oben macht er einen kleinen Bogen nach rechts,",
+"text_orig": "Oben macht er einen kleinen Bogen nach rechts,",
+"modell": "eleven_v4",
+"lebhaft": true
 },
 "satz/1ff938dda7": {
 "text": "Hier ist das scharfe Es.",
@@ -40657,56 +39981,6 @@
 "satz/1db26c2975": {
 "text": "Schau, so ist das scharfe Es aufgebaut.",
 "text_orig": "Schau, so ist das scharfe Es aufgebaut.",
-"modell": "eleven_v4"
-},
-"satz/6d94752f40": {
-"text": "Er stapelt sie übereinander und bindet sie links an einen langen Stock.",
-"text_orig": "Er stapelt sie übereinander und bindet sie links an einen langen Stock.",
-"modell": "eleven_v4"
-},
-"satz/f1c23a3c95": {
-"text": "Ein kleiner Elefant sitzt fröhlich auf der Wiese.",
-"text_orig": "Ein kleiner Elefant sitzt fröhlich auf der Wiese.",
-"modell": "eleven_v4"
-},
-"satz/60b7eb856d": {
-"text": "Er streckt seinen Rüssel aus und rollt ihn zu einer Schnecke zusammen.",
-"text_orig": "Er streckt seinen Rüssel aus und rollt ihn zu einer Schnecke zusammen.",
-"modell": "eleven_v4"
-},
-"satz/10d03605d1": {
-"text": "In der Mitte macht der Rüssel einen geraden Strich,",
-"text_orig": "In der Mitte macht der Rüssel einen geraden Strich,",
-"modell": "eleven_v4"
-},
-"satz/d39e0f5a48": {
-"text": "und rechts unten bleibt die Rundung offen.",
-"text_orig": "und rechts unten bleibt die Rundung offen.",
-"modell": "eleven_v4"
-},
-"satz/86742ae622": {
-"text": "Ein kleiner Junge hat einen langen Haken gefunden.",
-"text_orig": "Ein kleiner Junge hat einen langen Haken gefunden.",
-"modell": "eleven_v4"
-},
-"satz/6116d9f9b2": {
-"text": "Unten ist der Haken nach links gebogen, und dort hält der Junge ihn gut fest.",
-"text_orig": "Unten ist der Haken nach links gebogen, und dort hält der Junge ihn gut fest.",
-"modell": "eleven_v4"
-},
-"satz/375215f151": {
-"text": "Über dem Haken schwebt eine kleine runde Perle.",
-"text_orig": "Über dem Haken schwebt eine kleine runde Perle.",
-"modell": "eleven_v4"
-},
-"satz/fc36c1bfee": {
-"text": "Ein kleiner Apfel rollt einen Hang hinunter",
-"text_orig": "Ein kleiner Apfel rollt einen Hang hinunter",
-"modell": "eleven_v4"
-},
-"satz/8cf8d270b7": {
-"text": "und wird schließlich von seinem eigenen Stiel gestoppt.",
-"text_orig": "und wird schließlich von seinem eigenen Stiel gestoppt.",
 "modell": "eleven_v4"
 },
 "wort/handschuh": {
@@ -41584,14 +40858,1354 @@
 "text_orig": "am Ende von Erde fällt weg.",
 "modell": "eleven_v4"
 },
-"satz/a60b6bcb0c": {
-"text": "Fang mit dem geraden Strich an.",
-"text_orig": "Fang mit dem geraden Strich an.",
-"modell": "eleven_v4"
+"satz/115f17bd86": {
+"text": "Der Affe übt den Spagat.",
+"text_orig": "Der Affe übt den Spagat.",
+"modell": "eleven_v4",
+"lebhaft": true
 },
-"satz/cc73b53580": {
-"text": "Fang mit der runden Bahn an.",
-"text_orig": "Fang mit der runden Bahn an.",
-"modell": "eleven_v4"
+"satz/8d129964ba": {
+"text": "Er stellt seine Beine ganz weit auseinander:",
+"text_orig": "Er stellt seine Beine ganz weit auseinander:",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/fc0b4b1f0b": {
+"text": "oben eng, unten breit, wie ein spitzes Zelt.",
+"text_orig": "oben eng, unten breit, wie ein spitzes Zelt.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/c64065c06c": {
+"text": "Damit seine Knie nicht einknicken, klemmt er einen Stock zwischen die Beine.",
+"text_orig": "Damit seine Knie nicht einknicken, klemmt er einen Stock zwischen die Beine.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/d7e8b034e7": {
+"text": "Der Bär hat zwei dicke Honigtöpfe gefunden.",
+"text_orig": "Der Bär hat zwei dicke Honigtöpfe gefunden.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/b1ec639ae4": {
+"text": "Er stapelt sie übereinander und bindet sie an einen langen Stock.",
+"text_orig": "Er stapelt sie übereinander und bindet sie an einen langen Stock.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/2adf8fd6f7": {
+"text": "Links der Stock,",
+"text_orig": "Links der Stock,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/7adb3e8f66": {
+"text": "rechts zwei runde Bäuche voller Honig.",
+"text_orig": "rechts zwei runde Bäuche voller Honig.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/d2f710ce74": {
+"text": "Mmmh!",
+"text_orig": "Mmmh!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/0d5b33b25f": {
+"text": "Der Clown hat einen riesigen runden Keks gebacken.",
+"text_orig": "Der Clown hat einen riesigen runden Keks gebacken.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/c20b1f1acd": {
+"text": "Er hat so großen Hunger, dass er rechts ein großes Stück abbeißt.",
+"text_orig": "Er hat so großen Hunger, dass er rechts ein großes Stück abbeißt.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/d31572bfcb": {
+"text": "Mampf!",
+"text_orig": "Mampf!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/1a66f7986d": {
+"text": "Jetzt ist der Keks rechts offen.",
+"text_orig": "Jetzt ist der Keks rechts offen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/a53a9a68ee": {
+"text": "Der Delfin springt oben an einem geraden Holzpfahl ab.",
+"text_orig": "Der Delfin springt oben an einem geraden Holzpfahl ab.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/b40f12ab94": {
+"text": "Er macht rechts einen großen runden Bogen und landet unten wieder am Pfahl.",
+"text_orig": "Er macht rechts einen großen runden Bogen und landet unten wieder am Pfahl.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5e8c5aaa04": {
+"text": "Platsch!",
+"text_orig": "Platsch!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/39866c63b1": {
+"text": "Das Eichhörnchen baut sich einen Kletterbaum.",
+"text_orig": "Das Eichhörnchen baut sich einen Kletterbaum.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/78f434623f": {
+"text": "An einen geraden Stamm",
+"text_orig": "An einen geraden Stamm",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/716a9b7d35": {
+"text": "steckt es drei Äste:",
+"text_orig": "steckt es drei Äste:",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/9e42b149d8": {
+"text": "oben, in der Mitte und unten.",
+"text_orig": "oben, in der Mitte und unten.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/67b9255837": {
+"text": "Alle zeigen nach rechts.",
+"text_orig": "Alle zeigen nach rechts.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/a2891c1618": {
+"text": "Hui, jetzt wird geturnt!",
+"text_orig": "Hui, jetzt wird geturnt!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/f0f722ff02": {
+"text": "Der Fuchs zeigt seinen Freunden den Weg.",
+"text_orig": "Der Fuchs zeigt seinen Freunden den Weg.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/dcc4a45532": {
+"text": "An einen hohen Pfosten",
+"text_orig": "An einen hohen Pfosten",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/d13f5fea32": {
+"text": "nagelt er zwei Schilder:",
+"text_orig": "nagelt er zwei Schilder:",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/f924bf89c8": {
+"text": "eins ganz oben, eins in der Mitte.",
+"text_orig": "eins ganz oben, eins in der Mitte.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/55a55ee21f": {
+"text": "Beide zeigen nach rechts.",
+"text_orig": "Beide zeigen nach rechts.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/481e09c5b8": {
+"text": "Da lang!",
+"text_orig": "Da lang!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/cc419d7173": {
+"text": "Die Gans watschelt einmal rund um den Teich.",
+"text_orig": "Die Gans watschelt einmal rund um den Teich.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/7629598afc": {
+"text": "Kurz bevor sie wieder am Anfang ist, sieht sie ein Stück Brot.",
+"text_orig": "Kurz bevor sie wieder am Anfang ist, sieht sie ein Stück Brot.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/0e505861a5": {
+"text": "Schnell biegt sie nach innen ab.",
+"text_orig": "Schnell biegt sie nach innen ab.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/257b0a4856": {
+"text": "Schnapp!",
+"text_orig": "Schnapp!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/b923dc8de2": {
+"text": "Der Hase baut eine Brücke.",
+"text_orig": "Der Hase baut eine Brücke.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/59055401b4": {
+"text": "Er stellt zwei hohe Pfosten auf",
+"text_orig": "Er stellt zwei hohe Pfosten auf",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/40181c465f": {
+"text": "und legt in der Mitte ein Brett dazwischen.",
+"text_orig": "und legt in der Mitte ein Brett dazwischen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/aca1d51d9c": {
+"text": "Hopp, hopp, hopp, schon hoppelt er drüber!",
+"text_orig": "Hopp, hopp, hopp, schon hoppelt er drüber!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/787d829753": {
+"text": "Der Igel will zaubern lernen.",
+"text_orig": "Der Igel will zaubern lernen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/f77c40990a": {
+"text": "Er hält seinen langen Zauberstab ganz gerade nach oben.",
+"text_orig": "Er hält seinen langen Zauberstab ganz gerade nach oben.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/74d5c926d6": {
+"text": "Simsalabim!",
+"text_orig": "Simsalabim!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/474248de74": {
+"text": "Nichts passiert.",
+"text_orig": "Nichts passiert.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/33cfe56277": {
+"text": "Aber der Stab steht schön gerade!",
+"text_orig": "Aber der Stab steht schön gerade!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/7dba952e32": {
+"text": "Der Jaguar geht angeln.",
+"text_orig": "Der Jaguar geht angeln.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/35abaa6647": {
+"text": "Sein Haken hängt gerade nach unten.",
+"text_orig": "Sein Haken hängt gerade nach unten.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/b8f1c936a5": {
+"text": "Am Ende ist er nach links gebogen.",
+"text_orig": "Am Ende ist er nach links gebogen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/10170ceebd": {
+"text": "Ob ein Fisch anbeißt?",
+"text_orig": "Ob ein Fisch anbeißt?",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/3fc43ccf77": {
+"text": "Zapp!",
+"text_orig": "Zapp!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/1d13db4ebc": {
+"text": "Das Känguru tanzt.",
+"text_orig": "Das Känguru tanzt.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/60442db0fc": {
+"text": "Es steht ganz gerade.",
+"text_orig": "Es steht ganz gerade.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/a589172370": {
+"text": "Einen Arm streckt es schräg nach rechts oben,",
+"text_orig": "Einen Arm streckt es schräg nach rechts oben,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/ba9e73cb07": {
+"text": "ein Bein schräg nach rechts unten.",
+"text_orig": "ein Bein schräg nach rechts unten.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5564cb4898": {
+"text": "Tadaa!",
+"text_orig": "Tadaa!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/9a3152080f": {
+"text": "Das Lama zieht einen riesigen Gummistiefel an.",
+"text_orig": "Das Lama zieht einen riesigen Gummistiefel an.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/fd9f85374d": {
+"text": "Der Stiefel geht ganz hoch hinauf.",
+"text_orig": "Der Stiefel geht ganz hoch hinauf.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/a4d2b4728a": {
+"text": "Unten zeigt die Spitze nach rechts.",
+"text_orig": "Unten zeigt die Spitze nach rechts.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/3820f3f40e": {
+"text": "Matsch, matsch, ab in die Pfütze!",
+"text_orig": "Matsch, matsch, ab in die Pfütze!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/c1f0558cbb": {
+"text": "Zwei Mäuse falten aus Papier zwei spitze Berge.",
+"text_orig": "Zwei Mäuse falten aus Papier zwei spitze Berge.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/693d96b07d": {
+"text": "Zwischen den Bergen ist ein tiefes Tal.",
+"text_orig": "Zwischen den Bergen ist ein tiefes Tal.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/070d814eaa": {
+"text": "Da verstecken sie ihren Käse.",
+"text_orig": "Da verstecken sie ihren Käse.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/64c20d4009": {
+"text": "Pssst!",
+"text_orig": "Pssst!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/6e385e0a33": {
+"text": "Das Nashorn baut eine Rutsche zwischen zwei Türmen.",
+"text_orig": "Das Nashorn baut eine Rutsche zwischen zwei Türmen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/1bc7ccc56f": {
+"text": "Es klettert auf den linken Turm und rutscht schräg hinunter bis ganz unten an den rechten Turm.",
+"text_orig": "Es klettert auf den linken Turm und rutscht schräg hinunter bis ganz unten an den rechten Turm.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/de44daf98f": {
+"text": "Wuuusch!",
+"text_orig": "Wuuusch!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/42cae8cc95": {
+"text": "Der Otter findet einen großen, runden Schwimmreifen.",
+"text_orig": "Der Otter findet einen großen, runden Schwimmreifen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/2e2d594a27": {
+"text": "Er steckt den Kopf durch das Loch in der Mitte.",
+"text_orig": "Er steckt den Kopf durch das Loch in der Mitte.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5c1d388d6a": {
+"text": "Kuckuck!",
+"text_orig": "Kuckuck!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/45f2d742e0": {
+"text": "Der Pinguin feiert ein Fest.",
+"text_orig": "Der Pinguin feiert ein Fest.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/df2319d524": {
+"text": "Er bastelt eine runde Fahne",
+"text_orig": "Er bastelt eine runde Fahne",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5b99e84ef9": {
+"text": "und hängt sie ganz oben rechts an eine lange Stange.",
+"text_orig": "und hängt sie ganz oben rechts an eine lange Stange.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/84beb18831": {
+"text": "Party!",
+"text_orig": "Party!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/18305ceb28": {
+"text": "Die Qualle pustet eine riesige runde Seifenblase.",
+"text_orig": "Die Qualle pustet eine riesige runde Seifenblase.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/27b4cc4a25": {
+"text": "Unten rechts guckt ein kleiner Arm aus der Blase heraus.",
+"text_orig": "Unten rechts guckt ein kleiner Arm aus der Blase heraus.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/31542d155f": {
+"text": "Kitzel, kitzel!",
+"text_orig": "Kitzel, kitzel!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/d6c433dcf7": {
+"text": "Der Roboter hat einen langen, geraden Rücken",
+"text_orig": "Der Roboter hat einen langen, geraden Rücken",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/2e6a79e2c6": {
+"text": "und oben einen runden Bauch.",
+"text_orig": "und oben einen runden Bauch.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5af55ad205": {
+"text": "Jetzt streckt er ein Bein schräg nach rechts unten.",
+"text_orig": "Jetzt streckt er ein Bein schräg nach rechts unten.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/1bb44f24be": {
+"text": "Piep, piep, los geht's!",
+"text_orig": "Piep, piep, los geht's!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/134977dade": {
+"text": "Die Schlange tanzt zu ihrer Lieblingsmusik.",
+"text_orig": "Die Schlange tanzt zu ihrer Lieblingsmusik.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/620e3895e3": {
+"text": "Oben biegt sie sich nach links,",
+"text_orig": "Oben biegt sie sich nach links,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/13c1e3ffa6": {
+"text": "unten nach rechts.",
+"text_orig": "unten nach rechts.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/1e3633c9d2": {
+"text": "Ssssss!",
+"text_orig": "Ssssss!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/6b5558df3a": {
+"text": "Der Tiger balanciert ein langes Brett auf dem Kopf.",
+"text_orig": "Der Tiger balanciert ein langes Brett auf dem Kopf.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5e0c8653f7": {
+"text": "Er macht sich ganz groß und gerade.",
+"text_orig": "Er macht sich ganz groß und gerade.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/67719f9f4b": {
+"text": "Bloß nicht wackeln!",
+"text_orig": "Bloß nicht wackeln!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/dbed06fe89": {
+"text": "Der Uhu baut sich eine Schaukel.",
+"text_orig": "Der Uhu baut sich eine Schaukel.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/f767b529bf": {
+"text": "Unten ist sie rund,",
+"text_orig": "Unten ist sie rund,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/fbc86a8f37": {
+"text": "oben ist sie offen.",
+"text_orig": "oben ist sie offen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/fa9e6606ae": {
+"text": "Hin und her, hin und her!",
+"text_orig": "Hin und her, hin und her!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/9c1b90d2f3": {
+"text": "Das Vogelbaby hat Hunger.",
+"text_orig": "Das Vogelbaby hat Hunger.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/78e9fc9b46": {
+"text": "Es reißt seinen Schnabel weit auf und schaut nach oben.",
+"text_orig": "Es reißt seinen Schnabel weit auf und schaut nach oben.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/dea70a3944": {
+"text": "Unten spitz,",
+"text_orig": "Unten spitz,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/3e45f092a9": {
+"text": "oben weit offen.",
+"text_orig": "oben weit offen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/05d5962214": {
+"text": "Futter, bitte!",
+"text_orig": "Futter, bitte!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/3bc26db979": {
+"text": "Der Wolf faltet einen langen Papierstreifen:",
+"text_orig": "Der Wolf faltet einen langen Papierstreifen:",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/bb52498ddc": {
+"text": "runter, rauf, runter, rauf.",
+"text_orig": "runter, rauf, runter, rauf.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/0399a8aa9c": {
+"text": "So entstehen zwei spitze Täler nebeneinander.",
+"text_orig": "So entstehen zwei spitze Täler nebeneinander.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/85e206a51c": {
+"text": "Der Pirat hat zwei Schwerter gefunden.",
+"text_orig": "Der Pirat hat zwei Schwerter gefunden.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/22426b6ec3": {
+"text": "Er hält sie so, dass sie sich genau in der Mitte kreuzen.",
+"text_orig": "Er hält sie so, dass sie sich genau in der Mitte kreuzen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/b767a342c9": {
+"text": "Klirr!",
+"text_orig": "Klirr!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/43a35309f7": {
+"text": "Der Yeti findet einen lustigen Baum.",
+"text_orig": "Der Yeti findet einen lustigen Baum.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/be2fc74a71": {
+"text": "Der Stamm ist gerade,",
+"text_orig": "Der Stamm ist gerade,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/86afe7a546": {
+"text": "oben teilt er sich in zwei Äste.",
+"text_orig": "oben teilt er sich in zwei Äste.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/d896a93dde": {
+"text": "Der Yeti setzt sich genau in die Mitte.",
+"text_orig": "Der Yeti setzt sich genau in die Mitte.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/c62eeccebd": {
+"text": "Gemütlich!",
+"text_orig": "Gemütlich!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/8eb8bcd8db": {
+"text": "Das Zebra flitzt mit dem <phoneme alphabet=\"ipa\" ph=\"ˈʁɔlɐ\">Roller</phoneme> los:",
+"text_orig": "Das Zebra flitzt mit dem Roller los:",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/ba99136033": {
+"text": "erst nach rechts,",
+"text_orig": "erst nach rechts,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/4f761cdc8b": {
+"text": "dann wieder nach rechts.",
+"text_orig": "dann wieder nach rechts.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/7523056bef": {
+"text": "Zack, zack, zack!",
+"text_orig": "Zack, zack, zack!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/934f3e1984": {
+"text": "Das Äffchen baut ein spitzes Zelt aus zwei Stangen",
+"text_orig": "Das Äffchen baut ein spitzes Zelt aus zwei Stangen",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/212768eb28": {
+"text": "und einem kleinen Brett.",
+"text_orig": "und einem kleinen Brett.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/2e8b927a9f": {
+"text": "Über dem Zelt fliegen zwei kleine Luftballons.",
+"text_orig": "Über dem Zelt fliegen zwei kleine Luftballons.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/2b047825cc": {
+"text": "Juhu!",
+"text_orig": "Juhu!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/62498e30da": {
+"text": "Der Ölkäfer rollt einen großen runden Reifen vor sich her.",
+"text_orig": "Der Ölkäfer rollt einen großen runden Reifen vor sich her.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/39355fcfe0": {
+"text": "Plopp, plopp!",
+"text_orig": "Plopp, plopp!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/e182f0eaac": {
+"text": "Die kleine Fee biegt einen Zauberkessel:",
+"text_orig": "Die kleine Fee biegt einen Zauberkessel:",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/7d1aa5303f": {
+"text": "unten rund, oben offen.",
+"text_orig": "unten rund, oben offen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/22e41ba3af": {
+"text": "Über dem Kessel leuchten zwei Zauberkugeln.",
+"text_orig": "Über dem Kessel leuchten zwei Zauberkugeln.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/ff44d5422c": {
+"text": "Hokuspokus!",
+"text_orig": "Hokuspokus!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/49ee316cd2": {
+"text": "Die kleine Ameise trägt ein riesiges Jojo auf dem Rücken.",
+"text_orig": "Die kleine Ameise trägt ein riesiges Jojo auf dem Rücken.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/b63d0ae774": {
+"text": "Rechts hängt ein kurzes Stück Schnur herunter.",
+"text_orig": "Rechts hängt ein kurzes Stück Schnur herunter.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/4789eeab85": {
+"text": "Unten ist es ein bisschen nach rechts gebogen.",
+"text_orig": "Unten ist es ein bisschen nach rechts gebogen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/48d7792f1b": {
+"text": "Ganz schön schwer!",
+"text_orig": "Ganz schön schwer!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/ef9b3c5a8b": {
+"text": "Der Biber hat einen langen Ast gefunden.",
+"text_orig": "Der Biber hat einen langen Ast gefunden.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/f7037691a4": {
+"text": "Unten rechts macht er ein rundes Rad dran.",
+"text_orig": "Unten rechts macht er ein rundes Rad dran.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/812a215c47": {
+"text": "Jetzt kann er den Ast hinter sich herziehen.",
+"text_orig": "Jetzt kann er den Ast hinter sich herziehen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5eb9eeb0c6": {
+"text": "Rumpel, rumpel!",
+"text_orig": "Rumpel, rumpel!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5d6acb806f": {
+"text": "Das Chamäleon kuschelt sich in sein rundes Bett.",
+"text_orig": "Das Chamäleon kuschelt sich in sein rundes Bett.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/91b14ae1d5": {
+"text": "Rechts lässt es ein Loch frei.",
+"text_orig": "Rechts lässt es ein Loch frei.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/117b79e633": {
+"text": "So kann es hinausgucken.",
+"text_orig": "So kann es hinausgucken.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/8ab22b5843": {
+"text": "Guten Morgen!",
+"text_orig": "Guten Morgen!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/216dbd1505": {
+"text": "Der Dachs macht Musik.",
+"text_orig": "Der Dachs macht Musik.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/1d43e5a9ae": {
+"text": "Links steht seine runde Trommel,",
+"text_orig": "Links steht seine runde Trommel,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/2e165d002f": {
+"text": "rechts ein langer Stock, der hoch hinauf ragt.",
+"text_orig": "rechts ein langer Stock, der hoch hinauf ragt.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/59e52de708": {
+"text": "Bumm, bumm!",
+"text_orig": "Bumm, bumm!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/ac7e43f51f": {
+"text": "Der kleine Elefant rollt seinen Rüssel zu einer Schnecke zusammen.",
+"text_orig": "Der kleine Elefant rollt seinen Rüssel zu einer Schnecke zusammen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/28274245ce": {
+"text": "In der Mitte ist ein gerader Strich,",
+"text_orig": "In der Mitte ist ein gerader Strich,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/6703e64a88": {
+"text": "rechts unten bleibt der Rüssel offen.",
+"text_orig": "rechts unten bleibt der Rüssel offen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/78b5172954": {
+"text": "Törööö!",
+"text_orig": "Törööö!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/aac00e910f": {
+"text": "Der Flamingo beugt seinen langen Hals nach rechts.",
+"text_orig": "Der Flamingo beugt seinen langen Hals nach rechts.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/ae97c87a77": {
+"text": "Ihm ist kalt!",
+"text_orig": "Ihm ist kalt!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/1903c4a61a": {
+"text": "Darum trägt er einen Schal.",
+"text_orig": "Darum trägt er einen Schal.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/f3c3f4038b": {
+"text": "Ein Ende zeigt nach links, eins nach rechts.",
+"text_orig": "Ein Ende zeigt nach links, eins nach rechts.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/7c64da0162": {
+"text": "Brrr!",
+"text_orig": "Brrr!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/a62245f9ca": {
+"text": "Der Gecko klebt mit seinem runden Bauch an der Wand.",
+"text_orig": "Der Gecko klebt mit seinem runden Bauch an der Wand.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/58f5d7c8dc": {
+"text": "Rechts hängt sein langer Schwanz herunter.",
+"text_orig": "Rechts hängt sein langer Schwanz herunter.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/1aa4152174": {
+"text": "Unten ringelt er sich nach links.",
+"text_orig": "Unten ringelt er sich nach links.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/4435547fb1": {
+"text": "Gut festhalten!",
+"text_orig": "Gut festhalten!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/b4cc0f62c4": {
+"text": "Der Hund baut sich einen Stuhl.",
+"text_orig": "Der Hund baut sich einen Stuhl.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/4b87cc54d5": {
+"text": "Links ist eine hohe Lehne,",
+"text_orig": "Links ist eine hohe Lehne,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/c2578f832e": {
+"text": "rechts ein runder Bogen als Bein.",
+"text_orig": "rechts ein runder Bogen als Bein.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/afe2cb234d": {
+"text": "Hinsetzen, wuff, wie gemütlich!",
+"text_orig": "Hinsetzen, wuff, wie gemütlich!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/077af27f9b": {
+"text": "Direkt über dem Halm schwebt eine kleine gelbe Kugel.",
+"text_orig": "Direkt über dem Halm schwebt eine kleine gelbe Kugel.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/92e71d45c0": {
+"text": "Hatschi!",
+"text_orig": "Hatschi!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/a97fceb3da": {
+"text": "Der Junge hat einen langen Haken gefunden.",
+"text_orig": "Der Junge hat einen langen Haken gefunden.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/2a51d50c32": {
+"text": "Unten ist der Haken nach links gebogen.",
+"text_orig": "Unten ist der Haken nach links gebogen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5eaa2f8321": {
+"text": "Genau darüber hängt eine kleine runde Perle.",
+"text_orig": "Genau darüber hängt eine kleine runde Perle.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/3b1d5db250": {
+"text": "Wie schön sie glitzert!",
+"text_orig": "Wie schön sie glitzert!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/91aae98a9e": {
+"text": "Der Koala klettert an einem geraden Baumstamm hoch.",
+"text_orig": "Der Koala klettert an einem geraden Baumstamm hoch.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/745fa1e98b": {
+"text": "einer nach unten.",
+"text_orig": "einer nach unten.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/79a6670978": {
+"text": "Lecker Blätter!",
+"text_orig": "Lecker Blätter!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/e3432836b3": {
+"text": "Der Löwe saust eine hohe, steile Rutsche hinunter.",
+"text_orig": "Der Löwe saust eine hohe, steile Rutsche hinunter.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/1129abdcac": {
+"text": "Ganz unten macht die Rutsche einen kleinen Bogen nach rechts.",
+"text_orig": "Ganz unten macht die Rutsche einen kleinen Bogen nach rechts.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/cd4d7fda69": {
+"text": "So landet er ganz weich.",
+"text_orig": "So landet er ganz weich.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/2eaf68c4c9": {
+"text": "Juhuuu!",
+"text_orig": "Juhuuu!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/2664ebcbde": {
+"text": "Der Maulwurf gräbt zwei runde Tunnel direkt nebeneinander.",
+"text_orig": "Der Maulwurf gräbt zwei runde Tunnel direkt nebeneinander.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/995932c161": {
+"text": "Links ist eine gerade Wand,",
+"text_orig": "Links ist eine gerade Wand,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/ccf3ac5832": {
+"text": "und in der Mitte teilen sich die Tunnel eine Wand.",
+"text_orig": "und in der Mitte teilen sich die Tunnel eine Wand.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/07258de25f": {
+"text": "Buddel, buddel!",
+"text_orig": "Buddel, buddel!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/d2d1b3f8e2": {
+"text": "Das Nilpferd baut sich ein kleines Versteck.",
+"text_orig": "Das Nilpferd baut sich ein kleines Versteck.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/4511d126fd": {
+"text": "Es biegt ein Brett oben schön rund.",
+"text_orig": "Es biegt ein Brett oben schön rund.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/0597de5f94": {
+"text": "Links und rechts steht das Brett auf dem Boden.",
+"text_orig": "Links und rechts steht das Brett auf dem Boden.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/72ea0d85e6": {
+"text": "Passt das Nilpferd da hinein?",
+"text_orig": "Passt das Nilpferd da hinein?",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/df713a64c6": {
+"text": "Der Oktopus findet einen leckeren Donut.",
+"text_orig": "Der Oktopus findet einen leckeren Donut.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/f8d3062afd": {
+"text": "Neugierig steckt er einen Arm durch das Loch in der Mitte.",
+"text_orig": "Neugierig steckt er einen Arm durch das Loch in der Mitte.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/c5f19b3037": {
+"text": "Der Panda hat einen runden Luftballon.",
+"text_orig": "Der Panda hat einen runden Luftballon.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5a541a0115": {
+"text": "Links hängt die lange Schnur gerade nach unten.",
+"text_orig": "Links hängt die lange Schnur gerade nach unten.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/808f80b9c0": {
+"text": "Den Ballon will er verschenken.",
+"text_orig": "Den Ballon will er verschenken.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/e659625e6c": {
+"text": "Für dich!",
+"text_orig": "Für dich!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/8e55a5b93d": {
+"text": "Das Quokka hat eine runde Pfanne gefunden.",
+"text_orig": "Das Quokka hat eine runde Pfanne gefunden.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/c2a1e733c5": {
+"text": "Die Pfanne ist oben links,",
+"text_orig": "Die Pfanne ist oben links,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/02995c14a0": {
+"text": "der lange Griff zeigt rechts gerade nach unten.",
+"text_orig": "der lange Griff zeigt rechts gerade nach unten.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/28b6abf22a": {
+"text": "Brutzel, brutzel!",
+"text_orig": "Brutzel, brutzel!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/c5f1bff9e9": {
+"text": "Das Reh findet eine kleine Pflanze.",
+"text_orig": "Das Reh findet eine kleine Pflanze.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/4745410ec5": {
+"text": "Sie hat einen kurzen geraden Stängel.",
+"text_orig": "Sie hat einen kurzen geraden Stängel.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/f69646cfb0": {
+"text": "Oben wächst ein kleines Blatt nach rechts.",
+"text_orig": "Oben wächst ein kleines Blatt nach rechts.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/2bf83d3b85": {
+"text": "Mjam!",
+"text_orig": "Mjam!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/e47fd0f722": {
+"text": "Die Spinne hat eine lange Nudel gefunden.",
+"text_orig": "Die Spinne hat eine lange Nudel gefunden.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5852146e93": {
+"text": "Sie legt sie in zwei Kurven auf den Teller:",
+"text_orig": "Sie legt sie in zwei Kurven auf den Teller:",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/f96f8f6a7a": {
+"text": "oben nach links,",
+"text_orig": "oben nach links,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/9389de987f": {
+"text": "Schlürf!",
+"text_orig": "Schlürf!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/b638256395": {
+"text": "Der Taucher findet einen lustigen Anker.",
+"text_orig": "Der Taucher findet einen lustigen Anker.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/3b1f5c7a7a": {
+"text": "Oben hat er zwei kleine Arme.",
+"text_orig": "Oben hat er zwei kleine Arme.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/02b705b345": {
+"text": "Ganz unten ist er nach rechts gebogen.",
+"text_orig": "Ganz unten ist er nach rechts gebogen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/1c6729f830": {
+"text": "Blubb, blubb!",
+"text_orig": "Blubb, blubb!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/beb2c7325d": {
+"text": "Der U-Boot-Kapitän biegt ein kleines Rohr unten rund.",
+"text_orig": "Der U-Boot-Kapitän biegt ein kleines Rohr unten rund.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/16f196e450": {
+"text": "Ahoi!",
+"text_orig": "Ahoi!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/4368450f1c": {
+"text": "Der Vampir hat zwei lange Pommes.",
+"text_orig": "Der Vampir hat zwei lange Pommes.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/26152d525e": {
+"text": "Unten berühren sie sich,",
+"text_orig": "Unten berühren sie sich,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/0a63af698d": {
+"text": "oben gehen sie auseinander.",
+"text_orig": "oben gehen sie auseinander.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/ccfa7be0d7": {
+"text": "Mampf, das ist ein lieber Vampir!",
+"text_orig": "Mampf, das ist ein lieber Vampir!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/34cd2f63d5": {
+"text": "Aus dem Ei der Wachtel schlüpft ein Küken.",
+"text_orig": "Aus dem Ei der Wachtel schlüpft ein Küken.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/f967bb87a2": {
+"text": "Knacks!",
+"text_orig": "Knacks!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/688c39005c": {
+"text": "Der Rand der Eierschale hat zwei Spitzen, die nach unten zeigen.",
+"text_orig": "Der Rand der Eierschale hat zwei Spitzen, die nach unten zeigen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/d155fbf3a2": {
+"text": "Piep!",
+"text_orig": "Piep!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/6629022ddc": {
+"text": "Der kleine Drache baut eine Windmühle.",
+"text_orig": "Der kleine Drache baut eine Windmühle.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/af00946a28": {
+"text": "Er legt zwei Stäbe so übereinander,",
+"text_orig": "Er legt zwei Stäbe so übereinander,",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/0d4a7847bb": {
+"text": "dass sie sich in der Mitte kreuzen.",
+"text_orig": "dass sie sich in der Mitte kreuzen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/effcd338bc": {
+"text": "Er pustet, und die Mühle dreht sich!",
+"text_orig": "Er pustet, und die Mühle dreht sich!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/c7fbe844ea": {
+"text": "Zwei kleine Bäche fließen zusammen.",
+"text_orig": "Zwei kleine Bäche fließen zusammen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/08510572f3": {
+"text": "Als ein langer Bach fließen sie schräg nach links unten weiter.",
+"text_orig": "Als ein langer Bach fließen sie schräg nach links unten weiter.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/4342a756bf": {
+"text": "Das Yak trinkt daraus.",
+"text_orig": "Das Yak trinkt daraus.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/73f10f5545": {
+"text": "Schlabber!",
+"text_orig": "Schlabber!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/48766ef936": {
+"text": "Die Ziege hüpft über einen schmalen Bergweg:",
+"text_orig": "Die Ziege hüpft über einen schmalen Bergweg:",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/19c36fb060": {
+"text": "Mäh!",
+"text_orig": "Mäh!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/6ef9658b82": {
+"text": "Ein kleiner Apfel rollt einen Hügel hinunter.",
+"text_orig": "Ein kleiner Apfel rollt einen Hügel hinunter.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/5a3e61a3e4": {
+"text": "Hoppla, sein eigener Stiel bremst ihn!",
+"text_orig": "Hoppla, sein eigener Stiel bremst ihn!",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/27bc95e4e8": {
+"text": "Über ihm tanzen zwei Glühwürmchen.",
+"text_orig": "Über ihm tanzen zwei Glühwürmchen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/d2c901b54c": {
+"text": "Die kleine Eule findet einen runden Knopf.",
+"text_orig": "Die kleine Eule findet einen runden Knopf.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/7721107b78": {
+"text": "Über dem Knopf schweben zwei kleine Perlen.",
+"text_orig": "Über dem Knopf schweben zwei kleine Perlen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/cc9ee7bfbf": {
+"text": "Huch, wie geht das denn?",
+"text_orig": "Huch, wie geht das denn?",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/d01dbb2b62": {
+"text": "Ein kleiner Fisch springt in eine runde Badewanne.",
+"text_orig": "Ein kleiner Fisch springt in eine runde Badewanne.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/6eadff1334": {
+"text": "Rechts hat sie ein kurzes Füßchen.",
+"text_orig": "Rechts hat sie ein kurzes Füßchen.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/309fc4e829": {
+"text": "Zwei Wassertropfen spritzen nach oben.",
+"text_orig": "Zwei Wassertropfen spritzen nach oben.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/0dceebd195": {
+"text": "Der kleine Künstler biegt einen langen Draht.",
+"text_orig": "Der kleine Künstler biegt einen langen Draht.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/dbf79b8a9c": {
+"text": "darunter einen großen runden Bauch.",
+"text_orig": "darunter einen großen runden Bauch.",
+"modell": "eleven_v4",
+"lebhaft": true
+},
+"satz/0bcc143f8b": {
+"text": "Fertig ist das Kunstwerk!",
+"text_orig": "Fertig ist das Kunstwerk!",
+"modell": "eleven_v4",
+"lebhaft": true
 }
 }
