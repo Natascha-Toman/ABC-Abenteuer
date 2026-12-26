@@ -23,6 +23,8 @@
   nav.toc { background: var(--card); border-radius: 16px; padding: 18px 24px; margin: 24px 0; box-shadow: 0 2px 0 rgba(0,0,0,.06); }
   nav.toc ol { columns: 2; column-gap: 32px; margin: 6px 0 0; padding-left: 22px; }
   nav.toc li { margin: 3px 0; break-inside: avoid; }
+  p.spielliste { background: var(--card); border-radius: 12px; padding: 10px 16px; line-height: 1.9; }
+  h2[id], h3[id] { scroll-margin-top: 12px; }
   figure { margin: 14px 0 20px; }
   figure img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
   figure.half img { max-width: 620px; }
@@ -70,8 +72,10 @@
     <li><a href="#bedienung">Bedienung mit den Augen</a></li>
     <li><a href="#menu">Das Menü</a></li>
     <li><a href="#stufen">Die drei Stufen</a></li>
-    <li><a href="#spiele">Die Spiele</a></li>
-    <li><a href="#profi">Der Lese-Profi</a></li>
+    <li><a href="#spiele">Die drei Spielbereiche</a></li>
+    <li><a href="#reise">Die Entdeckungsreise 🧭</a></li>
+    <li><a href="#abc">Das ABC-Abenteuer 🔤</a></li>
+    <li><a href="#profi">Der Lese-Profi 📚</a></li>
     <li><a href="#ablauf">Weiter-Knopf und Sticker</a></li>
     <li><a href="#tafel">Die Mitteil-Tafel</a></li>
     <li><a href="#einstellungen">Einstellungen und Profile</a></li>
@@ -104,7 +108,7 @@
 <h3>Starten und Beenden</h3>
 <ol class="steps">
   <li>Doppelklick auf <b>„ABC-Abenteuer.exe“</b> (das Eulen-Symbol). Tipp: Rechtsklick → „Senden an“ → „Desktop (Verknüpfung erstellen)“, dann ist die Eule auch auf dem Desktop.</li>
-  <li>Das Programm öffnet sich bildschirmfüllend. Auf eine der zwei großen Kacheln schauen oder klicken: <b>„ABC-Abenteuer“</b> (Buchstaben, Silben, erste Wörter) oder <b>„Lese-Profi“</b> (komplexere Lese- und Schreibübungen, siehe <a href="#profi">Kapitel 5b</a>). Bei eingeschalteten Profilen zuerst das eigene Bild („Wer spielt?“), danach die Kachel.</li>
+  <li>Das Programm öffnet sich bildschirmfüllend. Auf eine der großen Kacheln schauen oder klicken: <b>„ABC-Abenteuer“</b> (Buchstaben, Silben, erste Wörter, <a href="#abc">Kapitel 7</a>) oder <b>„Lese-Profi“</b> (komplexere Lese- und Schreibübungen, siehe <a href="#profi">Kapitel 8</a>) – links daneben die <b>„Entdeckungsreise“</b> für den Anfang (<a href="#reise">Kapitel 6</a>). Bei eingeschalteten Profilen zuerst das eigene Bild („Wer spielt?“), danach die Kachel.</li>
   <li>Beenden: im Menü zweimal die Tür <b>🚪</b> auswählen (oder mit der Maus doppelklicken) und die Frage „Möchtest du für heute aufhören?“ mit <b>Ja</b> beantworten. Alternativ <span class="k">Alt</span> + <span class="k">F4</span>.</li>
 </ol>
 
@@ -162,7 +166,7 @@
 
 <table>
   <tr><th>Knopf</th><th>Bedeutung</th></tr>
-  <tr><td>💬</td><td><b>Mitteil-Tafel</b> – das Kind kann sich mitteilen (siehe <a href="#tafel">Kapitel 7</a>). Gibt es im Menü und in jedem Spiel.</td></tr>
+  <tr><td>💬</td><td><b>Mitteil-Tafel</b> – das Kind kann sich mitteilen (siehe <a href="#tafel">Kapitel 10</a>). Gibt es im Menü und in jedem Spiel.</td></tr>
   <tr><td>🔊 / 🔇</td><td>Ton an / aus (bei „aus“ rot hinterlegt)</td></tr>
   <tr><td><img src="anleitung-bilder/eule.png" alt="Eule" style="height:1.15em;vertical-align:-0.2em"> mit ↻</td><td>Die Eule liest die Aufgabe noch einmal vor</td></tr>
   <tr><td>🏠</td><td>(im Spiel) zurück ins Menü</td></tr>
@@ -184,138 +188,45 @@
 </ul>
 
 <!-- ============================================================ -->
-<h2 id="spiele">5. Die Spiele</h2>
+<h2 id="spiele">5. Die drei Spielbereiche</h2>
 
+<p>Das Programm hat drei Spielbereiche, jeder mit eigenem Menü und eigenen Spielen. Gewählt wird auf der Startseite; wechseln lässt sich jederzeit in den Einstellungen unter „🎓 Spielbereich“. Öffnet man diese Anleitung aus den Einstellungen, springt sie direkt zum Kapitel des Bereichs, der gerade aktiv ist.</p>
+<table>
+  <tr><th>Bereich</th><th>Für wen?</th></tr>
+  <tr><td><a href="#reise">🧭 Entdeckungsreise</a> (Kapitel 6)</td><td>für den Anfang: Farben, Formen, Buchstaben anschauen, ausmalen und finden</td></tr>
+  <tr><td><a href="#abc">🔤 ABC-Abenteuer</a> (Kapitel 7)</td><td>Buchstaben und Laute, Silben, erste Wörter und Sätze</td></tr>
+  <tr><td><a href="#profi">📚 Lese-Profi</a> (Kapitel 8)</td><td>für Kinder, die schon lesen und schreiben: Leseverständnis, Rechtschreibung, Grammatik</td></tr>
+</table>
 <p>In allen Spielen spricht die Eule Emil die Aufgabe vor, lobt und hilft. Nach dem zweiten Fehler leuchtet die richtige Antwort auf. Wörter, die gerade dran waren, kommen erst wieder, wenn die anderen durch sind – auch über mehrere Tage.</p>
 
-<h3>🔤 Buchstaben entdecken</h3>
-<p>Freies Erkunden aller Buchstaben von A bis Z: Buchstabe antippen → großes Bild, Wort und Aussprache („M wie Maus“). Mit dem Bilder-Knopf (zwei Bilder mit blauem Pfeil) kommt ein weiteres Bild zum gleichen Buchstaben, mit dem orangen Pfeil-Knopf geht es zurück zur Übersicht. Zwei weitere Knöpfe gibt es wie bei „Buchstaben ausmalen“ in der Entdeckungsreise: <b>So ist der Buchstabe gebaut</b> (Knopf mit einem bunten A und den Zahlen 1 2 3) – Emil zeigt groß, wie die Striche nacheinander entstehen, und erzählt die Geschichte des Buchstabens mit Bild (der beschriebene Teil leuchtet orange) – und <b>🖍️ Ausmalen</b> – hier wird nur ausgemalt (ohne „Fertig“, ohne Aufbau und Geschichte). Groß oder klein richtet sich nach der Einstellung „Schrift“: bei „nur groß“ der große, bei „nur klein“ der kleine Buchstabe. Bei „Groß und klein“ kommt zuerst der große Buchstabe; ein Knopf <b>„zum kleinen b“</b> (bzw. <b>„zum großen B“</b>) wechselt zum anderen – beim Ausmalen steht er neben dem Buchstaben, bei der Geschichte oben rechts. Mit dem Pfeil-Knopf oben links geht es zurück. Bei der Geschichte ist <b>Emil neben der Sprechblase</b> (🦉 mit blauem Kreispfeil) ein Knopf: Er liest die Geschichte noch einmal vor. Texte und Bilder stehen für beide Bereiche gemeinsam in der Datei <code>web\buchstaben-geschichten.js</code> und lassen sich dort austauschen (eigene Bilder in den Ordner <code>web\buchstaben-bilder\</code>). Die Buchstaben, die geübt werden (Einstellungen → „🔤 Buchstaben“), sind gelb hinterlegt; sind nur bestimmte Buchstaben eingestellt, erscheinen die übrigen blasser.</p>
-<div class="grid2">
-  <figure><img src="anleitung-bilder/explore.jpg" alt="Buchstabenraster A bis Z, geübte Buchstaben gelb, die übrigen blasser"><figcaption>Alle Buchstaben</figcaption></figure>
-  <figure><img src="anleitung-bilder/explore2.jpg" alt="Großes Mm mit Maus-Bild und dem Wort Maus"><figcaption>„M wie Maus“</figcaption></figure>
-</div>
+<!-- ============================================================ -->
+<h2 id="reise">6. Die Entdeckungsreise 🧭</h2>
+<p>Der Bereich für den Anfang – für Kinder, die noch keine Buchstaben kennen oder gerade beginnen. Gewählt wird auf der Startseite (🧭 Entdeckungsreise, links), wechseln lässt sich auch in den Einstellungen unter „🎓 Spielbereich“. Aufbau, Stufen, Sterne, Mitteil-Tafel, Lupe und Augensteuerung sind gleich wie im ABC-Abenteuer; <b>die Sticker teilt sich die Entdeckungsreise mit dem ABC-Abenteuer</b>. „🔤 Buchstaben entdecken“ steht im <a href="#abc">ABC-Abenteuer</a> an erster Stelle.</p>
+<p class="spielliste"><a href="#spiel-r_farbe">🎨 Farben zuordnen</a> · <a href="#spiel-r_form">🔷 Formen zuordnen</a> · <a href="#spiel-r_malen">🖍️ Buchstaben ausmalen</a> · <a href="#spiel-r_renn">🏎️ Rennbahn bauen</a> · <a href="#spiel-r_gleich">🔗 Finde Paare</a> · <a href="#spiel-r_finden">🔤 Buchstaben finden</a> · <a href="#spiel-r_angeln">🎣 Fische angeln</a> · <a href="#spiel-balloon">🎈 Ballon-Jagd</a> · <a href="#spiel-color">🎨 Färb es ein</a></p>
 
-<h3>🅰️ Anfang und Ende</h3>
-<p>Anlaute erkennen – drei Aufgabenarten im Wechsel:</p>
-<ul>
-  <li><b>Bild → Anfangsbuchstabe:</b> „Womit fängt der Anker an?“</li>
-  <li><b>Buchstabe → Bild:</b> „Was fängt mit dem Buchstaben R an?“</li>
-  <li><b>Endbuchstabe</b> (alle Stufen): „Welcher Buchstabe fehlt am Ende? Womit hört das Auto auf?“</li>
-</ul>
-<div class="grid2">
-  <figure><img src="anleitung-bilder/anlaut.jpg" alt="Anker-Bild, darunter ?nker und die Buchstaben A, L, M"><figcaption>Bild → Anfangsbuchstabe</figcaption></figure>
-  <figure><img src="anleitung-bilder/letter2pic.jpg" alt="Buchstabe R mit drei Bildern"><figcaption>Buchstabe → passendes Bild</figcaption></figure>
-</div>
-<figure class="half"><img src="anleitung-bilder/endlaut.jpg" alt="Auto-Bild, darunter Aut? und vier kleine Buchstaben"><figcaption>Endbuchstabe</figcaption></figure>
-<table class="levels">
-  <tr><td>⭐</td><td>2 Antworten</td></tr>
-  <tr><td>⭐⭐</td><td>3 Antworten</td></tr>
-  <tr><td>⭐⭐⭐</td><td>4 Antworten, ähnliche Buchstaben</td></tr>
-</table>
+<h3 id="spiel-r_farbe">🎨 Farben zuordnen</h3>
+<p>Oben ist eine Farbe zu sehen – die gleiche Farbe finden („Das ist blau. Wir suchen rot.“). Stufe 1: zwei Antworten (rot, blau, gelb, grün), Stufe 2: drei Antworten aus sechs Farben, Stufe 3: vier Antworten in verschiedenen Formen – nur die Farbe zählt.</p>
 
-<h3>👂 Hör genau!</h3>
-<p>Ein Buchstabe wird gesprochen („Wo ist der Buchstabe A? A wie Ameise.“), das Kind sucht ihn. In Stufe 3 (ohne Bild) sagt Emil erst den Laut und dann den Namen: „Hör gut zu! Der Buchstabe macht so: m … Und er heißt: em.“</p>
-<figure class="half"><img src="anleitung-bilder/hear.jpg" alt="Bild mit Teddy und zwei Buchstaben"><figcaption>Stufe 1 mit Bildhilfe</figcaption></figure>
-<table class="levels">
-  <tr><td>⭐</td><td>2 Buchstaben, mit Bild</td></tr>
-  <tr><td>⭐⭐</td><td>3 Buchstaben, mit Bild</td></tr>
-  <tr><td>⭐⭐⭐</td><td>4 ähnliche Buchstaben, ohne Bild – nur hören</td></tr>
-</table>
+<h3 id="spiel-r_form">🔷 Formen zuordnen</h3>
+<p>Ein hungriges <b>Monster</b> zeigt auf seinem Bauch in Schwarz die Form, die es essen möchte („Das Monster hat Hunger! Gib ihm die passende Form.“). Rechts liegt das Futter; die richtige Form fliegt dem Monster in den Mund („Mjam, lecker!“), danach bekommt die Form auf seinem Bauch ihre Farbe, bei einer falschen schüttelt es den Kopf. Stufe 1: zwei Formen, alle blau. Stufe 2: drei bunte Formen. Stufe 3: Formen, aus denen Buchstaben bestehen (Strich, Bogen, Kreuz, Winkel, Zickzack, Dach, Ring) – Emil sagt danach, in welchem Buchstaben sie steckt („Den Bogen findest du im Buchstaben C.“).</p>
 
-<h3>📖 Wörter lesen</h3>
-<p>Ein Wort lesen und das passende Bild finden – oder umgekehrt. Die Silben sind farbig markiert (abschaltbar).</p>
-<div class="grid2">
-  <figure><img src="anleitung-bilder/read1.jpg" alt="Wort Dose mit zwei Bildern"><figcaption>Wort → Bild</figcaption></figure>
-  <figure><img src="anleitung-bilder/read2.jpg" alt="Ameisen-Bild mit drei Wörtern"><figcaption>Bild → Wort (Silben farbig)</figcaption></figure>
-</div>
-<table class="levels">
-  <tr><td>⭐</td><td>kurze Wörter, 2 Bilder</td></tr>
-  <tr><td>⭐⭐</td><td>bis 6 Buchstaben, 3 Antworten, auch Bild → Wort</td></tr>
-  <tr><td>⭐⭐⭐</td><td>lange Wörter, 4 Antworten mit gleichem Anfangsbuchstaben</td></tr>
-</table>
+<h3 id="spiel-r_malen">🖍️ Buchstaben ausmalen</h3>
+<p>Ein großer, breiter Buchstabe wird mit den Augen <b>ausgemalt</b> – oder mit der Maus (mit gedrückter Taste ziehen) bzw. am Touch-Bildschirm mit dem Finger; das geht auch zusätzlich zur Augensteuerung. Oben in der Farbleiste zeigt ein gelb umrandetes Feld, womit und in welcher Farbe gerade gemalt wird; der gewählte Farbtopf und das gewählte Werkzeug haben einen gelben Ring und ein grünes Häkchen („Hier ist das große A.“). Womit gemalt wird, steht in den Einstellungen: <b>Pinsel</b>, <b>Buntstift</b> (körnig wie auf Papier), <b>Acrylfarbe</b> (dick und glänzend, mit Pinselspuren) oder <b>Stickern</b> (kleine Sticker werden auf den Buchstaben geklebt) – oder <b>alles</b>: Dann stehen über den Farbtöpfen Pinsel, Buntstift, Acrylfarbe und Sticker, und das Kind wählt selbst (auch mitten im Buchstaben). Farben und Werkzeuge stehen wahlweise links oder rechts, „Fertig“ auf der anderen Seite. Wenn eingeschaltet, gibt es Farbtöpfe (acht Farben und <b>bunt</b> wie ein Regenbogen; beim Stickern die Sticker und gemischt); ohne Farbtöpfe wechselt die Farbe bei jedem Buchstaben. Die zuletzt gewählte Farbe, der Sticker und das Werkzeug bleiben für die nächsten Buchstaben (und das nächste Mal) eingestellt. Das Kind entscheidet selbst, wann es fertig ist: Nach den ersten Strichen erscheint der Knopf <b>✔ Fertig</b>. Emil gibt beim Malen nur wenig Hinweise (einmal, wenn lange gar nichts passiert, und einmal „Wenn du fertig bist, schau auf Fertig.“, wenn fast alles bunt ist). Danach wird das Bild klein, und Emil zeigt den Buchstaben groß: Zuerst entstehen die Striche nacheinander mit Nummern („Schau, so ist das große A aufgebaut.“), dann erzählt er <b>eine kleine, lustige Geschichte zum Buchstaben</b> – warm erzählend vorgelesen; bei Geräusch-Wörtern wie „Törööö!“ ist statt Emil das Geräusch zu hören (hier trompetet ein Elefant), das Wort steht zum Mitlesen in der Sprechblase –, und dazu erscheint ein eigenes Bild, das die Geschichte zeigt („Der Affe übt den Spagat. Er stellt seine Beine ganz weit auseinander: oben eng, unten breit, wie ein spitzes Zelt. Damit seine Knie nicht einknicken, klemmt er einen Stock zwischen die Beine. Geschafft!“). Zu jedem der 59 Buchstaben (A–Z, Ä, Ö, Ü und a–z, ä, ö, ü, ß) gibt es eine eigene Geschichte mit Bild. Das ß gibt es nur klein; Emil nennt es immer „scharfes S“ (nie den Laut). Der Teil, von dem Emil gerade spricht, leuchtet orange. Pro Runde kommen so viele Buchstaben, wie bei „Aufgaben pro Runde“ eingestellt ist. Stufe 1: große Buchstaben mit geraden Strichen (A E F H I K L M N T V W X Y Z), Stufe 2: große Buchstaben mit Bögen und Pünktchen (B C D G J O P Q R S U Ä Ö Ü), Stufe 3: alle kleinen Buchstaben (a–z, ä ö ü ß). Die Einstellungen zum Ausmalen (Werkzeug, Farbtöpfe, Seite) stehen in der Entdeckungsreise und im ABC-Abenteuer und gelten auch für 🖍️ Ausmalen bei „Buchstaben entdecken“.</p>
 
-<h3>📜 Sätze lesen</h3>
-<p>Der nächste Schritt nach dem Wörterlesen: Ein kurzer Satz steht da – das Kind sucht das passende Bild. Die falschen Bilder unterscheiden sich jeweils nur in <b>einem</b> Wort vom Satz, deshalb muss der ganze Satz gelesen werden. Der Satz wird nicht vorgelesen; nach zwei Fehlern liest ihn die Eule vor. Ist das richtige Bild gefunden, spricht die Eule den Satz.</p>
-<div class="grid2">
-  <figure><img src="anleitung-bilder/sent1.jpg" alt="Stufe 1: Maus und Geschenk mit zwei Bildern"><figcaption>Stufe 1: „Maus und Geschenk“</figcaption></figure>
-  <figure><img src="anleitung-bilder/sent2.jpg" alt="Stufe 2: Die Maus hat ein Geschenk – mit drei Bildern"><figcaption>Stufe 2: „Die Maus hat ein Geschenk.“</figcaption></figure>
-</div>
-<figure class="half"><img src="anleitung-bilder/sent3.jpg" alt="Stufe 3: Der Drachen ist rot – mit vier Bildern"><figcaption>Stufe 3: „Der Drachen ist rot.“</figcaption></figure>
-<table class="levels">
-  <tr><td>⭐</td><td>zwei Wörter: „Maus und Käse“ – 2 Bilder</td></tr>
-  <tr><td>⭐⭐</td><td>ganzer Satz: „Die Maus hat einen Käse.“ – 3 Bilder (anderes Tier oder anderes Ding)</td></tr>
-  <tr><td>⭐⭐⭐</td><td>Satz mit Farbe: „Der Fisch ist blau.“ – 4 Bilder (gleiches Bild in anderer Farbe, andere Bilder in gleicher Farbe)</td></tr>
-</table>
+<h3 id="spiel-r_renn">🏎️ Rennbahn bauen</h3>
+<p>Aus Bahnstücken wird ein Buchstabe gelegt – Stück für Stück. Links steht der Buchstabe („Bau eine Rennbahn für das große T.“), auf der grünen Wiese blinkt orange, wo das nächste Stück hinkommt; unten liegen die Bahnstücke zur Wahl (gerade, schräg, Kurve, runde Bahn, Schlangen-Kurve – jeweils mit rot-weißem Rand und Mittellinie). Hat ein kleiner Buchstabe einen senkrechten Strich (b, d, h, n, p, q, r, u), blinkt in Stufe 1 und 2 <b>zuerst dieser Strich</b> – nur beim kleinen a kommt <b>zuerst die Rundung</b> (in Stufe 3 ist die Reihenfolge frei); bei b, d, p und q kommt danach nur ein <b>Halbkreis</b> daran (kein ganzer Kreis). Ein passendes Stück wird mit einem Klacken eingesetzt; ein falsches: „Dieses Stück passt hier nicht. Schau, wie die Strecke hier weitergeht.“, nach zwei Fehlern leuchtet das richtige. Ist die Bahn fertig, zeigen gelbe <b>Rennpfeile</b> die Fahrtrichtung, Emil sagt „Achtung, fertig, los!“ und ein roter <b>Formel-1-Rennwagen</b> fährt mit leisem Motorgeräusch über den ganzen Buchstaben (er bleibt immer auf der Fahrbahn). Liegt der nächste Strich auf der gefahrenen Strecke (z. B. beim b, d, T), <b>setzt er rückwärts zurück</b> – dabei ist ein tiefer Motor mit leisem Getriebe-Surren zu hören; sonst (z. B. beim X, H, a) wird er am nächsten Anfang neu aufgesetzt. In Kurven und an scharfen Ecken bremst er ab, schaltet herunter und die Reifen quietschen kurz. Am Ende lobt Emil: „Super! Das Rennauto ist über das große T gefahren.“ (den Hinweis, wie der Buchstabe sonst noch heißt, sagt er hier nicht noch einmal). Stufe 1: die ganze Strecke ist als Vorlage zu sehen, 2 Stücke zur Wahl (eines gerade, eines rund), Buchstaben nur mit geraden Strichen (I L T V X H F). Stufe 2: Vorlage nur gestrichelt, 3 Stücke, dazu Buchstaben mit Bögen (E A N K Z M W Y C O U J D P). Stufe 3: keine Vorlage und nichts blinkt – das Kind schaut selbst, welches Stück dem Buchstaben noch fehlt (die Reihenfolge ist ganz frei – jedes Stück, das noch fehlt, ist richtig, auch wenn das Kind nicht mit dem senkrechten Strich anfängt; „Welches Stück fehlt noch?“); 5 Stücke, darunter das spiegelverkehrte (z. B. Kurve nach links statt nach rechts); erst nach zwei Fehlern blinkt die Stelle; B R S G Q und kleine Buchstaben (a b c d e h n o p q r u).</p>
 
-<h3>👏 Silben klatschen</h3>
-<p>Das Wort wird in Silben vorgesprochen, bei jeder Silbe klatscht es. Das Kind wählt die Anzahl der Silben. Danach erscheinen die Silben nacheinander.</p>
-<figure class="half"><img src="anleitung-bilder/syll.jpg" alt="Ohr mit dem Wort Ohr und den Antworten 1, 2, 3"><figcaption>„Wie viele Silben hat das Ohr?“</figcaption></figure>
-<table class="levels">
-  <tr><td>⭐</td><td>Wörter mit 1–2 Silben</td></tr>
-  <tr><td>⭐⭐</td><td>bis 3 Silben</td></tr>
-  <tr><td>⭐⭐⭐</td><td>bis 4 Silben</td></tr>
-</table>
+<h3 id="spiel-r_gleich">🔗 Finde Paare</h3>
+<p>Links und rechts stehen dieselben Sachen, rechts in anderer Reihenfolge. Wie beim Memory schaut das Kind eine Sache an und dann die gleiche Sache auf der anderen Seite. Ein gefundenes Paar wird mit einem farbigen Strich verbunden (die Karten selbst werden nicht eingefärbt), erst dann sagt Emil, was es ist. Passt es nicht, sagt Emil „Das passt nicht zusammen“; nach zwei Fehlversuchen leuchtet das passende Paar. Stufe 1: drei Paare aus Buchstaben und Formen, Stufe 2: vier Paare aus Buchstaben, Formen und Bildern, Stufe 3: fünf Paare aus Buchstaben, die sich ähnlich sehen (z. B. b d p q, M N W, E F). Die Buchstaben richten sich nach der Einstellung „Buchstaben“ und „Schrift“.</p>
 
-<h3>🧩 Silben-Puzzle</h3>
-<p>Zuerst wählt das Kind, was es legen möchte: <b>Silben</b> (To-ma-te) oder <b>Zusammengesetzte Wörter</b> (Schnee-mann, das „Wörter-Puzzle“). Beide haben eigene Stufen.</p>
-<p><b>Silben:</b> Ein Bild wird gezeigt – das Kind legt das Wort aus großen <b>Silbensteinen</b> zusammen („Lege das Wort Roller“). Die Schrift passt sich an, damit auch lange Silben wie „SCHENK“ ganz in den Stein passen. Es wählt immer den Stein, der als Nächstes kommt. Gelegte Steine greifen in der Mitte wie Puzzleteile ineinander, jeder spricht seine Silbe; am Ende wird das ganze Wort in Silben vorgesprochen. Ein falscher Stein wackelt nur („Der kommt erst später“ bzw. „Der gehört nicht zu diesem Wort“); nach zwei Fehlern leuchtet der richtige Stein auf. Kommt eine Silbe doppelt vor (PA-PA-GEI), passt jeder der gleichen Steine.</p>
-<div class="grid2">
-  <figure><img src="anleitung-bilder/puzzle1.jpg" alt="Ampel-Bild, erster Stein Am gelegt, in der nächsten Lücke steht blass pel"><figcaption>Stufe 1: zwei Silben, die Vorlage steht blass in den Lücken</figcaption></figure>
-  <figure><img src="anleitung-bilder/puzzle3.jpg" alt="Zauberer-Bild, Zau gelegt, unten weitere Steine"><figcaption>Stufe 3: längere Wörter, ähnliche falsche Steine, keine Vorlage</figcaption></figure>
-</div>
-<table class="levels">
-  <tr><td>⭐</td><td>Wörter mit 2 Silben, nur die passenden Steine, Vorlage in den Lücken</td></tr>
-  <tr><td>⭐⭐</td><td>2–3 Silben, 1 falscher Stein, Vorlage erst nach einem Fehler</td></tr>
-  <tr><td>⭐⭐⭐</td><td>3–4 Silben, 2 ähnliche falsche Steine (gleicher Anfangsbuchstabe), keine Vorlage</td></tr>
-</table>
-<p><b>Zusammengesetzte Wörter (Wörter-Puzzle):</b> Das Wort wird aus den zwei Wörtern gelegt, aus denen es besteht – Hand + schuh, Schnee + mann, Sonnen + blume. Die Steine stehen so da, wie sie im Wort geschrieben werden (Sonnen-blume, Erd-nuss); Emil sagt beim Legen die Wörter (Sonne, Blume) und am Ende „Sonne und Blume zusammen ergibt Sonnenblume.“ 20 Wörter mit Bild (Handschuh, Schneemann, Sonnenblume, Sonnenbrille, Regenbogen, Eisbär, Wassermelone, Autobahn, Spiegelei, Erdnuss, Polizeiauto, Federball, Wasserhahn, Schildkröte, Seehund, Spinnennetz, Fußball, Zahnrad, Blumentopf, Tannenbaum). Stufe 1: nur die zwei Steine, Vorlage beim ersten Wort; Stufe 2: ein falscher Stein, Vorlage nach einem Fehler; Stufe 3: zwei falsche Steine, keine Vorlage.</p>
+<h3 id="spiel-r_finden">🔤 Buchstaben finden</h3>
+<p>Links steht groß der Buchstabe, rechts im Feld alle gleichen finden. Stufe 1: 6 Felder, 2 Treffer, Stufe 2: 9 Felder, 3 Treffer, Stufe 3: 12 Felder mit ähnlichen Buchstaben, große und kleine („Finde alle M und m!“).</p>
 
-<h3>🧤 Versteckte Wörter</h3>
-<p>Zusammengesetzte Wörter verstehen: In einem Wort verstecken sich zwei Wörter. Oben steht das Bild mit dem Wort („Handschuh“), Emil fragt „Was hörst du in Handschuh?“, darunter zwei leere Felder mit einem Plus. Das Kind sucht beide Wörter (Hand und Schuh); jedes gefundene Wort erscheint im Feld, Emil sagt es. Am Ende wird es klar aufgelöst: Im Wort leuchten die beiden Teile in den Farben ihrer Felder (Hand blau, schuh grün), Emil sagt „Hand und Schuh zusammen ergibt Handschuh.“ Kommt im Wort noch ein Buchstabe dazu, ist er orange unterstrichen: Tanne<b>n</b>baum – „Dazwischen kommt noch ein N.“ (auch Sonnenblume, Sonnenbrille, Spinnennetz). Fällt einer weg, wird er im Feld durchgestrichen: Erd<s>e</s> + Nuss – „Das E am Ende von Erde fällt weg.“ Felder und Wort sind auch im Dunkelmodus gut lesbar (helle Felder, dunkle Schrift). Ein falsches Bild: „Fuß hörst du nicht in Handschuh. Hör noch einmal: Handschuh.“ Nach zwei Fehlern leuchtet ein richtiges auf. Dieselben 20 Wörter wie beim Wörter-Puzzle.</p>
-<table class="levels">
-  <tr><td>⭐</td><td>3 Bilder: die zwei richtigen und eines, das gar nicht passt</td></tr>
-  <tr><td>⭐⭐</td><td>4 Bilder, eines passt fast (Handschuh: Fuß)</td></tr>
-  <tr><td>⭐⭐⭐</td><td>4 geschriebene Wörter zum Lesen statt Bilder</td></tr>
-</table>
+<h3 id="spiel-r_angeln">🎣 Fische angeln</h3>
+<p>Im Teich mit Wasserpflanzen, Blasen und Seesternen (nur zum Anschauen) schaukeln Fische leicht auf und ab. Wie viele Fische gesucht werden, wechselt jedes Mal (Stufe 1: 1 bis 3, Stufe 2: 1 bis 4, Stufe 3: 3 bis 6). Wird ein richtiger angeschaut, kommt die Angelschnur, der Fisch zappelt kurz am Haken und fliegt mit einem Platschen in den Eimer rechts (Zähler „1 / 3“, die gefangenen Fische liegen oben auf dem Eimer; sind alle gesuchten gefangen, fallen sie hinein und nur die Köpfe schauen heraus). Stufe 1: zwei Farben, vier Fische („Angle alle roten Fische!“), Stufe 2: sechs Fische mit Buchstaben, alle in derselben Farbe, Stufe 3: acht Fische mit Buchstaben in zwei Farben („Angle alle Fische mit dem Buchstaben A!“). In Stufe 2 und 3 liegt ab und zu (unregelmäßig) ein alter Stiefel im Teich – wer ihn angelt, hört „Hoppla, ein alter Stiefel!“ (zählt nicht als Fehler). Am Ende: „Du hast alle gesuchten Fische geangelt!“ Ein falscher Fisch bleibt im Teich, Emil sagt, welche Farbe oder welcher Buchstabe es ist.</p>
 
-<h3>🥣 Buchstabensuppe</h3>
-<p>Für Kinder, die Anlaute kennen, aber Wörter noch nicht selbst in Laute zerlegen können. Beim ersten Wort einer Runde erklärt Emil kurz („Hol die Buchstaben aus der Suppe! Ich sage dir die Buchstaben nacheinander.“), danach sagt er nur noch das Wort („Hör genau: Note.“) und dann <b>Laut für Laut</b> – das Kind holt zu jedem Laut den passenden Buchstaben aus der Suppe; dazu ist ein Bild zu sehen. Die Buchstaben schwimmen still in der Brühe. Ein richtiger Buchstabe wird mit einem Wassergeräusch aus der Suppe gehoben; danach macht Emil eine kurze Pause, das nächste Kästchen hüpft kurz, und erst dann kommt der nächste Laut. Laute aus mehreren Buchstaben (sch, ch, ck, au, ei, eu, ie) schwimmen als ein Stück in der Suppe. Gewählte Buchstaben bleiben in der Suppe und können wieder gewählt werden (z. B. bei „Ananas“). Bei einem Fehler: „Hör noch einmal:“ und der Laut; nach dem dritten Fehler leuchtet der richtige Buchstabe auf („Wir brauchen jetzt …“). Am Ende lobt Emil und sagt dann die Lösung: alle Laute nacheinander und das ganze Wort („n – o – t – e … Note“). Dabei leuchten die Buchstaben, die er gerade sagt, gelb auf. Neben dem Teller liegt ein Löffel. Rund 200 einfache Wörter mit 3 bis 8 Buchstaben, jedes mit Bild.</p>
-<table class="levels">
-  <tr><td>⭐</td><td>In der Suppe schwimmen nur die Laute des Wortes</td></tr>
-  <tr><td>⭐⭐</td><td>dazu 3–4 falsche Buchstaben</td></tr>
-  <tr><td>⭐⭐⭐</td><td>Tastatur, Buchstabe für Buchstabe (bei „sch“ also s, c, h) – oben umschaltbar zwischen ABC und QWERTZ</td></tr>
-</table>
-<p>Einstellungen (nur im ABC-Abenteuer): <b>„Buchstabensuppe: welche Laute“</b> – 1 nur lautgetreue Wörter (Kino, Uno, Note, Gabel, Melone, Tomate), 2 dazu au, ei, eu, 3 dazu sch, ch, ck, 4 dazu br, gr, st, bl … (Brot, Stern, Frosch), 5 alle Wörter (auch Doppelbuchstaben, ie, Dehnungs-h, Hund). Die Laute der eingestellten Stufe kommen öfter dran. <b>„Wortlänge“</b>: 3, 4, 5, 6 oder 7 und mehr Buchstaben – oder <b>automatisch</b>: Es beginnt mit 3 Buchstaben, nach 5 fehlerfreien Wörtern werden die Wörter um einen Buchstaben länger (bis 7). Ein Knopf setzt das wieder auf 3 Buchstaben zurück.</p>
-
-
-<h3>👍 Ja oder Nein?</h3>
-<p>Steht seit Version 5.2 im <b>Lese-Profi</b> als erstes Spiel. Lesen und verstehen mit nur zwei großen Antworten (👍 Ja / 👎 Nein – immer an derselben Stelle): Stimmt der Satz? Danach lobt Emil und sagt, warum („Genau! Denn ein Elefant ist groß.“) – immer mit „ein / eine“. Bei einem Fehler: „Lies den Satz noch einmal genau.“ Dieselbe Antwort kommt nie dreimal hintereinander.</p>
-<table class="levels">
-  <tr><td>⭐</td><td>Bild und kurzer Satz: „Das ist ein Hund.“ – passt das Bild?</td></tr>
-  <tr><td>⭐⭐</td><td>kurze Sätze: „Ein Fisch kann fliegen.“</td></tr>
-  <tr><td>⭐⭐⭐</td><td>längere Sätze: „Wenn es regnet, braucht man einen Regenschirm.“</td></tr>
-</table>
-
-<h3>✏️ Wörter schreiben</h3>
-<p>Das Wort Buchstabe für Buchstabe aus großen Kacheln zusammensetzen. Die Buchstaben werden so gemischt, dass <b>nie unpassende Wörter oder Abkürzungen</b> nebeneinander stehen.</p>
-<figure class="half"><img src="anleitung-bilder/write.jpg" alt="Eis-Bild, Lücken für E i s und vier Buchstabenkacheln"><figcaption>Die nächste Lücke ist orange unterstrichen.</figcaption></figure>
-<table class="levels">
-  <tr><td>⭐</td><td>kurze Wörter, mit Vorlage</td></tr>
-  <tr><td>⭐⭐</td><td>Vorlage nur als Hilfe</td></tr>
-  <tr><td>⭐⭐⭐</td><td>ohne Vorlage, längere Wörter</td></tr>
-</table>
-
-<h3>🃏 Memory</h3>
-<p>Karten aufdecken und Paare finden: Buchstabe + passendes Bild. Wurde die <b>erste Karte aus Versehen</b> aufgedeckt, wird sie durch nochmaliges Auswählen wieder umgedreht.</p>
-<figure class="half"><img src="anleitung-bilder/memory.jpg" alt="Memory mit sechs Karten, eine aufgedeckt"><figcaption>Stufe 1 mit 6 Karten</figcaption></figure>
-<table class="levels">
-  <tr><td>⭐</td><td>3 Paare, Buchstabe + Bild</td></tr>
-  <tr><td>⭐⭐</td><td>4 Paare</td></tr>
-  <tr><td>⭐⭐⭐</td><td>6 Paare, Wort + Bild</td></tr>
-</table>
-
-<h3>🎈 Ballon-Jagd</h3>
-<p>Ballons steigen auf – alle Ballons mit dem gesuchten Buchstaben platzen lassen. Ein Ballon lässt sich erst anwählen, sobald sein <b>Buchstabe ganz zu sehen</b> ist. Gleiche Buchstaben fliegen nie direkt nebeneinander. Welcher Ballon als Nächstes kommt, entscheidet der Zufall: Etwa 3 von 5 tragen den gesuchten Buchstaben, mal kommen bis zu 4 gesuchte hintereinander, aber nie mehr als 2 andere. Im Kreis sind am Anfang 2 bis 4 der 6 Ballone gesuchte; alle 5–9 Sekunden verschwinden 2 oder 3 Ballone gleichzeitig und kommen mit neuen Buchstaben wieder – so bleibt es spannend. Auf jedem Ballon steht nur <b>ein</b> Buchstabe – bei „Groß und klein“ mal groß, mal klein (beide zählen). Die Ballon-Jagd gehört zur <b>Entdeckungsreise</b>. In den Einstellungen (nur in der Entdeckungsreise zu sehen): <b>„Ballon-Jagd: Ballone“</b> – „steigen von unten nach oben“ oder „drehen sich langsam im Kreis“ (sechs Ballone stehen im Kreis und drehen sich sehr langsam weiter – bei „normal“ eine Runde in 4 Minuten, in allen Stufen gleich; nichts fliegt weg; ruhiger für die Augensteuerung; ein geplatzter Ballon wird kurz darauf ersetzt) – und <b>„Ballon-Jagd: Tempo“</b>.</p>
+<h3 id="spiel-balloon">🎈 Ballon-Jagd</h3>
+<p>Ballons steigen auf – alle Ballons mit dem gesuchten Buchstaben platzen lassen. Ein Ballon lässt sich erst anwählen, sobald sein <b>Buchstabe ganz zu sehen</b> ist. Gleiche Buchstaben fliegen nie direkt nebeneinander. Welcher Ballon als Nächstes kommt, entscheidet der Zufall: Etwa 3 von 5 tragen den gesuchten Buchstaben, mal kommen bis zu 4 gesuchte hintereinander, aber nie mehr als 2 andere. Im Kreis sind am Anfang 2 bis 4 der 6 Ballone gesuchte; alle 5–9 Sekunden verschwinden 2 oder 3 Ballone gleichzeitig und kommen mit neuen Buchstaben wieder – so bleibt es spannend. Auf jedem Ballon steht nur <b>ein</b> Buchstabe – bei „Groß und klein“ mal groß, mal klein (beide zählen). In den Einstellungen (nur in der Entdeckungsreise zu sehen): <b>„Ballon-Jagd: Ballone“</b> – „steigen von unten nach oben“ oder „drehen sich langsam im Kreis“ (sechs Ballone stehen im Kreis und drehen sich sehr langsam weiter – bei „normal“ eine Runde in 4 Minuten, in allen Stufen gleich; nichts fliegt weg; ruhiger für die Augensteuerung; ein geplatzter Ballon wird kurz darauf ersetzt) – und <b>„Ballon-Jagd: Tempo“</b>.</p>
 <figure class="half"><img src="anleitung-bilder/balloon.jpg" alt="Ballons mit Buchstaben vor blauem Himmel"><figcaption>„Lass alle Aa-Ballons platzen!“</figcaption></figure>
 <table class="levels">
   <tr><td>⭐</td><td>gemächlich</td></tr>
@@ -323,7 +234,7 @@
   <tr><td>⭐⭐⭐</td><td>schneller, ähnliche Buchstaben</td></tr>
 </table>
 
-<h3>🎨 Färb es ein</h3>
+<h3 id="spiel-color">🎨 Färb es ein</h3>
 <p>Farbwörter lesen – mehrere Aufgabenarten im Wechsel, 20 Ausmalbilder:</p>
 <ul>
   <li><b>Ausmalen:</b> Farbwort lesen, Farbtopf wählen → das Bild wird ausgemalt.</li>
@@ -344,37 +255,175 @@
 </table>
 
 <!-- ============================================================ -->
-<h2 id="reise">5a. Die Entdeckungsreise 🧭</h2>
-<p>Der Bereich für den Anfang – für Kinder, die noch keine Buchstaben kennen oder gerade beginnen. Gewählt wird auf der Startseite (🧭 Entdeckungsreise, links), wechseln lässt sich auch in den Einstellungen unter „🎓 Spielbereich“. Aufbau, Stufen, Sterne, Mitteil-Tafel, Lupe und Augensteuerung sind gleich wie im ABC-Abenteuer; <b>die Sticker teilt sich die Entdeckungsreise mit dem ABC-Abenteuer</b>. „🎈 Ballon-Jagd“ und „🎨 Färb es ein“ (beschrieben oben) gehören ebenfalls zur Entdeckungsreise. „🔤 Buchstaben entdecken“ steht im ABC-Abenteuer an erster Stelle.</p>
+<h2 id="abc">7. Das ABC-Abenteuer 🔤</h2>
+<p>Der Bereich für Kinder, die Buchstaben lernen und mit dem Lesen beginnen: Buchstaben und Anlaute, Silben, erste Wörter und Sätze. Gewählt wird auf der Startseite (🔤 ABC-Abenteuer); wechseln lässt sich auch in den Einstellungen unter „🎓 Spielbereich“. <b>Die Sticker teilt sich das ABC-Abenteuer mit der Entdeckungsreise.</b></p>
+<p class="spielliste"><a href="#spiel-explore">🔤 Buchstaben entdecken</a> · <a href="#spiel-anlaut">🅰️ Anfang und Ende</a> · <a href="#spiel-hear">👂 Hör genau!</a> · <a href="#spiel-read">📖 Wörter lesen</a> · <a href="#spiel-sent">📜 Sätze lesen</a> · <a href="#spiel-syll">👏 Silben klatschen</a> · <a href="#spiel-puzzle">🧩 Silben-Puzzle</a> · <a href="#spiel-kompo">🧤 Versteckte Wörter</a> · <a href="#spiel-laut">🥣 Buchstabensuppe</a> · <a href="#spiel-write">✏️ Wörter schreiben</a> · <a href="#spiel-memory">🃏 Memory</a></p>
+
+<h3 id="spiel-explore">🔤 Buchstaben entdecken</h3>
+<p>Freies Erkunden aller Buchstaben von A bis Z: Buchstabe antippen → großes Bild, Wort und Aussprache („M wie Maus“). Mit dem Bilder-Knopf (zwei Bilder mit blauem Pfeil) kommt ein weiteres Bild zum gleichen Buchstaben, mit dem orangen Pfeil-Knopf geht es zurück zur Übersicht. Zwei weitere Knöpfe gibt es wie bei <a href="#spiel-r_malen">„Buchstaben ausmalen“</a> in der Entdeckungsreise: <b>So ist der Buchstabe gebaut</b> (Knopf mit einem bunten A und den Zahlen 1 2 3) – Emil zeigt groß, wie die Striche nacheinander entstehen, und erzählt die Geschichte des Buchstabens mit Bild (der beschriebene Teil leuchtet orange) – und <b>🖍️ Ausmalen</b> – hier wird nur ausgemalt (ohne „Fertig“, ohne Aufbau und Geschichte). Groß oder klein richtet sich nach der Einstellung „Schrift“: bei „nur groß“ der große, bei „nur klein“ der kleine Buchstabe. Bei „Groß und klein“ kommt zuerst der große Buchstabe; ein Knopf <b>„zum kleinen b“</b> (bzw. <b>„zum großen B“</b>) wechselt zum anderen – beim Ausmalen steht er neben dem Buchstaben, bei der Geschichte oben rechts. Mit dem Pfeil-Knopf oben links geht es zurück. Bei der Geschichte ist <b>Emil neben der Sprechblase</b> (🦉 mit blauem Kreispfeil) ein Knopf: Er liest die Geschichte noch einmal vor. Texte und Bilder stehen für beide Bereiche gemeinsam in der Datei <code>web\buchstaben-geschichten.js</code> und lassen sich dort austauschen (eigene Bilder in den Ordner <code>web\buchstaben-bilder\</code>). Die Buchstaben, die geübt werden (Einstellungen → „🔤 Buchstaben“), sind gelb hinterlegt; sind nur bestimmte Buchstaben eingestellt, erscheinen die übrigen blasser.</p>
+<div class="grid2">
+  <figure><img src="anleitung-bilder/explore.jpg" alt="Buchstabenraster A bis Z, geübte Buchstaben gelb, die übrigen blasser"><figcaption>Alle Buchstaben</figcaption></figure>
+  <figure><img src="anleitung-bilder/explore2.jpg" alt="Großes Mm mit Maus-Bild und dem Wort Maus"><figcaption>„M wie Maus“</figcaption></figure>
+</div>
+
+<h3 id="spiel-anlaut">🅰️ Anfang und Ende</h3>
+<p>Anlaute erkennen – drei Aufgabenarten im Wechsel:</p>
+<ul>
+  <li><b>Bild → Anfangsbuchstabe:</b> „Womit fängt der Anker an?“</li>
+  <li><b>Buchstabe → Bild:</b> „Was fängt mit dem Buchstaben R an?“</li>
+  <li><b>Endbuchstabe</b> (alle Stufen): „Welcher Buchstabe fehlt am Ende? Womit hört das Auto auf?“</li>
+</ul>
+<div class="grid2">
+  <figure><img src="anleitung-bilder/anlaut.jpg" alt="Anker-Bild, darunter ?nker und die Buchstaben A, L, M"><figcaption>Bild → Anfangsbuchstabe</figcaption></figure>
+  <figure><img src="anleitung-bilder/letter2pic.jpg" alt="Buchstabe R mit drei Bildern"><figcaption>Buchstabe → passendes Bild</figcaption></figure>
+</div>
+<figure class="half"><img src="anleitung-bilder/endlaut.jpg" alt="Auto-Bild, darunter Aut? und vier kleine Buchstaben"><figcaption>Endbuchstabe</figcaption></figure>
 <table class="levels">
-  <tr><td>🎨 Farben zuordnen</td><td>Oben ist eine Farbe zu sehen – die gleiche Farbe finden („Das ist blau. Wir suchen rot.“). Stufe 1: zwei Antworten (rot, blau, gelb, grün), Stufe 2: drei Antworten aus sechs Farben, Stufe 3: vier Antworten in verschiedenen Formen – nur die Farbe zählt.</td></tr>
-  <tr><td>🔷 Formen zuordnen</td><td>Ein hungriges <b>Monster</b> zeigt auf seinem Bauch in Schwarz die Form, die es essen möchte („Das Monster hat Hunger! Gib ihm die passende Form.“). Rechts liegt das Futter; die richtige Form fliegt dem Monster in den Mund („Mjam, lecker!“), danach bekommt die Form auf seinem Bauch ihre Farbe, bei einer falschen schüttelt es den Kopf. Stufe 1: zwei Formen, alle blau. Stufe 2: drei bunte Formen. Stufe 3: Formen, aus denen Buchstaben bestehen (Strich, Bogen, Kreuz, Winkel, Zickzack, Dach, Ring) – Emil sagt danach, in welchem Buchstaben sie steckt („Den Bogen findest du im Buchstaben C.“).</td></tr>
-  <tr><td>🖍️ Buchstaben ausmalen</td><td>Ein großer, breiter Buchstabe wird mit den Augen <b>ausgemalt</b> – oder mit der Maus (mit gedrückter Taste ziehen) bzw. am Touch-Bildschirm mit dem Finger; das geht auch zusätzlich zur Augensteuerung. Oben in der Farbleiste zeigt ein gelb umrandetes Feld, womit und in welcher Farbe gerade gemalt wird; der gewählte Farbtopf und das gewählte Werkzeug haben einen gelben Ring und ein grünes Häkchen („Hier ist das große A.“). Womit gemalt wird, steht in den Einstellungen: <b>Pinsel</b>, <b>Buntstift</b> (körnig wie auf Papier), <b>Acrylfarbe</b> (dick und glänzend, mit Pinselspuren) oder <b>Stickern</b> (kleine Sticker werden auf den Buchstaben geklebt) – oder <b>alles</b>: Dann stehen über den Farbtöpfen Pinsel, Buntstift, Acrylfarbe und Sticker, und das Kind wählt selbst (auch mitten im Buchstaben). Farben und Werkzeuge stehen wahlweise links oder rechts, „Fertig“ auf der anderen Seite. Wenn eingeschaltet, gibt es Farbtöpfe (acht Farben und <b>bunt</b> wie ein Regenbogen; beim Stickern die Sticker und gemischt); ohne Farbtöpfe wechselt die Farbe bei jedem Buchstaben. Die zuletzt gewählte Farbe, der Sticker und das Werkzeug bleiben für die nächsten Buchstaben (und das nächste Mal) eingestellt. Das Kind entscheidet selbst, wann es fertig ist: Nach den ersten Strichen erscheint der Knopf <b>✔ Fertig</b>. Emil gibt beim Malen nur wenig Hinweise (einmal, wenn lange gar nichts passiert, und einmal „Wenn du fertig bist, schau auf Fertig.“, wenn fast alles bunt ist). Danach wird das Bild klein, und Emil zeigt den Buchstaben groß: Zuerst entstehen die Striche nacheinander mit Nummern („Schau, so ist das große A aufgebaut.“), dann erzählt er <b>eine kleine, lustige Geschichte zum Buchstaben</b> – warm erzählend vorgelesen; bei Geräusch-Wörtern wie „Törööö!“ ist statt Emil das Geräusch zu hören (hier trompetet ein Elefant), das Wort steht zum Mitlesen in der Sprechblase –, und dazu erscheint ein eigenes Bild, das die Geschichte zeigt („Der Affe übt den Spagat. Er stellt seine Beine ganz weit auseinander: oben eng, unten breit, wie ein spitzes Zelt. Damit seine Knie nicht einknicken, klemmt er einen Stock zwischen die Beine. Geschafft!“). Zu jedem der 59 Buchstaben (A–Z, Ä, Ö, Ü und a–z, ä, ö, ü, ß) gibt es eine eigene Geschichte mit Bild. Das ß gibt es nur klein; Emil nennt es immer „scharfes S“ (nie den Laut). Der Teil, von dem Emil gerade spricht, leuchtet orange. so viele Buchstaben pro Runde wie bei „Aufgaben pro Runde“ eingestellt. Stufe 1: große Buchstaben mit geraden Strichen (A E F H I K L M N T V W X Y Z), Stufe 2: große Buchstaben mit Bögen und Pünktchen (B C D G J O P Q R S U Ä Ö Ü), Stufe 3: alle kleinen Buchstaben (a–z, ä ö ü ß). Die Einstellungen zum Ausmalen (Werkzeug, Farbtöpfe, Seite) stehen in der Entdeckungsreise und im ABC-Abenteuer und gelten auch für 🖍️ Ausmalen bei „Buchstaben entdecken“.</td></tr>
-  <tr><td>🏎️ Rennbahn bauen</td><td>Aus Bahnstücken wird ein Buchstabe gelegt – Stück für Stück. Links steht der Buchstabe („Bau eine Rennbahn für das große T.“), auf der grünen Wiese blinkt orange, wo das nächste Stück hinkommt; unten liegen die Bahnstücke zur Wahl (gerade, schräg, Kurve, runde Bahn, Schlangen-Kurve – jeweils mit rot-weißem Rand und Mittellinie). Hat ein kleiner Buchstabe einen senkrechten Strich (b, d, h, n, p, q, r, u), blinkt in Stufe 1 und 2 <b>zuerst dieser Strich</b> – nur beim kleinen a kommt <b>zuerst die Rundung</b> (in Stufe 3 ist die Reihenfolge frei); bei b, d, p und q kommt danach nur ein <b>Halbkreis</b> daran (kein ganzer Kreis). Ein passendes Stück wird mit einem Klacken eingesetzt; ein falsches: „Dieses Stück passt hier nicht. Schau, wie die Strecke hier weitergeht.“, nach zwei Fehlern leuchtet das richtige. Ist die Bahn fertig, zeigen gelbe <b>Rennpfeile</b> die Fahrtrichtung, Emil sagt „Achtung, fertig, los!“ und ein roter <b>Formel-1-Rennwagen</b> fährt mit leisem Motorgeräusch über den ganzen Buchstaben (er bleibt immer auf der Fahrbahn). Liegt der nächste Strich auf der gefahrenen Strecke (z. B. beim b, d, T), <b>setzt er rückwärts zurück</b> – dabei ist ein tiefer Motor mit leisem Getriebe-Surren zu hören; sonst (z. B. beim X, H, a) wird er am nächsten Anfang neu aufgesetzt. In Kurven und an scharfen Ecken bremst er ab, schaltet herunter und die Reifen quietschen kurz. Am Ende lobt Emil: „Super! Das Rennauto ist über das große T gefahren.“ (den Hinweis, wie der Buchstabe sonst noch heißt, sagt er hier nicht noch einmal). Stufe 1: die ganze Strecke ist als Vorlage zu sehen, 2 Stücke zur Wahl (eines gerade, eines rund), Buchstaben nur mit geraden Strichen (I L T V X H F). Stufe 2: Vorlage nur gestrichelt, 3 Stücke, dazu Buchstaben mit Bögen (E A N K Z M W Y C O U J D P). Stufe 3: keine Vorlage und nichts blinkt – das Kind schaut selbst, welches Stück dem Buchstaben noch fehlt (die Reihenfolge ist ganz frei – jedes Stück, das noch fehlt, ist richtig, auch wenn das Kind nicht mit dem senkrechten Strich anfängt; „Welches Stück fehlt noch?“); 5 Stücke, darunter das spiegelverkehrte (z. B. Kurve nach links statt nach rechts); erst nach zwei Fehlern blinkt die Stelle; B R S G Q und kleine Buchstaben (a b c d e h n o p q r u).</td></tr>
-  <tr><td>🔗 Finde Paare</td><td>Links und rechts stehen dieselben Sachen, rechts in anderer Reihenfolge. Wie beim Memory schaut das Kind eine Sache an und dann die gleiche Sache auf der anderen Seite. Ein gefundenes Paar wird mit einem farbigen Strich verbunden (die Karten selbst werden nicht eingefärbt), erst dann sagt Emil, was es ist. Passt es nicht, sagt Emil „Das passt nicht zusammen“; nach zwei Fehlversuchen leuchtet das passende Paar. Stufe 1: drei Paare aus Buchstaben und Formen, Stufe 2: vier Paare aus Buchstaben, Formen und Bildern, Stufe 3: fünf Paare aus Buchstaben, die sich ähnlich sehen (z. B. b d p q, M N W, E F). Die Buchstaben richten sich nach der Einstellung „Buchstaben“ und „Schrift“.</td></tr>
-  <tr><td>🎣 Fische angeln</td><td>Im Teich mit Wasserpflanzen, Blasen und Seesternen (nur zum Anschauen) schaukeln Fische leicht auf und ab. Wie viele Fische gesucht werden, wechselt jedes Mal (Stufe 1: 1 bis 3, Stufe 2: 1 bis 4, Stufe 3: 3 bis 6). Wird ein richtiger angeschaut, kommt die Angelschnur, der Fisch zappelt kurz am Haken und fliegt mit einem Platschen in den Eimer rechts (Zähler „1 / 3“, die gefangenen Fische liegen oben auf dem Eimer; sind alle gesuchten gefangen, fallen sie hinein und nur die Köpfe schauen heraus). Stufe 1: zwei Farben, vier Fische („Angle alle roten Fische!“), Stufe 2: sechs Fische mit Buchstaben, alle in derselben Farbe, Stufe 3: acht Fische mit Buchstaben in zwei Farben („Angle alle Fische mit dem Buchstaben A!“). In Stufe 2 und 3 liegt ab und zu (unregelmäßig) ein alter Stiefel im Teich – wer ihn angelt, hört „Hoppla, ein alter Stiefel!“ (zählt nicht als Fehler). Am Ende: „Du hast alle gesuchten Fische geangelt!“ Ein falscher Fisch bleibt im Teich, Emil sagt, welche Farbe oder welcher Buchstabe es ist.</td></tr>
-  <tr><td>🔤 Buchstaben finden</td><td>Links steht groß der Buchstabe, rechts im Feld alle gleichen finden. Stufe 1: 6 Felder, 2 Treffer, Stufe 2: 9 Felder, 3 Treffer, Stufe 3: 12 Felder mit ähnlichen Buchstaben, große und kleine („Finde alle M und m!“).</td></tr>
+  <tr><td>⭐</td><td>2 Antworten</td></tr>
+  <tr><td>⭐⭐</td><td>3 Antworten</td></tr>
+  <tr><td>⭐⭐⭐</td><td>4 Antworten, ähnliche Buchstaben</td></tr>
+</table>
+
+<h3 id="spiel-hear">👂 Hör genau!</h3>
+<p>Ein Buchstabe wird gesprochen („Wo ist der Buchstabe A? A wie Ameise.“), das Kind sucht ihn. In Stufe 3 (ohne Bild) sagt Emil erst den Laut und dann den Namen: „Hör gut zu! Der Buchstabe macht so: m … Und er heißt: em.“</p>
+<figure class="half"><img src="anleitung-bilder/hear.jpg" alt="Bild mit Teddy und zwei Buchstaben"><figcaption>Stufe 1 mit Bildhilfe</figcaption></figure>
+<table class="levels">
+  <tr><td>⭐</td><td>2 Buchstaben, mit Bild</td></tr>
+  <tr><td>⭐⭐</td><td>3 Buchstaben, mit Bild</td></tr>
+  <tr><td>⭐⭐⭐</td><td>4 ähnliche Buchstaben, ohne Bild – nur hören</td></tr>
+</table>
+
+<h3 id="spiel-read">📖 Wörter lesen</h3>
+<p>Ein Wort lesen und das passende Bild finden – oder umgekehrt. Die Silben sind farbig markiert (abschaltbar).</p>
+<div class="grid2">
+  <figure><img src="anleitung-bilder/read1.jpg" alt="Wort Dose mit zwei Bildern"><figcaption>Wort → Bild</figcaption></figure>
+  <figure><img src="anleitung-bilder/read2.jpg" alt="Ameisen-Bild mit drei Wörtern"><figcaption>Bild → Wort (Silben farbig)</figcaption></figure>
+</div>
+<table class="levels">
+  <tr><td>⭐</td><td>kurze Wörter, 2 Bilder</td></tr>
+  <tr><td>⭐⭐</td><td>bis 6 Buchstaben, 3 Antworten, auch Bild → Wort</td></tr>
+  <tr><td>⭐⭐⭐</td><td>lange Wörter, 4 Antworten mit gleichem Anfangsbuchstaben</td></tr>
+</table>
+
+<h3 id="spiel-sent">📜 Sätze lesen</h3>
+<p>Der nächste Schritt nach dem Wörterlesen: Ein kurzer Satz steht da – das Kind sucht das passende Bild. Die falschen Bilder unterscheiden sich jeweils nur in <b>einem</b> Wort vom Satz, deshalb muss der ganze Satz gelesen werden. Der Satz wird nicht vorgelesen; nach zwei Fehlern liest ihn die Eule vor. Ist das richtige Bild gefunden, spricht die Eule den Satz.</p>
+<div class="grid2">
+  <figure><img src="anleitung-bilder/sent1.jpg" alt="Stufe 1: Maus und Geschenk mit zwei Bildern"><figcaption>Stufe 1: „Maus und Geschenk“</figcaption></figure>
+  <figure><img src="anleitung-bilder/sent2.jpg" alt="Stufe 2: Die Maus hat ein Geschenk – mit drei Bildern"><figcaption>Stufe 2: „Die Maus hat ein Geschenk.“</figcaption></figure>
+</div>
+<figure class="half"><img src="anleitung-bilder/sent3.jpg" alt="Stufe 3: Der Drachen ist rot – mit vier Bildern"><figcaption>Stufe 3: „Der Drachen ist rot.“</figcaption></figure>
+<table class="levels">
+  <tr><td>⭐</td><td>zwei Wörter: „Maus und Käse“ – 2 Bilder</td></tr>
+  <tr><td>⭐⭐</td><td>ganzer Satz: „Die Maus hat einen Käse.“ – 3 Bilder (anderes Tier oder anderes Ding)</td></tr>
+  <tr><td>⭐⭐⭐</td><td>Satz mit Farbe: „Der Fisch ist blau.“ – 4 Bilder (gleiches Bild in anderer Farbe, andere Bilder in gleicher Farbe)</td></tr>
+</table>
+
+<h3 id="spiel-syll">👏 Silben klatschen</h3>
+<p>Das Wort wird in Silben vorgesprochen, bei jeder Silbe klatscht es. Das Kind wählt die Anzahl der Silben. Danach erscheinen die Silben nacheinander.</p>
+<figure class="half"><img src="anleitung-bilder/syll.jpg" alt="Ohr mit dem Wort Ohr und den Antworten 1, 2, 3"><figcaption>„Wie viele Silben hat das Ohr?“</figcaption></figure>
+<table class="levels">
+  <tr><td>⭐</td><td>Wörter mit 1–2 Silben</td></tr>
+  <tr><td>⭐⭐</td><td>bis 3 Silben</td></tr>
+  <tr><td>⭐⭐⭐</td><td>bis 4 Silben</td></tr>
+</table>
+
+<h3 id="spiel-puzzle">🧩 Silben-Puzzle</h3>
+<p>Zuerst wählt das Kind, was es legen möchte: <b>Silben</b> (To-ma-te) oder <b>Zusammengesetzte Wörter</b> (Schnee-mann, das „Wörter-Puzzle“). Beide haben eigene Stufen.</p>
+<p><b>Silben:</b> Ein Bild wird gezeigt – das Kind legt das Wort aus großen <b>Silbensteinen</b> zusammen („Lege das Wort Roller“). Die Schrift passt sich an, damit auch lange Silben wie „SCHENK“ ganz in den Stein passen. Es wählt immer den Stein, der als Nächstes kommt. Gelegte Steine greifen in der Mitte wie Puzzleteile ineinander, jeder spricht seine Silbe; am Ende wird das ganze Wort in Silben vorgesprochen. Ein falscher Stein wackelt nur („Der kommt erst später“ bzw. „Der gehört nicht zu diesem Wort“); nach zwei Fehlern leuchtet der richtige Stein auf. Kommt eine Silbe doppelt vor (PA-PA-GEI), passt jeder der gleichen Steine.</p>
+<div class="grid2">
+  <figure><img src="anleitung-bilder/puzzle1.jpg" alt="Ampel-Bild, erster Stein Am gelegt, in der nächsten Lücke steht blass pel"><figcaption>Stufe 1: zwei Silben, die Vorlage steht blass in den Lücken</figcaption></figure>
+  <figure><img src="anleitung-bilder/puzzle3.jpg" alt="Zauberer-Bild, Zau gelegt, unten weitere Steine"><figcaption>Stufe 3: längere Wörter, ähnliche falsche Steine, keine Vorlage</figcaption></figure>
+</div>
+<table class="levels">
+  <tr><td>⭐</td><td>Wörter mit 2 Silben, nur die passenden Steine, Vorlage in den Lücken</td></tr>
+  <tr><td>⭐⭐</td><td>2–3 Silben, 1 falscher Stein, Vorlage erst nach einem Fehler</td></tr>
+  <tr><td>⭐⭐⭐</td><td>3–4 Silben, 2 ähnliche falsche Steine (gleicher Anfangsbuchstabe), keine Vorlage</td></tr>
+</table>
+<p><b>Zusammengesetzte Wörter (Wörter-Puzzle):</b> Das Wort wird aus den zwei Wörtern gelegt, aus denen es besteht – Hand + schuh, Schnee + mann, Sonnen + blume. Die Steine stehen so da, wie sie im Wort geschrieben werden (Sonnen-blume, Erd-nuss); Emil sagt beim Legen die Wörter (Sonne, Blume) und am Ende „Sonne und Blume zusammen ergibt Sonnenblume.“ 20 Wörter mit Bild (Handschuh, Schneemann, Sonnenblume, Sonnenbrille, Regenbogen, Eisbär, Wassermelone, Autobahn, Spiegelei, Erdnuss, Polizeiauto, Federball, Wasserhahn, Schildkröte, Seehund, Spinnennetz, Fußball, Zahnrad, Blumentopf, Tannenbaum). Stufe 1: nur die zwei Steine, Vorlage beim ersten Wort; Stufe 2: ein falscher Stein, Vorlage nach einem Fehler; Stufe 3: zwei falsche Steine, keine Vorlage.</p>
+
+<h3 id="spiel-kompo">🧤 Versteckte Wörter</h3>
+<p>Zusammengesetzte Wörter verstehen: In einem Wort verstecken sich zwei Wörter. Oben steht das Bild mit dem Wort („Handschuh“), Emil fragt „Was hörst du in Handschuh?“, darunter zwei leere Felder mit einem Plus. Das Kind sucht beide Wörter (Hand und Schuh); jedes gefundene Wort erscheint im Feld, Emil sagt es. Am Ende wird es klar aufgelöst: Im Wort leuchten die beiden Teile in den Farben ihrer Felder (Hand blau, schuh grün), Emil sagt „Hand und Schuh zusammen ergibt Handschuh.“ Kommt im Wort noch ein Buchstabe dazu, ist er orange unterstrichen: Tanne<b>n</b>baum – „Dazwischen kommt noch ein N.“ (auch Sonnenblume, Sonnenbrille, Spinnennetz). Fällt einer weg, wird er im Feld durchgestrichen: Erd<s>e</s> + Nuss – „Das E am Ende von Erde fällt weg.“ Felder und Wort sind auch im Dunkelmodus gut lesbar (helle Felder, dunkle Schrift). Ein falsches Bild: „Fuß hörst du nicht in Handschuh. Hör noch einmal: Handschuh.“ Nach zwei Fehlern leuchtet ein richtiges auf. Dieselben 20 Wörter wie beim Wörter-Puzzle.</p>
+<table class="levels">
+  <tr><td>⭐</td><td>3 Bilder: die zwei richtigen und eines, das gar nicht passt</td></tr>
+  <tr><td>⭐⭐</td><td>4 Bilder, eines passt fast (Handschuh: Fuß)</td></tr>
+  <tr><td>⭐⭐⭐</td><td>4 geschriebene Wörter zum Lesen statt Bilder</td></tr>
+</table>
+
+<h3 id="spiel-laut">🥣 Buchstabensuppe</h3>
+<p>Für Kinder, die Anlaute kennen, aber Wörter noch nicht selbst in Laute zerlegen können. Beim ersten Wort einer Runde erklärt Emil kurz („Hol die Buchstaben aus der Suppe! Ich sage dir die Buchstaben nacheinander.“), danach sagt er nur noch das Wort („Hör genau: Note.“) und dann <b>Laut für Laut</b> – das Kind holt zu jedem Laut den passenden Buchstaben aus der Suppe; dazu ist ein Bild zu sehen. Die Buchstaben schwimmen still in der Brühe. Ein richtiger Buchstabe wird mit einem Wassergeräusch aus der Suppe gehoben; danach macht Emil eine kurze Pause, das nächste Kästchen hüpft kurz, und erst dann kommt der nächste Laut. Laute aus mehreren Buchstaben (sch, ch, ck, au, ei, eu, ie) schwimmen als ein Stück in der Suppe. Gewählte Buchstaben bleiben in der Suppe und können wieder gewählt werden (z. B. bei „Ananas“). Bei einem Fehler: „Hör noch einmal:“ und der Laut; nach dem dritten Fehler leuchtet der richtige Buchstabe auf („Wir brauchen jetzt …“). Am Ende lobt Emil und sagt dann die Lösung: alle Laute nacheinander und das ganze Wort („n – o – t – e … Note“). Dabei leuchten die Buchstaben, die er gerade sagt, gelb auf. Neben dem Teller liegt ein Löffel. Rund 200 einfache Wörter mit 3 bis 8 Buchstaben, jedes mit Bild.</p>
+<table class="levels">
+  <tr><td>⭐</td><td>In der Suppe schwimmen nur die Laute des Wortes</td></tr>
+  <tr><td>⭐⭐</td><td>dazu 3–4 falsche Buchstaben</td></tr>
+  <tr><td>⭐⭐⭐</td><td>Tastatur, Buchstabe für Buchstabe (bei „sch“ also s, c, h) – oben umschaltbar zwischen ABC und QWERTZ</td></tr>
+</table>
+<p>Einstellungen (nur im ABC-Abenteuer): <b>„Buchstabensuppe: welche Laute“</b> – 1 nur lautgetreue Wörter (Kino, Uno, Note, Gabel, Melone, Tomate), 2 dazu au, ei, eu, 3 dazu sch, ch, ck, 4 dazu br, gr, st, bl … (Brot, Stern, Frosch), 5 alle Wörter (auch Doppelbuchstaben, ie, Dehnungs-h, Hund). Die Laute der eingestellten Stufe kommen öfter dran. <b>„Wortlänge“</b>: 3, 4, 5, 6 oder 7 und mehr Buchstaben – oder <b>automatisch</b>: Es beginnt mit 3 Buchstaben, nach 5 fehlerfreien Wörtern werden die Wörter um einen Buchstaben länger (bis 7). Ein Knopf setzt das wieder auf 3 Buchstaben zurück.</p>
+
+<h3 id="spiel-write">✏️ Wörter schreiben</h3>
+<p>Das Wort Buchstabe für Buchstabe aus großen Kacheln zusammensetzen. Die Buchstaben werden so gemischt, dass <b>nie unpassende Wörter oder Abkürzungen</b> nebeneinander stehen.</p>
+<figure class="half"><img src="anleitung-bilder/write.jpg" alt="Eis-Bild, Lücken für E i s und vier Buchstabenkacheln"><figcaption>Die nächste Lücke ist orange unterstrichen.</figcaption></figure>
+<table class="levels">
+  <tr><td>⭐</td><td>kurze Wörter, mit Vorlage</td></tr>
+  <tr><td>⭐⭐</td><td>Vorlage nur als Hilfe</td></tr>
+  <tr><td>⭐⭐⭐</td><td>ohne Vorlage, längere Wörter</td></tr>
+</table>
+
+<h3 id="spiel-memory">🃏 Memory</h3>
+<p>Karten aufdecken und Paare finden: Buchstabe + passendes Bild. Wurde die <b>erste Karte aus Versehen</b> aufgedeckt, wird sie durch nochmaliges Auswählen wieder umgedreht.</p>
+<figure class="half"><img src="anleitung-bilder/memory.jpg" alt="Memory mit sechs Karten, eine aufgedeckt"><figcaption>Stufe 1 mit 6 Karten</figcaption></figure>
+<table class="levels">
+  <tr><td>⭐</td><td>3 Paare, Buchstabe + Bild</td></tr>
+  <tr><td>⭐⭐</td><td>4 Paare</td></tr>
+  <tr><td>⭐⭐⭐</td><td>6 Paare, Wort + Bild</td></tr>
 </table>
 
 <!-- ============================================================ -->
-<h2 id="profi">5b. Der Lese-Profi 📚</h2>
+<h2 id="profi">8. Der Lese-Profi 📚</h2>
 <p>Der zweite Bereich für Kinder, die schon lesen und schreiben können: anspruchsvolle Übungen zu Leseverständnis, Rechtschreibung und Grammatik. Österreichische Ausdrücke (Semmel, Schultasche, Hausübung) werden bewusst verwendet; in den Geschichten kommen auch Kinder mit Rollstuhl, Sprachcomputer oder Augensteuerung ganz selbstverständlich vor. Aufbau und Bedienung sind gleich wie beim ABC-Abenteuer – drei Stufen, Sterne, Sticker, Mitteil-Tafel, Lupe und Augensteuerung. Gewählt wird auf der Startseite; wechseln lässt sich auch in den Einstellungen unter „🎓 Spielbereich“. Stufen, Lernstand und Sticker zählt der Lese-Profi getrennt vom ABC-Abenteuer; alles wird gespeichert.</p>
 <figure><img src="anleitung-bilder/profi-menu.jpg" alt="Menü des Lese-Profis mit zehn Übungen und dem Sticker-Rätsel"><figcaption>Das Menü des Lese-Profis.</figcaption></figure>
 <p>Grundsätze: Von Stufe zu Stufe werden <b>Bild- und Vorlesehilfen weniger</b>, und die Stufen stellen <b>andere Anforderungen</b> (nicht nur mehr Antworten). Nach Fehlern gibt Emil <b>gezielte Hinweise</b> (z. B. „Achte auf die Endung“, der passende Satz wird markiert); die Lösung zeigt er in allen Lese-Profi-Übungen erst nach dem vierten Fehler. Falsch gewählte Antworten werden nicht ausgegraut – sie bleiben auswählbar. <b>Antwort bestätigen:</b> Das Kind wählt eine Antwort aus (sie bekommt einen orangen Rahmen) und bestätigt sie mit dem großen Knopf <b>✔️ OK</b> rechts unten. So kann es mit der Augensteuerung alle Antworten in Ruhe anschauen, ohne dass gleich gewertet wird. Ein- und ausschalten mit dem Knopf <b>☑️</b> oben im Spiel (grau mit rotem Schild „aus“ = ausgeschaltet) oder in den Einstellungen; Standard: an. Im Menü steht unten in der Mitte dezent, welcher Bereich gerade aktiv ist. Die Reihenfolge im Menü geht von einzelnen Wörtern (Buchstaben-Detektiv, der, die, das, Wortarten) zu Sätzen und Texten (Lesen und verstehen).</p>
+<p class="spielliste"><a href="#spiel-jn">👍 Ja oder Nein?</a> · <a href="#spiel-p_laute">🕵️ Buchstaben-Detektiv</a> · <a href="#spiel-p_artikel">der die das</a> · <a href="#spiel-p_wortart">🏷️ Wortarten</a> · <a href="#spiel-p_mehrzahl">🍎 Einzahl – Mehrzahl</a> · <a href="#spiel-p_gross">Aa Groß oder klein</a> · <a href="#spiel-p_richtig">✅ Richtig geschrieben?</a> · <a href="#spiel-p_diktat">🎧 Diktat</a> · <a href="#spiel-p_satzbau">🧱 Satz bauen</a> · <a href="#spiel-p_luecke">📝 Lückensatz</a> · <a href="#spiel-p_verstehen">🧐 Lesen und verstehen</a> · <a href="#spiel-p_raetsel">🏆 Sticker-Rätsel</a></p>
+
+<h3 id="spiel-jn">👍 Ja oder Nein?</h3>
+<p>Das erste Spiel im Lese-Profi. Lesen und verstehen mit nur zwei großen Antworten (👍 Ja / 👎 Nein – immer an derselben Stelle): Stimmt der Satz? Danach lobt Emil und sagt, warum („Genau! Denn ein Elefant ist groß.“) – immer mit „ein / eine“. Bei einem Fehler: „Lies den Satz noch einmal genau.“ Dieselbe Antwort kommt nie dreimal hintereinander.</p>
 <table class="levels">
-  <tr><td>👍 Ja oder Nein?</td><td>Das erste Spiel im Lese-Profi (vorher im ABC-Abenteuer): Stimmt der Satz? Beschreibung und Stufen siehe oben bei „👍 Ja oder Nein?“.</td></tr>
-  <tr><td>🕵️ Buchstaben-Detektiv</td><td>Die fehlenden Buchstaben einsetzen. Stufe 1 (mit Bild): sch, ie, ei, Doppelmitlaute, d am Wortende. Stufe 2: ch, ck, tz, pf, eu, Dehnungs-h, g und b am Wortende, einfaches i. Stufe 3: ß, ss, s, qu, äu, ä, v, sp und st. Nach einem Fehler erklärt Emil eine Strategie („Am Wortende hört man nicht genau, welcher Buchstabe es ist. Sprich die Mehrzahl: viele Hunde.“); Emil sagt das gesuchte Wort in allen Stufen und nach einem Fehler noch einmal.</td></tr>
-  <tr><td>der die das</td><td>Stufe 1 mit Bild, Stufe 2 ohne Bild, Stufe 3 Wörter mit Regeln (-ung, -heit, -keit, -schaft → die; -chen, -lein → das; bei zusammengesetzten Wörtern bestimmt das letzte Wort). Emil erklärt die passende Regel. Wörter mit zwei üblichen Artikeln (Butter, Joghurt …) kommen nicht vor. Sieht die Mehrzahl gleich aus (das Bärchen – die Bärchen, das Kinderzimmer – die Kinderzimmer), ist auch „die“ richtig, und Emil erklärt es kurz („Bei mehreren sagt man: die Bärchen.“). Über den Artikeln steht dezent männlich, weiblich, sächlich.</td></tr>
-  <tr><td>🏷️ Wortarten</td><td>Namenwort (Nomen), Tunwort (Verb) oder Wiewort (Adjektiv)? Auf den Antworten stehen der deutsche Begriff und darunter gut lesbar der Fachbegriff. In Stufe 1 liest Emil das Wort vor. Stufe 2 in GROSSBUCHSTABEN, auch mit Wörtern wie Freude oder Angst; Stufe 3: ein markiertes Wort im Satz (auch „das Laufen“, „sind“, „wird“). Bei der Lösung sagt Emil, woran man es erkennt: „Du kannst einen Artikel davor setzen: der Hund“, „Du kannst fragen: Wie ist jemand oder etwas?“, „Singen ist hier ein Nomen, weil der Artikel ‚das‘ davor steht.“ Verben und Adjektive nennt Emil in einem ruhigen Satz („Das Wort heißt „traurig“.“), damit sie nicht traurig oder müde klingen. Bei „sein“, „werden“, „bleiben“ und „heißen“ erklärt er, warum es trotzdem Verben sind („ich bin, du bist, er ist“).</td></tr>
-  <tr><td>🍎 Einzahl – Mehrzahl</td><td>Stufe 1: regelmäßige Mehrzahl (Bananen, Autos), Stufe 2: Umlaut und -er (Äpfel, Häuser), Stufe 3: besondere Formen (Museen, Messer, Kinder) – und umgekehrt: „die Mäuse – die …?“. Beim ersten Wort jeder Runde nennt Emil die Aufgabe („Wie heißt die Mehrzahl?“). Er spricht mit Artikel („das Auto – die …?“), bei weiblichen Nomen „eine Biene – mehrere …?“ und gibt nach Fehlern einen passenden Tipp zur Bildung („Aus a wird ä, und am Ende kommt ein e dazu.“). Die falschen Antworten sind möglichst verschieden (andere Endungen, mit und ohne Umlaut gemischt), und in Stufe 2 und 3 kommen ab und zu auch Wörter mit anderer Mehrzahl-Bildung dazu.</td></tr>
-  <tr><td>Aa Groß oder klein</td><td>Alle Wörter antippen, die man großschreibt. Stufe 1: kurze Sätze, Stufe 2: lange Sätze mit mehreren Nomen, Stufe 3: Satzpaare zum Vergleichen („Ich lese gerne. Das Lesen macht mir Spaß.“). Bei einem Fehler sagt Emil, <b>warum</b> man das Wort klein schreibt („Dieses Wort ist ein Verb. Verben schreibt man klein.“). Bei Adjektiven erklärt er auch, wann sie doch groß geschrieben werden (das Gute, etwas Schönes). In Stufe 3 erinnert Emil daran, auch auf den Anfang jedes Satzes zu achten.</td></tr>
-  <tr><td>✅ Richtig geschrieben?</td><td>Die richtige Schreibweise finden. Stufe 1 mit Bild, Stufe 2 schwierigere Wörter, Stufe 3 vier Schreibweisen ohne Vorlesen, auch Groß/klein – stimmen nur die Buchstaben, aber nicht Groß/klein, sagt Emil das dazu. Falsche Schreibweisen sind nie zufällig ein anderes echtes Wort. Unterscheiden sich zwei Antworten nur durch ß und ss, erklärt Emil es (alte Schreibweise „Fluß“, langer oder kurzer Selbstlaut). Bei einer falschen Wahl erklärt Emil die passende Regel (z. B. langes i, Doppel-Mitlaut, d am Wortende), ohne die Lösung zu verraten.</td></tr>
-  <tr><td>🎧 Diktat</td><td>Emil diktiert, das Kind schreibt mit der Tastatur und schaut auf „✔️ Fertig“. Stufe 1: leichte Wörter, Stufe 2: schwierige Rechtschreibwörter, Stufe 3: Sätze und Fragen – dabei steht unter dem Schreibfeld dezent die Wortart des nächsten Wortes. Die Tastatur ist in allen Stufen gleich groß; oben rechts schaltet ein Knopf zwischen ABC und QWERTZ um, „⌫ Wort“ löscht das ganze letzte Wort. Emil sagt genau, was falsch ist (z. B. ß statt ss, ie, mm, stummes h, tz, ck, d am Wortende, Groß/klein, Satzzeichen) In Stufe 3 (Sätze) zeigt und nennt er gleich alle Fehler auf einmal und markiert die Wörter rot. Anschauen oder Anklicken eines markierten Wortes setzt die Schreibmarke dorthin – das Kind bessert es gleich aus, ohne alles neu zu schreiben. Punkt und Fragezeichen kommen immer ans Satzende, auch wenn die Schreibmarke woanders steht. Bei einzelnen Wörtern heißt es kurz „Da fehlt ein Buchstabe.“ Beispiele in Emils Hinweisen sind nie das Wort der Aufgabe. Bei einzelnen Wörtern (Stufe 1 und 2) wird nichts markiert. Nach dem vierten Fehler zeigt er die Lösung – die eigene Antwort bleibt stehen und kann verbessert werden. In den Einstellungen („🎲 Einzelne Spiele“) lässt sich die höchste Länge begrenzen.</td></tr>
-  <tr><td>🧱 Satz bauen</td><td>Stufe 1: Emil liest einen kurzen Satz vor, das Kind baut ihn genau nach. Stufe 2: einen sinnvollen Satz aus den Wörtern bilden – jede richtige Satzstellung zählt („Ein spannendes Buch liest Mia.“). Stufe 3: lange Sätze, dazu ein Wort, das nicht passt. Unter der nächsten Lücke steht dezent, welche Wortart dort hinpasst (Artikel, Nomen, Verb, Präposition …); bei einem Fehler erklärt Emil, was gesucht ist und was das bedeutet. Ist es die richtige Wortart, aber das falsche Wort, sagt er das („Das ist auch ein Artikel, aber hier passt ein anderer Artikel.“). Stufe 3: „Ein Wort gehört nicht dazu.“ In Stufe 1 und 2 zeigen manche Lücken ein Symbol für das Nomen, das dort hingehört (🐕 für Hund).</td></tr>
-  <tr><td>📝 Lückensatz</td><td>Stufe 1: kurze Sätze mit Bild – welches Wort ergibt Sinn? Stufe 2: welche Form ist richtig (fährt / fahren / fährst / fahre)? Stufe 3: Bindewörter, Fälle und Zeiten. Nach einem Fehler gibt es in Stufe 2 und 3 einen Tipp passend zum Satz, der die Lösung nicht verrät: „Wer oder was …?“, „Wem …?“, „Wen oder was …?“, „Wessen …?“, mit der Eselsbrücke „mir“ (drei Buchstaben, dritter Fall) und „mich“ (vier Buchstaben, vierter Fall), welche Zeit, Grund, Gegensatz oder Ziel. Es passt immer genau ein Wort; „weil“ und „denn“ stehen nie gemeinsam zur Wahl.</td></tr>
-  <tr><td>🧐 Lesen und verstehen</td><td>Stufe 1: kurze Geschichten, einzelne Angaben finden (Emil liest die Frage vor). Stufe 2: vier Sätze, Angaben finden und verbinden. Stufe 3: Zusammenhänge erkennen und schlussfolgern („Warum nimmt Emma einen Regenschirm mit?“) – auch mit Alltagstexten: Einladung, Speisekarte, Öffnungszeiten, Nachricht, Rezept, Veranstaltung, Fahrplan, Steckbrief, Wetterbericht, Bastelanleitung, Elternbrief. Nach zwei Fehlern wird der Satz mit der Antwort markiert.</td></tr>
-  <tr><td>🏆 Sticker-Rätsel</td><td>Der Lese-Profi hat eine <b>eigene Sticker-Sammlung</b> (getrennt vom ABC-Abenteuer). Daraus wird ein Spiel: Emil zeigt ein Rätsel aus drei Hinweisen („Ich lebe im Wald. Mein Fell ist rot …“), das Kind findet den passenden Sticker. Gefragt wird nach den eigenen Stickern – je mehr Sticker, desto mehr Rätsel. Jede Stufe hat <b>40 Rätsel</b>. Die Stufen werden auch inhaltlich schwerer: Stufe 1 (ab 5 Stickern): leichte Hinweise, Emil liest vor, ganz verschiedene Bilder als Antworten. Stufe 2 (ab 15 Stickern): schwerere Hinweise, ähnliche Bilder (z. B. nur Meerestiere). Stufe 3 (ab 30 Stickern): Hinweise zum Nachdenken („Ich bin keine Katze, aber …“), ähnliche Wörter statt Bilder. Emil liest die Rätsel in allen Stufen vor. Bei jeder Stufe und nach jeder Runde unter dem Pokal steht, wie viele Rätsel schon gelöst sind (z. B. „7 von 40 Rätseln gelöst“) – zuerst kommen die noch ungelösten. Nach einer Runde geht es mit „➡️ Weiter“ zu den nächsten Rätseln oder mit „🏆 Rätsel-Stufen“ zurück zur Stufenwahl. Die Stufen werden mit 5, 15 und 30 Stickern frei. Den Knopf „Nächste Stufe“ gibt es erst, wenn alle 40 Rätsel der Stufe gelöst sind; dann steht statt „Weiter“ wieder „🔁 Nochmal“. Im Rätsel selbst gibt es keine Sticker – sie werden in den anderen Übungen gesammelt.</td></tr>
+  <tr><td>⭐</td><td>Bild und kurzer Satz: „Das ist ein Hund.“ – passt das Bild?</td></tr>
+  <tr><td>⭐⭐</td><td>kurze Sätze: „Ein Fisch kann fliegen.“</td></tr>
+  <tr><td>⭐⭐⭐</td><td>längere Sätze: „Wenn es regnet, braucht man einen Regenschirm.“</td></tr>
 </table>
+
+<h3 id="spiel-p_laute">🕵️ Buchstaben-Detektiv</h3>
+<p>Die fehlenden Buchstaben einsetzen. Stufe 1 (mit Bild): sch, ie, ei, Doppelmitlaute, d am Wortende. Stufe 2: ch, ck, tz, pf, eu, Dehnungs-h, g und b am Wortende, einfaches i. Stufe 3: ß, ss, s, qu, äu, ä, v, sp und st. Nach einem Fehler erklärt Emil eine Strategie („Am Wortende hört man nicht genau, welcher Buchstabe es ist. Sprich die Mehrzahl: viele Hunde.“); Emil sagt das gesuchte Wort in allen Stufen und nach einem Fehler noch einmal.</p>
+
+<h3 id="spiel-p_artikel">der die das</h3>
+<p>Stufe 1 mit Bild, Stufe 2 ohne Bild, Stufe 3 Wörter mit Regeln (-ung, -heit, -keit, -schaft → die; -chen, -lein → das; bei zusammengesetzten Wörtern bestimmt das letzte Wort). Emil erklärt die passende Regel. Wörter mit zwei üblichen Artikeln (Butter, Joghurt …) kommen nicht vor. Sieht die Mehrzahl gleich aus (das Bärchen – die Bärchen, das Kinderzimmer – die Kinderzimmer), ist auch „die“ richtig, und Emil erklärt es kurz („Bei mehreren sagt man: die Bärchen.“). Über den Artikeln steht dezent männlich, weiblich, sächlich.</p>
+
+<h3 id="spiel-p_wortart">🏷️ Wortarten</h3>
+<p>Namenwort (Nomen), Tunwort (Verb) oder Wiewort (Adjektiv)? Auf den Antworten stehen der deutsche Begriff und darunter gut lesbar der Fachbegriff. In Stufe 1 liest Emil das Wort vor. Stufe 2 in GROSSBUCHSTABEN, auch mit Wörtern wie Freude oder Angst; Stufe 3: ein markiertes Wort im Satz (auch „das Laufen“, „sind“, „wird“). Bei der Lösung sagt Emil, woran man es erkennt: „Du kannst einen Artikel davor setzen: der Hund“, „Du kannst fragen: Wie ist jemand oder etwas?“, „Singen ist hier ein Nomen, weil der Artikel ‚das‘ davor steht.“ Verben und Adjektive nennt Emil in einem ruhigen Satz („Das Wort heißt „traurig“.“), damit sie nicht traurig oder müde klingen. Bei „sein“, „werden“, „bleiben“ und „heißen“ erklärt er, warum es trotzdem Verben sind („ich bin, du bist, er ist“).</p>
+
+<h3 id="spiel-p_mehrzahl">🍎 Einzahl – Mehrzahl</h3>
+<p>Stufe 1: regelmäßige Mehrzahl (Bananen, Autos), Stufe 2: Umlaut und -er (Äpfel, Häuser), Stufe 3: besondere Formen (Museen, Messer, Kinder) – und umgekehrt: „die Mäuse – die …?“. Beim ersten Wort jeder Runde nennt Emil die Aufgabe („Wie heißt die Mehrzahl?“). Er spricht mit Artikel („das Auto – die …?“), bei weiblichen Nomen „eine Biene – mehrere …?“ und gibt nach Fehlern einen passenden Tipp zur Bildung („Aus a wird ä, und am Ende kommt ein e dazu.“). Die falschen Antworten sind möglichst verschieden (andere Endungen, mit und ohne Umlaut gemischt), und in Stufe 2 und 3 kommen ab und zu auch Wörter mit anderer Mehrzahl-Bildung dazu.</p>
+
+<h3 id="spiel-p_gross">Aa Groß oder klein</h3>
+<p>Alle Wörter antippen, die man großschreibt. Stufe 1: kurze Sätze, Stufe 2: lange Sätze mit mehreren Nomen, Stufe 3: Satzpaare zum Vergleichen („Ich lese gerne. Das Lesen macht mir Spaß.“). Bei einem Fehler sagt Emil, <b>warum</b> man das Wort klein schreibt („Dieses Wort ist ein Verb. Verben schreibt man klein.“). Bei Adjektiven erklärt er auch, wann sie doch groß geschrieben werden (das Gute, etwas Schönes). In Stufe 3 erinnert Emil daran, auch auf den Anfang jedes Satzes zu achten.</p>
+
+<h3 id="spiel-p_richtig">✅ Richtig geschrieben?</h3>
+<p>Die richtige Schreibweise finden. Stufe 1 mit Bild, Stufe 2 schwierigere Wörter, Stufe 3 vier Schreibweisen ohne Vorlesen, auch Groß/klein – stimmen nur die Buchstaben, aber nicht Groß/klein, sagt Emil das dazu. Falsche Schreibweisen sind nie zufällig ein anderes echtes Wort. Unterscheiden sich zwei Antworten nur durch ß und ss, erklärt Emil es (alte Schreibweise „Fluß“, langer oder kurzer Selbstlaut). Bei einer falschen Wahl erklärt Emil die passende Regel (z. B. langes i, Doppel-Mitlaut, d am Wortende), ohne die Lösung zu verraten.</p>
+
+<h3 id="spiel-p_diktat">🎧 Diktat</h3>
+<p>Emil diktiert, das Kind schreibt mit der Tastatur und schaut auf „✔️ Fertig“. Stufe 1: leichte Wörter, Stufe 2: schwierige Rechtschreibwörter, Stufe 3: Sätze und Fragen – dabei steht unter dem Schreibfeld dezent die Wortart des nächsten Wortes. Die Tastatur ist in allen Stufen gleich groß; oben rechts schaltet ein Knopf zwischen ABC und QWERTZ um, „⌫ Wort“ löscht das ganze letzte Wort. Emil sagt genau, was falsch ist (z. B. ß statt ss, ie, mm, stummes h, tz, ck, d am Wortende, Groß/klein, Satzzeichen) In Stufe 3 (Sätze) zeigt und nennt er gleich alle Fehler auf einmal und markiert die Wörter rot. Anschauen oder Anklicken eines markierten Wortes setzt die Schreibmarke dorthin – das Kind bessert es gleich aus, ohne alles neu zu schreiben. Punkt und Fragezeichen kommen immer ans Satzende, auch wenn die Schreibmarke woanders steht. Bei einzelnen Wörtern heißt es kurz „Da fehlt ein Buchstabe.“ Beispiele in Emils Hinweisen sind nie das Wort der Aufgabe. Bei einzelnen Wörtern (Stufe 1 und 2) wird nichts markiert. Nach dem vierten Fehler zeigt er die Lösung – die eigene Antwort bleibt stehen und kann verbessert werden. In den Einstellungen („🎲 Einzelne Spiele“) lässt sich die höchste Länge begrenzen.</p>
+
+<h3 id="spiel-p_satzbau">🧱 Satz bauen</h3>
+<p>Stufe 1: Emil liest einen kurzen Satz vor, das Kind baut ihn genau nach. Stufe 2: einen sinnvollen Satz aus den Wörtern bilden – jede richtige Satzstellung zählt („Ein spannendes Buch liest Mia.“). Stufe 3: lange Sätze, dazu ein Wort, das nicht passt. Unter der nächsten Lücke steht dezent, welche Wortart dort hinpasst (Artikel, Nomen, Verb, Präposition …); bei einem Fehler erklärt Emil, was gesucht ist und was das bedeutet. Ist es die richtige Wortart, aber das falsche Wort, sagt er das („Das ist auch ein Artikel, aber hier passt ein anderer Artikel.“). Stufe 3: „Ein Wort gehört nicht dazu.“ In Stufe 1 und 2 zeigen manche Lücken ein Symbol für das Nomen, das dort hingehört (🐕 für Hund).</p>
+
+<h3 id="spiel-p_luecke">📝 Lückensatz</h3>
+<p>Stufe 1: kurze Sätze mit Bild – welches Wort ergibt Sinn? Stufe 2: welche Form ist richtig (fährt / fahren / fährst / fahre)? Stufe 3: Bindewörter, Fälle und Zeiten. Nach einem Fehler gibt es in Stufe 2 und 3 einen Tipp passend zum Satz, der die Lösung nicht verrät: „Wer oder was …?“, „Wem …?“, „Wen oder was …?“, „Wessen …?“, mit der Eselsbrücke „mir“ (drei Buchstaben, dritter Fall) und „mich“ (vier Buchstaben, vierter Fall), welche Zeit, Grund, Gegensatz oder Ziel. Es passt immer genau ein Wort; „weil“ und „denn“ stehen nie gemeinsam zur Wahl.</p>
+
+<h3 id="spiel-p_verstehen">🧐 Lesen und verstehen</h3>
+<p>Stufe 1: kurze Geschichten, einzelne Angaben finden (Emil liest die Frage vor). Stufe 2: vier Sätze, Angaben finden und verbinden. Stufe 3: Zusammenhänge erkennen und schlussfolgern („Warum nimmt Emma einen Regenschirm mit?“) – auch mit Alltagstexten: Einladung, Speisekarte, Öffnungszeiten, Nachricht, Rezept, Veranstaltung, Fahrplan, Steckbrief, Wetterbericht, Bastelanleitung, Elternbrief. Nach zwei Fehlern wird der Satz mit der Antwort markiert.</p>
+
+<h3 id="spiel-p_raetsel">🏆 Sticker-Rätsel</h3>
+<p>Der Lese-Profi hat eine <b>eigene Sticker-Sammlung</b> (getrennt vom ABC-Abenteuer). Daraus wird ein Spiel: Emil zeigt ein Rätsel aus drei Hinweisen („Ich lebe im Wald. Mein Fell ist rot …“), das Kind findet den passenden Sticker. Gefragt wird nach den eigenen Stickern – je mehr Sticker, desto mehr Rätsel. Jede Stufe hat <b>40 Rätsel</b>. Die Stufen werden auch inhaltlich schwerer: Stufe 1 (ab 5 Stickern): leichte Hinweise, Emil liest vor, ganz verschiedene Bilder als Antworten. Stufe 2 (ab 15 Stickern): schwerere Hinweise, ähnliche Bilder (z. B. nur Meerestiere). Stufe 3 (ab 30 Stickern): Hinweise zum Nachdenken („Ich bin keine Katze, aber …“), ähnliche Wörter statt Bilder. Emil liest die Rätsel in allen Stufen vor. Bei jeder Stufe und nach jeder Runde unter dem Pokal steht, wie viele Rätsel schon gelöst sind (z. B. „7 von 40 Rätseln gelöst“) – zuerst kommen die noch ungelösten. Nach einer Runde geht es mit „➡️ Weiter“ zu den nächsten Rätseln oder mit „🏆 Rätsel-Stufen“ zurück zur Stufenwahl. Die Stufen werden mit 5, 15 und 30 Stickern frei. Den Knopf „Nächste Stufe“ gibt es erst, wenn alle 40 Rätsel der Stufe gelöst sind; dann steht statt „Weiter“ wieder „🔁 Nochmal“. Im Rätsel selbst gibt es keine Sticker – sie werden in den anderen Übungen gesammelt.</p>
+
 <div class="grid2">
   <figure><img src="anleitung-bilder/profi-luecke.jpg" alt="Lückensatz: Das Auto ? auf der Straße, darunter drei Wörter"><figcaption>Lückensatz</figcaption></figure>
   <figure><img src="anleitung-bilder/profi-diktat.jpg" alt="Diktat mit Schreibfeld, ABC/QWERTZ-Knopf, Wortart-Hinweis und Tastatur"><figcaption>Diktat: Hinweis „Wortart: Nomen“ unter dem Schreibfeld</figcaption></figure>
@@ -382,12 +431,12 @@
   <figure><img src="anleitung-bilder/profi-raetsel.jpg" alt="Sticker-Rätsel: drei Hinweise und drei Sticker zur Auswahl"><figcaption>Sticker-Rätsel</figcaption></figure>
 </div>
 
-<h2 id="ablauf">6. Weiter-Knopf und Sticker</h2>
+<h2 id="ablauf">9. Weiter-Knopf und Sticker</h2>
 
 <p>Nach einer richtigen Antwort geht es normalerweise automatisch weiter. In den Einstellungen kann man stattdessen den <b>„Weiter“-Knopf</b> wählen: Dann bleibt das Ergebnis stehen, bis das Kind auf ➡️ Weiter schaut (am Ende 🏁 Fertig).</p>
 <figure class="half"><img src="anleitung-bilder/next.jpg" alt="Richtige Antwort grün markiert, rechts der Weiter-Knopf"><figcaption>Die richtige Antwort bleibt stehen, rechts der Weiter-Knopf.</figcaption></figure>
 
-<p>Nach jeder Runde gibt es einen <b>Sticker</b> für das Album („🏆 Meine Sticker“). Im Lese-Profi kommen die Sticker in eine eigene Sammlung für das Sticker-Rätsel (siehe 5b). Passen nicht mehr alle Sticker auf eine Seite, erscheinen rechts zwei große Knöpfe <b>▲ ▼</b> zum Blättern. Danach: Nochmal, nächste Stufe (wenn freigeschaltet) oder zurück ins Menü.</p>
+<p>Nach jeder Runde gibt es einen <b>Sticker</b> für das Album („🏆 Meine Sticker“). Im Lese-Profi kommen die Sticker in eine eigene Sammlung für das Sticker-Rätsel (siehe Kapitel 8). Passen nicht mehr alle Sticker auf eine Seite, erscheinen rechts zwei große Knöpfe <b>▲ ▼</b> zum Blättern. Danach: Nochmal, nächste Stufe (wenn freigeschaltet) oder zurück ins Menü.</p>
 <figure class="half"><img src="anleitung-bilder/reward.jpg" alt="Belohnung mit Sticker und drei Knöpfen"><figcaption>Belohnung am Ende einer Runde</figcaption></figure>
 <p><b>Sticker anschauen:</b> Im Album lässt sich jeder Sticker anschauen oder anklicken. Dann erscheint er groß mit seinem <b>Wort</b> (mit Artikel, z. B. „die Schildkröte“), dem <b>Anfangsbuchstaben</b> in Orange und den <b>Silben</b>. Die Eule liest alles einmal vor: das Wort, „Schildkröte fängt mit S an.“ und die Silben, die dabei nacheinander aufleuchten. Mit den Knöpfen darunter lässt sich jeder Teil noch einmal hören:</p>
 <ul>
@@ -399,7 +448,7 @@
 <figure><img src="anleitung-bilder/sticker.jpg" alt="Sticker Schildkröte groß mit Wort, Silben und Knöpfen"><figcaption>Ein Sticker im Album, groß angeschaut</figcaption></figure>
 
 <!-- ============================================================ -->
-<h2 id="tafel">7. Die Mitteil-Tafel 💬</h2>
+<h2 id="tafel">10. Die Mitteil-Tafel 💬</h2>
 
 <p>Über 💬 (im Menü und in jedem Spiel) kann sich das Kind jederzeit mitteilen. Das Gewählte wird mit der <b>Stimme des Kindes</b> (Einstellungen → „Stimme des Kindes“) laut ausgesprochen und groß oben angezeigt. Die laufende Übung verstummt sofort und wartet, bis die Tafel geschlossen ist. Die Eule 🦉 oben rechts fragt nach: „Was möchtest du sagen?“ – wurde schon etwas gesagt: „Möchtest du noch etwas sagen?“</p>
 <figure><img src="anleitung-bilder/talk.jpg" alt="Mitteil-Tafel mit acht Feldern, Durst ist ausgewählt"><figcaption>„Ich habe Durst.“ – die Tafel spricht <b>immer</b>, auch wenn der Ton der Spiele aus ist.</figcaption></figure>
@@ -410,7 +459,7 @@
 <p><b>Felder ändern oder löschen:</b> im Textfeld darunter, eine Zeile pro Feld: <code>Bild ; Beschriftung ; Satz</code>, z. B. <code>🍎 ; Apfel ; Ich möchte einen Apfel.</code>, dann „Tafel übernehmen“. Eigene Bilder: <code>[schaukel]</code>, <code>[mieder_an]</code>, <code>[mieder_aus]</code>.</p>
 
 <!-- ============================================================ -->
-<h2 id="einstellungen">8. Einstellungen und Profile</h2>
+<h2 id="einstellungen">11. Einstellungen und Profile</h2>
 
 <p>Im Menü unten rechts: das kleine Zahnrad <b>⚙ Einstellungen</b> – mit Maus oder Touch bedienen. Die Einstellungen beginnen immer ganz oben. Meldungen (z. B. „Tafel übernommen“) erscheinen oben im Einstellungsfenster. Oben gibt es „📖 Anleitung“ (öffnet diese Anleitung), „💾 Speichern“ (<span class="k">Strg</span> + <span class="k">Enter</span>) und „✖ Beenden“ (<span class="k">Esc</span>, speichert ebenfalls). Alles wird auf diesem Gerät gespeichert.</p>
 <div class="grid2">
@@ -456,7 +505,7 @@
   <tr><td>Ballon-Jagd: Tempo</td><td>sehr langsam, langsam, normal, schnell</td></tr>
   <tr><td>Ballon-Jagd: Ballone pro Runde</td><td>wie viele richtige Ballone bis zum Sticker platzen müssen: wie „Aufgaben pro Runde“ (Standard) oder 8, 10, 15 – für längere Runden. Ab 6 Aufgaben bzw. Ballonen zeigt die Leiste oben statt vieler Sterne einen Stern, einen Balken und die Zahl (z. B. „3 / 10“)</td></tr>
   <tr><td>🔤 Buchstaben</td><td>Welche Buchstaben geübt werden</td><td>Mit den Buchstaben beginnen, die im Unterricht eingeführt sind (z. B. M, A, L, I, O, S, E), und neue dazunehmen. Kennt das Kind erst wenige, kommen auch Wörter mit einem neuen Buchstaben dazu. Schnellauswahl mit Knöpfen: <b>Alle auswählen</b>, <b>Alle abwählen</b> (danach die gewünschten ankreuzen), <b>Nur Selbstlaute</b> (A E I O U), <b>+ Selbstlaute dazunehmen</b> und <b>Start-Buchstaben</b> (M A L I O S E). Selbstlaute sind farbig markiert. Mindestens 2 Buchstaben müssen ausgewählt sein.</td></tr>
-  <tr><td rowspan="3">💬 Mitteil-Tafel</td><td>Felder, Tastatur, Vorlesen beim Schreiben</td><td>siehe <a href="#tafel">Kapitel 7</a></td></tr>
+  <tr><td rowspan="3">💬 Mitteil-Tafel</td><td>Felder, Tastatur, Vorlesen beim Schreiben</td><td>siehe <a href="#tafel">Kapitel 10</a></td></tr>
   <tr><td>Stimme des Kindes</td><td>die Stimme, mit der das Kind in der Mitteil-Tafel spricht. 🔊 = Stimmen der Windows-Sprachausgabe (z. B. des Tobii-Geräts), außerdem „Microsoft Katja“ u. a. – <b>keine</b> „Multilingual“-Stimme. „▶ Stimme testen“ spielt sie vor.</td></tr>
   <tr><td>Sprechtempo der Kinderstimme</td><td>Langsamer oder schneller sprechen – nur die Kinderstimme der Mitteil-Tafel; Emils Aufnahmen laufen immer in Originalgeschwindigkeit</td></tr>
   <tr><td>📊 Lernstand</td><td>Übersicht</td><td>ABC-Abenteuer: welche Buchstaben sicher sind und welche noch nicht; schwierige Buchstaben kommen automatisch häufiger dran. Lese-Profi: bei welchen Übungen noch <b>Lernbedarf</b> besteht (Fehler pro Aufgabe in den letzten 5 Runden: bis 0,2 sicher, ab 0,7 Lernbedarf). Lernstand und Sticker lassen sich zurücksetzen; beim Zurücksetzen des Lernstands werden auch die Sterne (freigeschalteten Stufen) des aktiven Bereichs gelöscht.</td></tr>
@@ -495,7 +544,7 @@
 <div class="box"><b>Wichtig beim Wechsel auf ein anderes Gerät:</b> Einstellungen, Lernstand und Sticker werden pro Gerät (und Windows-Benutzer) gespeichert. Auf einem neuen Gerät die Einstellungen einmal neu vornehmen – oder eine <a href="#sicherung">Sicherung</a> mitnehmen und dort laden.</div>
 
 <!-- ============================================================ -->
-<h2 id="sprache">9. Stimme und Silben</h2>
+<h2 id="sprache">12. Stimme und Silben</h2>
 <ul>
   <li><b>Fertige Tondateien:</b> Buchstaben, alle Wörter, Silben, Sätze, Spielanweisungen und Lob sind als Tondateien dabei (Stimme von ElevenLabs, Ordner <code>files/audio</code>) – sie klingen immer gleich und richtig, auch ohne Internet.</li>
   <li><b>Buchstaben als Laut:</b> Zum Lesenlernen spricht die Eule Buchstaben als <b>Laut</b> („l“, „m“, „k“), nicht als Namen („el“, „em“, „ka“). Umstellen: Einstellungen → „Buchstaben sprechen als“.</li>
@@ -506,7 +555,7 @@
 </ul>
 
 <!-- ============================================================ -->
-<h2 id="woerter">10. Eigene Wörter</h2>
+<h2 id="woerter">13. Eigene Wörter</h2>
 <p>Die Wörter stehen in der Datei <code>files/data.js</code> (mit dem Windows-Editor öffnen). Eine Zeile ergänzen, zum Beispiel:</p>
 <p><code>{ w: "Mond", g: "der", e: "🌙", s: "Mond", lg: true },</code></p>
 <table>
@@ -521,7 +570,7 @@
 <div class="box warn"><b>Bitte beachten:</b> Nur eindeutige Bilder wählen (ein Boot könnte auch ein Schiff sein). Für selbst ergänzte Wörter gibt es keine Silben-Tondateien – deren Silben liest die normale Sprachausgabe vor.</div>
 
 <!-- ============================================================ -->
-<h2 id="hilfe">11. Probleme und Lösungen</h2>
+<h2 id="hilfe">14. Probleme und Lösungen</h2>
 <table>
   <tr><th>Problem</th><th>Lösung</th></tr>
   <tr><td>Das Bild flackert oder Knöpfe werden falsch angezeigt</td><td>Einstellungen → „Ohne Grafikbeschleunigung starten“ anhaken, Programm schließen und neu starten.</td></tr>

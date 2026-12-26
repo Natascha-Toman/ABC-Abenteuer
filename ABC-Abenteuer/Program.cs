@@ -488,7 +488,7 @@ namespace AbcAbenteuer
                     case "osk":
                         ShowOsk(Bool(m, "show"), Num(m, "top", 0, 1, 0.6), Num(m, "left", 0, 1, 0.2), Num(m, "right", 0, 1, 0.8), Bool(m, "dock"));
                         break;
-                    case "manual": OpenManual(); break;
+                    case "manual": OpenManual(Str(m, "teil", 30)); break;
                     case "dark":
                         try { if (Bool(m, "on")) { Directory.CreateDirectory(Log.Dir); File.WriteAllText(DarkFile, "1"); } else if (File.Exists(DarkFile)) File.Delete(DarkFile); }
                         catch (Exception ex) { Log.Error("Dunkelmodus merken", ex); }
@@ -510,12 +510,29 @@ namespace AbcAbenteuer
             catch (Exception ex) { Log.Error("Nachricht \"" + type + "\" verarbeiten", ex); }
         }
 
-        private void OpenManual()
+        // teil = Sprungmarke in der Anleitung (z. B. "profi"). Eine Datei mit #… kann Windows nicht direkt öffnen –
+        // darum eine kleine Weiterleitungsseite in %LOCALAPPDATA%\ABC-Abenteuer, die zur Sprungmarke weiterleitet.
+        private void OpenManual(string teil)
         {
             try
             {
                 string man = Path.GetFullPath(Path.Combine(Path.GetDirectoryName(Application.ExecutablePath), "..", "Anleitung.html"));
-                if (File.Exists(man)) Process.Start(new ProcessStartInfo(man) { UseShellExecute = true });
+                if (!File.Exists(man)) { MessageBox.Show("Die Anleitung wurde nicht gefunden: " + man, "ABC-Abenteuer"); return; }
+                string ziel = man;
+                if (!string.IsNullOrEmpty(teil) && System.Text.RegularExpressions.Regex.IsMatch(teil, "^[a-z0-9_-]{1,30}$"))
+                {
+                    try
+                    {
+                        string url = new Uri(man).AbsoluteUri + "#" + teil;
+                        Directory.CreateDirectory(Log.Dir);
+                        string weiter = Path.Combine(Log.Dir, "anleitung-oeffnen.html");
+                        File.WriteAllText(weiter, "<!doctype html><meta charset=\"utf-8\"><meta http-equiv=\"refresh\" content=\"0;url=" + url +
+                            "\"><script>location.replace(" + "\"" + url + "\"" + ");</script><a href=\"" + url + "\">Anleitung öffnen</a>", Encoding.UTF8);
+                        ziel = weiter;
+                    }
+                    catch (Exception ex) { Log.Error("Anleitung-Sprungmarke", ex); }
+                }
+                if (File.Exists(ziel)) Process.Start(new ProcessStartInfo(ziel) { UseShellExecute = true });
                 else MessageBox.Show("Die Anleitung wurde nicht gefunden: " + man, "ABC-Abenteuer");
             }
             catch (Exception ex) { Log.Error("Anleitung öffnen", ex); MessageBox.Show("Die Anleitung konnte nicht geöffnet werden: " + ex.Message, "ABC-Abenteuer"); }

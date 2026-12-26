@@ -3361,7 +3361,9 @@ function bindSettings() {
     $("#settings .panel").focus({ preventScroll: true });
   };
   $("#btnSaveSettings").onclick = saveSettingsNow;
-  $("#btnManual").onclick = () => { if (Native.on) Native.post({ t: "manual" }); else window.open("../Anleitung.html", "_blank"); };
+  // Anleitung gleich beim Kapitel des aktiven Spielbereichs öffnen (reise / abc / profi)
+  $("#btnManual").onclick = () => { const teil = MODES[S.mode] ? S.mode : "abc";
+    if (Native.on) Native.post({ t: "manual", teil }); else window.open("../Anleitung.html#" + teil, "_blank"); };
   $("#btnCloseSettings").onclick = closeSettings;
   $("#btnFullscreen").onclick = toggleFullscreen;
 }

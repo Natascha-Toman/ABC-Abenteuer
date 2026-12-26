@@ -94,11 +94,10 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Aber der Stab steht schön gerade!", "1"],
   ] },
   J: { bild: "gross-J.webp", text: [   // leuchten kann: Strich 1, Teile: oben, unten
-    ["Der Jaguar geht angeln.", "alles"],
-    ["Sein Haken hängt gerade nach unten.", "oben"],
-    ["Am Ende ist er nach links gebogen.", "unten"],
-    ["Ob ein Fisch anbeißt?", "nichts"],
-    ["Platsch!", "alles", "platsch-kurz"],
+    ["Der Jaguar hat einen großen Regenschirm.", "alles"],
+    ["Der Stock ist lang und ganz gerade.", "oben"],
+    ["Unten ist der Griff nach links gebogen.", "unten"],
+    ["Jetzt kann es ruhig regnen!", "alles"],
   ] },
   K: { bild: "gross-K.webp", text: [   // leuchten kann: Striche 1–3
     ["Das Känguru tanzt.", "alles"],
@@ -255,10 +254,12 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Direkt über dem Halm schwebt eine kleine gelbe Kugel.", "2"],
   ] },
   j: { bild: "klein-j.webp", text: [   // leuchten kann: Striche 1–2
-    ["Der Junge hat einen langen Haken gefunden.", "1"],
+    ["Der Junge geht angeln.", "nichts"],
+    ["Seine Angelschnur hängt lang und gerade ins Wasser.", "1"],
     ["Unten ist der Haken nach links gebogen.", "1"],
-    ["Genau darüber hängt eine kleine runde Perle.", "2"],
-    ["Wie schön sie glitzert!", "2"],
+    ["Oben schwimmt ein kleiner runder Schwimmer.", "2"],
+    ["Ob ein Fisch anbeißt?", "alles"],
+    ["Platsch!", "alles", "platsch-kurz"],
   ] },
   k: { bild: "klein-k.webp", text: [   // leuchten kann: Striche 1–3
     ["Der Koala klettert an einem geraden Baumstamm hoch.", "1"],

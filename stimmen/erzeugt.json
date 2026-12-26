@@ -41065,24 +41065,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/7dba952e32": {
-"text": "Der Jaguar geht angeln.",
-"text_orig": "Der Jaguar geht angeln.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/35abaa6647": {
-"text": "Sein Haken hängt gerade nach unten.",
-"text_orig": "Sein Haken hängt gerade nach unten.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/b8f1c936a5": {
-"text": "Am Ende ist er nach links gebogen.",
-"text_orig": "Am Ende ist er nach links gebogen.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/10170ceebd": {
 "text": "Ob ein Fisch anbeißt?",
 "text_orig": "Ob ein Fisch anbeißt?",
@@ -41605,27 +41587,9 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/a97fceb3da": {
-"text": "Der Junge hat einen langen Haken gefunden.",
-"text_orig": "Der Junge hat einen langen Haken gefunden.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/2a51d50c32": {
 "text": "Unten ist der Haken nach links gebogen.",
 "text_orig": "Unten ist der Haken nach links gebogen.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/5eaa2f8321": {
-"text": "Genau darüber hängt eine kleine runde Perle.",
-"text_orig": "Genau darüber hängt eine kleine runde Perle.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/3b1d5db250": {
-"text": "Wie schön sie glitzert!",
-"text_orig": "Wie schön sie glitzert!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -42020,6 +41984,48 @@
 "satz/982a850a58": {
 "text": "Rechts ist sein Bett halb offen, damit es hinausschauen kann.",
 "text_orig": "Rechts ist sein Bett halb offen, damit es hinausschauen kann.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/59a0be1c23": {
+"text": "Der Jaguar hat einen großen Regenschirm.",
+"text_orig": "Der Jaguar hat einen großen Regenschirm.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/8ca793ed27": {
+"text": "Der Stock ist lang und ganz gerade.",
+"text_orig": "Der Stock ist lang und ganz gerade.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/fbd2df57fe": {
+"text": "Unten ist der Griff nach links gebogen.",
+"text_orig": "Unten ist der Griff nach links gebogen.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/952928297b": {
+"text": "Jetzt kann es ruhig regnen!",
+"text_orig": "Jetzt kann es ruhig regnen!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/e3ee824abb": {
+"text": "Der Junge geht angeln.",
+"text_orig": "Der Junge geht angeln.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/a32b33429d": {
+"text": "Seine Angelschnur hängt lang und gerade ins Wasser.",
+"text_orig": "Seine Angelschnur hängt lang und gerade ins Wasser.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/ed8aa42aa5": {
+"text": "Oben schwimmt ein kleiner runder Schwimmer.",
+"text_orig": "Oben schwimmt ein kleiner runder Schwimmer.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 }
