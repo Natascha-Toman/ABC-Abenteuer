@@ -6,8 +6,9 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 5.4 – 27.12.2026
 
 **Verbessert**
-- Neue Bilder zu den Buchstaben-Geschichten von J, j, u, ü, v, w, x und y.
-- Geschichte zum kleinen z: Die Ziege hüpft den schmalen Bergweg jetzt hinab.
+- Neue Bilder zu den Buchstaben-Geschichten von J, L, M, N, O, Ö, j, l, u, ü, v, w, x, y und z.
+- Neue Geschichte zum kleinen l: Der Löwe isst Suppe mit einem langen Löffel (statt Rutsche).
+- Geschichte zum kleinen z: Die Ziege hüpft den schmalen Bergweg jetzt hinab; beim M wandern die Mäuse zu echten Bergen.
 
 
 ## 5.3 – 26.12.2026

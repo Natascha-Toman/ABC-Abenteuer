@@ -113,7 +113,7 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Matsch, matsch, ab in die Pfütze!", "alles"],
   ] },
   M: { bild: "gross-M.webp", text: [   // leuchten kann: Strich 1, Teile: gipfel, tal
-    ["Zwei Mäuse falten aus Papier zwei spitze Berge.", "gipfel"],
+    ["Zwei Mäuse wandern zu zwei spitzen Bergen.", "gipfel"],
     ["Zwischen den Bergen ist ein tiefes Tal.", "tal"],
     ["Da verstecken sie ihren Käse.", "tal"],
     ["Pssst!", "alles"],
@@ -269,10 +269,10 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Lecker Blätter!", "alles"],
   ] },
   l: { bild: "klein-l.webp", text: [   // leuchten kann: Strich 1, Teile: unten
-    ["Der Löwe saust eine hohe, steile Rutsche hinunter.", "alles"],
-    ["Ganz unten macht die Rutsche einen kleinen Bogen nach rechts.", "unten"],
-    ["So landet er ganz weich.", "unten"],
-    ["Juhuuu!", "alles"],
+    ["Der Löwe hat großen Hunger. Heute gibt es Suppe!", "nichts"],
+    ["Sein Löffel hat einen langen, geraden Stiel.", "alles"],
+    ["Ganz unten ist der Löffel ein kleines bisschen nach rechts gebogen – so passt viel Suppe hinein.", "unten"],
+    ["Schlürf!", "alles", "schluerf"],
   ] },
   m: { bild: "klein-m.webp", text: [   // leuchten kann: Striche 1–3, Teile: hoecker, beine, wand
     ["Der Maulwurf gräbt zwei runde Tunnel direkt nebeneinander.", "hoecker"],

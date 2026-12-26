@@ -41125,12 +41125,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/c1f0558cbb": {
-"text": "Zwei Mäuse falten aus Papier zwei spitze Berge.",
-"text_orig": "Zwei Mäuse falten aus Papier zwei spitze Berge.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/693d96b07d": {
 "text": "Zwischen den Bergen ist ein tiefes Tal.",
 "text_orig": "Zwischen den Bergen ist ein tiefes Tal.",
@@ -41611,29 +41605,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/e3432836b3": {
-"text": "Der Löwe saust eine hohe, steile Rutsche hinunter.",
-"text_orig": "Der Löwe saust eine hohe, steile Rutsche hinunter.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/1129abdcac": {
-"text": "Ganz unten macht die Rutsche einen kleinen Bogen nach rechts.",
-"text_orig": "Ganz unten macht die Rutsche einen kleinen Bogen nach rechts.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/cd4d7fda69": {
-"text": "So landet er ganz weich.",
-"text_orig": "So landet er ganz weich.",
-"modell": "eleven_v4"
-},
-"satz/2eaf68c4c9": {
-"text": "Juhuuu!",
-"text_orig": "Juhuuu!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/2664ebcbde": {
 "text": "Der Maulwurf gräbt zwei runde Tunnel direkt nebeneinander.",
 "text_orig": "Der Maulwurf gräbt zwei runde Tunnel direkt nebeneinander.",
@@ -42026,6 +41997,36 @@
 "satz/050fb54cd8": {
 "text": "Die Ziege hüpft einen schmalen Bergweg hinab:",
 "text_orig": "Die Ziege hüpft einen schmalen Bergweg hinab:",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/f8002a669a": {
+"text": "Zwei Mäuse wandern zu zwei spitzen Bergen.",
+"text_orig": "Zwei Mäuse wandern zu zwei spitzen Bergen.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/2e5cae6095": {
+"text": "Der Löwe hat großen Hunger.",
+"text_orig": "Der Löwe hat großen Hunger.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/dbe8bbac0e": {
+"text": "Heute gibt es Suppe!",
+"text_orig": "Heute gibt es Suppe!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/08b64f0c9b": {
+"text": "Sein Löffel hat einen langen, geraden Stiel.",
+"text_orig": "Sein Löffel hat einen langen, geraden Stiel.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/ba503fb594": {
+"text": "Ganz unten ist der Löffel ein kleines bisschen nach rechts gebogen – so passt viel Suppe hinein.",
+"text_orig": "Ganz unten ist der Löffel ein kleines bisschen nach rechts gebogen – so passt viel Suppe hinein.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 }
