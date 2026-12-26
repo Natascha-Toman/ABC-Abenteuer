@@ -3,6 +3,16 @@
 Alle wichtigen Änderungen, die neueste Version steht oben.
 
 
+## 5.3 – 26.12.2026
+
+**Verbessert**
+- Rennbahn bauen: Kleine Buchstaben mit senkrechtem Strich (a, b, d, h, n, p, q, r, u) beginnen immer mit diesem
+  Strich – auch in Stufe 3 („Fang mit dem geraden Strich an.“). Bei b, d, p und q wird nur ein Halbkreis an den Strich
+  gelegt, kein ganzer Kreis.
+- Rennbahn bauen, Geräusche: beim Fahren nur noch ein leises, dezentes Motorgeräusch; in Kurven und an scharfen Ecken
+  bremst das Auto etwas ab und die Reifen quietschen leise. Am Ende sagt Emil „Super!“ (oder „Toll gemacht!“,
+  „Klasse!“, „Prima!“) statt „Ziel!“ – ohne Fanfare.
+
 ## 5.2 – 25.12.2026
 
 **Neu**

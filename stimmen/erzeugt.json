@@ -41564,11 +41564,6 @@
 "text_orig": "Welches Stück fehlt noch?",
 "modell": "eleven_v4"
 },
-"satz/e379d2db26": {
-"text": "Ziel!",
-"text_orig": "Ziel!",
-"modell": "eleven_v4"
-},
 "satz/638ed0512b": {
 "text": "Das Rennauto ist über das große",
 "text_orig": "Das Rennauto ist über das große",
@@ -41587,6 +41582,11 @@
 "satz/5b0045bb41": {
 "text": "am Ende von Erde fällt weg.",
 "text_orig": "am Ende von Erde fällt weg.",
+"modell": "eleven_v4"
+},
+"satz/a60b6bcb0c": {
+"text": "Fang mit dem geraden Strich an.",
+"text_orig": "Fang mit dem geraden Strich an.",
 "modell": "eleven_v4"
 }
 }
