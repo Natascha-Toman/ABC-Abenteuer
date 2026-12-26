@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Rennbahn – Geräusch beim Rückwärtsfahren auswählen</title>
+<style>
+ body { font-family: Andika, Segoe UI, sans-serif; background: #fdf6e3; color: #2b2d42; margin: 2em; }
+ h1 { font-size: 1.6em; } p { font-size: 1.2em; }
+ .k { display: inline-block; width: 15em; margin: .5em; padding: 1em; border-radius: 1em; border: 3px solid #4d96ff; background: #fff; font-size: 1.3em; cursor: pointer; text-align: center; }
+ .k b { font-size: 2em; display: block; } .k.spielt { background: #ffe8a3; }
+ .ref { border-color: #aaa; }
+</style></head><body>
+<h1>🏎️ Welches Geräusch passt beim Rückwärtsfahren?</h1>
+<p>Klick auf eine Karte zum Anhören (nochmal klicken = Stopp). Sag mir dann den Buchstaben.</p>
+<div class="k" data-f="rueckwaerts-auswahl/a-motor-tief.wav"><b>A</b>Derselbe Motor, nur tiefer und langsamer <i>(ist jetzt eingebaut)</i></div>
+<div class="k" data-f="rueckwaerts-auswahl/b-getriebe.mp3"><b>B</b>Tiefer Motor mit leisem Getriebe-Surren</div>
+<div class="k" data-f="rueckwaerts-auswahl/c-geschoben.mp3"><b>C</b>Leiser Leerlauf, Reifen rollen langsam zurück</div>
+<div class="k" data-f="rueckwaerts-auswahl/d-piepen.wav"><b>D</b>Leises Rückwärts-Piepen</div>
+<div class="k ref" data-f="../web/audio/geraeusche/motor.mp3"><b>🔊</b>Zum Vergleich: Motor beim Vorwärtsfahren</div>
+<script>
+let a = null, el = null;
+document.querySelectorAll(".k").forEach(k => k.onclick = () => {
+  if (a) { a.pause(); el.classList.remove("spielt"); }
+  if (el === k && a) { a = el = null; return; }
+  a = new Audio(k.dataset.f); a.loop = true; a.volume = .7; a.play(); el = k; k.classList.add("spielt");
+});
+</script></body></html>

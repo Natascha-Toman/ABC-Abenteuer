@@ -6,17 +6,17 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 5.3 – 26.12.2026
 
 **Verbessert**
-- Rennbahn bauen: Kleine Buchstaben mit senkrechtem Strich (b, d, h, n, p, q, r, u) beginnen immer mit diesem
-  Strich – auch in Stufe 3 („Fang mit dem geraden Strich an.“). Beim kleinen a kommt zuerst die Rundung, dann der
-  Strich („Fang mit der runden Bahn an.“). Bei b, d, p und q wird nur ein Halbkreis an den Strich gelegt, kein ganzer
-  Kreis.
+- Rennbahn bauen: Kleine Buchstaben mit senkrechtem Strich (b, d, h, n, p, q, r, u) beginnen in Stufe 1 und 2 mit
+  diesem Strich, beim kleinen a kommt zuerst die Rundung. In Stufe 3 ist die Reihenfolge frei: Jedes Stück, das noch
+  fehlt, wird angenommen, und unter den Stücken zur Wahl können auch mehrere passende sein. Bei b, d, p und q wird nur
+  ein Halbkreis an den Strich gelegt, kein ganzer Kreis.
 - Rennbahn bauen, Fahren: Liegt der Anfang des nächsten Strichs auf der gerade gefahrenen Strecke (b, d, T, E …),
   setzt das Auto rückwärts dorthin zurück, z. B. beim b vom Fuß des Strichs hoch bis zum Bauch. Wo Rückwärtsfahren
   keinen Sinn ergibt (X, H, a …), wird es wie am Start neu aufgesetzt.
 - Rennbahn bauen: Das Auto ist jetzt ein Formel-1-Rennwagen von oben (Heck- und Frontflügel, freistehende Räder, Fahrer
   mit gelbem Helm) – passend zum Rennwagen im Menü. Der Rennwagen im Menü steht jetzt mittig auf seiner Kachel.
 - Rennbahn bauen, Geräusche: echte Geräusch-Aufnahmen statt künstlicher Töne, alle leise gestellt – ein tiefer, brummender
-  Rennmotor (in Kurven etwas langsamer), beim Rückwärtsfahren ein eigenes, helles Surren, in Kurven und an scharfen
+  Rennmotor (in Kurven etwas langsamer), beim Rückwärtsfahren klingt derselbe Motor tiefer und langsamer, in Kurven und an scharfen
   Ecken Bremsen, Runterschalten und kurzes Reifenquietschen.
 - Rennbahn bauen: Der Rennwagen ist kleiner und ragt nicht mehr aus der Fahrbahn, auch nicht an den Enden. Am Ende sagt Emil „Super!“ (oder
   „Toll gemacht!“, „Klasse!“, „Prima!“) statt „Ziel!“ – ohne Fanfare.

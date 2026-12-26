@@ -128,7 +128,7 @@ const R_MSG = {
     ansage: "Ich sage dir die Buchstaben nacheinander.", hoer: "Hör noch einmal:", brauchen: "Wir brauchen jetzt" },
   jn: { frage: "Stimmt das?", lies: "Lies den Satz. Stimmt das?", nochmal: "Lies den Satz noch einmal genau." },
   renn: { bau: "Bau die Rennbahn!", frage: "Welches Bahnstück passt hier?", erklaer: "Schau, wo es blinkt. Dort kommt das nächste Bahnstück hin.",
-    frei: "Welches Stück fehlt noch?", stamm: "Fang mit dem geraden Strich an.", rund: "Fang mit der runden Bahn an.", falsch: "Dieses Stück passt hier nicht.", schau: "Schau, wie die Strecke hier weitergeht.", tipp: "Schau, dieses Stück passt.",
+    frei: "Welches Stück fehlt noch?", falsch: "Dieses Stück passt hier nicht.", schau: "Schau, wie die Strecke hier weitergeht.", tipp: "Schau, dieses Stück passt.",
     los: "Achtung, fertig, los!", fertig: "Geschafft! Das Auto ist über die ganze Rennbahn gefahren." },
   kompo: { frage: "Welche zwei Wörter hörst du?", erklaer: "In diesem Wort verstecken sich zwei Wörter. Finde beide!", noch: "Ein Wort fehlt noch." },
 };
@@ -1285,7 +1285,7 @@ function rRennTeile(k) {
     const st = out.filter(p => p.art === "senk").sort((x, y) => lg(y) - lg(x))[0];
     if (st) { out.splice(out.indexOf(st), 1); out.unshift(st); }
   }
-  // „erst“: dieses Stück muss auch in Stufe 3 zuerst gelegt werden (Stamm, beim a die Rundung)
+  // „erst“: Stück, das in Stufe 1–2 zuerst blinkt (Stamm, beim a die Rundung); in Stufe 3 ist die Reihenfolge frei
   out.forEach(p => { p.stamm = false; p.erst = false; });
   if (out.length > 1 && out[0].art === "senk") out[0].stamm = out[0].erst = true;
   if (out.length > 1 && R_RENN_RUND_ZUERST.includes(k)) out[0].erst = true;
@@ -1342,7 +1342,10 @@ function rGeraeusch(name) {
   return R_GERAEUSCH[name];
 }
 // dezentes Motorgeräusch beim Fahren (Schleife), in Kurven etwas tiefer/langsamer;
-// beim Rückwärtsfahren ein eigenes, helleres Surren (motor.rueck(true/false)), der Motor tritt dann zurück
+// beim Rückwärtsfahren (motor.rueck(true/false)) klingt derselbe Motor tiefer und langsamer (Auswahl A der Nutzerin-
+// Anhörseite stimmen/rueckwaerts-auswahl.html). Soll stattdessen eine eigene Datei laufen: R_RENN_RUECK = "dateiname"
+// (in audio/geraeusche), dann tritt der Motor zurück und die Datei läuft als Schleife.
+const R_RENN_RUECK = null;
 const R_RENN_LAUT = { motor: .14, rueck: .2, quietschen: .12 };   // Lautstärken der Rennbahn-Geräusche (Nutzerin: leise)
 function rMotor() {
   const nichts = { tempo() { }, rueck() { }, aus() { } };
@@ -1363,13 +1366,15 @@ function rMotor() {
     s.auf = (ziel, zeit = .25) => { if (!s.g) return; const n = c.currentTime; s.g.gain.cancelScheduledValues(n); s.g.gain.setValueAtTime(Math.max(.0001, s.g.gain.value), n); s.g.gain.exponentialRampToValueAtTime(ziel + .0001, n + zeit); };
     return s;
   };
-  const v = vol01(), m = schleife("motor", R_RENN_LAUT.motor * v), r = schleife("rueckwaerts", 0);
+  const v = vol01(), m = schleife("motor", R_RENN_LAUT.motor * v), r = R_RENN_RUECK ? schleife(R_RENN_RUECK, 0) : { auf() { } };
   m.fertig.then(() => { if (m.src) m.src.playbackRate.value = rate; });
   return {
-    tempo(x) { rate = .82 + .18 * x; if (m.src) m.src.playbackRate.setTargetAtTime(rate, c.currentTime, .2); },
+    tempo(x) { rate = .82 + .18 * x; if (m.src && !rueckAn) m.src.playbackRate.setTargetAtTime(rate, c.currentTime, .2); },
     rueck(ja) {
       if (!an || ja === rueckAn) return; rueckAn = ja;
-      m.auf(R_RENN_LAUT.motor * v * (ja ? .35 : 1)); r.auf(ja ? R_RENN_LAUT.rueck * v : 0);
+      if (R_RENN_RUECK) { m.auf(R_RENN_LAUT.motor * v * (ja ? .35 : 1)); r.auf(ja ? R_RENN_LAUT.rueck * v : 0); return; }
+      if (m.src) m.src.playbackRate.setTargetAtTime(ja ? .7 : rate, c.currentTime, .15);   // tiefer, langsamer Motor
+      m.auf(R_RENN_LAUT.motor * v * (ja ? .8 : 1));
     },
     aus() {
       if (!an) return; an = false;
@@ -1397,7 +1402,7 @@ function taskRRenn(t, used) {
     const c = G.cfg;
     const k = pickFresh(R_RENN_STUFE[G.level].map(w => ({ w })), used).w;
     const teile = rRennTeile(k);
-    rGeraeusch("motor"); rGeraeusch("rueckwaerts"); rGeraeusch("quietschen");        // Geräusche schon vorladen
+    rGeraeusch("motor"); if (R_RENN_RUECK) rGeraeusch(R_RENN_RUECK); rGeraeusch("quietschen");        // Geräusche schon vorladen
     // Bildausschnitt: alle Punkte des Buchstabens mit Rand
     const xs = teile.flatMap(p => p.pts.map(q => q[0])), ys = teile.flatMap(p => p.pts.map(q => q[1]));
     const R = 16, x0 = Math.min(...xs) - R, y0 = Math.min(...ys) - R, bw = Math.max(...xs) - x0 + R, bh = Math.max(...ys) - y0 + R;
@@ -1414,7 +1419,7 @@ function taskRRenn(t, used) {
     // Stufe 3 (frei): keine Vorlage, nichts blinkt – das Kind sucht selbst, welches Stück noch fehlt (Reihenfolge egal)
     let pos = 0, errs = 0, busy = false, fehlerfrei = true;
     const gelegt = new Set();
-    const offen = () => teile[0].erst && !gelegt.has(0) ? [0] : teile.map((p, i) => i).filter(i => !gelegt.has(i));   // der Stamm kommt immer zuerst
+    const offen = () => teile.map((p, i) => i).filter(i => !gelegt.has(i));   // Stufe 3: jedes passende Stück ist recht, egal in welcher Reihenfolge
     const zeigeNaechstes = (i = c.frei ? -1 : pos) => {
       $("#rbnext").innerHTML = i >= 0 && i < teile.length ? `<path d="${teile[i].d}" class="rbnaechstes" style="stroke-width:${W + 5}"/>` : "";
     };
@@ -1423,7 +1428,7 @@ function taskRRenn(t, used) {
     const wahl = () => {
       const fehlt = new Set(offen().map(i => teile[i].art));
       const art = ziel = c.frei ? pick([...fehlt]) : teile[pos].art;
-      const alle = Object.keys(R_RENN_FORMEN).filter(a => a !== art && !(c.frei && fehlt.has(a)));
+      const alle = Object.keys(R_RENN_FORMEN).filter(a => a !== art);   // Stufe 3: auch andere fehlende Stücke dürfen dabei sein – sie zählen ebenfalls als richtig
       let falsch;
       if (c.aehnlich) { const pa = R_RENN_PARTNER[art]; falsch = (alle.includes(pa) ? [pa] : []).concat(shuffle(alle.filter(a => a !== pa))); }
       else if (c.n === 2) {                               // Stufe 1: deutlich anders (gerade <-> Bogen)
@@ -1467,7 +1472,7 @@ function taskRRenn(t, used) {
           if (c.frei) zeigeNaechstes(offen().find(i => teile[i].art === ziel));   // Stufe 3: jetzt doch zeigen, wo es hinkommt
           say(R_MSG.renn.tipp);
         }
-        else say(c.frei ? `${R_MSG.renn.falsch} ${teile[0].erst && !gelegt.has(0) ? (teile[0].stamm ? R_MSG.renn.stamm : R_MSG.renn.rund) : R_MSG.renn.frei}` : `${R_MSG.renn.falsch} ${R_MSG.renn.schau}`);
+        else say(c.frei ? `${R_MSG.renn.falsch} ${R_MSG.renn.frei}` : `${R_MSG.renn.falsch} ${R_MSG.renn.schau}`);
       }
     }
     zeigeNaechstes(); wahl();
