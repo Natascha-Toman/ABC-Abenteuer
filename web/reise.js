@@ -24,7 +24,21 @@ function rTeile(t) {
 
 // ---- Symbole für die Kacheln ----
 const R_ICON_FARBE = `<svg viewBox="0 0 100 100" width="1em" height="1em"><circle cx="32" cy="38" r="22" fill="#e53935"/><circle cx="68" cy="38" r="22" fill="#1e6fd9"/><circle cx="50" cy="70" r="22" fill="#ffd600"/></svg>`;
-const R_ICON_FORM = `<svg viewBox="0 0 100 100" width="1em" height="1em"><circle cx="28" cy="30" r="20" fill="#3cb371"/><path d="M72 8 L94 48 L50 48 Z" fill="#ff9f43"/><rect x="34" y="58" width="34" height="34" rx="3" fill="#9b72cf"/></svg>`;
+// Formen zuordnen: das hungrige Monster aus dem Spiel (auf dem Bauch ein Dreieck)
+const R_MONSTER_FARBEN = [["#7bc96f", "#4e9a43"], ["#b48ee0", "#7f5bb0"], ["#ffb35c", "#d98420"], ["#6fc3e8", "#3b8fb8"]];
+const R_MONSTER = (k, bauch) => `<svg viewBox="0 0 200 230" width="100%" height="100%">
+  <path d="M46 40 L34 8 L64 30 Z M154 40 L166 8 L136 30 Z" fill="${k[1]}"/>
+  <path d="M30 120 Q22 40 100 32 Q178 40 170 120 L172 196 Q172 214 152 214 L48 214 Q28 214 28 196 Z" fill="${k[0]}" stroke="${k[1]}" stroke-width="5"/>
+  <path d="M26 128 Q4 140 12 168 M174 128 Q196 140 188 168" fill="none" stroke="${k[1]}" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="70" cy="226" rx="20" ry="6" fill="${k[1]}"/><ellipse cx="130" cy="226" rx="20" ry="6" fill="${k[1]}"/>
+  <g class="raugen"><circle cx="74" cy="66" r="17" fill="#fff"/><circle cx="126" cy="66" r="17" fill="#fff"/>
+  <circle cx="78" cy="70" r="8" fill="#1b1b2f"/><circle cx="122" cy="70" r="8" fill="#1b1b2f"/><circle cx="81" cy="66" r="2.6" fill="#fff"/><circle cx="125" cy="66" r="2.6" fill="#fff"/></g>
+  <path class="rmaul" d="M68 96 Q100 126 132 96 Q100 108 68 96 Z" fill="#7a1f2b" stroke="${k[1]}" stroke-width="3"/>
+  <path d="M84 100 L88 108 L92 101 M108 101 L112 108 L116 100" fill="#fff"/>
+  <circle cx="100" cy="166" r="40" fill="#fff" stroke="${k[1]}" stroke-width="4"/>
+  <svg class="rbauch" x="70" y="136" width="60" height="60">${bauch}</svg></svg>`;
+const R_ICON_FORM = R_MONSTER(R_MONSTER_FARBEN[0], `<path d="M30 8 L54 50 L6 50 Z" fill="#1b1b2f"/>`)
+  .replace('viewBox="0 0 200 230" width="100%" height="100%"', 'viewBox="0 0 200 232" width="0.87em" height="1em"');
 // Fisch für das Angel-Spiel (Buchstabe in die Mitte)
 const R_FISCH = (col, txt = "") => `<svg viewBox="0 0 150 96" width="100%" height="100%">
   <path d="M38 48 L6 18 Q2 48 6 78 Z" fill="${col}" stroke="rgba(0,0,0,.25)" stroke-width="3" stroke-linejoin="round"/>
@@ -65,12 +79,12 @@ const R_ICON_PAARE = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><pat
   <text x="97" y="63" font-size="36" font-weight="700" text-anchor="middle" fill="#ef6f6c" font-family="Andika, sans-serif">A</text></svg>`;
 // Rennbahn: das Noto-🏎️ sitzt im Bild ganz unten – hier auf die Mitte geschoben (Inhalt reicht von y 67 bis 124)
 const R_ICON_RENN = `<svg viewBox="0 31 128 128" width="1em" height="1em"><image href="emoji/1f3ce.svg" x="0" y="0" width="128" height="128"/></svg>`;
-// Versteckte Wörter: Handschuh = Hand + Schuh
-// Versteckte Wörter: eine Lupe – darin ein Wort aus zwei Teilen (blau + grün)
-const R_ICON_KOMPO = `<svg viewBox="0 0 100 100" width="1em" height="1em"><line x1="68" y1="68" x2="91" y2="91" stroke="#8d6e63" stroke-width="13" stroke-linecap="round"/>
-  <circle cx="44" cy="44" r="35" fill="#e3f2ff" stroke="#5c6f7e" stroke-width="8"/>
-  <rect x="15" y="33" width="27" height="22" rx="7" fill="#1f6fd9"/><rect x="46" y="33" width="27" height="22" rx="7" fill="#2e9e44"/>
-  <path d="M24 22 Q34 15 46 16" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></svg>`;
+// Versteckte Wörter: eine große Lupe vor einer Hand und einem Schuh (Hand + Schuh = Handschuh)
+const R_ICON_KOMPO = `<svg viewBox="0 0 100 100" width="1em" height="1em">
+  <image href="emoji/270b.svg" x="13" y="23" width="36" height="36"/><image href="emoji/1f45f.svg" x="47" y="24" width="38" height="38"/>
+  <line x1="73" y1="70" x2="92" y2="93" stroke="#8d6e63" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="48" cy="42" r="37" fill="#e3f2ff" fill-opacity=".22" stroke="#5c6f7e" stroke-width="6"/>
+  <path d="M22 28 Q30 15 44 13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/></svg>`;
 const R_ICON_JN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="30" y="70" font-size="58" text-anchor="middle">👍</text><text x="90" y="70" font-size="58" text-anchor="middle">👎</text></svg>`;
 
 // Spiele der Entdeckungsreise (dazu kommen in app.js „Färb es ein“, „Ballon-Jagd“ und „Meine Sticker“)
@@ -487,18 +501,7 @@ function taskRFarbe(t, used) {
 }
 
 // ---- 2) Formen: das Monster hat Hunger – auf seinem Bauch steht (schwarz) die Form, die es essen möchte ----
-const R_MONSTER_FARBEN = [["#7bc96f", "#4e9a43"], ["#b48ee0", "#7f5bb0"], ["#ffb35c", "#d98420"], ["#6fc3e8", "#3b8fb8"]];
-const R_MONSTER = (k, bauch) => `<svg viewBox="0 0 200 230" width="100%" height="100%">
-  <path d="M46 40 L34 8 L64 30 Z M154 40 L166 8 L136 30 Z" fill="${k[1]}"/>
-  <path d="M30 120 Q22 40 100 32 Q178 40 170 120 L172 196 Q172 214 152 214 L48 214 Q28 214 28 196 Z" fill="${k[0]}" stroke="${k[1]}" stroke-width="5"/>
-  <path d="M26 128 Q4 140 12 168 M174 128 Q196 140 188 168" fill="none" stroke="${k[1]}" stroke-width="12" stroke-linecap="round"/>
-  <ellipse cx="70" cy="226" rx="20" ry="6" fill="${k[1]}"/><ellipse cx="130" cy="226" rx="20" ry="6" fill="${k[1]}"/>
-  <g class="raugen"><circle cx="74" cy="66" r="17" fill="#fff"/><circle cx="126" cy="66" r="17" fill="#fff"/>
-  <circle cx="78" cy="70" r="8" fill="#1b1b2f"/><circle cx="122" cy="70" r="8" fill="#1b1b2f"/><circle cx="81" cy="66" r="2.6" fill="#fff"/><circle cx="125" cy="66" r="2.6" fill="#fff"/></g>
-  <path class="rmaul" d="M68 96 Q100 126 132 96 Q100 108 68 96 Z" fill="#7a1f2b" stroke="${k[1]}" stroke-width="3"/>
-  <path d="M84 100 L88 108 L92 101 M108 101 L112 108 L116 100" fill="#fff"/>
-  <circle cx="100" cy="166" r="40" fill="#fff" stroke="${k[1]}" stroke-width="4"/>
-  <svg class="rbauch" x="70" y="136" width="60" height="60">${bauch}</svg></svg>`;
+// (R_MONSTER steht oben bei den Symbolen, weil auch die Kachel das Monster zeigt)
 function taskRForm(t, used) {
   return new Promise(resolve => {
     const c = G.cfg;

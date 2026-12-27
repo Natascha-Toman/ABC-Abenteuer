@@ -13,10 +13,11 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Wörter-Puzzle (zusammengesetzte Wörter): Emil spricht die Steine so, wie sie dastehen (Erd, Sonnen, Tannen) –
   „Erd und Nuss zusammen ergibt Erdnuss.“ – danach nur noch das Lob, ohne das Wort ein drittes Mal. In Stufe 1 liegen
   die zwei Steine nicht mehr ständig gleich. Das Spiel heißt jetzt „Wörter-Puzzle“ (Silben oder zusammengesetzte Wörter).
-- Versteckte Wörter: neues Bild im Menü (Lupe mit zweiteiligem Wort), Felder in Blau und Grün; Buchstaben, die
+- Versteckte Wörter: neues Bild im Menü (große Lupe vor Hand und Schuh), Felder in Blau und Grün; Buchstaben, die
   dazukommen oder wegfallen, nennt Emil immer beim Namen („Dazwischen kommt noch ein Enn.“).
   „Bei Erde fällt das e am Ende weg.“ klingt jetzt flüssig (eine Aufnahme statt drei Stücke). Neues, klares Bild
   für die Nuss (Walnuss statt Kastanie).
+- Formen zuordnen: Das Menü-Bild zeigt jetzt das hungrige Monster aus dem Spiel.
 - Buchstaben ausmalen: Das kleine ä ist jetzt einstöckig wie das kleine a (runder Bauch, rechts ein gerader Strich).
 - K: Das Känguru macht jetzt Morgengymnastik statt zu tanzen; s mit kurzer Nudel, v mit zwei kurzen Pommes.
 - Neue Geschichte zum kleinen l: Der Löwe isst Suppe mit einem langen Löffel (statt Rutsche).
