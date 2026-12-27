@@ -32,7 +32,7 @@
   Object.keys(LAUT_IPA).forEach(L => { LAUT[L] = ph(LAUT_IPA[L], L.toLowerCase()); });
 
   // Wörter, die die Stimme sonst englisch spricht (gilt auch in Sätzen)
-  const WORD_IPA = { Rose: "ˈʁoːzə", Angel: "ˈaŋəl" };   // Angel klang englisch (27.12.2026)
+  const WORD_IPA = { Rose: "ˈʁoːzə", Angel: "ˈaŋl̩" };   // Angel klang englisch (27.12.2026, mit ˈaŋəl noch englisch im Satz „wie in Angel.“)
   // „Orange“ als Obst (nicht die Farbe) – nur in den Sätzen zum Wort Orange
   const FRUIT_ORANGE = '<phoneme alphabet="ipa" ph="oˈʁɑ̃ːʒə">Orange</phoneme>';
   const wordPh = t => t.replace(new RegExp(`\\b(${Object.keys(WORD_IPA).join("|")})\\b`, "g"), w => `<phoneme alphabet="ipa" ph="${WORD_IPA[w]}">${w}</phoneme>`);

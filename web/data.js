@@ -123,6 +123,10 @@ const PICS = {
 
 // Symbole im Noto-Stil (flach, ohne schwarze Umrisse): Figuren mit Noto-Kopf (emoji/1f466.svg), Zahn heller, nur eine Socke
 const svgV = (vb, body) => `<svg viewBox="${vb}" width="1em" height="1em" style="vertical-align:-0.12em">${body}</svg>`;
+// weißes Ei (Wunsch 27.12.2026 – das Noto-Ei ist braun, in der Ei-Geschichte heißt es „klein und weiß“)
+const EI_WEISS = svg(`<path d="M50 6 C30 6 16 42 16 62 C16 82 30 95 50 95 C70 95 84 82 84 62 C84 42 70 6 50 6 Z" fill="#FBFAF6" stroke="#C5C9D3" stroke-width="3"/>
+    <path d="M78 54 C80 76 68 90 50 91 C66 84 74 72 74 54 C74 40 68 24 60 14 C70 22 77 38 78 54 Z" fill="#E7E4DC"/>
+    <ellipse cx="36" cy="36" rx="7" ry="13" transform="rotate(25 36 36)" fill="#FFFFFF"/>`);
 const SKIN = "#FFCA28";
 Object.assign(PICS, {
   // Milch: Glas (Noto) und daneben ein Milchpäckchen
@@ -377,7 +381,7 @@ const WORDS = [
   { w: "Engel",     g: "der", e: PICS.engel, s: "En-gel" },
   { w: "Esel",      g: "der", e: "🫏", s: "E-sel", lg: true },
   { w: "Eis",       g: "das", e: "🍦", s: "Eis", a: false, lg: true },
-  { w: "Ei",        g: "das", e: "🥚", s: "Ei", a: false, lg: true },
+  { w: "Ei",        g: "das", e: EI_WEISS, s: "Ei", a: false, lg: true },
   // F
   { w: "Fisch",     g: "der", e: "🐟", s: "Fisch" },
   { w: "Frosch",    g: "der", e: "🐸", s: "Frosch" },
@@ -555,33 +559,57 @@ const LAUT_BILD = {
     <ellipse cx="50" cy="40" rx="32" ry="9" fill="#fffdf5" stroke="#8a93a6" stroke-width="3"/>
     <path d="M30 38 Q40 30 50 36 Q60 28 70 38" fill="#fff" stroke="#e3e3e3" stroke-width="2"/>
     <path d="M58 36 L84 8" stroke="#9aa3b5" stroke-width="5" stroke-linecap="round"/><ellipse cx="55" cy="38" rx="7" ry="4" fill="#c5ccd8" transform="rotate(-48 55 38)"/>`),
-  brunnen: svg(`<path d="M50 60 V30 M50 30 Q36 14 22 44 M50 30 Q64 14 78 44 M50 30 Q44 6 50 4 Q56 6 50 30" fill="none" stroke="#4d96ff" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="20" cy="50" r="2.5" fill="#4d96ff"/><circle cx="80" cy="50" r="2.5" fill="#4d96ff"/><circle cx="28" cy="56" r="2" fill="#4d96ff"/><circle cx="72" cy="56" r="2" fill="#4d96ff"/>
-    <rect x="42" y="56" width="16" height="14" fill="#b8bfcc" stroke="#7d8597" stroke-width="2.5"/>
-    <path d="M8 70 H92 L86 92 H14 Z" fill="#c9ced8" stroke="#7d8597" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M12 72 H88" stroke="#6fc3e8" stroke-width="5"/>`),
-  springseil: svg(`<path d="M20 40 Q14 96 50 92 Q86 96 80 40" fill="none" stroke="#ef6f6c" stroke-width="4" stroke-linecap="round"/>
-    <rect x="13" y="12" width="14" height="30" rx="7" fill="#4d96ff" stroke="#2b6cc4" stroke-width="2.5"/>
-    <rect x="73" y="12" width="14" height="30" rx="7" fill="#3bb54a" stroke="#2a8a37" stroke-width="2.5"/>`),
-  spruehflasche: svg(`<path d="M34 46 Q34 38 42 38 H58 Q66 38 66 46 V88 Q66 94 60 94 H40 Q34 94 34 88 Z" fill="#6fc3e8" stroke="#3b8fb8" stroke-width="3"/>
-    <rect x="40" y="56" width="20" height="22" rx="3" fill="#fff" opacity=".8"/>
-    <rect x="43" y="26" width="14" height="12" fill="#ef6f6c" stroke="#b84b49" stroke-width="2.5"/>
-    <path d="M42 18 H62 Q66 18 66 22 V28 H38 Q38 18 42 18 Z" fill="#ef6f6c" stroke="#b84b49" stroke-width="2.5" stroke-linejoin="round"/>
-    <path d="M44 28 L36 40" stroke="#b84b49" stroke-width="4" stroke-linecap="round"/>
-    <g fill="#6fc3e8"><circle cx="76" cy="16" r="2.5"/><circle cx="84" cy="22" r="2.5"/><circle cx="80" cy="30" r="2.5"/><circle cx="90" cy="14" r="2"/><circle cx="92" cy="28" r="2"/><circle cx="72" cy="24" r="2"/></g>`),
+  // neue Bilder (Wunsch 27.12.2026): Springbrunnen mit zwei Schalen, Kind mit Springseil, Sprühflasche, Steckdose, Spielplatz
+  brunnen: svg(`<path d="M50 40 V14 M50 14 Q38 8 33 40 M50 14 Q62 8 67 40 M30 44 Q20 52 17 72 M70 44 Q80 52 83 72" fill="none" stroke="#42A5F5" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="50" cy="10" r="3" fill="#42A5F5"/><circle cx="40" cy="12" r="2" fill="#90CAF9"/><circle cx="60" cy="12" r="2" fill="#90CAF9"/>
+    <rect x="45" y="46" width="10" height="28" fill="#B0BEC5"/><rect x="45" y="46" width="4" height="28" fill="#CFD8DC"/>
+    <path d="M26 41 H74 Q71 55 50 55 Q29 55 26 41 Z" fill="#B0BEC5"/><ellipse cx="50" cy="41" rx="24" ry="4.5" fill="#64B5F6"/>
+    <path d="M6 72 H94 L88 93 Q87 96 84 96 H16 Q13 96 12 93 Z" fill="#B0BEC5"/><path d="M6 72 H94 L93 76 H7 Z" fill="#90A4AE"/>
+    <ellipse cx="50" cy="72" rx="44" ry="6" fill="#64B5F6"/><path d="M24 72 Q30 69 36 72 M60 71 Q66 68 72 71" stroke="#BBDEFB" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <circle cx="14" cy="64" r="2" fill="#42A5F5"/><circle cx="86" cy="64" r="2" fill="#42A5F5"/>`),
+  springseil: svgV("0 0 100 100", `
+    <path d="M20 62 C8 112 92 112 80 62" fill="none" stroke="#E53935" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M42 70 Q38 77 42 82 M58 70 Q62 77 58 82" stroke="${SKIN}" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+    <path d="M36 80 L46 80 Q48 86 44 87 L35 87 Q32 84 36 80 Z M64 80 L54 80 Q52 86 56 87 L65 87 Q68 84 64 80 Z" fill="#E53935"/>
+    <path d="M37 62 L63 62 L64 72 L52 72 L50 67 L48 72 L36 72 Z" fill="#1565C0"/>
+    <path d="M33 47 Q28 53 23 59 M67 47 Q72 53 77 59" stroke="${SKIN}" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+    <path d="M38 36 Q50 33 62 36 L70 44 L66 51 L62 48 L62 63 L38 63 L38 48 L34 51 L30 44 Z" fill="#43A047"/>
+    <rect x="15" y="55" width="7" height="13" rx="3" transform="rotate(25 18 61)" fill="#FFC107"/><rect x="78" y="55" width="7" height="13" rx="3" transform="rotate(-25 82 61)" fill="#FFC107"/>
+    <image href="emoji/1f466.svg" x="32" y="2" width="36" height="36"/>
+    <path d="M36 92 H46 M54 92 H64" stroke="#B0BEC5" stroke-width="2.5" stroke-linecap="round"/>`),
+  spruehflasche: svg(`<path d="M80 25 L98 12 L98 40 Z" fill="#BBDEFB" opacity=".7"/>
+    <g fill="#42A5F5"><circle cx="86" cy="24" r="2"/><circle cx="91" cy="19" r="2"/><circle cx="92" cy="30" r="2"/><circle cx="96" cy="24" r="2"/><circle cx="97" cy="14" r="1.6"/><circle cx="97" cy="35" r="1.6"/></g>
+    <path d="M33 52 Q33 47 38 47 H60 Q65 47 65 52 V90 Q65 95 60 95 H38 Q33 95 33 90 Z" fill="#4FC3F7"/><path d="M49 47 H60 Q65 47 65 52 V90 Q65 95 60 95 H49 Z" fill="#29B6F6"/>
+    <rect x="39" y="62" width="20" height="20" rx="3" fill="#FFFFFF"/><path d="M44 72 H54" stroke="#4FC3F7" stroke-width="3" stroke-linecap="round"/>
+    <rect x="39" y="40" width="20" height="8" rx="1.5" fill="#ECEFF1"/>
+    <path d="M37 41 V28 Q37 19 46 19 H72 L78 23 V30 H62 V41 Z" fill="#E53935"/><rect x="76" y="22" width="5" height="7" rx="1.5" fill="#B71C1C"/>
+    <path d="M58 30 H64 Q68 40 63 49 L58 47 Q61 39 58 30 Z" fill="#C62828"/>`),
+  steckdose: svg(`<rect x="8" y="8" width="84" height="84" rx="16" fill="#FFFFFF" stroke="#B0BEC5" stroke-width="3"/>
+    <circle cx="50" cy="50" r="31" fill="#ECEFF1"/><circle cx="50" cy="50" r="25" fill="#F7F8F9"/>
+    <circle cx="37" cy="50" r="5.5" fill="#37474F"/><circle cx="63" cy="50" r="5.5" fill="#37474F"/>
+    <rect x="44" y="20" width="12" height="7" rx="2" fill="#B0BEC5"/><rect x="44" y="73" width="12" height="7" rx="2" fill="#B0BEC5"/>`),
+  spielplatz: svg(`<path d="M2 88 Q50 82 98 88 V98 H2 Z" fill="#7CB342"/>
+    <path d="M14 88 L18 34 M28 88 L30 34" stroke="#8D6E63" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M17 76 H28.5 M17.5 66 H29 M18 56 H29.5 M18.5 46 H30" stroke="#8D6E63" stroke-width="3" stroke-linecap="round"/>
+    <rect x="14" y="30" width="22" height="6" rx="2" fill="#1E88E5"/><path d="M16 30 V22 H34 V30" fill="none" stroke="#1E88E5" stroke-width="3"/>
+    <path d="M33 35 Q42 38 46 56 Q50 78 62 84" fill="none" stroke="#FF9800" stroke-width="7" stroke-linecap="round"/>
+    <path d="M66 88 L74 30 M96 88 L88 30 M72 30 H90" stroke="#E53935" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M77 30 V62 M85 30 V62" stroke="#78909C" stroke-width="2"/><rect x="74" y="61" width="14" height="4" rx="2" fill="#FFC107"/>
+    <circle cx="56" cy="16" r="8" fill="#FFCA28"/>`),
+  ei: EI_WEISS,
 };
 const LAUTE = [
   { k: "au",  ipa: "aʊ̯", re: /au/i, w: [["Auto", "🚗"], ["Maus", "🐭"], ["Baum", "🌳"], ["Auge", "👁️"], ["Raupe", "🐛"]] },
   { k: "äu",  ipa: "ɔʏ̯", re: /äu/i, w: [["Mäuse", "🐭🐭"], ["Häuser", "🏠🏠"], ["Bäume", "🌳🌲"], ["Kräuter", "🌿"], ["Läufer", "🏃"]] },
   { k: "ch",  ipa: "çː", re: /(?<!s)ch/i, mitte: true, klein: true, w: [["Milch", PICS.milch], ["Licht", "💡"], ["Buch", "📖"], ["Drache", "🐉"], ["Kuchen", "🍰"], ["Dach", PICS.dach]] },
-  { k: "ei",  ipa: "aɪ̯", re: /ei/i, w: [["Eis", "🍦"], ["Ei", "🥚"], ["Eimer", "🪣"], ["Geist", "👻"], ["Seife", "🧼"]] },
+  { k: "ei",  ipa: "aɪ̯", re: /ei/i, w: [["Eis", "🍦"], ["Ei", EI_WEISS], ["Eimer", "🪣"], ["Geist", "👻"], ["Seife", "🧼"]] },
   { k: "eu",  ipa: "ɔʏ̯", re: /eu/i, w: [["Eule", "🦉"], ["Feuer", "🔥"], ["Flugzeug", "✈️"], ["Feuerwehr", "🚒"], ["Spielzeug", "🧸"]] },
   { k: "pf",  ipa: "pfə", re: /pf/i, w: [["Pferd", "🐎"], ["Pfanne", "🍳"], ["Apfel", "🍎"], ["Topf", "🍲"], ["Tropfen", "💧"], ["Pfeil", "➡️"]] },
   { k: "qu",  ipa: "kv", re: /qu/i, w: [["Qualle", PICS.qualle], ["Quadrat", PICS.quadrat], ["Quietscheente", LAUT_BILD.ente], ["Aquarium", LAUT_BILD.aquarium], ["Quark", LAUT_BILD.quark]] },
   { k: "sch", ipa: "ʃː", re: /sch/i, w: [["Schere", "✂️"], ["Schaf", "🐑"], ["Schuh", "👟"], ["Schaukel", PICS.schaukel], ["Fisch", "🐟"], ["Frosch", "🐸"], ["Schnecke", "🐌"]] },
-  { k: "sp",  ipa: "ʃpə", re: /^sp/i, w: [["Spinne", "🕷️"], ["Spiegel", "🪞"], ["Spaghetti", "🍝"], ["Spatz", "🐦"], ["Spielplatz", "🛝"], ["Spielwürfel", "🎲"]] },
+  { k: "sp",  ipa: "ʃpə", re: /^sp/i, w: [["Spinne", "🕷️"], ["Spiegel", "🪞"], ["Spaghetti", "🍝"], ["Spatz", "🐦"], ["Spielplatz", LAUT_BILD.spielplatz], ["Spielwürfel", "🎲"]] },
   { k: "spr", ipa: "ʃpʁə", re: /^spr/i, w: [["Spritze", LAUT_SPRITZE], ["Sprechblase", "💬"], ["Springbrunnen", LAUT_BILD.brunnen], ["Springseil", LAUT_BILD.springseil], ["Sprühflasche", LAUT_BILD.spruehflasche]] },
-  { k: "st",  ipa: "ʃtə", re: /^st/i, w: [["Stiefel", "👢"], ["Stern", "⭐"], ["Stuhl", "🪑"], ["Steckdose", "🔌"], ["Stift", "✏️"]] },
+  { k: "st",  ipa: "ʃtə", re: /^st/i, w: [["Stiefel", "👢"], ["Stern", "⭐"], ["Stuhl", "🪑"], ["Steckdose", LAUT_BILD.steckdose], ["Stift", "✏️"]] },
   { k: "ng",  ipa: "ŋː", re: /ng/i, w: [["Ring", "💍"], ["Schlange", "🐍"], ["Engel", PICS.engel], ["Junge", PICS.junge], ["Angel", "🎣"], ["Schmetterling", "🦋"]], klein: true, mitte: true },
 ];
 // Steht der Laut am Wortanfang? Dann „sch wie Schaf“, sonst „ng wie in Ring“
@@ -589,10 +617,10 @@ const lautAmAnfang = (l, w) => { const m = l.re.exec(w); return !!m && m.index =
 const lautWie = (l, w) => lautAmAnfang(l, w) ? `wie ${w}.` : `wie in ${w}.`;
 // Merk-Geschichten zum Klang (Buchstaben entdecken → Laut → 📖): Emil liest sie warm vor, der Laut ist im Text orange
 const LAUT_GESCHICHTEN = {
-  au:  { bild: "🐭", text: ["Die kleine Maus rennt durch das Haus.", "Bums – sie stößt an den Baum!", "Au, au, au, ruft sie laut."] },
+  au:  { bild: "🐭", text: ["Die kleine Maus rennt durch das Haus.", "Bums – sie stößt an ein Spielzeug-Auto!", "Au, au, au, ruft sie laut."] },
   äu:  { bild: "🐭🐭", text: ["Eine Maus, zwei Mäuse.", "Die Mäuse räumen ihre Häuser auf.", "Dabei träumen sie von Käse und Kräutern."] },
   ch:  { bild: "🐉", text: ["Der Drache backt einen Kuchen.", "Er lacht und ruft: Hach, ist der lecker!", "Ich möchte auch ein Stück – und Milch dazu."] },
-  ei:  { bild: "🥚", text: ["Das Huhn legt ein Ei.", "Ei, ei, ei – ist das fein!", "Das Ei ist klein und weiß."] },
+  ei:  { bild: "ei", text: ["Das Huhn legt ein Ei.", "Ei, ei, ei – ist das fein!", "Das Ei ist klein und weiß."] },
   eu:  { bild: "🦉", text: ["Die Eule sitzt am Feuer.", "Heute ist sie voller Freude.", "Ihre neuen Freunde kommen auch."] },
   pf:  { bild: "🐎", text: ["Das Pferd hat Hunger.", "Am Baum hängt ein dicker Apfel.", "Das Pferd pflückt ihn mit dem Maul.", "Mampf – lecker!"] },
   qu:  { bild: "ente", text: ["Die Quietscheente schwimmt in der Wanne.", "Drückt man sie, quietscht sie.", "Und der Frosch quakt: Quak, quak!"] },
@@ -689,7 +717,7 @@ const SENT_ANIMALS = [
 ];
 const SENT_THINGS = [
   { w: "Käse", g: "der", e: "🧀" }, { w: "Banane", g: "die", e: "🍌" }, { w: "Apfel", g: "der", e: "🍎" },
-  { w: "Ei", g: "das", e: "🥚" }, { w: "Eis", g: "das", e: "🍦" }, { w: "Brot", g: "das", e: PICS.brot },
+  { w: "Ei", g: "das", e: EI_WEISS }, { w: "Eis", g: "das", e: "🍦" }, { w: "Brot", g: "das", e: PICS.brot },
   { w: "Buch", g: "das", e: "📖" }, { w: "Hut", g: "der", e: "👒" }, { w: "Ring", g: "der", e: "💍" },
   { w: "Brille", g: "die", e: "👓" }, { w: "Keks", g: "der", e: "🍪" }, { w: "Lolli", g: "der", e: "🍭" },
   { w: "Geschenk", g: "das", e: "🎁" }, { w: "Kerze", g: "die", e: "🕯️" },

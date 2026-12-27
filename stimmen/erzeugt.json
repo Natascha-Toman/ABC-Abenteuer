@@ -42321,8 +42321,8 @@
 "modell": "eleven_v4"
 },
 "wort/angel": {
-"text": "<phoneme alphabet=\"ipa\" ph=\"ˈaŋəl\">Angel</phoneme>.",
-"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ˈaŋəl\">Angel</phoneme>.",
+"text": "<phoneme alphabet=\"ipa\" ph=\"ˈaŋl̩\">Angel</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ˈaŋl̩\">Angel</phoneme>.",
 "modell": "eleven_v4"
 },
 "satz/29d5495320": {
@@ -42566,7 +42566,7 @@
 "modell": "eleven_v4"
 },
 "satz/0fe7c04b26": {
-"text": "wie in <phoneme alphabet=\"ipa\" ph=\"ˈaŋəl\">Angel</phoneme>.",
+"text": "wie in <phoneme alphabet=\"ipa\" ph=\"ˈaŋl̩\">Angel</phoneme>.",
 "text_orig": "wie in Angel.",
 "modell": "eleven_v4"
 },
@@ -42578,12 +42578,6 @@
 "satz/e6488b6438": {
 "text": "Die kleine Maus rennt durch das Haus.",
 "text_orig": "Die kleine Maus rennt durch das Haus.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/fad414669b": {
-"text": "Bums – sie stößt an den Baum!",
-"text_orig": "Bums – sie stößt an den Baum!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -42812,6 +42806,12 @@
 "satz/7d2d92ecfc": {
 "text": "Stella staunt und strahlt.",
 "text_orig": "Stella staunt und strahlt.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/9ff2ee237d": {
+"text": "Bums – sie stößt an ein Spielzeug-Auto!",
+"text_orig": "Bums – sie stößt an ein Spielzeug-Auto!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 }

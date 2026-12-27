@@ -2331,7 +2331,8 @@ function exMerk() {
   exMalZu(); stopSpeech();
   const ctl = { stop: false }, vorher = G.repeat;
   EX.mal = { ctl, vorher };
-  const mark = t => esc(t).replace(lautMarkRe(l), m => `<span class="lmlaut">${m}</span>`);
+  // „Spielzeug-Auto“ nicht am Bindestrich umbrechen (Wortverbinder nach dem Strich)
+  const mark = t => esc(t).replace(/(?<=\p{L})-(?=\p{L})/gu, "-\u2060").replace(lautMarkRe(l), m => `<span class="lmlaut">${m}</span>`);
   $("#malBox").innerHTML = `<div class="lmerk"><div class="lmkopf"><div class="lmzeichen">${cgHTML(lautText(l))}</div>
       <div class="gaze saybtn lmnochmal" data-nosay="1" title="Noch einmal vorlesen"><span class="mascot">🦉</span></div></div>
     <div class="lmrumpf"><div class="lmbild">${lautGeschBild(g)}</div>
