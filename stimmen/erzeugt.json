@@ -40840,11 +40840,6 @@
 "text_orig": "Das Rennauto ist über das kleine",
 "modell": "eleven_v4"
 },
-"satz/5b0045bb41": {
-"text": "am Ende von Erde fällt weg.",
-"text_orig": "am Ende von Erde fällt weg.",
-"modell": "eleven_v4"
-},
 "satz/115f17bd86": {
 "text": "Der Affe übt den Spagat.",
 "text_orig": "Der Affe übt den Spagat.",
@@ -42102,6 +42097,11 @@
 "satz/c764c5ea6b": {
 "text": "Tannen",
 "text_orig": "Tannen",
+"modell": "eleven_v4"
+},
+"satz/353b958c88": {
+"text": "Bei Erde fällt das <phoneme alphabet=\"ipa\" ph=\"eː\">e</phoneme> am Ende weg.",
+"text_orig": "Bei Erde fällt das e am Ende weg.",
 "modell": "eleven_v4"
 }
 }

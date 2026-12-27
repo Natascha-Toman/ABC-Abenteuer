@@ -38,7 +38,9 @@
   const wordPh = t => t.replace(/\b(Rose)\b/g, w => `<phoneme alphabet="ipa" ph="${WORD_IPA[w]}">${w}</phoneme>`);
   // nur in Sätzen (Wörter und Silben haben schon ausgewählte Aufnahmen): Kamel und Roller klangen falsch (27.11.2026)
   const SATZ_IPA = { Kamel: "kaˈmeːl", Roller: "ˈʁɔlɐ", Quark: "kvaʁk", geturnt: "ɡəˈtʊʁnt" };   // geturnt klang englisch (26.12.2026)
-  const satzPh = t => wordPh(t).replace(/\b(Kamel|Roller|Quark|geturnt)\b/g, w => `<phoneme alphabet="ipa" ph="${SATZ_IPA[w]}">${w}</phoneme>`);
+  const satzPh = t => wordPh(t).replace(/\b(Kamel|Roller|Quark|geturnt)\b/g, w => `<phoneme alphabet="ipa" ph="${SATZ_IPA[w]}">${w}</phoneme>`)
+    // Versteckte Wörter: „Bei Erde fällt das e am Ende weg.“ – der Buchstabe e mit seinem Namen (langes e)
+    .replace(/\bfällt das ([aeiouäöü]) am Ende\b/g, (m, b) => `fällt das <phoneme alphabet="ipa" ph="${({ a: "aː", e: "eː", i: "iː", o: "oː", u: "uː", "ä": "ɛː", "ö": "øː", "ü": "yː" })[b]}">${b}</phoneme> am Ende`);
 
   const out = { laut: {}, name: {}, wort: {}, silben: {}, satz: [] };
   const seen = new Set();

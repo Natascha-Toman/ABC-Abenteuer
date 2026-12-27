@@ -15,6 +15,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   die zwei Steine nicht mehr ständig gleich. Das Spiel heißt jetzt „Wörter-Puzzle“ (Silben oder zusammengesetzte Wörter).
 - Versteckte Wörter: neues Bild im Menü (Lupe mit zweiteiligem Wort), Felder in Blau und Grün; Buchstaben, die
   dazukommen oder wegfallen, nennt Emil immer beim Namen („Dazwischen kommt noch ein Enn.“).
+  „Bei Erde fällt das e am Ende weg.“ klingt jetzt flüssig (eine Aufnahme statt drei Stücke). Neues, klares Bild
+  für die Nuss (Walnuss statt Kastanie).
 - Buchstaben ausmalen: Das kleine ä ist jetzt einstöckig wie das kleine a (runder Bauch, rechts ein gerader Strich).
 - K: Das Känguru macht jetzt Morgengymnastik statt zu tanzen; s mit kurzer Nudel, v mit zwei kurzen Pommes.
 - Neue Geschichte zum kleinen l: Der Löwe isst Suppe mit einem langen Löffel (statt Rutsche).

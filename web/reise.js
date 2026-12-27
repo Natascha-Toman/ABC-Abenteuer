@@ -337,6 +337,13 @@ const R_KOMPO = [
   const [k, ...r] = z.split("|").map(x => { const [w, g, e] = x.trim().split(" "); return { w, g, e }; });
   return Object.assign(k, { t: r.slice(0, 2), f: r.slice(2) });
 });
+// eigenes Bild für die Nuss (das Emoji 🌰 ist eine Kastanie und wird leicht verwechselt): eine Walnuss
+const R_NUSS_BILD = `<svg viewBox="0 0 100 100" width="1em" height="1em"><g transform="translate(50 52) scale(1.2) translate(-36 -54)">
+  <ellipse cx="36" cy="54" rx="28" ry="32" fill="#d6a064" stroke="#7a4a1f" stroke-width="3"/>
+  <path d="M36 22 Q31 54 36 86" stroke="#7a4a1f" stroke-width="3" fill="none"/>
+  <path d="M14 42 Q22 46 18 54 Q24 60 16 66 M24 32 Q30 38 26 46 M24 62 Q30 70 24 78 M58 42 Q50 46 54 54 Q48 60 56 66 M48 32 Q42 38 46 46 M48 62 Q42 70 48 78" stroke="#9a6430" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <path d="M20 34 Q26 26 32 25" stroke="#f3d3a6" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg>`;
+R_KOMPO.forEach(k => [...k.t, ...k.f].forEach(x => { if (x.w === "Nuss") x.e = R_NUSS_BILD; }));
 // wie die Teile im Wort stehen: Tanne + n + baum (Fugen-n), Erd(e) + nuss (e fällt weg)
 function rKompoAufbau(k) {
   const a = k.t[0].w, n2 = k.t[1].w.length, stamm = k.w.slice(0, -n2), b = k.w.slice(-n2);
@@ -346,10 +353,13 @@ function rKompoAufbau(k) {
 }
 // Auflösung: „Tanne und Baum zusammen ergibt Tannenbaum. Dazwischen kommt noch ein Enn.“ (Buchstaben immer mit Namen)
 const rKompoName = b => { const B = b.toUpperCase(); return LETTER_NAMES[B] || B; };
+// „Bei Erde fällt das e am Ende weg.“ – klein geschrieben, damit der Satz eine einzige Aufnahme ist (nicht zerstückelt);
+// gesprochen wird der Buchstabenname (in stimmen/sammeln.js mit Lautschrift festgelegt)
+const rKompoWeg = b => /^[aeiouäöü]$/i.test(b) ? `das ${b.toLowerCase()}` : `ein ${rKompoName(b)}`;
 const rKompoErgibt = k => {
   const x = rKompoAufbau(k);
   return `${k.t[0].w} und ${k.t[1].w} zusammen ergibt ${k.w}.` + (x.fuge ? ` Dazwischen kommt noch ein ${rKompoName(x.fuge)}.`
-    : x.weg ? ` Das ${rKompoName(x.weg)} am Ende von ${k.t[0].w} fällt weg.` : "");
+    : x.weg ? ` Bei ${k.t[0].w} fällt ${rKompoWeg(x.weg)} am Ende weg.` : "");
 };
 // Wörter-Puzzle: die Steine so, wie sie im Wort stehen (Sonnen + Blume, Erd + Nuss) – so spricht Emil sie auch
 const rKompoSteine = k => { const n = k.t[1].w.length; return [k.w.slice(0, -n), k.t[1].w]; };
