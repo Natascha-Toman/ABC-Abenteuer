@@ -41065,36 +41065,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/1d13db4ebc": {
-"text": "Das Känguru tanzt.",
-"text_orig": "Das Känguru tanzt.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/60442db0fc": {
-"text": "Es steht ganz gerade.",
-"text_orig": "Es steht ganz gerade.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/a589172370": {
-"text": "Einen Arm streckt es schräg nach rechts oben,",
-"text_orig": "Einen Arm streckt es schräg nach rechts oben,",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/ba9e73cb07": {
-"text": "ein Bein schräg nach rechts unten.",
-"text_orig": "ein Bein schräg nach rechts unten.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/5564cb4898": {
-"text": "Tadaa!",
-"text_orig": "Tadaa!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/9a3152080f": {
 "text": "Das Lama zieht einen riesigen Gummistiefel an.",
 "text_orig": "Das Lama zieht einen riesigen Gummistiefel an.",
@@ -41665,12 +41635,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/e47fd0f722": {
-"text": "Die Spinne hat eine lange Nudel gefunden.",
-"text_orig": "Die Spinne hat eine lange Nudel gefunden.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/5852146e93": {
 "text": "Sie legt sie in zwei Kurven auf den Teller:",
 "text_orig": "Sie legt sie in zwei Kurven auf den Teller:",
@@ -41710,12 +41674,6 @@
 "satz/16f196e450": {
 "text": "Ahoi!",
 "text_orig": "Ahoi!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/4368450f1c": {
-"text": "Der Vampir hat zwei lange Pommes.",
-"text_orig": "Der Vampir hat zwei lange Pommes.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -42051,6 +42009,48 @@
 "satz/a8b332bb7a": {
 "text": "Heute biegt er einen langen Draht.",
 "text_orig": "Heute biegt er einen langen Draht.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/864a729f2b": {
+"text": "Das Känguru macht Morgengymnastik.",
+"text_orig": "Das Känguru macht Morgengymnastik.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/dc892c7a63": {
+"text": "Zuerst steht es ganz gerade.",
+"text_orig": "Zuerst steht es ganz gerade.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/83a75ae799": {
+"text": "Dann streckt es einen Arm schräg nach rechts oben",
+"text_orig": "Dann streckt es einen Arm schräg nach rechts oben",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/039d864724": {
+"text": "und ein Bein schräg nach rechts unten.",
+"text_orig": "und ein Bein schräg nach rechts unten.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/ddf0cd6c21": {
+"text": "Puh, gut gedehnt!",
+"text_orig": "Puh, gut gedehnt!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/47d603395e": {
+"text": "Die Spinne hat eine kurze Nudel gefunden.",
+"text_orig": "Die Spinne hat eine kurze Nudel gefunden.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/5774a33e68": {
+"text": "Der Vampir hat zwei kurze Pommes.",
+"text_orig": "Der Vampir hat zwei kurze Pommes.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 }

@@ -13,7 +13,7 @@ D = [
 ("H","Der Hase baut eine Brücke. Er stellt zwei hohe Pfosten auf und legt in der Mitte ein Brett dazwischen. Hopp, hopp, hopp, schon hoppelt er drüber!","Hase springt über sein Hindernis aus zwei Pfosten und einer Stange"),
 ("I","Der Igel will zaubern lernen. Er hält seinen langen Zauberstab ganz gerade nach oben. Simsalabim! Nichts passiert. Aber der Stab steht schön gerade!","Igel mit Zauberstab"),
 ("J","Der Jaguar geht angeln. Sein Haken hängt gerade nach unten. Am Ende ist er nach links gebogen. Ob ein Fisch anbeißt? Zapp!","Jaguar mit Regenschirm, Stock und Griff bilden das J"),
-("K","Das Känguru tanzt. Es steht ganz gerade. Einen Arm streckt es schräg nach rechts oben, ein Bein schräg nach rechts unten. Tadaa!","Tanzendes Känguru"),
+("K","Das Känguru tanzt. Es steht ganz gerade. Einen Arm streckt es schräg nach rechts oben, ein Bein schräg nach rechts unten. Tadaa!","Känguru bei der Morgengymnastik: Arm und Bein schräg gestreckt"),
 ("L","Das Lama zieht einen riesigen Gummistiefel an. Der Stiefel geht ganz hoch hinauf. Unten zeigt die Spitze nach rechts. Matsch, matsch, ab in die Pfütze!","Lama mit Gummistiefel"),
 ("M","Zwei Mäuse falten aus Papier zwei spitze Berge. Zwischen den Bergen ist ein tiefes Tal. Da verstecken sie ihren Käse. Pssst!","Zwei Mäuse vor zwei Schneebergen, der Käse liegt im Tal"),
 ("N","Das Nashorn baut eine Rutsche zwischen zwei Türmen. Es klettert auf den linken Turm und rutscht schräg hinunter bis ganz unten an den rechten Turm. Wuuusch!","Nashorn auf einer Rutsche"),

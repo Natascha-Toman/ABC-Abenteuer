@@ -100,11 +100,11 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Jetzt kann es ruhig regnen!", "alles"],
   ] },
   K: { bild: "gross-K.webp", text: [   // leuchten kann: Striche 1–3
-    ["Das Känguru tanzt.", "alles"],
-    ["Es steht ganz gerade.", "1"],
-    ["Einen Arm streckt es schräg nach rechts oben,", "2"],
-    ["ein Bein schräg nach rechts unten.", "3"],
-    ["Tadaa!", "alles"],
+    ["Das Känguru macht Morgengymnastik.", "alles"],
+    ["Zuerst steht es ganz gerade.", "1"],
+    ["Dann streckt es einen Arm schräg nach rechts oben", "2"],
+    ["und ein Bein schräg nach rechts unten.", "3"],
+    ["Puh, gut gedehnt!", "alles"],
   ] },
   L: { bild: "gross-L.webp", text: [   // leuchten kann: Strich 1, Teile: schaft, spitze
     ["Das Lama zieht einen riesigen Gummistiefel an.", "alles"],
@@ -306,7 +306,7 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Oben wächst ein kleines Blatt nach rechts.", "2"],
   ] },
   s: { bild: "klein-s.webp", text: [   // leuchten kann: Strich 1, Teile: oben, unten
-    ["Die Spinne hat eine lange Nudel gefunden.", "alles"],
+    ["Die Spinne hat eine kurze Nudel gefunden.", "alles"],
     ["Sie legt sie in zwei Kurven auf den Teller:", "alles"],
     ["oben nach links,", "oben"],
     ["unten nach rechts.", "unten"],
@@ -324,7 +324,7 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Ahoi!", "alles"],
   ] },
   v: { bild: "klein-v.webp", text: [   // leuchten kann: Strich 1, Teile: spitzen, unten
-    ["Der Vampir hat zwei lange Pommes.", "alles"],
+    ["Der Vampir hat zwei kurze Pommes.", "alles"],
     ["Unten berühren sie sich,", "unten"],
     ["oben gehen sie auseinander.", "spitzen"],
     ["Mampf, das ist ein lieber Vampir!", "alles"],
