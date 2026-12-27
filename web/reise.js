@@ -66,8 +66,11 @@ const R_ICON_PAARE = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><pat
 // Rennbahn: das Noto-🏎️ sitzt im Bild ganz unten – hier auf die Mitte geschoben (Inhalt reicht von y 67 bis 124)
 const R_ICON_RENN = `<svg viewBox="0 31 128 128" width="1em" height="1em"><image href="emoji/1f3ce.svg" x="0" y="0" width="128" height="128"/></svg>`;
 // Versteckte Wörter: Handschuh = Hand + Schuh
-const R_ICON_KOMPO = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="60" y="44" font-size="40" text-anchor="middle">🧤</text>
-  <text x="24" y="92" font-size="34" text-anchor="middle">✋</text><text x="60" y="88" font-size="30" font-weight="700" text-anchor="middle" fill="#ff9f43" font-family="Andika, sans-serif">+</text><text x="96" y="92" font-size="34" text-anchor="middle">👞</text></svg>`;
+// Versteckte Wörter: eine Lupe – darin ein Wort aus zwei Teilen (blau + grün)
+const R_ICON_KOMPO = `<svg viewBox="0 0 100 100" width="1em" height="1em"><line x1="68" y1="68" x2="91" y2="91" stroke="#8d6e63" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="44" cy="44" r="35" fill="#e3f2ff" stroke="#5c6f7e" stroke-width="8"/>
+  <rect x="15" y="33" width="27" height="22" rx="7" fill="#1f6fd9"/><rect x="46" y="33" width="27" height="22" rx="7" fill="#2e9e44"/>
+  <path d="M24 22 Q34 15 46 16" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></svg>`;
 const R_ICON_JN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="30" y="70" font-size="58" text-anchor="middle">👍</text><text x="90" y="70" font-size="58" text-anchor="middle">👎</text></svg>`;
 
 // Spiele der Entdeckungsreise (dazu kommen in app.js „Färb es ein“, „Ballon-Jagd“ und „Meine Sticker“)
@@ -341,12 +344,16 @@ function rKompoAufbau(k) {
   if (a.length > stamm.length && a.toLowerCase().startsWith(stamm.toLowerCase())) return { a: stamm, fuge: "", b, weg: a.slice(stamm.length) };
   return { a: stamm, fuge: "", b, weg: "" };
 }
-// Auflösung: „Tanne und Baum zusammen ergibt Tannenbaum. Dazwischen kommt noch ein N.“
+// Auflösung: „Tanne und Baum zusammen ergibt Tannenbaum. Dazwischen kommt noch ein Enn.“ (Buchstaben immer mit Namen)
+const rKompoName = b => { const B = b.toUpperCase(); return LETTER_NAMES[B] || B; };
 const rKompoErgibt = k => {
   const x = rKompoAufbau(k);
-  return `${k.t[0].w} und ${k.t[1].w} zusammen ergibt ${k.w}.` + (x.fuge ? ` Dazwischen kommt noch ein ${x.fuge.toUpperCase()}.`
-    : x.weg ? ` Das ${x.weg.toUpperCase()} am Ende von ${k.t[0].w} fällt weg.` : "");
+  return `${k.t[0].w} und ${k.t[1].w} zusammen ergibt ${k.w}.` + (x.fuge ? ` Dazwischen kommt noch ein ${rKompoName(x.fuge)}.`
+    : x.weg ? ` Das ${rKompoName(x.weg)} am Ende von ${k.t[0].w} fällt weg.` : "");
 };
+// Wörter-Puzzle: die Steine so, wie sie im Wort stehen (Sonnen + Blume, Erd + Nuss) – so spricht Emil sie auch
+const rKompoSteine = k => { const n = k.t[1].w.length; return [k.w.slice(0, -n), k.t[1].w]; };
+const rKompoGelegt = k => { const [a, b] = rKompoSteine(k); return `${a} und ${b} zusammen ergibt ${k.w}.`; };
 const rKompoNicht = (x, k) => `${x.w} hörst du nicht in ${k.w}.`;
 
 // ---- Rennbahn bauen: Buchstaben je Stufe und die Bahnstücke ----
@@ -404,7 +411,7 @@ function reiseTexte() {
   // Versteckte Wörter und Wörter-Puzzle
   const kw = [];
   R_KOMPO.forEach(k => {
-    s.push(`Was hörst du in ${k.w}?`, rKompoErgibt(k), `Das ist ${k.g} ${k.w}!`, `Lege das Wort ${k.w}.`);
+    s.push(`Was hörst du in ${k.w}?`, rKompoErgibt(k), rKompoGelegt(k), ...rKompoSteine(k), `Das ist ${k.g} ${k.w}!`, `Lege das Wort ${k.w}.`);
     k.f.forEach(x => s.push(rKompoNicht(x, k)));
     kw.push(k.w, ...k.t.map(x => x.w), ...k.f.map(x => x.w));
   });

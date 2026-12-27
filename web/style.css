@@ -1187,6 +1187,11 @@ body.dark .options.rrennwahl .opt.rrennstk { background: #5d9a46; }
 .rkteil { min-width: calc(18 * var(--w)); height: calc(9 * var(--u)); border: calc(.5 * var(--u)) dashed var(--soft); border-radius: calc(2 * var(--u)); display: flex; align-items: center; justify-content: center; gap: calc(.6 * var(--w));
   font-size: calc(5.5 * var(--u)); font-weight: 700; padding: 0 calc(1 * var(--w)); }
 .rkteil.voll { border-style: solid; border-color: var(--green); background: #fff; animation: pop-in .3s; }
+/* die zwei Felder in den Farben der Auflösung: erstes Wort blau, zweites grün */
+#rk0.rkteil { border-color: #1f6fd9; background: #e8f1fd; color: #1f6fd9; }
+#rk1.rkteil { border-color: #2e9e44; background: #e6f6ea; color: #2e9e44; }
+#rk0.rkteil.voll, #rk1.rkteil.voll { border-style: solid; box-shadow: 0 calc(.5 * var(--u)) 0 rgba(0,0,0,.08); }
+body.dark #rk0.rkteil { border-color: #6ea8ff; background: #e8f1fd; } body.dark #rk1.rkteil { border-color: #6fd388; background: #e6f6ea; }
 /* Dunkelmodus: Felder hell mit dunkler Schrift, leere Felder mit hellem Rand */
 body.dark .rkteil { border-color: rgba(255,255,255,.55); color: var(--ink); }
 body.dark .rkteil.voll { background: #fff; }

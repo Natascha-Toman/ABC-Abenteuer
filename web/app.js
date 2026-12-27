@@ -1946,7 +1946,14 @@ function taskPuzzle(t, used) {
       cand = sim.concat(cand.filter(p => !sim.includes(p)));
     }
     const extra = cand.slice(0, c.extra).map(p => (S.letterCase === "mixed" ? p.toLowerCase() : p));
-    const stones = safeOrder(parts.map((p, i) => ({ txt: p, idx: i })).concat(extra.map(p => ({ txt: p, idx: -1 }))), o => o.txt);
+    const mische = () => safeOrder(parts.map((p, i) => ({ txt: p, idx: i })).concat(extra.map(p => ({ txt: p, idx: -1 }))), o => o.txt);
+    let stones = mische();
+    // ohne falsche Steine (Stufe 1): der erste Stein liegt höchstens zweimal hintereinander an derselben Stelle
+    if (!c.extra) {
+      const lage = G.pzLage || (G.pzLage = []), erst = a => a.findIndex(o => o.idx === 0);
+      for (let i = 0; i < 30 && lage.length >= 2 && lage.slice(-2).every(p => p === erst(stones)); i++) stones = mische();
+      lage.push(erst(stones));
+    }
     const stage = $("#stage");
     // Aufbau: oben Eule + Bild, Mitte die Puzzle-Reihe, unten die Steine zum Auswählen
     stage.innerHTML = promptHTML(`<div class="bigpic" style="font-size:${u(17)}">${w.e}</div>`, "Lege das Wort aus den Steinen!")
@@ -1983,7 +1990,7 @@ function taskPuzzle(t, used) {
         pos++; errs = 0;
         drawSlots();
         setTimeout(() => { d.style.visibility = "hidden"; }, 250);
-        if (kompo) await say(w.k.t[pos - 1].w); else await playOneSyllable(w, pos - 1);
+        if (kompo) await say(rKompoSteine(w.k)[pos - 1]); else await playOneSyllable(w, pos - 1);
         if (t !== G.token) return;
         if (pos >= parts.length) {
           G.repeat = null;
@@ -1992,7 +1999,7 @@ function taskPuzzle(t, used) {
           els.forEach(e => { if (!e.classList.contains("placed")) e.classList.add("done"); });
           $("#pzslots").classList.add("complete");
           await sleep(300);
-          if (kompo) await say(rKompoErgibt(w.k), "talk", 1, { noName: true }); else await saySyllables(w);
+          if (kompo) await say(rKompoGelegt(w.k), "talk", 1, { noName: true }); else await saySyllables(w);
           if (t !== G.token) return;
           await say(`${pick(PRAISE)} Das ist ${art(w)}!`);
           if (t === G.token) resolve(true);

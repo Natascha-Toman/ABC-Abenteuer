@@ -40845,11 +40845,6 @@
 "text_orig": "Das Rennauto ist über das kleine",
 "modell": "eleven_v4"
 },
-"satz/dacb96ce4d": {
-"text": "Dazwischen kommt noch ein",
-"text_orig": "Dazwischen kommt noch ein",
-"modell": "eleven_v4"
-},
 "satz/5b0045bb41": {
 "text": "am Ende von Erde fällt weg.",
 "text_orig": "am Ende von Erde fällt weg.",
@@ -42053,5 +42048,65 @@
 "text_orig": "Der Vampir hat zwei kurze Pommes.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
+},
+"satz/82cfabfb16": {
+"text": "Dazwischen kommt noch ein Enn.",
+"text_orig": "Dazwischen kommt noch ein Enn.",
+"modell": "eleven_v4"
+},
+"satz/4e5ce391c2": {
+"text": "Sonnen und Blume zusammen ergibt Sonnenblume.",
+"text_orig": "Sonnen und Blume zusammen ergibt Sonnenblume.",
+"modell": "eleven_v4"
+},
+"satz/51b5a113c3": {
+"text": "Sonnen",
+"text_orig": "Sonnen",
+"modell": "eleven_v4"
+},
+"satz/fbe6bf9183": {
+"text": "Sonnen und Brille zusammen ergibt Sonnenbrille.",
+"text_orig": "Sonnen und Brille zusammen ergibt Sonnenbrille.",
+"modell": "eleven_v4"
+},
+"satz/120347b715": {
+"text": "Erd und Nuss zusammen ergibt Erdnuss.",
+"text_orig": "Erd und Nuss zusammen ergibt Erdnuss.",
+"modell": "eleven_v4"
+},
+"satz/288ccd2e50": {
+"text": "Erd",
+"text_orig": "Erd",
+"modell": "eleven_v4"
+},
+"satz/e8f512939d": {
+"text": "Spinnen und Netz zusammen ergibt Spinnennetz.",
+"text_orig": "Spinnen und Netz zusammen ergibt Spinnennetz.",
+"modell": "eleven_v4"
+},
+"satz/e67a2a34f6": {
+"text": "Spinnen",
+"text_orig": "Spinnen",
+"modell": "eleven_v4"
+},
+"satz/1e07a4ef27": {
+"text": "Blumen und Topf zusammen ergibt Blumentopf.",
+"text_orig": "Blumen und Topf zusammen ergibt Blumentopf.",
+"modell": "eleven_v4"
+},
+"satz/01c0ffb8e5": {
+"text": "Blumen",
+"text_orig": "Blumen",
+"modell": "eleven_v4"
+},
+"satz/40fe6a3900": {
+"text": "Tannen und Baum zusammen ergibt Tannenbaum.",
+"text_orig": "Tannen und Baum zusammen ergibt Tannenbaum.",
+"modell": "eleven_v4"
+},
+"satz/c764c5ea6b": {
+"text": "Tannen",
+"text_orig": "Tannen",
+"modell": "eleven_v4"
 }
 }

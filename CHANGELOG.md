@@ -10,6 +10,10 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Geschichten an die neuen Bilder angepasst: X (Nixe mit Perlenketten), Ü (Fee im Überraschungsei),
   i (Insekt mit Grashalm und Pusteblume), x (Hexe mit Windmühle), ß (Strauß als Künstler), ä (Mädchen mit
   Luftballon), ö (kleiner König mit Knopf), T (Tiger stemmt das Brett).
+- Wörter-Puzzle (zusammengesetzte Wörter): Emil spricht die Steine so, wie sie dastehen (Erd, Sonnen, Tannen) –
+  „Erd und Nuss zusammen ergibt Erdnuss.“ In Stufe 1 liegen die zwei Steine nicht mehr ständig gleich.
+- Versteckte Wörter: neues Bild im Menü (Lupe mit zweiteiligem Wort), Felder in Blau und Grün; Buchstaben, die
+  dazukommen oder wegfallen, nennt Emil immer beim Namen („Dazwischen kommt noch ein Enn.“).
 - K: Das Känguru macht jetzt Morgengymnastik statt zu tanzen; s mit kurzer Nudel, v mit zwei kurzen Pommes.
 - Neue Geschichte zum kleinen l: Der Löwe isst Suppe mit einem langen Löffel (statt Rutsche).
 - Geschichte zum kleinen z: Die Ziege hüpft den schmalen Bergweg jetzt hinab; beim M wandern die Mäuse zu echten Bergen.
