@@ -42910,16 +42910,6 @@
 "text_orig": "Das ist die Savanne.",
 "modell": "eleven_v4"
 },
-"satz/614edf74aa": {
-"text": "Das Wasser",
-"text_orig": "Das Wasser",
-"modell": "eleven_v4"
-},
-"satz/3cb4a7a1e9": {
-"text": "Das ist das Wasser.",
-"text_orig": "Das ist das Wasser.",
-"modell": "eleven_v4"
-},
 "satz/ee323c910a": {
 "text": "Der Bauernhof",
 "text_orig": "Der Bauernhof",
@@ -42928,16 +42918,6 @@
 "satz/28c2acbe63": {
 "text": "Das ist der Bauernhof.",
 "text_orig": "Das ist der Bauernhof.",
-"modell": "eleven_v4"
-},
-"satz/8a5ef03ab9": {
-"text": "Wo wohnt der Affe?",
-"text_orig": "Wo wohnt der Affe?",
-"modell": "eleven_v4"
-},
-"satz/4d22a9609f": {
-"text": "Der Affe wohnt im Dschungel.",
-"text_orig": "Der Affe wohnt im Dschungel.",
 "modell": "eleven_v4"
 },
 "satz/50cda37ef7": {
@@ -42950,16 +42930,6 @@
 "text_orig": "Da ist der Affe!",
 "modell": "eleven_v4"
 },
-"satz/6ee2331d4a": {
-"text": "Wo wohnt der Papagei?",
-"text_orig": "Wo wohnt der Papagei?",
-"modell": "eleven_v4"
-},
-"satz/64eee5c3c7": {
-"text": "Der Papagei wohnt im Dschungel.",
-"text_orig": "Der Papagei wohnt im Dschungel.",
-"modell": "eleven_v4"
-},
 "satz/c63211a4f4": {
 "text": "Wo ist der Papagei?",
 "text_orig": "Wo ist der Papagei?",
@@ -42970,16 +42940,6 @@
 "text_orig": "Da ist der Papagei!",
 "modell": "eleven_v4"
 },
-"satz/2f8040e8c5": {
-"text": "Wo wohnt der Tiger?",
-"text_orig": "Wo wohnt der Tiger?",
-"modell": "eleven_v4"
-},
-"satz/850d31c6ef": {
-"text": "Der Tiger wohnt im Dschungel.",
-"text_orig": "Der Tiger wohnt im Dschungel.",
-"modell": "eleven_v4"
-},
 "satz/182f0c4e18": {
 "text": "Wo ist der Tiger?",
 "text_orig": "Wo ist der Tiger?",
@@ -42988,16 +42948,6 @@
 "satz/a022f77d7a": {
 "text": "Da ist der Tiger!",
 "text_orig": "Da ist der Tiger!",
-"modell": "eleven_v4"
-},
-"satz/fa04e1c0b7": {
-"text": "Wo wohnt die Schlange?",
-"text_orig": "Wo wohnt die Schlange?",
-"modell": "eleven_v4"
-},
-"satz/9f24a1ef4c": {
-"text": "Die Schlange wohnt im Dschungel.",
-"text_orig": "Die Schlange wohnt im Dschungel.",
 "modell": "eleven_v4"
 },
 "satz/df566422b8": {
@@ -43015,21 +42965,6 @@
 "text_orig": "Das ist die Schlange.",
 "modell": "eleven_v4"
 },
-"satz/381993b979": {
-"text": "Die Schlange",
-"text_orig": "Die Schlange",
-"modell": "eleven_v4"
-},
-"satz/5cb13a4b52": {
-"text": "Wo wohnt das Faultier?",
-"text_orig": "Wo wohnt das Faultier?",
-"modell": "eleven_v4"
-},
-"satz/4ac1c30d36": {
-"text": "Das Faultier wohnt im Dschungel.",
-"text_orig": "Das Faultier wohnt im Dschungel.",
-"modell": "eleven_v4"
-},
 "satz/c4c3473ef8": {
 "text": "Wo ist das Faultier?",
 "text_orig": "Wo ist das Faultier?",
@@ -43045,21 +42980,6 @@
 "text_orig": "Das ist das Faultier.",
 "modell": "eleven_v4"
 },
-"satz/0973ca23b5": {
-"text": "Das Faultier",
-"text_orig": "Das Faultier",
-"modell": "eleven_v4"
-},
-"satz/8253336f0f": {
-"text": "Wo wohnt der Gorilla?",
-"text_orig": "Wo wohnt der Gorilla?",
-"modell": "eleven_v4"
-},
-"satz/00b0afb3d5": {
-"text": "Der Gorilla wohnt im Dschungel.",
-"text_orig": "Der Gorilla wohnt im Dschungel.",
-"modell": "eleven_v4"
-},
 "satz/5a90e01b99": {
 "text": "Wo ist der Gorilla?",
 "text_orig": "Wo ist der Gorilla?",
@@ -43070,16 +42990,6 @@
 "text_orig": "Da ist der Gorilla!",
 "modell": "eleven_v4"
 },
-"satz/079a864565": {
-"text": "Wo wohnt der Löwe?",
-"text_orig": "Wo wohnt der Löwe?",
-"modell": "eleven_v4"
-},
-"satz/e4ef8d9381": {
-"text": "Der Löwe wohnt in der Savanne.",
-"text_orig": "Der Löwe wohnt in der Savanne.",
-"modell": "eleven_v4"
-},
 "satz/4ecc677eef": {
 "text": "Wo ist der Löwe?",
 "text_orig": "Wo ist der Löwe?",
@@ -43088,16 +42998,6 @@
 "satz/fc898453a7": {
 "text": "Da ist der Löwe!",
 "text_orig": "Da ist der Löwe!",
-"modell": "eleven_v4"
-},
-"satz/64f607dabb": {
-"text": "Wo wohnt die Giraffe?",
-"text_orig": "Wo wohnt die Giraffe?",
-"modell": "eleven_v4"
-},
-"satz/7a87a39404": {
-"text": "Die Giraffe wohnt in der Savanne.",
-"text_orig": "Die Giraffe wohnt in der Savanne.",
 "modell": "eleven_v4"
 },
 "satz/9effc5ccad": {
@@ -43115,21 +43015,6 @@
 "text_orig": "Das ist die Giraffe.",
 "modell": "eleven_v4"
 },
-"satz/843c7d108b": {
-"text": "Die Giraffe",
-"text_orig": "Die Giraffe",
-"modell": "eleven_v4"
-},
-"satz/35349fd0e1": {
-"text": "Wo wohnt das Zebra?",
-"text_orig": "Wo wohnt das Zebra?",
-"modell": "eleven_v4"
-},
-"satz/354310c7e0": {
-"text": "Das Zebra wohnt in der Savanne.",
-"text_orig": "Das Zebra wohnt in der Savanne.",
-"modell": "eleven_v4"
-},
 "satz/7046888707": {
 "text": "Wo ist das Zebra?",
 "text_orig": "Wo ist das Zebra?",
@@ -43138,16 +43023,6 @@
 "satz/2ac885dc5b": {
 "text": "Da ist das Zebra!",
 "text_orig": "Da ist das Zebra!",
-"modell": "eleven_v4"
-},
-"satz/1adc8c0033": {
-"text": "Wo wohnt der Elefant?",
-"text_orig": "Wo wohnt der Elefant?",
-"modell": "eleven_v4"
-},
-"satz/1f2eac126a": {
-"text": "Der Elefant wohnt in der Savanne.",
-"text_orig": "Der Elefant wohnt in der Savanne.",
 "modell": "eleven_v4"
 },
 "satz/85aa353b6f": {
@@ -43160,16 +43035,6 @@
 "text_orig": "Da ist der Elefant!",
 "modell": "eleven_v4"
 },
-"satz/a31a529bf4": {
-"text": "Wo wohnt das Nashorn?",
-"text_orig": "Wo wohnt das Nashorn?",
-"modell": "eleven_v4"
-},
-"satz/fa0194eeff": {
-"text": "Das Nashorn wohnt in der Savanne.",
-"text_orig": "Das Nashorn wohnt in der Savanne.",
-"modell": "eleven_v4"
-},
 "satz/3ac8d027c2": {
 "text": "Wo ist das Nashorn?",
 "text_orig": "Wo ist das Nashorn?",
@@ -43178,16 +43043,6 @@
 "satz/7d2f530b8d": {
 "text": "Da ist das Nashorn!",
 "text_orig": "Da ist das Nashorn!",
-"modell": "eleven_v4"
-},
-"satz/d8497324a0": {
-"text": "Wo wohnt der Gepard?",
-"text_orig": "Wo wohnt der Gepard?",
-"modell": "eleven_v4"
-},
-"satz/e630e924e3": {
-"text": "Der Gepard wohnt in der Savanne.",
-"text_orig": "Der Gepard wohnt in der Savanne.",
 "modell": "eleven_v4"
 },
 "satz/05b5590da7": {
@@ -43205,21 +43060,6 @@
 "text_orig": "Das ist der Gepard.",
 "modell": "eleven_v4"
 },
-"satz/060cd930c4": {
-"text": "Der Gepard",
-"text_orig": "Der Gepard",
-"modell": "eleven_v4"
-},
-"satz/3dee45d6d3": {
-"text": "Wo wohnt der Igel?",
-"text_orig": "Wo wohnt der Igel?",
-"modell": "eleven_v4"
-},
-"satz/a278c4b114": {
-"text": "Der Igel wohnt im Wald.",
-"text_orig": "Der Igel wohnt im Wald.",
-"modell": "eleven_v4"
-},
 "satz/175e691af2": {
 "text": "Wo ist der Igel?",
 "text_orig": "Wo ist der Igel?",
@@ -43228,16 +43068,6 @@
 "satz/13b49bc0d2": {
 "text": "Da ist der Igel!",
 "text_orig": "Da ist der Igel!",
-"modell": "eleven_v4"
-},
-"satz/43d3c80565": {
-"text": "Wo wohnt das Eichhörnchen?",
-"text_orig": "Wo wohnt das Eichhörnchen?",
-"modell": "eleven_v4"
-},
-"satz/d001d1ed2e": {
-"text": "Das Eichhörnchen wohnt im Wald.",
-"text_orig": "Das Eichhörnchen wohnt im Wald.",
 "modell": "eleven_v4"
 },
 "satz/cd291ac36e": {
@@ -43255,21 +43085,6 @@
 "text_orig": "Das ist das Eichhörnchen.",
 "modell": "eleven_v4"
 },
-"satz/22e752dc15": {
-"text": "Das Eichhörnchen",
-"text_orig": "Das Eichhörnchen",
-"modell": "eleven_v4"
-},
-"satz/03bfee7a74": {
-"text": "Wo wohnt die Eule?",
-"text_orig": "Wo wohnt die Eule?",
-"modell": "eleven_v4"
-},
-"satz/98a49078e4": {
-"text": "Die Eule wohnt im Wald.",
-"text_orig": "Die Eule wohnt im Wald.",
-"modell": "eleven_v4"
-},
 "satz/791b294ac4": {
 "text": "Wo ist die Eule?",
 "text_orig": "Wo ist die Eule?",
@@ -43283,21 +43098,6 @@
 "satz/91c40e4a4b": {
 "text": "Das ist die Eule.",
 "text_orig": "Das ist die Eule.",
-"modell": "eleven_v4"
-},
-"satz/a97762be7e": {
-"text": "Die Eule",
-"text_orig": "Die Eule",
-"modell": "eleven_v4"
-},
-"satz/0764498876": {
-"text": "Wo wohnt der Hirsch?",
-"text_orig": "Wo wohnt der Hirsch?",
-"modell": "eleven_v4"
-},
-"satz/eb9cbe33f4": {
-"text": "Der Hirsch wohnt im Wald.",
-"text_orig": "Der Hirsch wohnt im Wald.",
 "modell": "eleven_v4"
 },
 "satz/8b9de7258e": {
@@ -43315,21 +43115,6 @@
 "text_orig": "Das ist der Hirsch.",
 "modell": "eleven_v4"
 },
-"satz/7f906fddf0": {
-"text": "Der Hirsch",
-"text_orig": "Der Hirsch",
-"modell": "eleven_v4"
-},
-"satz/baa8eeb1ec": {
-"text": "Wo wohnt das Wildschwein?",
-"text_orig": "Wo wohnt das Wildschwein?",
-"modell": "eleven_v4"
-},
-"satz/b02d9e472f": {
-"text": "Das Wildschwein wohnt im Wald.",
-"text_orig": "Das Wildschwein wohnt im Wald.",
-"modell": "eleven_v4"
-},
 "satz/656ceb0e81": {
 "text": "Wo ist das Wildschwein?",
 "text_orig": "Wo ist das Wildschwein?",
@@ -43343,21 +43128,6 @@
 "satz/e5fbe6d769": {
 "text": "Das ist das Wildschwein.",
 "text_orig": "Das ist das Wildschwein.",
-"modell": "eleven_v4"
-},
-"satz/8de60602e0": {
-"text": "Das Wildschwein",
-"text_orig": "Das Wildschwein",
-"modell": "eleven_v4"
-},
-"satz/94061d9dd8": {
-"text": "Wo wohnt der Dachs?",
-"text_orig": "Wo wohnt der Dachs?",
-"modell": "eleven_v4"
-},
-"satz/948d199b75": {
-"text": "Der Dachs wohnt im Wald.",
-"text_orig": "Der Dachs wohnt im Wald.",
 "modell": "eleven_v4"
 },
 "satz/540f4086a9": {
@@ -43375,21 +43145,6 @@
 "text_orig": "Das ist der Dachs.",
 "modell": "eleven_v4"
 },
-"satz/2e588eb60a": {
-"text": "Der Dachs",
-"text_orig": "Der Dachs",
-"modell": "eleven_v4"
-},
-"satz/2b60026528": {
-"text": "Wo wohnt der Fisch?",
-"text_orig": "Wo wohnt der Fisch?",
-"modell": "eleven_v4"
-},
-"satz/2264ac48ff": {
-"text": "Der Fisch wohnt im Wasser.",
-"text_orig": "Der Fisch wohnt im Wasser.",
-"modell": "eleven_v4"
-},
 "satz/d851f06123": {
 "text": "Wo ist der Fisch?",
 "text_orig": "Wo ist der Fisch?",
@@ -43398,66 +43153,6 @@
 "satz/89d94d07eb": {
 "text": "Da ist der Fisch!",
 "text_orig": "Da ist der Fisch!",
-"modell": "eleven_v4"
-},
-"satz/f066359813": {
-"text": "Wo wohnt der Pinguin?",
-"text_orig": "Wo wohnt der Pinguin?",
-"modell": "eleven_v4"
-},
-"satz/164d34e3f3": {
-"text": "Der Pinguin wohnt im Wasser.",
-"text_orig": "Der Pinguin wohnt im Wasser.",
-"modell": "eleven_v4"
-},
-"satz/c6b4ff21ab": {
-"text": "Wo ist der Pinguin?",
-"text_orig": "Wo ist der Pinguin?",
-"modell": "eleven_v4"
-},
-"satz/6a088b902c": {
-"text": "Da ist der Pinguin!",
-"text_orig": "Da ist der Pinguin!",
-"modell": "eleven_v4"
-},
-"satz/454a35e373": {
-"text": "Wo wohnt die Robbe?",
-"text_orig": "Wo wohnt die Robbe?",
-"modell": "eleven_v4"
-},
-"satz/149c4a3943": {
-"text": "Die Robbe wohnt im Wasser.",
-"text_orig": "Die Robbe wohnt im Wasser.",
-"modell": "eleven_v4"
-},
-"satz/0bc13f3a87": {
-"text": "Wo ist die Robbe?",
-"text_orig": "Wo ist die Robbe?",
-"modell": "eleven_v4"
-},
-"satz/30a35ed594": {
-"text": "Da ist die Robbe!",
-"text_orig": "Da ist die Robbe!",
-"modell": "eleven_v4"
-},
-"satz/5caf00093d": {
-"text": "Das ist die Robbe.",
-"text_orig": "Das ist die Robbe.",
-"modell": "eleven_v4"
-},
-"satz/29f0104a80": {
-"text": "Die Robbe",
-"text_orig": "Die Robbe",
-"modell": "eleven_v4"
-},
-"satz/f91a0fc564": {
-"text": "Wo wohnt der Krake?",
-"text_orig": "Wo wohnt der Krake?",
-"modell": "eleven_v4"
-},
-"satz/ae03759f23": {
-"text": "Der Krake wohnt im Wasser.",
-"text_orig": "Der Krake wohnt im Wasser.",
 "modell": "eleven_v4"
 },
 "satz/86f17f3e09": {
@@ -43475,21 +43170,6 @@
 "text_orig": "Das ist der Krake.",
 "modell": "eleven_v4"
 },
-"satz/6b7f2a9a8d": {
-"text": "Der Krake",
-"text_orig": "Der Krake",
-"modell": "eleven_v4"
-},
-"satz/69bbb81358": {
-"text": "Wo wohnt die Kuh?",
-"text_orig": "Wo wohnt die Kuh?",
-"modell": "eleven_v4"
-},
-"satz/563c415e2d": {
-"text": "Die Kuh wohnt auf dem Bauernhof.",
-"text_orig": "Die Kuh wohnt auf dem Bauernhof.",
-"modell": "eleven_v4"
-},
 "satz/5ed68bafbb": {
 "text": "Wo ist die Kuh?",
 "text_orig": "Wo ist die Kuh?",
@@ -43498,16 +43178,6 @@
 "satz/4103359817": {
 "text": "Da ist die Kuh!",
 "text_orig": "Da ist die Kuh!",
-"modell": "eleven_v4"
-},
-"satz/27b0aa4bb5": {
-"text": "Wo wohnt das Schwein?",
-"text_orig": "Wo wohnt das Schwein?",
-"modell": "eleven_v4"
-},
-"satz/882cc21b8f": {
-"text": "Das Schwein wohnt auf dem Bauernhof.",
-"text_orig": "Das Schwein wohnt auf dem Bauernhof.",
 "modell": "eleven_v4"
 },
 "satz/09fa4653c9": {
@@ -43525,21 +43195,6 @@
 "text_orig": "Das ist das Schwein.",
 "modell": "eleven_v4"
 },
-"satz/212605ad7d": {
-"text": "Das Schwein",
-"text_orig": "Das Schwein",
-"modell": "eleven_v4"
-},
-"satz/4764e93c5e": {
-"text": "Wo wohnt das Schaf?",
-"text_orig": "Wo wohnt das Schaf?",
-"modell": "eleven_v4"
-},
-"satz/1150162e88": {
-"text": "Das Schaf wohnt auf dem Bauernhof.",
-"text_orig": "Das Schaf wohnt auf dem Bauernhof.",
-"modell": "eleven_v4"
-},
 "satz/b40d12f8f8": {
 "text": "Wo ist das Schaf?",
 "text_orig": "Wo ist das Schaf?",
@@ -43555,21 +43210,6 @@
 "text_orig": "Das ist das Schaf.",
 "modell": "eleven_v4"
 },
-"satz/0f528e9369": {
-"text": "Das Schaf",
-"text_orig": "Das Schaf",
-"modell": "eleven_v4"
-},
-"satz/64c6152dd0": {
-"text": "Wo wohnt die Ziege?",
-"text_orig": "Wo wohnt die Ziege?",
-"modell": "eleven_v4"
-},
-"satz/1030126b1f": {
-"text": "Die Ziege wohnt auf dem Bauernhof.",
-"text_orig": "Die Ziege wohnt auf dem Bauernhof.",
-"modell": "eleven_v4"
-},
 "satz/a3711917d6": {
 "text": "Wo ist die Ziege?",
 "text_orig": "Wo ist die Ziege?",
@@ -43578,16 +43218,6 @@
 "satz/a219099c07": {
 "text": "Da ist die Ziege!",
 "text_orig": "Da ist die Ziege!",
-"modell": "eleven_v4"
-},
-"satz/6b5d182378": {
-"text": "Wo wohnt das Huhn?",
-"text_orig": "Wo wohnt das Huhn?",
-"modell": "eleven_v4"
-},
-"satz/6637ac1e82": {
-"text": "Das Huhn wohnt auf dem Bauernhof.",
-"text_orig": "Das Huhn wohnt auf dem Bauernhof.",
 "modell": "eleven_v4"
 },
 "satz/95be6d8f4a": {
@@ -43603,21 +43233,6 @@
 "satz/1d63dce5fe": {
 "text": "Das ist das Huhn.",
 "text_orig": "Das ist das Huhn.",
-"modell": "eleven_v4"
-},
-"satz/bef0034c88": {
-"text": "Das Huhn",
-"text_orig": "Das Huhn",
-"modell": "eleven_v4"
-},
-"satz/2e6140b501": {
-"text": "Wo wohnt das Pferd?",
-"text_orig": "Wo wohnt das Pferd?",
-"modell": "eleven_v4"
-},
-"satz/8690f4d1dc": {
-"text": "Das Pferd wohnt auf dem Bauernhof.",
-"text_orig": "Das Pferd wohnt auf dem Bauernhof.",
 "modell": "eleven_v4"
 },
 "satz/1bc071894a": {
@@ -43780,16 +43395,6 @@
 "text_orig": "Du hast schon 30 Tiere in deinem Zoo!",
 "modell": "eleven_v4"
 },
-"satz/f2e91cb33d": {
-"text": "Wo wohnt der Delfin?",
-"text_orig": "Wo wohnt der Delfin?",
-"modell": "eleven_v4"
-},
-"satz/2dd0e3a625": {
-"text": "Der Delfin wohnt im Wasser.",
-"text_orig": "Der Delfin wohnt im Wasser.",
-"modell": "eleven_v4"
-},
 "satz/411edaef4c": {
 "text": "Wo ist der Delfin?",
 "text_orig": "Wo ist der Delfin?",
@@ -43800,16 +43405,6 @@
 "text_orig": "Da ist der Delfin!",
 "modell": "eleven_v4"
 },
-"satz/ed2072282f": {
-"text": "Wo wohnt der Hai?",
-"text_orig": "Wo wohnt der Hai?",
-"modell": "eleven_v4"
-},
-"satz/fcedd87a5c": {
-"text": "Der Hai wohnt im Wasser.",
-"text_orig": "Der Hai wohnt im Wasser.",
-"modell": "eleven_v4"
-},
 "satz/5748ac4297": {
 "text": "Wo ist der Hai?",
 "text_orig": "Wo ist der Hai?",
@@ -43818,6 +43413,656 @@
 "satz/647399bd35": {
 "text": "Da ist der Hai!",
 "text_orig": "Da ist der Hai!",
+"modell": "eleven_v4"
+},
+"satz/0f63827069": {
+"text": "Wo lebt dieses Tier?",
+"text_orig": "Wo lebt dieses Tier?",
+"modell": "eleven_v4"
+},
+"satz/7abf57b561": {
+"text": "Das Meer",
+"text_orig": "Das Meer",
+"modell": "eleven_v4"
+},
+"satz/85ed40efea": {
+"text": "Das ist das Meer.",
+"text_orig": "Das ist das Meer.",
+"modell": "eleven_v4"
+},
+"satz/fa4e08143a": {
+"text": "Die Wiese",
+"text_orig": "Die Wiese",
+"modell": "eleven_v4"
+},
+"satz/f1416991ec": {
+"text": "Das ist die Wiese.",
+"text_orig": "Das ist die Wiese.",
+"modell": "eleven_v4"
+},
+"satz/e770844a3d": {
+"text": "Der Affe lebt im Dschungel.",
+"text_orig": "Der Affe lebt im Dschungel.",
+"modell": "eleven_v4"
+},
+"satz/7f7dc765b8": {
+"text": "Der Papagei lebt im Dschungel.",
+"text_orig": "Der Papagei lebt im Dschungel.",
+"modell": "eleven_v4"
+},
+"satz/c69acf2507": {
+"text": "Der Tiger lebt im Dschungel.",
+"text_orig": "Der Tiger lebt im Dschungel.",
+"modell": "eleven_v4"
+},
+"satz/4fc6ad23e8": {
+"text": "Die Schlange lebt im Dschungel.",
+"text_orig": "Die Schlange lebt im Dschungel.",
+"modell": "eleven_v4"
+},
+"satz/ae03bbede9": {
+"text": "Das Faultier lebt im Dschungel.",
+"text_orig": "Das Faultier lebt im Dschungel.",
+"modell": "eleven_v4"
+},
+"satz/221f04c26c": {
+"text": "Der Gorilla lebt im Dschungel.",
+"text_orig": "Der Gorilla lebt im Dschungel.",
+"modell": "eleven_v4"
+},
+"satz/739cb7c6c1": {
+"text": "Der Orang-Utan lebt im Dschungel.",
+"text_orig": "Der Orang-Utan lebt im Dschungel.",
+"modell": "eleven_v4"
+},
+"satz/1bc2564fbe": {
+"text": "Wo ist der Orang-Utan?",
+"text_orig": "Wo ist der Orang-Utan?",
+"modell": "eleven_v4"
+},
+"satz/d15c8d32d7": {
+"text": "Da ist der Orang-Utan!",
+"text_orig": "Da ist der Orang-Utan!",
+"modell": "eleven_v4"
+},
+"satz/3d4d93e5d1": {
+"text": "Das ist der Orang-Utan.",
+"text_orig": "Das ist der Orang-Utan.",
+"modell": "eleven_v4"
+},
+"satz/6cf436b364": {
+"text": "Das Chamäleon lebt im Dschungel.",
+"text_orig": "Das Chamäleon lebt im Dschungel.",
+"modell": "eleven_v4"
+},
+"satz/4d0f8edb94": {
+"text": "Wo ist das Chamäleon?",
+"text_orig": "Wo ist das Chamäleon?",
+"modell": "eleven_v4"
+},
+"satz/a59a0c217e": {
+"text": "Da ist das Chamäleon!",
+"text_orig": "Da ist das Chamäleon!",
+"modell": "eleven_v4"
+},
+"satz/93caafff15": {
+"text": "Das ist das Chamäleon.",
+"text_orig": "Das ist das Chamäleon.",
+"modell": "eleven_v4"
+},
+"satz/4a3141baba": {
+"text": "Der Löwe lebt in der Savanne.",
+"text_orig": "Der Löwe lebt in der Savanne.",
+"modell": "eleven_v4"
+},
+"satz/25ad51a126": {
+"text": "Die Giraffe lebt in der Savanne.",
+"text_orig": "Die Giraffe lebt in der Savanne.",
+"modell": "eleven_v4"
+},
+"satz/3bcd62d32e": {
+"text": "Das Zebra lebt in der Savanne.",
+"text_orig": "Das Zebra lebt in der Savanne.",
+"modell": "eleven_v4"
+},
+"satz/4593d78740": {
+"text": "Der Elefant lebt in der Savanne.",
+"text_orig": "Der Elefant lebt in der Savanne.",
+"modell": "eleven_v4"
+},
+"satz/51af3f0d30": {
+"text": "Das Nashorn lebt in der Savanne.",
+"text_orig": "Das Nashorn lebt in der Savanne.",
+"modell": "eleven_v4"
+},
+"satz/8f783c2e0c": {
+"text": "Der Gepard lebt in der Savanne.",
+"text_orig": "Der Gepard lebt in der Savanne.",
+"modell": "eleven_v4"
+},
+"satz/676cd265fa": {
+"text": "Der Igel lebt im Wald.",
+"text_orig": "Der Igel lebt im Wald.",
+"modell": "eleven_v4"
+},
+"satz/c32d5204cf": {
+"text": "Das Eichhörnchen lebt im Wald.",
+"text_orig": "Das Eichhörnchen lebt im Wald.",
+"modell": "eleven_v4"
+},
+"satz/7d5a0c6cf0": {
+"text": "Die Eule lebt im Wald.",
+"text_orig": "Die Eule lebt im Wald.",
+"modell": "eleven_v4"
+},
+"satz/ccc4ad2bda": {
+"text": "Der Hirsch lebt im Wald.",
+"text_orig": "Der Hirsch lebt im Wald.",
+"modell": "eleven_v4"
+},
+"satz/2f302d5dce": {
+"text": "Das Wildschwein lebt im Wald.",
+"text_orig": "Das Wildschwein lebt im Wald.",
+"modell": "eleven_v4"
+},
+"satz/9570fb4068": {
+"text": "Der Dachs lebt im Wald.",
+"text_orig": "Der Dachs lebt im Wald.",
+"modell": "eleven_v4"
+},
+"satz/6295360c84": {
+"text": "Der Fuchs lebt im Wald.",
+"text_orig": "Der Fuchs lebt im Wald.",
+"modell": "eleven_v4"
+},
+"satz/b4f51e85a0": {
+"text": "Wo ist der Fuchs?",
+"text_orig": "Wo ist der Fuchs?",
+"modell": "eleven_v4"
+},
+"satz/f58b16bc31": {
+"text": "Da ist der Fuchs!",
+"text_orig": "Da ist der Fuchs!",
+"modell": "eleven_v4"
+},
+"satz/29e99130a7": {
+"text": "Der Bär lebt im Wald.",
+"text_orig": "Der Bär lebt im Wald.",
+"modell": "eleven_v4"
+},
+"satz/f9124bbb72": {
+"text": "Wo ist der Bär?",
+"text_orig": "Wo ist der Bär?",
+"modell": "eleven_v4"
+},
+"satz/118cd6ca2f": {
+"text": "Da ist der Bär!",
+"text_orig": "Da ist der Bär!",
+"modell": "eleven_v4"
+},
+"satz/3c99dbdcb5": {
+"text": "Der Wolf lebt im Wald.",
+"text_orig": "Der Wolf lebt im Wald.",
+"modell": "eleven_v4"
+},
+"satz/b585466804": {
+"text": "Wo ist der Wolf?",
+"text_orig": "Wo ist der Wolf?",
+"modell": "eleven_v4"
+},
+"satz/288051f61f": {
+"text": "Da ist der Wolf!",
+"text_orig": "Da ist der Wolf!",
+"modell": "eleven_v4"
+},
+"satz/43e79de503": {
+"text": "Der Fisch lebt im Meer.",
+"text_orig": "Der Fisch lebt im Meer.",
+"modell": "eleven_v4"
+},
+"satz/766e76116d": {
+"text": "Der Krake lebt im Meer.",
+"text_orig": "Der Krake lebt im Meer.",
+"modell": "eleven_v4"
+},
+"satz/f1c663b4b9": {
+"text": "Der Delfin lebt im Meer.",
+"text_orig": "Der Delfin lebt im Meer.",
+"modell": "eleven_v4"
+},
+"satz/859fdb2436": {
+"text": "Der Hai lebt im Meer.",
+"text_orig": "Der Hai lebt im Meer.",
+"modell": "eleven_v4"
+},
+"satz/d68505700e": {
+"text": "Der Wal lebt im Meer.",
+"text_orig": "Der Wal lebt im Meer.",
+"modell": "eleven_v4"
+},
+"satz/da72838640": {
+"text": "Wo ist der Wal?",
+"text_orig": "Wo ist der Wal?",
+"modell": "eleven_v4"
+},
+"satz/1ec173f547": {
+"text": "Da ist der Wal!",
+"text_orig": "Da ist der Wal!",
+"modell": "eleven_v4"
+},
+"satz/4da24396e9": {
+"text": "Die Qualle lebt im Meer.",
+"text_orig": "Die Qualle lebt im Meer.",
+"modell": "eleven_v4"
+},
+"satz/ada6663750": {
+"text": "Wo ist die Qualle?",
+"text_orig": "Wo ist die Qualle?",
+"modell": "eleven_v4"
+},
+"satz/1effb810fb": {
+"text": "Da ist die Qualle!",
+"text_orig": "Da ist die Qualle!",
+"modell": "eleven_v4"
+},
+"satz/8f511cc24c": {
+"text": "Der Kugelfisch lebt im Meer.",
+"text_orig": "Der Kugelfisch lebt im Meer.",
+"modell": "eleven_v4"
+},
+"satz/84beca8feb": {
+"text": "Wo ist der Kugelfisch?",
+"text_orig": "Wo ist der Kugelfisch?",
+"modell": "eleven_v4"
+},
+"satz/f6d8507b9f": {
+"text": "Da ist der Kugelfisch!",
+"text_orig": "Da ist der Kugelfisch!",
+"modell": "eleven_v4"
+},
+"satz/331e1d6867": {
+"text": "Das ist der Kugelfisch.",
+"text_orig": "Das ist der Kugelfisch.",
+"modell": "eleven_v4"
+},
+"satz/9c1df542ec": {
+"text": "Der Tintenfisch lebt im Meer.",
+"text_orig": "Der Tintenfisch lebt im Meer.",
+"modell": "eleven_v4"
+},
+"satz/bfa01174fd": {
+"text": "Wo ist der Tintenfisch?",
+"text_orig": "Wo ist der Tintenfisch?",
+"modell": "eleven_v4"
+},
+"satz/b1016f6c6e": {
+"text": "Da ist der Tintenfisch!",
+"text_orig": "Da ist der Tintenfisch!",
+"modell": "eleven_v4"
+},
+"satz/0572b78e16": {
+"text": "Das ist der Tintenfisch.",
+"text_orig": "Das ist der Tintenfisch.",
+"modell": "eleven_v4"
+},
+"satz/d12f0c5470": {
+"text": "Der Hummer lebt im Meer.",
+"text_orig": "Der Hummer lebt im Meer.",
+"modell": "eleven_v4"
+},
+"satz/43b2f1481f": {
+"text": "Wo ist der Hummer?",
+"text_orig": "Wo ist der Hummer?",
+"modell": "eleven_v4"
+},
+"satz/3e4e3208b9": {
+"text": "Da ist der Hummer!",
+"text_orig": "Da ist der Hummer!",
+"modell": "eleven_v4"
+},
+"satz/55e64e42ce": {
+"text": "Das ist der Hummer.",
+"text_orig": "Das ist der Hummer.",
+"modell": "eleven_v4"
+},
+"satz/1667fa9501": {
+"text": "Die Kuh lebt auf dem Bauernhof.",
+"text_orig": "Die Kuh lebt auf dem Bauernhof.",
+"modell": "eleven_v4"
+},
+"satz/befb3bbaf1": {
+"text": "Das Schwein lebt auf dem Bauernhof.",
+"text_orig": "Das Schwein lebt auf dem Bauernhof.",
+"modell": "eleven_v4"
+},
+"satz/7104a8ffb2": {
+"text": "Das Schaf lebt auf dem Bauernhof.",
+"text_orig": "Das Schaf lebt auf dem Bauernhof.",
+"modell": "eleven_v4"
+},
+"satz/cbf7961ad2": {
+"text": "Die Ziege lebt auf dem Bauernhof.",
+"text_orig": "Die Ziege lebt auf dem Bauernhof.",
+"modell": "eleven_v4"
+},
+"satz/83051b2485": {
+"text": "Das Huhn lebt auf dem Bauernhof.",
+"text_orig": "Das Huhn lebt auf dem Bauernhof.",
+"modell": "eleven_v4"
+},
+"satz/2f0d537a76": {
+"text": "Das Pferd lebt auf dem Bauernhof.",
+"text_orig": "Das Pferd lebt auf dem Bauernhof.",
+"modell": "eleven_v4"
+},
+"satz/c8569311c6": {
+"text": "Der Esel lebt auf dem Bauernhof.",
+"text_orig": "Der Esel lebt auf dem Bauernhof.",
+"modell": "eleven_v4"
+},
+"satz/ef716dd3cc": {
+"text": "Wo ist der Esel?",
+"text_orig": "Wo ist der Esel?",
+"modell": "eleven_v4"
+},
+"satz/a8982b6059": {
+"text": "Da ist der Esel!",
+"text_orig": "Da ist der Esel!",
+"modell": "eleven_v4"
+},
+"satz/d8b0af74f3": {
+"text": "Die Gans lebt auf dem Bauernhof.",
+"text_orig": "Die Gans lebt auf dem Bauernhof.",
+"modell": "eleven_v4"
+},
+"satz/51ad29622c": {
+"text": "Wo ist die Gans?",
+"text_orig": "Wo ist die Gans?",
+"modell": "eleven_v4"
+},
+"satz/cab2e6b3ee": {
+"text": "Da ist die Gans!",
+"text_orig": "Da ist die Gans!",
+"modell": "eleven_v4"
+},
+"satz/f1b591f705": {
+"text": "Das ist die Gans.",
+"text_orig": "Das ist die Gans.",
+"modell": "eleven_v4"
+},
+"satz/ec9602d4ab": {
+"text": "Der Truthahn lebt auf dem Bauernhof.",
+"text_orig": "Der Truthahn lebt auf dem Bauernhof.",
+"modell": "eleven_v4"
+},
+"satz/6fa42be765": {
+"text": "Wo ist der Truthahn?",
+"text_orig": "Wo ist der Truthahn?",
+"modell": "eleven_v4"
+},
+"satz/c45be6d772": {
+"text": "Da ist der Truthahn!",
+"text_orig": "Da ist der Truthahn!",
+"modell": "eleven_v4"
+},
+"satz/2c1288b488": {
+"text": "Das ist der Truthahn.",
+"text_orig": "Das ist der Truthahn.",
+"modell": "eleven_v4"
+},
+"satz/cd411a2f0b": {
+"text": "Die Biene lebt auf der Wiese.",
+"text_orig": "Die Biene lebt auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/9f5ff8c8c5": {
+"text": "Wo ist die Biene?",
+"text_orig": "Wo ist die Biene?",
+"modell": "eleven_v4"
+},
+"satz/4a99aebcc1": {
+"text": "Da ist die Biene!",
+"text_orig": "Da ist die Biene!",
+"modell": "eleven_v4"
+},
+"satz/08734bce41": {
+"text": "Der Schmetterling lebt auf der Wiese.",
+"text_orig": "Der Schmetterling lebt auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/b259bbb061": {
+"text": "Wo ist der Schmetterling?",
+"text_orig": "Wo ist der Schmetterling?",
+"modell": "eleven_v4"
+},
+"satz/134c6e264f": {
+"text": "Da ist der Schmetterling!",
+"text_orig": "Da ist der Schmetterling!",
+"modell": "eleven_v4"
+},
+"satz/a560b90c68": {
+"text": "Der Marienkäfer lebt auf der Wiese.",
+"text_orig": "Der Marienkäfer lebt auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/e29eab72c9": {
+"text": "Wo ist der Marienkäfer?",
+"text_orig": "Wo ist der Marienkäfer?",
+"modell": "eleven_v4"
+},
+"satz/b94e70f614": {
+"text": "Da ist der Marienkäfer!",
+"text_orig": "Da ist der Marienkäfer!",
+"modell": "eleven_v4"
+},
+"satz/4f967d283a": {
+"text": "Das ist der Marienkäfer.",
+"text_orig": "Das ist der Marienkäfer.",
+"modell": "eleven_v4"
+},
+"satz/d52d5413d5": {
+"text": "Die Raupe lebt auf der Wiese.",
+"text_orig": "Die Raupe lebt auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/d43e519915": {
+"text": "Wo ist die Raupe?",
+"text_orig": "Wo ist die Raupe?",
+"modell": "eleven_v4"
+},
+"satz/509645c464": {
+"text": "Da ist die Raupe!",
+"text_orig": "Da ist die Raupe!",
+"modell": "eleven_v4"
+},
+"satz/17b455a77e": {
+"text": "Das ist die Raupe.",
+"text_orig": "Das ist die Raupe.",
+"modell": "eleven_v4"
+},
+"satz/f6109827c8": {
+"text": "Die Schnecke lebt auf der Wiese.",
+"text_orig": "Die Schnecke lebt auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/a8be9717fa": {
+"text": "Wo ist die Schnecke?",
+"text_orig": "Wo ist die Schnecke?",
+"modell": "eleven_v4"
+},
+"satz/b7d09f8bd5": {
+"text": "Da ist die Schnecke!",
+"text_orig": "Da ist die Schnecke!",
+"modell": "eleven_v4"
+},
+"satz/43129013c7": {
+"text": "Das ist die Schnecke.",
+"text_orig": "Das ist die Schnecke.",
+"modell": "eleven_v4"
+},
+"satz/f8679935d1": {
+"text": "Die Ameise lebt auf der Wiese.",
+"text_orig": "Die Ameise lebt auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/3de47b27b9": {
+"text": "Wo ist die Ameise?",
+"text_orig": "Wo ist die Ameise?",
+"modell": "eleven_v4"
+},
+"satz/54ebdad05d": {
+"text": "Da ist die Ameise!",
+"text_orig": "Da ist die Ameise!",
+"modell": "eleven_v4"
+},
+"satz/8632583066": {
+"text": "Die Heuschrecke lebt auf der Wiese.",
+"text_orig": "Die Heuschrecke lebt auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/947b11f5c1": {
+"text": "Wo ist die Heuschrecke?",
+"text_orig": "Wo ist die Heuschrecke?",
+"modell": "eleven_v4"
+},
+"satz/2c4674e9db": {
+"text": "Da ist die Heuschrecke!",
+"text_orig": "Da ist die Heuschrecke!",
+"modell": "eleven_v4"
+},
+"satz/9d6e6528bb": {
+"text": "Das ist die Heuschrecke.",
+"text_orig": "Das ist die Heuschrecke.",
+"modell": "eleven_v4"
+},
+"satz/9b6146785d": {
+"text": "Der Hase lebt auf der Wiese.",
+"text_orig": "Der Hase lebt auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/ffb904f1e3": {
+"text": "Wo ist der Hase?",
+"text_orig": "Wo ist der Hase?",
+"modell": "eleven_v4"
+},
+"satz/fae587f06d": {
+"text": "Da ist der Hase!",
+"text_orig": "Da ist der Hase!",
+"modell": "eleven_v4"
+},
+"satz/59b0ac49d5": {
+"text": "Die Maus lebt auf der Wiese.",
+"text_orig": "Die Maus lebt auf der Wiese.",
+"modell": "eleven_v4"
+},
+"satz/649585d9ba": {
+"text": "Wo ist die Maus?",
+"text_orig": "Wo ist die Maus?",
+"modell": "eleven_v4"
+},
+"satz/7d65369572": {
+"text": "Da ist die Maus!",
+"text_orig": "Da ist die Maus!",
+"modell": "eleven_v4"
+},
+"satz/0622ec35b9": {
+"text": "Du hast schon 31 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 31 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/5fc00f1680": {
+"text": "Du hast schon 32 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 32 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/0de1b4e6b0": {
+"text": "Du hast schon 33 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 33 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/21e6f8ade8": {
+"text": "Du hast schon 34 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 34 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/a392df8991": {
+"text": "Du hast schon 35 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 35 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/68f0e2a542": {
+"text": "Du hast schon 36 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 36 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/fa461ddfc0": {
+"text": "Du hast schon 37 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 37 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/c82bc6c3cc": {
+"text": "Du hast schon 38 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 38 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/f1f2e8a5c3": {
+"text": "Du hast schon 39 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 39 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/223ceb2240": {
+"text": "Du hast schon 40 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 40 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/75e439a232": {
+"text": "Du hast schon 41 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 41 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/8094e3efb6": {
+"text": "Du hast schon 42 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 42 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/e53409d965": {
+"text": "Du hast schon 43 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 43 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/9aad4a7e13": {
+"text": "Du hast schon 44 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 44 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/abafe7cd53": {
+"text": "Du hast schon 45 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 45 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/83d05690c5": {
+"text": "Du hast schon 46 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 46 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/3335d53b75": {
+"text": "Du hast schon 47 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 47 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/0a755cc4d0": {
+"text": "Du hast schon 48 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 48 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/2ac8e67aee": {
+"text": "Du hast schon 49 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 49 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/b5f70b9e57": {
+"text": "Du hast schon 50 Tiere in deinem Zoo!",
+"text_orig": "Du hast schon 50 Tiere in deinem Zoo!",
 "modell": "eleven_v4"
 }
 }
