@@ -544,21 +544,31 @@ const LAUT_SPRITZE = svg(`<g transform="rotate(-35 50 50)"><rect x="30" y="34" w
     <rect x="76" y="40" width="8" height="10" fill="#5c6f7e"/><path d="M84 45 H96" stroke="#9aa3b5" stroke-width="3" stroke-linecap="round"/>
     <path d="M30 45 H14 M14 34 V56" stroke="#5c6f7e" stroke-width="5" stroke-linecap="round"/></g>`);
 const LAUT_BILD = {
-  ente: svg(`<path d="M14 58 Q14 86 50 86 Q84 86 88 60 Q90 48 76 50 L62 54 Q64 40 56 30" fill="#ffd23f" stroke="#c99a00" stroke-width="3" stroke-linejoin="round"/>
-    <circle cx="44" cy="34" r="20" fill="#ffd23f" stroke="#c99a00" stroke-width="3"/><path d="M20 38 Q8 40 10 46 Q18 48 26 44 Z" fill="#ff8c1a" stroke="#c65f00" stroke-width="2.5" stroke-linejoin="round"/>
-    <circle cx="38" cy="29" r="4" fill="#1b1b2f"/><circle cx="39.4" cy="27.6" r="1.3" fill="#fff"/>
-    <path d="M40 66 Q54 76 70 64" fill="none" stroke="#e0a800" stroke-width="4" stroke-linecap="round"/>
-    <path d="M6 90 Q20 84 34 90 T62 90 T94 90" fill="none" stroke="#6fc3e8" stroke-width="4" stroke-linecap="round"/>`),
+  // Quietscheente und Quark neu gezeichnet (Wunsch 27.12.2026, Noto-Stil ohne dunkle Umrisse)
+  ente: svg(`<path d="M14 64 Q14 90 48 90 H66 Q90 90 92 66 Q93 54 86 44 Q84 58 74 60 Q62 52 46 56 Q30 58 14 64 Z" fill="#FFD54F"/>
+    <path d="M16 74 Q22 90 48 90 H66 Q88 90 91 72 Q80 84 56 82 Q32 82 16 74 Z" fill="#FFC107"/>
+    <path d="M50 68 Q64 58 80 66 Q72 80 54 76 Z" fill="#FFC107"/>
+    <circle cx="40" cy="36" r="20" fill="#FFD54F"/><path d="M56 26 Q62 40 52 52 Q58 40 56 26 Z" fill="#FFC107"/>
+    <path d="M23 38 Q10 35 6 42 Q11 51 24 48 Z" fill="#FF9800"/><path d="M7 44 Q15 47 24 45" stroke="#E65100" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <circle cx="34" cy="31" r="4.5" fill="#3E2723"/><circle cx="35.6" cy="29.4" r="1.6" fill="#FFFFFF"/>
+    <circle cx="45" cy="42" r="4" fill="#FF8A65" opacity=".55"/>
+    <path d="M64 16 L70 10 M68 24 L77 21 M60 10 L62 3" stroke="#90A4AE" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M2 92 Q12 87 22 92 T42 92 T62 92 T82 92 T102 92 V100 H2 Z" fill="#81D4FA"/>`),
   aquarium: svg(`<rect x="8" y="22" width="84" height="64" rx="6" fill="#bfe8ff" stroke="#5c6f7e" stroke-width="4"/>
     <rect x="10" y="30" width="80" height="54" fill="#6fc3e8"/><rect x="10" y="76" width="80" height="8" fill="#e8c98a"/>
     <path d="M22 76 Q16 62 24 52 Q20 64 28 76 M76 76 Q84 60 74 48 Q82 62 72 76" fill="#3bb54a"/>
     <path d="M44 52 Q54 40 66 52 Q54 64 44 52 Z M44 52 L36 45 L36 59 Z" fill="#ff8c42"/><circle cx="60" cy="50" r="2" fill="#1b1b2f"/>
     <circle cx="70" cy="40" r="3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="76" cy="33" r="2" fill="none" stroke="#fff" stroke-width="2"/>`),
-  quark: svg(`<path d="M18 40 L26 88 Q50 94 74 88 L82 40 Z" fill="#fff" stroke="#8a93a6" stroke-width="3" stroke-linejoin="round"/>
-    <path d="M21 58 L79 58 L76 74 L24 74 Z" fill="#4d96ff"/>
-    <ellipse cx="50" cy="40" rx="32" ry="9" fill="#fffdf5" stroke="#8a93a6" stroke-width="3"/>
-    <path d="M30 38 Q40 30 50 36 Q60 28 70 38" fill="#fff" stroke="#e3e3e3" stroke-width="2"/>
-    <path d="M58 36 L84 8" stroke="#9aa3b5" stroke-width="5" stroke-linecap="round"/><ellipse cx="55" cy="38" rx="7" ry="4" fill="#c5ccd8" transform="rotate(-48 55 38)"/>`),
+  quark: svg(`<ellipse cx="80" cy="24" rx="17" ry="7" transform="rotate(-50 80 24)" fill="#CFD8DC" stroke="#90A4AE" stroke-width="2"/>
+    <path d="M16 46 L24 90 Q50 96 76 90 L84 46 Z" fill="#FFFFFF" stroke="#B0BEC5" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M62 50 L82 48 L75 90 Q68 92 60 93 Z" fill="#ECEFF1"/>
+    <path d="M19 62 H81 L78.5 78 H21.5 Z" fill="#42A5F5"/><path d="M60 62 H81 L78.5 78 H58 Z" fill="#1E88E5"/>
+    <path d="M30 70 H50" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="50" cy="46" rx="34" ry="9" fill="#E3F2FD" stroke="#B0BEC5" stroke-width="2.5"/>
+    <ellipse cx="50" cy="46.5" rx="29" ry="6.5" fill="#FFFDF7"/>
+    <path d="M28 46 Q30 34 42 37 Q48 27 59 34 Q71 32 72 46 Q50 51 28 46 Z" fill="#FFFDF7"/>
+    <path d="M38 41 Q46 37 52 41 M50 35 Q56 33 60 37" stroke="#E0E0E0" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M52 38 L38 6" stroke="#90A4AE" stroke-width="5" stroke-linecap="round"/><path d="M50 34 L40 11" stroke="#CFD8DC" stroke-width="1.5" stroke-linecap="round"/>`),
   // neue Bilder (Wunsch 27.12.2026): Springbrunnen mit zwei Schalen, Kind mit Springseil, Sprühflasche, Steckdose, Spielplatz
   brunnen: svg(`<path d="M50 40 V14 M50 14 Q38 8 33 40 M50 14 Q62 8 67 40 M30 44 Q20 52 17 72 M70 44 Q80 52 83 72" fill="none" stroke="#42A5F5" stroke-width="3.5" stroke-linecap="round"/>
     <circle cx="50" cy="10" r="3" fill="#42A5F5"/><circle cx="40" cy="12" r="2" fill="#90CAF9"/><circle cx="60" cy="12" r="2" fill="#90CAF9"/>
