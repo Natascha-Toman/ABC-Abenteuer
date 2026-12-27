@@ -5,6 +5,12 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 
 ## 5.4 – 27.12.2026
 
+**Neu**
+- Buchstaben entdecken: **Besondere Laute** – eine blaue Kachel am Ende der Buchstaben öffnet eine zweite Seite mit
+  Au, Äu, Ch, Ei, Eu, Pf, Qu, Sch, Sp, Spr, St und ng (wie die graue Reihe der Anlauttabelle). Emil spricht den Laut
+  und ein Beispielwort („au wie Auto“), der Laut ist im Wort orange markiert, wo immer er steht (Buch, Apfel, Ring).
+  Neue Aufnahmen für sp, spr, st, pf und ng sowie für die neuen Beispielwörter.
+
 **Verbessert**
 - Neue Bilder zu den Buchstaben-Geschichten: jetzt haben alle 59 Buchstaben die neuen Bilder.
 - Geschichten an die neuen Bilder angepasst: X (Nixe mit Perlenketten), Ü (Fee im Überraschungsei),

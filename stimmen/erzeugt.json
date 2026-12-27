@@ -42103,5 +42103,205 @@
 "text": "Bei Erde fällt das <phoneme alphabet=\"ipa\" ph=\"eː\">e</phoneme> am Ende weg.",
 "text_orig": "Bei Erde fällt das e am Ende weg.",
 "modell": "eleven_v4"
+},
+"laut/pf": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"pfə\">pf</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"pfə\">pf</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/sp": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"ʃpə\">sp</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ʃpə\">sp</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/spr": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"ʃpʁə\">spr</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ʃpʁə\">spr</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/st": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"ʃtə\">st</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ʃtə\">st</phoneme>.",
+"modell": "eleven_v4"
+},
+"laut/ng": {
+"text": "<phoneme alphabet=\"ipa\" ph=\"ŋː\">ng</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ŋː\">ng</phoneme>.",
+"modell": "eleven_v4"
+},
+"wort/maeuse": {
+"text": "Mäuse.",
+"text_orig": "Mäuse.",
+"modell": "eleven_v4"
+},
+"wort/licht": {
+"text": "Licht.",
+"text_orig": "Licht.",
+"modell": "eleven_v4"
+},
+"wort/pfanne": {
+"text": "Pfanne.",
+"text_orig": "Pfanne.",
+"modell": "eleven_v4"
+},
+"wort/schaukel": {
+"text": "Schaukel.",
+"text_orig": "Schaukel.",
+"modell": "eleven_v4"
+},
+"wort/spritze": {
+"text": "Spritze.",
+"text_orig": "Spritze.",
+"modell": "eleven_v4"
+},
+"wort/sprechblase": {
+"text": "Sprechblase.",
+"text_orig": "Sprechblase.",
+"modell": "eleven_v4"
+},
+"wort/stiefel": {
+"text": "Stiefel.",
+"text_orig": "Stiefel.",
+"modell": "eleven_v4"
+},
+"wort/steckdose": {
+"text": "Steckdose.",
+"text_orig": "Steckdose.",
+"modell": "eleven_v4"
+},
+"wort/schlange": {
+"text": "Schlange.",
+"text_orig": "Schlange.",
+"modell": "eleven_v4"
+},
+"satz/c4b07efe3c": {
+"text": "Besondere Laute",
+"text_orig": "Besondere Laute",
+"modell": "eleven_v4"
+},
+"satz/ba05f82e4b": {
+"text": "Zu den Buchstaben",
+"text_orig": "Zu den Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/ad86485af2": {
+"text": "Schau einen Laut an.",
+"text_orig": "Schau einen Laut an.",
+"modell": "eleven_v4"
+},
+"satz/0deadc2d40": {
+"text": "wie Raupe.",
+"text_orig": "wie Raupe.",
+"modell": "eleven_v4"
+},
+"satz/445690f5da": {
+"text": "wie Mäuse.",
+"text_orig": "wie Mäuse.",
+"modell": "eleven_v4"
+},
+"satz/f15bac60f7": {
+"text": "wie Häuser.",
+"text_orig": "wie Häuser.",
+"modell": "eleven_v4"
+},
+"satz/c4c2f36c09": {
+"text": "wie Bäume.",
+"text_orig": "wie Bäume.",
+"modell": "eleven_v4"
+},
+"satz/bc0097b066": {
+"text": "wie Licht.",
+"text_orig": "wie Licht.",
+"modell": "eleven_v4"
+},
+"satz/9da09b4a7b": {
+"text": "wie Kuchen.",
+"text_orig": "wie Kuchen.",
+"modell": "eleven_v4"
+},
+"satz/738991a6b3": {
+"text": "wie Eimer.",
+"text_orig": "wie Eimer.",
+"modell": "eleven_v4"
+},
+"satz/7c5de1be47": {
+"text": "wie Eule.",
+"text_orig": "wie Eule.",
+"modell": "eleven_v4"
+},
+"satz/500c0bebaa": {
+"text": "wie Pfanne.",
+"text_orig": "wie Pfanne.",
+"modell": "eleven_v4"
+},
+"satz/fe1fe046c1": {
+"text": "wie Topf.",
+"text_orig": "wie Topf.",
+"modell": "eleven_v4"
+},
+"satz/62d269c4f8": {
+"text": "wie Schere.",
+"text_orig": "wie Schere.",
+"modell": "eleven_v4"
+},
+"satz/e9bafef0c1": {
+"text": "wie Schaf.",
+"text_orig": "wie Schaf.",
+"modell": "eleven_v4"
+},
+"satz/114ec3c3ff": {
+"text": "wie Schuh.",
+"text_orig": "wie Schuh.",
+"modell": "eleven_v4"
+},
+"satz/fba4f682cd": {
+"text": "wie Schaukel.",
+"text_orig": "wie Schaukel.",
+"modell": "eleven_v4"
+},
+"satz/e33c3f534f": {
+"text": "wie Schnecke.",
+"text_orig": "wie Schnecke.",
+"modell": "eleven_v4"
+},
+"satz/89367c9bd6": {
+"text": "wie Spinne.",
+"text_orig": "wie Spinne.",
+"modell": "eleven_v4"
+},
+"satz/0781288179": {
+"text": "wie Spiegel.",
+"text_orig": "wie Spiegel.",
+"modell": "eleven_v4"
+},
+"satz/48521c31dc": {
+"text": "wie Spritze.",
+"text_orig": "wie Spritze.",
+"modell": "eleven_v4"
+},
+"satz/4cb24a31ef": {
+"text": "wie Sprechblase.",
+"text_orig": "wie Sprechblase.",
+"modell": "eleven_v4"
+},
+"satz/88604ec16e": {
+"text": "wie Stiefel.",
+"text_orig": "wie Stiefel.",
+"modell": "eleven_v4"
+},
+"satz/fea7350555": {
+"text": "wie Stuhl.",
+"text_orig": "wie Stuhl.",
+"modell": "eleven_v4"
+},
+"satz/3ce4db5e75": {
+"text": "wie Steckdose.",
+"text_orig": "wie Steckdose.",
+"modell": "eleven_v4"
+},
+"satz/e3c17d3114": {
+"text": "wie Schlange.",
+"text_orig": "wie Schlange.",
+"modell": "eleven_v4"
 }
 }

@@ -1010,7 +1010,7 @@ function setTarget(el, now) {
     Gaze.hoverTimer = setTimeout(() => {
       if (Gaze.target === el && Speech.kind !== "talk" && !(dwellOn() && mouseActive(performance.now()))) {
         if (el.classList.contains("balloon")) { if (G.balloonRead) return; G.balloonRead = true; }   // Ballon-Jagd: nur der erste Ballon wird vorgelesen
-        say(el.dataset.say, "hover", 1, { noName: !!el.dataset.noname });
+        say(el.dataset.say, "hover", 1, { noName: !!el.dataset.noname, parts: el.dataset.laut ? lautParts(el.dataset.laut) : undefined });
       }
     }, 300);
   }
@@ -2096,7 +2096,20 @@ function taskWrite(t, used) {
 }
 
 // ---- Spiel: Buchstaben entdecken ----
-const EX = { L: null, words: [], i: 0 };
+const EX = { L: null, words: [], i: 0, laut: null };
+// Besondere Laute (au, sch, sp …): Schreibweise wie bei den Buchstaben („Au au“ bei Groß und klein, ng immer klein)
+const lautText = l => S.letterCase === "upper" ? l.k.toUpperCase() : S.letterCase === "lower" || l.klein ? l.k : l.k[0].toUpperCase() + l.k.slice(1) + " " + l.k;
+// Emil spricht den Laut (eigene Tondatei), ohne Tondatei die Windows-Stimme
+function lautParts(k) {
+  const f = slugW(k);
+  return [AU_SET.laut.has(f) ? { clip: lautPath(f), text: k } : { tts: k }];
+}
+const lautWieParts = (k, w) => [...lautParts(k), { pause: 250 }, ...speechParts(`wie ${w}.`, true)];
+const exSag = () => {
+  const w = EX.words[EX.i % EX.words.length];
+  if (EX.laut) say(`${EX.laut.k} wie ${w.w}.`, "talk", 1, { noName: true, parts: lautWieParts(EX.laut.k, w.w) });
+  else say(`${LN(EX.L)} wie ${w.w}.`, "talk", 1, { noName: true });
+};
 function runExplore(t) {
   setTitle("Buchstaben entdecken");
   const list = ALPHABET.filter(L => anlautWords(L).length);
@@ -2113,11 +2126,40 @@ function runExplore(t) {
     onSelect(d, () => openExplore(L));
     $("#lg").appendChild(d);
   });
+  // letzte Kachel: zu den besonderen Lauten (au, ei, sch, sp …)
+  const b = document.createElement("div");
+  b.className = "gaze opt lautwahl";
+  b.dataset.say = "Besondere Laute";
+  b.innerHTML = `<span>${esc(lautText(LAUTE[0]))}<br>${esc(lautText(LAUTE[7]))}</span>`;
+  onSelect(b, () => runExploreLaute(t));
+  $("#lg").appendChild(b);
   G.repeat = () => say("Schau einen Buchstaben an. Ich zeige dir ein Bild dazu.");
   G.repeat();
 }
-function openExplore(L) {
-  EX.L = L; EX.words = shuffle(anlautWords(L)); EX.i = 0;
+// zweite Seite: die besonderen Laute – und eine Kachel zurück zu den Buchstaben
+function runExploreLaute(t) {
+  stopSpeech();
+  $("#stage").innerHTML = `<div class="lettergrid lautgrid${S.letterCase === "mixed" ? " zwei" : ""}" id="lg" style="grid-template-columns:repeat(5,1fr)"></div>`;
+  LAUTE.forEach(l => {
+    const d = document.createElement("div");
+    d.className = "gaze opt laut";
+    d.innerHTML = esc(lautText(l));
+    d.dataset.say = l.k; d.dataset.laut = l.k;
+    onSelect(d, () => openExplore(null, l));
+    $("#lg").appendChild(d);
+  });
+  const b = document.createElement("div");
+  b.className = "gaze opt lautwahl";
+  b.dataset.say = "Zu den Buchstaben";
+  b.innerHTML = `<span>${esc(fw("A B C"))}</span>`;
+  onSelect(b, () => { stopSpeech(); runExplore(t); });
+  $("#lg").appendChild(b);
+  G.repeat = () => say("Schau einen Laut an. Ich zeige dir ein Bild dazu.");
+  G.repeat();
+}
+function openExplore(L, laut = null) {
+  EX.laut = laut;
+  EX.L = laut ? laut.k : L; EX.words = shuffle(laut ? laut.w.map(([w, e]) => ({ w, e })) : anlautWords(L)); EX.i = 0;
   // Knopfleiste unten: ⏸️ links in die Knopfreihe (braucht keine eigene Zeile), sonst oben links
   const pb = $("#explore .ovpause");
   if (S.knopfUnten) $("#explore .btns").prepend(pb); else $("#explore").prepend(pb);
@@ -2128,13 +2170,16 @@ function showExplore() {
   const w = EX.words[EX.i % EX.words.length];
   const word = fw(w.w);
   $("#exCount").textContent = `${EX.i % EX.words.length + 1} / ${EX.words.length}`;   // welches Bild von wie vielen
-  $("#exLetter").innerHTML = flH(EX.L);
-  const malOk = !!exMalBuchstabe(); $("#exStory").style.display = $("#exPaint").style.display = malOk ? "" : "none";
+  $("#exLetter").innerHTML = EX.laut ? cgHTML(lautText(EX.laut)) : flH(EX.L);
+  $("#exLetter").classList.toggle("laut", !!EX.laut);
+  const malOk = !EX.laut && !!exMalBuchstabe(); $("#exStory").style.display = $("#exPaint").style.display = malOk ? "" : "none";
   const pic = $("#exPic");
   pic.innerHTML = w.e;
   pic.style.animation = "none"; void pic.offsetWidth; pic.style.animation = "";
-  $("#exWord").innerHTML = `<span style="color:var(--orange)">${esc(word[0])}</span>${esc(word.slice(1))}`;
-  say(`${LN(EX.L)} wie ${w.w}.`, "talk", 1, { noName: true });
+  // der Laut wird orange – bei den besonderen Lauten dort, wo er im Wort steht (Buch, Apfel, Ring)
+  const m = EX.laut ? EX.laut.re.exec(w.w) : null, a = m ? m.index : 0, n = m ? m[0].length : 1;
+  $("#exWord").innerHTML = `${esc(word.slice(0, a))}<span style="color:var(--orange)">${esc(word.slice(a, a + n))}</span>${esc(word.slice(a + n))}`;
+  exSag();
 }
 
 // „So ist er gebaut“ (Aufbau + Geschichte) und „Ausmalen“ – dieselben Bilder und Texte wie in der Entdeckungsreise
@@ -3525,7 +3570,7 @@ function init() {
   onSelect($("#rewNext"), () => startGame(G.game, Math.min(3, G.level + 1)));
   onSelect($("#rewRaetsel"), () => showLevelSelect("p_raetsel"));
   onSelect($("#rewMenu"), () => goMenu());
-  onSelect($("#exAgain"), () => { const w = EX.words[EX.i % EX.words.length]; say(`${LN(EX.L)} wie ${w.w}.`, "talk", 1, { noName: true }); });
+  onSelect($("#exAgain"), exSag);
   onSelect($("#exNext"), () => { EX.i++; showExplore(); });
   onSelect($("#exBack"), () => { $("#explore").classList.remove("show"); stopSpeech(); });
   onSelect($("#exStory"), () => exMal(true));

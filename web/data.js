@@ -532,6 +532,28 @@ const WORDS = [
   { w: "Zylinder",  g: "der", e: "🎩", s: "Zy-lin-der", sp: "Zü-lin-der" },
 ];
 
+// ---- Besondere Laute (Buchstaben entdecken, zweite Seite) – wie die graue Reihe der Anlauttabelle ----
+// k = Schreibweise, ipa = so spricht Emil den Laut (eigene Tondatei audio/laut/<k>), re = wo der Laut im Wort steht
+// (wird orange), w = Beispielwörter [Wort, Bild]. Sp, Spr, St nur am Wortanfang – dort spricht man das s wie „sch“.
+const LAUT_SPRITZE = svg(`<g transform="rotate(-35 50 50)"><rect x="30" y="34" width="46" height="22" rx="3" fill="#e8f4ff" stroke="#5c6f7e" stroke-width="3"/>
+    <rect x="32" y="37" width="26" height="16" fill="#8fd3ff"/><path d="M40 34 V42 M48 34 V42 M56 34 V42 M64 34 V42" stroke="#5c6f7e" stroke-width="2"/>
+    <rect x="76" y="40" width="8" height="10" fill="#5c6f7e"/><path d="M84 45 H96" stroke="#9aa3b5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M30 45 H14 M14 34 V56" stroke="#5c6f7e" stroke-width="5" stroke-linecap="round"/></g>`);
+const LAUTE = [
+  { k: "au",  ipa: "aʊ̯", re: /au/i, w: [["Auto", "🚗"], ["Maus", "🐭"], ["Baum", "🌳"], ["Auge", "👁️"], ["Raupe", "🐛"]] },
+  { k: "äu",  ipa: "ɔʏ̯", re: /äu/i, w: [["Mäuse", "🐭🐭"], ["Häuser", "🏠🏠"], ["Bäume", "🌳🌲"]] },
+  { k: "ch",  ipa: "çː", re: /(?<!s)ch/i, w: [["Milch", PICS.milch], ["Licht", "💡"], ["Buch", "📖"], ["Drache", "🐉"], ["Kuchen", "🍰"], ["Dach", PICS.dach]] },
+  { k: "ei",  ipa: "aɪ̯", re: /ei/i, w: [["Eis", "🍦"], ["Ei", "🥚"], ["Eimer", "🪣"], ["Geist", "👻"], ["Seife", "🧼"]] },
+  { k: "eu",  ipa: "ɔʏ̯", re: /eu/i, w: [["Eule", "🦉"], ["Feuer", "🔥"], ["Flugzeug", "✈️"]] },
+  { k: "pf",  ipa: "pfə", re: /pf/i, w: [["Pferd", "🐎"], ["Pfanne", "🍳"], ["Apfel", "🍎"], ["Topf", "🍲"]] },
+  { k: "qu",  ipa: "kv", re: /qu/i, w: [["Qualle", PICS.qualle], ["Quadrat", PICS.quadrat]] },
+  { k: "sch", ipa: "ʃː", re: /sch/i, w: [["Schere", "✂️"], ["Schaf", "🐑"], ["Schuh", "👟"], ["Schaukel", PICS.schaukel], ["Fisch", "🐟"], ["Frosch", "🐸"], ["Schnecke", "🐌"]] },
+  { k: "sp",  ipa: "ʃpə", re: /^sp/i, w: [["Spinne", "🕷️"], ["Spiegel", "🪞"], ["Spaghetti", "🍝"]] },
+  { k: "spr", ipa: "ʃpʁə", re: /^spr/i, w: [["Spritze", LAUT_SPRITZE], ["Sprechblase", "💬"]] },
+  { k: "st",  ipa: "ʃtə", re: /^st/i, w: [["Stiefel", "👢"], ["Stern", "⭐"], ["Stuhl", "🪑"], ["Steckdose", "🔌"]] },
+  { k: "ng",  ipa: "ŋː", re: /ng/i, w: [["Ring", "💍"], ["Schlange", "🐍"], ["Engel", PICS.engel], ["Junge", PICS.junge]], klein: true },
+];
+
 // Alle Buchstaben, die im Programm geübt werden können
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 

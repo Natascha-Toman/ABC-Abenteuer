@@ -246,6 +246,15 @@
     Object.entries(r.laute).forEach(([g, ipa]) => { if (!out.laut[slug(g)]) out.laut[slug(g)] = ph(ipa, g); });
   }
 
+  // ---- Besondere Laute (Buchstaben entdecken, zweite Seite; LAUTE in data.js) ----
+  if (typeof LAUTE !== "undefined") {
+    ["Besondere Laute", "Zu den Buchstaben", "Schau einen Laut an."].forEach(t => add(1, t));
+    LAUTE.forEach(l => {
+      if (!out.laut[slug(l.k)]) out.laut[slug(l.k)] = ph(l.ipa, l.k);
+      l.w.forEach(([w]) => { if (!out.wort[slug(w)]) out.wort[slug(w)] = w + "."; add(2, `wie ${w}.`); });
+    });
+  }
+
   // Buchstaben-Geschichten: Emil liest sie lebhaft vor (eigene Stimm-Einstellung in stimmen-erzeugen.py)
   if (typeof R_MAL !== "undefined" && typeof rMalTeil === "function" && typeof rTeile === "function") {
     const leb = new Set();
