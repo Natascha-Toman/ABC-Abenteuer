@@ -148,7 +148,7 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Ssssss!", "alles", "zischen"],
   ] },
   T: { bild: "gross-T.webp", text: [   // leuchten kann: Striche 1–2
-    ["Der Tiger balanciert ein langes Brett auf dem Kopf.", "1"],
+    ["Der Tiger stemmt ein langes Brett hoch über seinen Kopf.", "1"],
     ["Er macht sich ganz groß und gerade.", "2"],
     ["Bloß nicht wackeln!", "alles"],
   ] },
@@ -169,9 +169,9 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["So entstehen zwei spitze Täler nebeneinander.", "tief"],
   ] },
   X: { bild: "gross-X.webp", text: [   // leuchten kann: Striche 1–2, Teile: mitte
-    ["Der Pirat hat zwei Schwerter gefunden.", "1 2"],
-    ["Er hält sie so, dass sie sich genau in der Mitte kreuzen.", "mitte"],
-    ["Klirr!", "alles", "klirr"],
+    ["Die Nixe hat zwei lange Perlenketten gefunden.", "1 2"],
+    ["Sie legt sie so übereinander, dass sie sich genau in der Mitte kreuzen.", "mitte"],
+    ["Wie schön sie glitzern!", "alles"],
   ] },
   Y: { bild: "gross-Y.webp", text: [   // leuchten kann: Striche 1–2, Teile: stamm, aeste
     ["Der Yeti findet einen lustigen Baum.", "alles"],
@@ -197,9 +197,9 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Plopp, plopp!", "2 3", "plopp"],
   ] },
   "Ü": { bild: "gross-UE.webp", text: [   // leuchten kann: Striche 1–3
-    ["Die kleine Fee hat einen Zauberkessel.", "1"],
+    ["Eine kleine Fee schlüpft aus einem Überraschungsei.", "1"],
     ["Unten rund, oben offen.", "1"],
-    ["Über dem Kessel leuchten zwei Zauberkugeln.", "2 3"],
+    ["Über ihr leuchten zwei Zauberkugeln.", "2 3"],
     ["Hokuspokus!", "alles"],
   ] },
 
@@ -250,8 +250,9 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Wuff!", "alles", "wuff"],
   ] },
   i: { bild: "klein-i.webp", text: [   // leuchten kann: Striche 1–2
-    ["Ein kleines Insekt balanciert auf einem kurzen Grashalm.", "1"],
-    ["Direkt über dem Halm schwebt eine kleine gelbe Kugel.", "2"],
+    ["Ein kleines Insekt balanciert einen langen Grashalm auf seiner Nase.", "1"],
+    ["Darüber schwebt eine kleine Pusteblume.", "2"],
+    ["Hui, nur nicht niesen!", "alles"],
   ] },
   j: { bild: "klein-j.webp", text: [   // leuchten kann: Striche 1–2
     ["Der Junge geht angeln.", "nichts"],
@@ -335,10 +336,10 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Piep!", "alles", "piep"],
   ] },
   x: { bild: "klein-x.webp", text: [   // leuchten kann: Striche 1–2, Teile: mitte
-    ["Der kleine Drache baut eine Windmühle.", "nichts"],
-    ["Er legt zwei Stäbe so übereinander,", "1 2"],
+    ["Die kleine Hexe baut eine Windmühle.", "nichts"],
+    ["Sie legt zwei Stäbe so übereinander,", "1 2"],
     ["dass sie sich in der Mitte kreuzen.", "mitte"],
-    ["Er pustet, und die Mühle dreht sich!", "alles"],
+    ["Sie pustet, und die Mühle dreht sich!", "alles"],
   ] },
   y: { bild: "klein-y.webp", text: [   // leuchten kann: Striche 1–2, Teile: arme, schwanz
     ["Zwei kleine Bäche fließen zusammen.", "arme"],
@@ -354,12 +355,13 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Mäh!", "alles", "maeh"],
   ] },
   "ä": { bild: "klein-ae.webp", text: [   // leuchten kann: Striche 1–4
-    ["Ein kleiner Apfel rollt einen Hügel hinunter.", "2"],
-    ["Hoppla, sein eigener Stiel bremst ihn!", "1"],
-    ["Über ihm tanzen zwei Glühwürmchen.", "3 4"],
+    ["Das Mädchen hat einen lustigen Luftballon.", "alles"],
+    ["Er hat einen runden Bauch", "2"],
+    ["und rechts einen geraden Rücken.", "1"],
+    ["Darüber schweben zwei kleine Ballons.", "3 4"],
   ] },
   "ö": { bild: "klein-oe.webp", text: [   // leuchten kann: Striche 1–3
-    ["Die kleine Eule findet einen runden Knopf.", "1"],
+    ["Der kleine König findet einen riesigen runden Knopf.", "1"],
     ["Über dem Knopf schweben zwei kleine Perlen.", "2 3"],
     ["Huch, wie geht das denn?", "alles"],
   ] },
@@ -370,7 +372,8 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Plopp, plopp!", "alles", "plopp"],
   ] },
   "ß": { bild: "klein-ss.webp", text: [   // leuchten kann: Strich 1, Teile: hals, bauch
-    ["Der kleine Künstler biegt einen langen Draht.", "alles"],
+    ["Der Strauß ist ein echter Künstler.", "nichts"],
+    ["Heute biegt er einen langen Draht.", "alles"],
     ["Oben macht er einen kleinen Bogen nach rechts,", "hals"],
     ["darunter einen großen runden Bauch.", "bauch"],
     ["Fertig ist das Kunstwerk!", "alles"],

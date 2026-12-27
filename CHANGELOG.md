@@ -6,7 +6,10 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 ## 5.4 – 27.12.2026
 
 **Verbessert**
-- Neue Bilder zu den Buchstaben-Geschichten von J, L, M, N, O, Ö, j, l, u, ü, v, w, x, y und z.
+- Neue Bilder zu den Buchstaben-Geschichten: jetzt haben alle 59 Buchstaben die neuen Bilder.
+- Geschichten an die neuen Bilder angepasst: X (Nixe mit Perlenketten), Ü (Fee im Überraschungsei),
+  i (Insekt mit Grashalm und Pusteblume), x (Hexe mit Windmühle), ß (Strauß als Künstler), ä (Mädchen mit
+  Luftballon), ö (kleiner König mit Knopf), T (Tiger stemmt das Brett).
 - Neue Geschichte zum kleinen l: Der Löwe isst Suppe mit einem langen Löffel (statt Rutsche).
 - Geschichte zum kleinen z: Die Ziege hüpft den schmalen Bergweg jetzt hinab; beim M wandern die Mäuse zu echten Bergen.
 
