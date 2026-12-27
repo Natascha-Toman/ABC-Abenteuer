@@ -88,11 +88,11 @@ const R_ICON_FINDEN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em">
     `<rect x="${x}" y="${y}" width="26" height="40" rx="6" fill="${ok ? "#d9f5df" : "#fff"}" stroke="${ok ? "#2e9e44" : "#4d96ff"}" stroke-width="3.5"/>` +
     `<text x="${x + 13}" y="${y + 29}" font-size="24" font-weight="700" text-anchor="middle" fill="#1b1b2f" font-family="Andika, sans-serif">${b}</text>`).join("") + `</svg>`;
 // Versteckte Wörter: eine große Lupe vor einer Hand und einem Schuh (Hand + Schuh = Handschuh)
-const R_ICON_KOMPO = `<svg viewBox="0 0 100 100" width="1em" height="1em">
-  <image href="emoji/270b.svg" x="13" y="23" width="36" height="36"/><image href="emoji/1f45f.svg" x="47" y="24" width="38" height="38"/>
-  <line x1="73" y1="70" x2="92" y2="93" stroke="#8d6e63" stroke-width="12" stroke-linecap="round"/>
-  <circle cx="48" cy="42" r="37" fill="#e3f2ff" fill-opacity=".22" stroke="#5c6f7e" stroke-width="6"/>
-  <path d="M22 28 Q30 15 44 13" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/></svg>`;
+const R_ICON_KOMPO = `<svg viewBox="-2 -2 104 104" width="1em" height="1em">
+  <image href="emoji/270b.svg" x="12" y="29" width="29" height="29"/><image href="emoji/1f45f.svg" x="48" y="28" width="31" height="31"/>
+  <line x1="75" y1="75" x2="95" y2="96" stroke="#8d6e63" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="45" cy="44" r="41" fill="#e3f2ff" fill-opacity=".22" stroke="#5c6f7e" stroke-width="5.5"/>
+  <path d="M17 28 Q25 13 41 10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/></svg>`;
 const R_ICON_JN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="30" y="70" font-size="58" text-anchor="middle">👍</text><text x="90" y="70" font-size="58" text-anchor="middle">👎</text></svg>`;
 
 // Spiele der Entdeckungsreise (dazu kommen in app.js „Färb es ein“, „Ballon-Jagd“ und „Meine Sticker“)
