@@ -18,12 +18,15 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Neue Aufnahmen für die Laute ei und eu/äu (aus „Ei“ und „Eule“ herausgeschnitten, gilt auch in der Buchstabensuppe).
   Merk-Geschichten sch, st, pf neu (Schaf schrubbt seine Schuhe, Sterne am Himmel, Pferd pflückt einen Apfel).
   Nicht zum Üben ausgewählte Laute sind ausgegraut wie die Buchstaben; ohne ausgewählte Laute auch die Kachel „Laute“.
-  Neue Aufnahmen für die Laute -ch, qu, eu, äu und -ng (von der Nutzerin), an Emils Lautstärke angepasst (-ch etwas leiser).
+  Neue Aufnahmen für die Laute -ch, qu, eu, äu und -ng (von der Nutzerin), an Emils Lautstärke angepasst (-ch etwas leiser, eu etwas lauter).
   „Angel“ auch im Satz „wie in Angel.“ jetzt deutsch (andere Lautschrift, mit dem Aussprache-Erkenner geprüft).
   Merk-Geschichte au: Die Maus stößt jetzt an ein Spielzeug-Auto (kein Umbruch mehr am Bindestrich).
   Neue Bilder: weißes Ei (überall, wo das Ei vorkommt), Springbrunnen mit zwei Schalen, Kind mit Springseil,
   Sprühflasche, Steckdose und Spielplatz mit Rutsche und Schaukel.
   Quietscheente (schwimmt, quietscht) und Quark (offener Becher mit Löffel) neu gezeichnet.
+- Q in Anfang und Ende und Hör genau!: Statt des Buchstabens Q kommt immer der Laut Qu (Qualle, Quark, Quadrat …),
+  auch wenn keine besonderen Laute ausgewählt sind. Qu-Wörter sind keine falschen Bilder mehr bei anderen Buchstaben.
+- Orange (Obst): Bei der Lösung (Memory, Wörter lesen) sagt Emil jetzt „Da steht die Orange.“ wie das Obst, nicht wie die Farbe.
 - Besondere Laute in den Übungen: neue Einstellung „Besondere Laute, die geübt werden“ (Standard: keine). Angekreuzte
   Laute kommen in Anfang und Ende („Welcher Laut fehlt?“, „Wo hörst du diesen Laut?“), Hör genau! und Memory vor.
 

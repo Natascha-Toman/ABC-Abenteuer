@@ -1567,6 +1567,7 @@ const ermutigHoer = () => pick(ENCOURAGE.filter(x => !/schau/i.test(x)));
 // Bild -> Anfangsbuchstabe
 function anlautPic2Letter(t, used, c) {
   const L = nextLetter(used);
+  if (L === "Q") return lautFehlt(t, used, lautObj("qu"), c);   // Qualle & Co. immer mit dem Laut Qu (Wunsch 27.12.2026)
   const w = pickFresh(anlautWords(L), used);
   const word = fw(w.w);
   const opts = safeOrder([L, ...distractLetters(L, c.n - 1, { similar: c.similar })]);
@@ -1585,8 +1586,9 @@ function anlautPic2Letter(t, used, c) {
 // Buchstabe -> passendes Bild
 function anlautLetter2Pic(t, used, c) {
   const L = nextLetter(used);
+  if (L === "Q") return laut2Pic(t, used, lautObj("qu"), c);
   const w = pickFresh(anlautWords(L), used);
-  const bad = new Set([L, ...soundAlike(L)]);
+  const bad = new Set([L, "Q", ...soundAlike(L)]);   // Qu-Wörter nicht als Ablenker (sonst „fängt mit dem Buchstaben Q an“)
   let pool = WORDS.filter(x => x.a !== false && !bad.has(first(x)) && x.e !== w.e);
   if (c.similar) {
     const sim = pool.filter(x => (SIMILAR[L] || []).includes(first(x)));
@@ -1716,6 +1718,7 @@ function taskHear(t, used) {
   const l = nextLaut(used);
   if (l) return lautHear(t, used, l, c);
   const L = nextLetter(used);
+  if (L === "Q") return lautHear(t, used, lautObj("qu"), c);
   const w = pickFresh(anlautWords(L), used);
   const opts = safeOrder([L, ...distractLetters(L, c.n - 1, { similar: c.similar })]);
   return choiceTask(t, {
@@ -1731,6 +1734,8 @@ function taskHear(t, used) {
 }
 
 // ---- Spiel: Wörter lesen ----
+// „Da steht Orange.“ gibt es schon für die Farbe – das Obst bekommt einen eigenen Satz (sonst spricht Emil die Farbe)
+const daSteht = w => w === "Orange" ? "Da steht die Orange." : `Da steht ${w}.`;
 function taskRead(t, used) {
   const c = G.cfg;
   const mode = nextMode(c.modes);
@@ -1754,8 +1759,8 @@ function taskRead(t, used) {
       bubble: "Welches Wort passt zum Bild?", letter: first(w), nosay: true,
       options: opts.map(o => ({ html: `<div>${sylHTML(o)}</div>`, cls: "word" + (o.w.length > 7 ? " long" : ""), correct: o === w, w: o })),
       speak: () => say(`Wo steht ${w.w}? Lies genau.`),
-      onWrong: (o, n) => n >= 2 ? hearSyl : `Da steht ${o.w.w}. Lies noch einmal.`,
-      onRight: () => say(`${pick(PRAISE)} Da steht ${w.w}.`),
+      onWrong: (o, n) => n >= 2 ? hearSyl : `${daSteht(o.w.w)} Lies noch einmal.`,
+      onRight: () => say(`${pick(PRAISE)} ${daSteht(w.w)}`),
     });
   }
   return choiceTask(t, {
@@ -1764,7 +1769,7 @@ function taskRead(t, used) {
     options: opts.map(o => ({ html: o.e, cls: "pic", say: art(o), correct: o === w, w: o })),
     speak: () => say("Lies das Wort. Welches Bild passt?"),
     onWrong: (o, n) => n >= 2 ? hearSyl : `Das Bild ist ${art(o.w)}. Lies noch einmal genau.`,
-    onRight: () => say(`${pick(PRAISE)} Da steht ${w.w}.`),
+    onRight: () => say(`${pick(PRAISE)} ${daSteht(w.w)}`),
   });
 }
 
@@ -2435,7 +2440,7 @@ function runMemory(t) {
         matched++;
         setProgress(matched, pairs);
         if (cd.laut) await lautLob(cd.laut, cd.w);
-        else await say(cd.L ? `${pick(PRAISE)} ${LN(cd.L)} wie ${cd.w.w}.` : `${pick(PRAISE)} Da steht ${cd.w.w}.`, "talk", 1, { noName: true });
+        else await say(cd.L ? `${pick(PRAISE)} ${LN(cd.L)} wie ${cd.w.w}.` : `${pick(PRAISE)} ${daSteht(cd.w.w)}`, "talk", 1, { noName: true });
         if (t !== G.token) return;
         if (matched === pairs) { await sleep(400); finishRound(t); return; }
       } else {

@@ -42814,5 +42814,10 @@
 "text_orig": "Bums – sie stößt an ein Spielzeug-Auto!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
+},
+"satz/6fed380e7c": {
+"text": "Da steht die <phoneme alphabet=\"ipa\" ph=\"oˈʁɑ̃ːʒə\">Orange</phoneme>.",
+"text_orig": "Da steht die Orange.",
+"modell": "eleven_v4"
 }
 }

@@ -147,7 +147,7 @@
     add(2, `Womit ${fv} ${art(w)} an?`);
     add(2, `${cap(art(w))} ${fv} mit dem Buchstaben`);
     add(2, `wie ${w.w}.`);
-    add(2, `Da steht ${w.w}.`);
+    add(2, w.w === "Orange" ? "Da steht die Orange." : `Da steht ${w.w}.`);   // wie daSteht() in app.js
     add(4, `Wo steht ${w.w}?`);
     add(4, `Wie viele Silben hat ${art(w)}?`);
     if (NUMS[n]) add(4, `${cap(art(w))} hat ${NUMS[n]}.`);
