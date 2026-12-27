@@ -356,8 +356,8 @@ const BUCHSTABEN_GESCHICHTEN = {
   ] },
   "ä": { bild: "klein-ae.webp", text: [   // leuchten kann: Striche 1–4
     ["Das Mädchen hat einen lustigen Luftballon.", "alles"],
-    ["Er hat einen runden Bauch", "2"],
-    ["und rechts einen geraden Rücken.", "1"],
+    ["Er hat einen runden Bauch", "1"],
+    ["und rechts einen geraden Rücken.", "2"],
     ["Darüber schweben zwei kleine Ballons.", "3 4"],
   ] },
   "ö": { bild: "klein-oe.webp", text: [   // leuchten kann: Striche 1–3
@@ -463,7 +463,7 @@ const BUCHSTABEN_STRICHE = {
   x: {"st": ["M26 50 L74 110", "M74 50 L26 110"], "h": {"mitte": "M42 70 L58 90 M58 70 L42 90"}},
   y: {"st": ["M24 50 L54 100", "M76 50 L34 148"], "h": {"arme": "M24 50 L54 100 M76 50 L54 100", "schwanz": "M54 100 L34 148"}},
   z: {"st": ["M26 50 L74 50 L26 110 L74 110"], "h": {"kurven": "M60 50 L74 50 L66 62 M34 98 L26 110 L40 110", "o": "M26 50 L74 50", "schraeg": "M74 50 L26 110", "u": "M26 110 L74 110"}},
-  "ä": {"st": ["M30 60 Q36 50 50 50 Q74 50 74 70 L74 110", "M74 80 L52 80 Q26 80 26 96 Q26 111 48 110 Q66 109 74 98", "M38 26 L38 26.1", "M62 26 L62 26.1"]},
+  "ä": {"st": ["M74 80 Q74 50 48 50 Q22 50 22 80 Q22 110 48 110 Q74 110 74 80", "M74 50 L74 110", "M36 26 L36 26.1", "M60 26 L60 26.1"]},
   "ö": {"st": ["M50 50 Q22 50 22 80 Q22 110 50 110 Q78 110 78 80 Q78 50 50 50", "M38 26 L38 26.1", "M62 26 L62 26.1"]},
   "ü": {"st": ["M28 50 L28 86 Q28 110 50 110 Q72 110 72 86", "M72 50 L72 110", "M38 26 L38 26.1", "M62 26 L62 26.1"], "h": {"fuss": "M72 92 L72 110"}},
   "ß": {"st": ["M28 110 L28 36 Q28 10 52 10 Q74 10 74 30 Q74 50 54 54 Q80 58 80 82 Q80 110 54 110 L46 110"], "h": {"hals": "M28 110 L28 36 Q28 10 52 10 Q74 10 74 30 Q74 50 54 54", "bauch": "M54 54 Q80 58 80 82 Q80 110 54 110 L46 110"}},
