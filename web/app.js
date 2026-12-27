@@ -1660,7 +1660,7 @@ function distractLaute(l, n, similar) {
 }
 const lautSatz = (...teile) => teile.flatMap(x => typeof x === "string" ? speechParts(x, true) : [{ pause: 150 }, ...lautParts(x.k), { pause: 150 }]);
 const sagLaut = (text, ...teile) => say(text, "talk", 1, { noName: true, parts: lautSatz(...teile) });
-const lautLob = (l, w) => { const p = pick(PRAISE); return say(`${p} ${l.k} wie ${w.w}.`, "talk", 1, { noName: true, parts: [...speechParts(p), { pause: 200 }, ...lautWieParts(l.k, w.w)] }); };
+const lautLob = (l, w) => { const p = pick(PRAISE); return say(`${p} ${l.k} ${lautWie(l, w.w)}`, "talk", 1, { noName: true, parts: [...speechParts(p), { pause: 200 }, ...lautWieParts(l.k, w.w)] }); };
 // Anfang und Ende: Bild + Wort, der Laut fehlt (wo immer er steht: ?uto, Bu?, Ri?)
 function lautFehlt(t, used, l, c) {
   const w = pickFresh(lautBsp(l), used);
@@ -1703,7 +1703,7 @@ function lautHear(t, used, l, c) {
     content: c.pic ? `<div class="bigpic">${w.e}</div>` : "",
     bubble: "Wo ist der Laut? Hör genau!", letter: l.k, nosay: true,
     options: opts.map(x => ({ html: cgHTML(lautKurz(x)), cls: "laut", correct: x === l, l: x })),
-    speak: () => c.pic ? say(`Wo ist der Laut? ${l.k} wie ${w.w}.`, "talk", 1, { noName: true, parts: [...speechParts("Wo ist der Laut?"), { pause: 200 }, ...lautWieParts(l.k, w.w)] })
+    speak: () => c.pic ? say(`Wo ist der Laut? ${l.k} ${lautWie(l, w.w)}`, "talk", 1, { noName: true, parts: [...speechParts("Wo ist der Laut?"), { pause: 200 }, ...lautWieParts(l.k, w.w)] })
                        : sagLaut(`Wo ist der Laut? ${l.k}`, "Wo ist der Laut?", l),
     onWrong: o => () => sagLaut(`Das ist der Laut ${o.l.k}. Wir suchen den Laut ${l.k}.`, "Das ist der Laut", o.l, "Wir suchen den Laut", l),
     onRight: () => { const p = pick(PRAISE); return say(`${p} Das ist der Laut ${l.k}.`, "talk", 1, { noName: true, parts: lautSatz(p, "Das ist der Laut", l) }); },
@@ -2187,16 +2187,17 @@ function taskWrite(t, used) {
 // ---- Spiel: Buchstaben entdecken ----
 const EX = { L: null, words: [], i: 0, laut: null };
 // Besondere Laute (au, sch, sp …): Schreibweise wie bei den Buchstaben („Au au“ bei Groß und klein, ng immer klein)
-const lautText = l => S.letterCase === "upper" ? l.k.toUpperCase() : S.letterCase === "lower" || l.klein ? l.k : l.k[0].toUpperCase() + l.k.slice(1) + " " + l.k;
+// ch und ng stehen (fast) nie am Wortanfang – in der Übersicht mit Strich davor: -ch, -ng (wie auf Anlauttabellen)
+const lautText = (l, strich = true) => (strich && l.mitte ? "-" : "") + (S.letterCase === "upper" ? l.k.toUpperCase() : S.letterCase === "lower" || l.klein ? l.k : l.k[0].toUpperCase() + l.k.slice(1) + " " + l.k);
 // Emil spricht den Laut (eigene Tondatei), ohne Tondatei die Windows-Stimme
 function lautParts(k) {
   const f = slugW(k);
   return [AU_SET.laut.has(f) ? { clip: lautPath(f), text: k } : { tts: k }];
 }
-const lautWieParts = (k, w) => [...lautParts(k), { pause: 250 }, ...speechParts(`wie ${w}.`, true)];
+const lautWieParts = (k, w) => [...lautParts(k), { pause: 250 }, ...speechParts(lautWie(lautObj(k), w), true)];
 const exSag = () => {
   const w = EX.words[EX.i % EX.words.length];
-  if (EX.laut) say(`${EX.laut.k} wie ${w.w}.`, "talk", 1, { noName: true, parts: lautWieParts(EX.laut.k, w.w) });
+  if (EX.laut) say(`${EX.laut.k} ${lautWie(EX.laut, w.w)}`, "talk", 1, { noName: true, parts: lautWieParts(EX.laut.k, w.w) });
   else say(`${LN(EX.L)} wie ${w.w}.`, "talk", 1, { noName: true });
 };
 // Kacheln zum Wechseln: „Laute“ (ein Kärtchen mit sch, Bogen darunter = zusammen gesprochen, Schallwellen)
@@ -2278,7 +2279,8 @@ function showExplore() {
   $("#exCount").textContent = `${EX.i % EX.words.length + 1} / ${EX.words.length}`;   // welches Bild von wie vielen
   $("#exLetter").innerHTML = EX.laut ? cgHTML(lautText(EX.laut)) : flH(EX.L);
   $("#exLetter").classList.toggle("laut", !!EX.laut);
-  const malOk = !EX.laut && !!exMalBuchstabe(); $("#exStory").style.display = $("#exPaint").style.display = malOk ? "" : "none";
+  const malOk = !EX.laut && !!exMalBuchstabe();
+  $("#exMerk").style.display = EX.laut && LAUT_GESCHICHTEN[EX.laut.k] ? "" : "none"; $("#exStory").style.display = $("#exPaint").style.display = malOk ? "" : "none";
   const pic = $("#exPic");
   pic.innerHTML = w.e;
   pic.style.animation = "none"; void pic.offsetWidth; pic.style.animation = "";
@@ -2318,6 +2320,32 @@ function exMal(nurErklaeren, k = exMalBuchstabe()) {
     onSelect(b, () => exMal(nurErklaeren, ander));
     (nurErklaeren ? $("#malBox") : $("#malBox .rmalrechts")).appendChild(b);
   }
+}
+// Merk-Geschichte zum Laut: Bild links, Text rechts (Laut orange), Emil liest Satz für Satz vor (der Satz wird hervorgehoben)
+function exMerk() {
+  const l = EX.laut, g = l && LAUT_GESCHICHTEN[l.k];
+  if (!g) return;
+  exMalZu(); stopSpeech();
+  const ctl = { stop: false }, vorher = G.repeat;
+  EX.mal = { ctl, vorher };
+  const mark = t => esc(t).replace(lautMarkRe(l), m => `<span class="lmlaut">${m}</span>`);
+  $("#malBox").innerHTML = `<div class="lmerk"><div class="lmkopf"><div class="lmzeichen">${cgHTML(lautText(l))}</div>
+      <div class="gaze saybtn lmnochmal" data-nosay="1" title="Noch einmal vorlesen"><span class="mascot">🦉</span></div></div>
+    <div class="lmrumpf"><div class="lmbild">${lautGeschBild(g)}</div>
+    <div class="lmtext">${g.text.map((t, i) => `<p data-i="${i}">${mark(t)}</p>`).join("")}</div></div></div>`;
+  $("#malView").classList.add("show");
+  const lies = () => {
+    const parts = [];
+    g.text.forEach((t, i) => {
+      parts.push({ fn: () => $("#malBox").querySelectorAll(".lmtext p").forEach(p => p.classList.toggle("jetzt", +p.dataset.i === i)) });
+      parts.push(...speechParts(t, true), { pause: 350 });
+    });
+    parts.push({ fn: () => $("#malBox").querySelectorAll(".lmtext p").forEach(p => p.classList.remove("jetzt")) });
+    return say(g.text.join(" "), "talk", 1, { noName: true, parts });
+  };
+  G.repeat = () => { if (EX.mal && EX.mal.ctl === ctl) lies(); };
+  onSelect($("#malBox .lmnochmal"), () => { stopSpeech(); G.repeat(); });
+  lies();
 }
 function exMalZu() {
   if (!EX.mal) return;
@@ -3708,6 +3736,7 @@ function init() {
   onSelect($("#rewRaetsel"), () => showLevelSelect("p_raetsel"));
   onSelect($("#rewMenu"), () => goMenu());
   onSelect($("#exAgain"), exSag);
+  onSelect($("#exMerk"), exMerk);
   onSelect($("#exNext"), () => { EX.i++; showExplore(); });
   onSelect($("#exBack"), () => { $("#explore").classList.remove("show"); stopSpeech(); });
   onSelect($("#exStory"), () => exMal(true));

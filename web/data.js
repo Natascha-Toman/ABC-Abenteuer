@@ -573,7 +573,7 @@ const LAUT_BILD = {
 const LAUTE = [
   { k: "au",  ipa: "aʊ̯", re: /au/i, w: [["Auto", "🚗"], ["Maus", "🐭"], ["Baum", "🌳"], ["Auge", "👁️"], ["Raupe", "🐛"]] },
   { k: "äu",  ipa: "ɔʏ̯", re: /äu/i, w: [["Mäuse", "🐭🐭"], ["Häuser", "🏠🏠"], ["Bäume", "🌳🌲"], ["Kräuter", "🌿"], ["Läufer", "🏃"]] },
-  { k: "ch",  ipa: "çː", re: /(?<!s)ch/i, w: [["Milch", PICS.milch], ["Licht", "💡"], ["Buch", "📖"], ["Drache", "🐉"], ["Kuchen", "🍰"], ["Dach", PICS.dach]] },
+  { k: "ch",  ipa: "çː", re: /(?<!s)ch/i, mitte: true, klein: true, w: [["Milch", PICS.milch], ["Licht", "💡"], ["Buch", "📖"], ["Drache", "🐉"], ["Kuchen", "🍰"], ["Dach", PICS.dach]] },
   { k: "ei",  ipa: "aɪ̯", re: /ei/i, w: [["Eis", "🍦"], ["Ei", "🥚"], ["Eimer", "🪣"], ["Geist", "👻"], ["Seife", "🧼"]] },
   { k: "eu",  ipa: "ɔʏ̯", re: /eu/i, w: [["Eule", "🦉"], ["Feuer", "🔥"], ["Flugzeug", "✈️"], ["Feuerwehr", "🚒"], ["Spielzeug", "🧸"]] },
   { k: "pf",  ipa: "pfə", re: /pf/i, w: [["Pferd", "🐎"], ["Pfanne", "🍳"], ["Apfel", "🍎"], ["Topf", "🍲"], ["Tropfen", "💧"], ["Pfeil", "➡️"]] },
@@ -582,8 +582,29 @@ const LAUTE = [
   { k: "sp",  ipa: "ʃpə", re: /^sp/i, w: [["Spinne", "🕷️"], ["Spiegel", "🪞"], ["Spaghetti", "🍝"], ["Spatz", "🐦"], ["Spielplatz", "🛝"], ["Spielwürfel", "🎲"]] },
   { k: "spr", ipa: "ʃpʁə", re: /^spr/i, w: [["Spritze", LAUT_SPRITZE], ["Sprechblase", "💬"], ["Springbrunnen", LAUT_BILD.brunnen], ["Springseil", LAUT_BILD.springseil], ["Sprühflasche", LAUT_BILD.spruehflasche]] },
   { k: "st",  ipa: "ʃtə", re: /^st/i, w: [["Stiefel", "👢"], ["Stern", "⭐"], ["Stuhl", "🪑"], ["Steckdose", "🔌"], ["Stift", "✏️"]] },
-  { k: "ng",  ipa: "ŋː", re: /ng/i, w: [["Ring", "💍"], ["Schlange", "🐍"], ["Engel", PICS.engel], ["Junge", PICS.junge], ["Angel", "🎣"], ["Schmetterling", "🦋"]], klein: true },
+  { k: "ng",  ipa: "ŋː", re: /ng/i, w: [["Ring", "💍"], ["Schlange", "🐍"], ["Engel", PICS.engel], ["Junge", PICS.junge], ["Angel", "🎣"], ["Schmetterling", "🦋"]], klein: true, mitte: true },
 ];
+// Steht der Laut am Wortanfang? Dann „sch wie Schaf“, sonst „ng wie in Ring“
+const lautAmAnfang = (l, w) => { const m = l.re.exec(w); return !!m && m.index === 0; };
+const lautWie = (l, w) => lautAmAnfang(l, w) ? `wie ${w}.` : `wie in ${w}.`;
+// Merk-Geschichten zum Klang (Buchstaben entdecken → Laut → 📖): Emil liest sie warm vor, der Laut ist im Text orange
+const LAUT_GESCHICHTEN = {
+  au:  { bild: "🐭", text: ["Die kleine Maus rennt durch das Haus.", "Bums – sie stößt an den Baum!", "Au, au, au, ruft sie laut."] },
+  äu:  { bild: "🐭🐭", text: ["Eine Maus, zwei Mäuse.", "Die Mäuse räumen ihre Häuser auf.", "Dabei träumen sie von Käse und Kräutern."] },
+  ch:  { bild: "🐉", text: ["Der Drache backt einen Kuchen.", "Er lacht und ruft: Hach, ist der lecker!", "Ich möchte auch ein Stück – und Milch dazu."] },
+  ei:  { bild: "🥚", text: ["Das Huhn legt ein Ei.", "Ei, ei, ei – ist das fein!", "Das Ei ist klein und weiß."] },
+  eu:  { bild: "🦉", text: ["Die Eule sitzt am Feuer.", "Heute ist sie voller Freude.", "Ihre neuen Freunde kommen auch."] },
+  pf:  { bild: "🐎", text: ["Das Pferd hat großen Durst.", "Es trinkt aus einem Topf.", "Die Tropfen hüpfen auf seinen Kopf.", "Pfui, wie nass!"] },
+  qu:  { bild: "ente", text: ["Die Quietscheente schwimmt in der Wanne.", "Drückt man sie, quietscht sie.", "Und der Frosch quakt: Quak, quak!"] },
+  sch: { bild: "🐑", text: ["Pst! Das Schaf schläft.", "Es träumt von einem Schuh voller Schokolade.", "Schön leise sein!"] },
+  sp:  { bild: "🕷️", text: ["Die Spinne spielt im Garten.", "Sie spinnt ein großes Netz.", "Spannend! Wer spaziert da hinein?"] },
+  spr: { bild: "brunnen", text: ["Der Frosch springt in den Springbrunnen.", "Es spritzt und sprudelt.", "Spritz, spratz – alle sind nass!"] },
+  st:  { bild: "👢", text: ["Paul stellt seine Stiefel an die Tür.", "Stolz steht er da.", "Dann stapft er los: stampf, stampf, stampf!"] },
+  ng:  { bild: "🔔", text: ["Die Glocke läutet: ding, dong, ding, dong!", "Der Junge singt ein langes Lied.", "Die Schlange schwingt im Takt."] },
+};
+const lautGeschBild = g => LAUT_BILD[g.bild] || g.bild;
+// zum Markieren im Text: alle Stellen des Lauts (sp, st, spr nur am Wortanfang)
+const lautMarkRe = l => new RegExp(l.re.source.replace("^", "(?<![a-zäöüß])"), "gi");
 
 // Alle Buchstaben, die im Programm geübt werden können
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");

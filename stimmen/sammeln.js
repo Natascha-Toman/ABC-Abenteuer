@@ -32,10 +32,10 @@
   Object.keys(LAUT_IPA).forEach(L => { LAUT[L] = ph(LAUT_IPA[L], L.toLowerCase()); });
 
   // Wörter, die die Stimme sonst englisch spricht (gilt auch in Sätzen)
-  const WORD_IPA = { Rose: "ˈʁoːzə" };
+  const WORD_IPA = { Rose: "ˈʁoːzə", Angel: "ˈaŋəl" };   // Angel klang englisch (27.12.2026)
   // „Orange“ als Obst (nicht die Farbe) – nur in den Sätzen zum Wort Orange
   const FRUIT_ORANGE = '<phoneme alphabet="ipa" ph="oˈʁɑ̃ːʒə">Orange</phoneme>';
-  const wordPh = t => t.replace(/\b(Rose)\b/g, w => `<phoneme alphabet="ipa" ph="${WORD_IPA[w]}">${w}</phoneme>`);
+  const wordPh = t => t.replace(new RegExp(`\\b(${Object.keys(WORD_IPA).join("|")})\\b`, "g"), w => `<phoneme alphabet="ipa" ph="${WORD_IPA[w]}">${w}</phoneme>`);
   // nur in Sätzen (Wörter und Silben haben schon ausgewählte Aufnahmen): Kamel und Roller klangen falsch (27.11.2026)
   const SATZ_IPA = { Kamel: "kaˈmeːl", Roller: "ˈʁɔlɐ", Quark: "kvaʁk", geturnt: "ɡəˈtʊʁnt" };   // geturnt klang englisch (26.12.2026)
   const satzPh = t => wordPh(t).replace(/\b(Kamel|Roller|Quark|geturnt)\b/g, w => `<phoneme alphabet="ipa" ph="${SATZ_IPA[w]}">${w}</phoneme>`)
@@ -251,8 +251,13 @@
     ["Besondere Laute", "Zu den Buchstaben", "Schau einen Laut an.", "Laute", "Buchstaben", "Welcher Laut fehlt?", "Wo hörst du diesen Laut?", "Wo ist der Laut?", "Das ist der Laut", "Wir suchen den Laut", "Hör genau:"].forEach(t => add(1, t));
     LAUTE.forEach(l => {
       if (!out.laut[slug(l.k)]) out.laut[slug(l.k)] = ph(l.ipa, l.k);
-      l.w.forEach(([w]) => { if (!out.wort[slug(w)]) out.wort[slug(w)] = w + "."; add(2, `wie ${w}.`); });
+      l.w.forEach(([w]) => { if (!out.wort[slug(w)]) out.wort[slug(w)] = WORD_IPA[w] ? `<phoneme alphabet="ipa" ph="${WORD_IPA[w]}">${w}</phoneme>.` : w + "."; add(2, lautWie(l, w)); });
     });
+    // Merk-Geschichten: warm vorgelesen wie die Buchstaben-Geschichten
+    const merk = new Set();
+    Object.values(LAUT_GESCHICHTEN).forEach(g => g.text.forEach(t => { add(2, t); (t.match(/[^.!?:]+[.!?:]*/g) || []).forEach(x => merk.add(key(x.trim()))); }));
+    out.satz.forEach(x => { if (merk.has(key(x.text))) x.lebhaft = true; });
+    add(1, "Merk-Geschichte");
   }
 
   // Buchstaben-Geschichten: Emil liest sie lebhaft vor (eigene Stimm-Einstellung in stimmen-erzeugen.py)

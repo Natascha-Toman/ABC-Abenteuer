@@ -12,6 +12,9 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Zu jedem Laut mindestens fünf Beispiele (neu gezeichnet: Quietscheente, Aquarium, Quark, Spritze, Springbrunnen,
   Springseil, Sprühflasche). Neue Aufnahmen für sp, spr, st, pf und ng sowie für die neuen Beispielwörter.
   Eigene Kacheln „Laute“ (Kärtchen mit Sch, Bogen und Schallwellen) und „Buchstaben“ (A B C).
+  -ch und -ng mit Strich (kommen nur in der Mitte oder am Ende vor); dann sagt Emil „ng wie in Ring“.
+  Merk-Geschichten zum Klang: Knopf 📖 bei jedem Laut, kurze Geschichte mit Bild, Laut orange, warm vorgelesen.
+  „wie Stift“ neu aufgenommen, „Angel“ wird nicht mehr englisch gesprochen.
 - Besondere Laute in den Übungen: neue Einstellung „Besondere Laute, die geübt werden“ (Standard: keine). Angekreuzte
   Laute kommen in Anfang und Ende („Welcher Laut fehlt?“, „Wo hörst du diesen Laut?“), Hör genau! und Memory vor.
 

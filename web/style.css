@@ -255,6 +255,17 @@ body:not(.unten) #game.miteinst .gaze.okbtn, body:not(.unten) #game.miteinst .ga
 .lautgrid .opt.laut { font-size: calc(10 * var(--u)); white-space: nowrap; }
 .lautgrid.zwei .opt.laut { font-size: calc(7.5 * var(--u)); }
 .bigletter.laut { font-size: calc(18 * var(--u)); white-space: nowrap; }
+/* Merk-Geschichte zum Laut */
+.lmerk { display: flex; flex-direction: column; gap: calc(2 * var(--u)); width: 100%; height: 100%; padding: calc(2 * var(--u)) calc(3 * var(--w)); box-sizing: border-box; }
+.lmkopf { display: flex; align-items: center; justify-content: center; gap: calc(4 * var(--w)); }
+.lmzeichen { font-size: calc(14 * var(--u)); font-weight: 700; color: var(--blue); white-space: nowrap; line-height: 1; background: #fff; border-radius: var(--radius); padding: calc(.5 * var(--u)) calc(3 * var(--w)); }
+.lmnochmal { font-size: calc(9 * var(--u)); padding: calc(1 * var(--u)) calc(2 * var(--w)); }
+.lmrumpf { flex: 1; display: flex; align-items: center; gap: calc(4 * var(--w)); min-height: 0; }
+.lmbild { font-size: calc(30 * var(--u)); line-height: 1; flex: 0 0 auto; }
+.lmtext { flex: 1; background: #fff; color: #222; border-radius: var(--radius); padding: calc(2 * var(--u)) calc(3 * var(--w)); font-size: calc(5.6 * var(--u)); font-weight: 700; line-height: 1.35; }
+.lmtext p { margin: calc(.6 * var(--u)) 0; padding: 0 calc(1 * var(--w)); border-radius: 12px; transition: background .3s; }
+.lmtext p.jetzt { background: #fff1c9; }
+.lmlaut { color: var(--orange); }
 body.dark .lettergrid .opt.lautwahl { background: #24365a; color: #cfe0ff; }
 #explore { position: absolute; inset: 0; background: rgba(253,246,227,.97); display: none; align-items: center; justify-content: center; flex-direction: column; gap: calc(3 * var(--u)); z-index: 200; }
 #explore.show { display: flex; }

@@ -28582,7 +28582,8 @@
 "satz/5dcd8180b1": {
 "text": "Das Huhn legt ein Ei.",
 "text_orig": "Das Huhn legt ein Ei.",
-"modell": "eleven_v4"
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
 },
 "satz/8f68207268": {
 "text": "Der Hase frisst eine Karotte.",
@@ -42189,36 +42190,6 @@
 "text_orig": "Schau einen Laut an.",
 "modell": "eleven_v4"
 },
-"satz/0deadc2d40": {
-"text": "wie Raupe.",
-"text_orig": "wie Raupe.",
-"modell": "eleven_v4"
-},
-"satz/445690f5da": {
-"text": "wie Mäuse.",
-"text_orig": "wie Mäuse.",
-"modell": "eleven_v4"
-},
-"satz/f15bac60f7": {
-"text": "wie Häuser.",
-"text_orig": "wie Häuser.",
-"modell": "eleven_v4"
-},
-"satz/c4c2f36c09": {
-"text": "wie Bäume.",
-"text_orig": "wie Bäume.",
-"modell": "eleven_v4"
-},
-"satz/bc0097b066": {
-"text": "wie Licht.",
-"text_orig": "wie Licht.",
-"modell": "eleven_v4"
-},
-"satz/9da09b4a7b": {
-"text": "wie Kuchen.",
-"text_orig": "wie Kuchen.",
-"modell": "eleven_v4"
-},
 "satz/738991a6b3": {
 "text": "wie Eimer.",
 "text_orig": "wie Eimer.",
@@ -42232,11 +42203,6 @@
 "satz/500c0bebaa": {
 "text": "wie Pfanne.",
 "text_orig": "wie Pfanne.",
-"modell": "eleven_v4"
-},
-"satz/fe1fe046c1": {
-"text": "wie Topf.",
-"text_orig": "wie Topf.",
 "modell": "eleven_v4"
 },
 "satz/62d269c4f8": {
@@ -42299,11 +42265,6 @@
 "text_orig": "wie Steckdose.",
 "modell": "eleven_v4"
 },
-"satz/e3c17d3114": {
-"text": "wie Schlange.",
-"text_orig": "wie Schlange.",
-"modell": "eleven_v4"
-},
 "wort/kraeuter": {
 "text": "Kräuter.",
 "text_orig": "Kräuter.",
@@ -42360,8 +42321,8 @@
 "modell": "eleven_v4"
 },
 "wort/angel": {
-"text": "Angel.",
-"text_orig": "Angel.",
+"text": "<phoneme alphabet=\"ipa\" ph=\"ˈaŋəl\">Angel</phoneme>.",
+"text_orig": "<phoneme alphabet=\"ipa\" ph=\"ˈaŋəl\">Angel</phoneme>.",
 "modell": "eleven_v4"
 },
 "satz/29d5495320": {
@@ -42399,31 +42360,6 @@
 "text_orig": "Wir suchen den Laut",
 "modell": "eleven_v4"
 },
-"satz/03364144c2": {
-"text": "wie Kräuter.",
-"text_orig": "wie Kräuter.",
-"modell": "eleven_v4"
-},
-"satz/8e57f75225": {
-"text": "wie Läufer.",
-"text_orig": "wie Läufer.",
-"modell": "eleven_v4"
-},
-"satz/e9fd91d2c7": {
-"text": "wie Feuerwehr.",
-"text_orig": "wie Feuerwehr.",
-"modell": "eleven_v4"
-},
-"satz/90155d7bd5": {
-"text": "wie Spielzeug.",
-"text_orig": "wie Spielzeug.",
-"modell": "eleven_v4"
-},
-"satz/c7f1f26160": {
-"text": "wie Tropfen.",
-"text_orig": "wie Tropfen.",
-"modell": "eleven_v4"
-},
 "satz/13c2a868e9": {
 "text": "wie Pfeil.",
 "text_orig": "wie Pfeil.",
@@ -42432,11 +42368,6 @@
 "satz/4b706e8269": {
 "text": "wie Quietscheente.",
 "text_orig": "wie Quietscheente.",
-"modell": "eleven_v4"
-},
-"satz/86d8ae8566": {
-"text": "wie Aquarium.",
-"text_orig": "wie Aquarium.",
 "modell": "eleven_v4"
 },
 "satz/9ea389292b": {
@@ -42479,9 +42410,421 @@
 "text_orig": "wie Stift.",
 "modell": "eleven_v4"
 },
-"satz/146af7eabb": {
-"text": "wie Angel.",
-"text_orig": "wie Angel.",
+"satz/e91f523cb9": {
+"text": "Merk-Geschichte",
+"text_orig": "Merk-Geschichte",
 "modell": "eleven_v4"
+},
+"satz/01b6c99239": {
+"text": "wie in Maus.",
+"text_orig": "wie in Maus.",
+"modell": "eleven_v4"
+},
+"satz/cc1f92c837": {
+"text": "wie in Baum.",
+"text_orig": "wie in Baum.",
+"modell": "eleven_v4"
+},
+"satz/dd970853e1": {
+"text": "wie in Raupe.",
+"text_orig": "wie in Raupe.",
+"modell": "eleven_v4"
+},
+"satz/999719f080": {
+"text": "wie in Mäuse.",
+"text_orig": "wie in Mäuse.",
+"modell": "eleven_v4"
+},
+"satz/015d61ce37": {
+"text": "wie in Häuser.",
+"text_orig": "wie in Häuser.",
+"modell": "eleven_v4"
+},
+"satz/95a4039d11": {
+"text": "wie in Bäume.",
+"text_orig": "wie in Bäume.",
+"modell": "eleven_v4"
+},
+"satz/24e52d9cae": {
+"text": "wie in Kräuter.",
+"text_orig": "wie in Kräuter.",
+"modell": "eleven_v4"
+},
+"satz/e22c3028c0": {
+"text": "wie in Läufer.",
+"text_orig": "wie in Läufer.",
+"modell": "eleven_v4"
+},
+"satz/76aa0f62b2": {
+"text": "wie in Milch.",
+"text_orig": "wie in Milch.",
+"modell": "eleven_v4"
+},
+"satz/c4dbfed5c4": {
+"text": "wie in Licht.",
+"text_orig": "wie in Licht.",
+"modell": "eleven_v4"
+},
+"satz/ba0b24f68c": {
+"text": "wie in Buch.",
+"text_orig": "wie in Buch.",
+"modell": "eleven_v4"
+},
+"satz/bd48824686": {
+"text": "wie in Drache.",
+"text_orig": "wie in Drache.",
+"modell": "eleven_v4"
+},
+"satz/570d28eeb7": {
+"text": "wie in Kuchen.",
+"text_orig": "wie in Kuchen.",
+"modell": "eleven_v4"
+},
+"satz/1eb14ec142": {
+"text": "wie in Dach.",
+"text_orig": "wie in Dach.",
+"modell": "eleven_v4"
+},
+"satz/16829fd59b": {
+"text": "wie in Geist.",
+"text_orig": "wie in Geist.",
+"modell": "eleven_v4"
+},
+"satz/7cbc4048d9": {
+"text": "wie in Seife.",
+"text_orig": "wie in Seife.",
+"modell": "eleven_v4"
+},
+"satz/16e20d37c9": {
+"text": "wie in Feuer.",
+"text_orig": "wie in Feuer.",
+"modell": "eleven_v4"
+},
+"satz/9cc3c3b782": {
+"text": "wie in Flugzeug.",
+"text_orig": "wie in Flugzeug.",
+"modell": "eleven_v4"
+},
+"satz/0acf93b513": {
+"text": "wie in Feuerwehr.",
+"text_orig": "wie in Feuerwehr.",
+"modell": "eleven_v4"
+},
+"satz/b9b4b68809": {
+"text": "wie in Spielzeug.",
+"text_orig": "wie in Spielzeug.",
+"modell": "eleven_v4"
+},
+"satz/6e7dae04ca": {
+"text": "wie in Apfel.",
+"text_orig": "wie in Apfel.",
+"modell": "eleven_v4"
+},
+"satz/52068e5b10": {
+"text": "wie in Topf.",
+"text_orig": "wie in Topf.",
+"modell": "eleven_v4"
+},
+"satz/d228643b49": {
+"text": "wie in Tropfen.",
+"text_orig": "wie in Tropfen.",
+"modell": "eleven_v4"
+},
+"satz/4ddb3faeff": {
+"text": "wie in Aquarium.",
+"text_orig": "wie in Aquarium.",
+"modell": "eleven_v4"
+},
+"satz/0f9c29104d": {
+"text": "wie in Fisch.",
+"text_orig": "wie in Fisch.",
+"modell": "eleven_v4"
+},
+"satz/81a68ac1c6": {
+"text": "wie in Frosch.",
+"text_orig": "wie in Frosch.",
+"modell": "eleven_v4"
+},
+"satz/95a51f41d9": {
+"text": "wie in Ring.",
+"text_orig": "wie in Ring.",
+"modell": "eleven_v4"
+},
+"satz/a2cc45ef55": {
+"text": "wie in Schlange.",
+"text_orig": "wie in Schlange.",
+"modell": "eleven_v4"
+},
+"satz/f34250e5d2": {
+"text": "wie in Engel.",
+"text_orig": "wie in Engel.",
+"modell": "eleven_v4"
+},
+"satz/c849773f9a": {
+"text": "wie in Junge.",
+"text_orig": "wie in Junge.",
+"modell": "eleven_v4"
+},
+"satz/0fe7c04b26": {
+"text": "wie in <phoneme alphabet=\"ipa\" ph=\"ˈaŋəl\">Angel</phoneme>.",
+"text_orig": "wie in Angel.",
+"modell": "eleven_v4"
+},
+"satz/ce6ab16b2f": {
+"text": "wie in Schmetterling.",
+"text_orig": "wie in Schmetterling.",
+"modell": "eleven_v4"
+},
+"satz/e6488b6438": {
+"text": "Die kleine Maus rennt durch das Haus.",
+"text_orig": "Die kleine Maus rennt durch das Haus.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/fad414669b": {
+"text": "Bums – sie stößt an den Baum!",
+"text_orig": "Bums – sie stößt an den Baum!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/34c5733c49": {
+"text": "Au, au, au, ruft sie laut.",
+"text_orig": "Au, au, au, ruft sie laut.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/891da162d0": {
+"text": "Eine Maus, zwei Mäuse.",
+"text_orig": "Eine Maus, zwei Mäuse.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/82ae0b4e59": {
+"text": "Die Mäuse räumen ihre Häuser auf.",
+"text_orig": "Die Mäuse räumen ihre Häuser auf.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/7c12ee97b5": {
+"text": "Dabei träumen sie von Käse und Kräutern.",
+"text_orig": "Dabei träumen sie von Käse und Kräutern.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/c4300b3dc7": {
+"text": "Der Drache backt einen Kuchen.",
+"text_orig": "Der Drache backt einen Kuchen.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/89cee1213f": {
+"text": "Er lacht und ruft:",
+"text_orig": "Er lacht und ruft:",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/7fdecaad1d": {
+"text": "Hach, ist der lecker!",
+"text_orig": "Hach, ist der lecker!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/2d1a9f9074": {
+"text": "Ich möchte auch ein Stück – und Milch dazu.",
+"text_orig": "Ich möchte auch ein Stück – und Milch dazu.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/a74f6643b3": {
+"text": "Ei, ei, ei – ist das fein!",
+"text_orig": "Ei, ei, ei – ist das fein!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/4d52a453a9": {
+"text": "Das Ei ist klein und weiß.",
+"text_orig": "Das Ei ist klein und weiß.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/8cf14a1074": {
+"text": "Die Eule sitzt am Feuer.",
+"text_orig": "Die Eule sitzt am Feuer.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/07f1b59022": {
+"text": "Heute ist sie voller Freude.",
+"text_orig": "Heute ist sie voller Freude.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/99950a7342": {
+"text": "Ihre neuen Freunde kommen auch.",
+"text_orig": "Ihre neuen Freunde kommen auch.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/60110575a3": {
+"text": "Das Pferd hat großen Durst.",
+"text_orig": "Das Pferd hat großen Durst.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/41c63a05a4": {
+"text": "Es trinkt aus einem Topf.",
+"text_orig": "Es trinkt aus einem Topf.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/615b230458": {
+"text": "Die Tropfen hüpfen auf seinen Kopf.",
+"text_orig": "Die Tropfen hüpfen auf seinen Kopf.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/07e6897be6": {
+"text": "Pfui, wie nass!",
+"text_orig": "Pfui, wie nass!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/5937b5af15": {
+"text": "Die Quietscheente schwimmt in der Wanne.",
+"text_orig": "Die Quietscheente schwimmt in der Wanne.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/e28af34e67": {
+"text": "Drückt man sie, quietscht sie.",
+"text_orig": "Drückt man sie, quietscht sie.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/5bf07d558b": {
+"text": "Und der Frosch quakt:",
+"text_orig": "Und der Frosch quakt:",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/9567881f3a": {
+"text": "Quak, quak!",
+"text_orig": "Quak, quak!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/34a4efdb2a": {
+"text": "Pst!",
+"text_orig": "Pst!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/289fff3dff": {
+"text": "Das Schaf schläft.",
+"text_orig": "Das Schaf schläft.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/c6fe01f1b4": {
+"text": "Es träumt von einem Schuh voller Schokolade.",
+"text_orig": "Es träumt von einem Schuh voller Schokolade.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/ec6e8a0018": {
+"text": "Schön leise sein!",
+"text_orig": "Schön leise sein!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/da9211b591": {
+"text": "Die Spinne spielt im Garten.",
+"text_orig": "Die Spinne spielt im Garten.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/e8ed5c4b0f": {
+"text": "Sie spinnt ein großes Netz.",
+"text_orig": "Sie spinnt ein großes Netz.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/f893701a2b": {
+"text": "Spannend!",
+"text_orig": "Spannend!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/2301d7801f": {
+"text": "Wer spaziert da hinein?",
+"text_orig": "Wer spaziert da hinein?",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/11b3c779b5": {
+"text": "Der Frosch springt in den Springbrunnen.",
+"text_orig": "Der Frosch springt in den Springbrunnen.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/a1c05916eb": {
+"text": "Es spritzt und sprudelt.",
+"text_orig": "Es spritzt und sprudelt.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/848a7b6564": {
+"text": "Spritz, spratz – alle sind nass!",
+"text_orig": "Spritz, spratz – alle sind nass!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/4b6ca85685": {
+"text": "Paul stellt seine Stiefel an die Tür.",
+"text_orig": "Paul stellt seine Stiefel an die Tür.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/6ac8e46cbc": {
+"text": "Stolz steht er da.",
+"text_orig": "Stolz steht er da.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/1c2926bb83": {
+"text": "Dann stapft er los:",
+"text_orig": "Dann stapft er los:",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/a4f5dc73a2": {
+"text": "stampf, stampf, stampf!",
+"text_orig": "stampf, stampf, stampf!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/d6e45db67c": {
+"text": "Die Glocke läutet:",
+"text_orig": "Die Glocke läutet:",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/57a45a70de": {
+"text": "ding, dong, ding, dong!",
+"text_orig": "ding, dong, ding, dong!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/7f555ba9c0": {
+"text": "Der Junge singt ein langes Lied.",
+"text_orig": "Der Junge singt ein langes Lied.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/85a195ca42": {
+"text": "Die Schlange schwingt im Takt.",
+"text_orig": "Die Schlange schwingt im Takt.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
 }
 }
