@@ -27,6 +27,11 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Q in Anfang und Ende und Hör genau!: Statt des Buchstabens Q kommt immer der Laut Qu (Qualle, Quark, Quadrat …),
   auch wenn keine besonderen Laute ausgewählt sind. Qu-Wörter sind keine falschen Bilder mehr bei anderen Buchstaben.
 - Orange (Obst): Bei der Lösung (Memory, Wörter lesen) sagt Emil jetzt „Da steht die Orange.“ wie das Obst, nicht wie die Farbe.
+- Entdeckungsreise: **Mein Zoo** statt Sticker-Album. Nach jeder Runde gibt es ein neues Tier (30 Tiere in 5 Gehegen:
+  Dschungel, Savanne, Wald, Wasser, Bauernhof, jedes mit eigener Landschaft). Spiel „Wo wohnt …?“: das neue Tier ins passende
+  Gehege bringen (Hilfe nach dem zweiten Fehler). Spiel „Wo ist …?“ (🔍): Emil nennt ein Tier, das Kind sucht es im Zoo.
+  Eigene Sammlung (zählt nicht beim ABC-Abenteuer), ohne Stufen und Wertung; Knopf „Zum Zoo“ bei der Belohnung;
+  „Alle Sticker löschen“ leert auch den Zoo; im Profil und in der Sicherung enthalten.
 - Besondere Laute in den Übungen: neue Einstellung „Besondere Laute, die geübt werden“ (Standard: keine). Angekreuzte
   Laute kommen in Anfang und Ende („Welcher Laut fehlt?“, „Wo hörst du diesen Laut?“), Hör genau! und Memory vor.
 

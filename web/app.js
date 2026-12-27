@@ -1247,7 +1247,7 @@ const REISE_GAMES = [
   R_SPIEL("r_angeln"),
   { id: "balloon", ico: "🎈", name: "Ballon-Jagd" },
   { id: "color",   ico: "🎨", name: "Färb es ein" },
-  { id: "album",   ico: "🏆", name: "Meine Sticker" },
+  { id: "zoo",     ico: R_ICON_ZOO, name: "Mein Zoo" },      // eigener Zoo statt Sticker-Album (zählt nicht beim ABC-Abenteuer)
 ];
 // Drei Modi: ABC-Abenteuer (GAMES), Lese-Profi (PROFI_GAMES aus profi.js), Entdeckungsreise (REISE_GAMES) – gleicher Aufbau, andere Spiele
 const MODES = { reise: "Entdeckungsreise", abc: "ABC-Abenteuer", profi: "Lese-Profi" };
@@ -1265,7 +1265,7 @@ function buildMenu() {
     d.className = "gaze tile";
     d.dataset.say = g.name;
     d.innerHTML = `<div class="ico">${g.ico}</div><div>${g.zeige || g.name}</div><div class="stars">${LV[g.id] ? stars(maxLevel(g.id)) : ""}</div>`;
-    onSelect(d, () => g.id === "album" ? openAlbum() : g.id === "puzzle" ? showPuzzleWahl() : openGame(g.id));
+    onSelect(d, () => g.id === "album" ? openAlbum() : g.id === "zoo" ? openZoo() : g.id === "puzzle" ? showPuzzleWahl() : openGame(g.id));
     grid.appendChild(d);
   });
 }
@@ -2678,19 +2678,24 @@ async function finishRound(t) {
     s = (neu.length && Math.random() < 0.7 ? pick(neu) : pick(PROFI_STICKER)).e;
     stickersProfi.push(s);
     save("stickersProfi", stickersProfi);
+  } else if (S.mode === "reise") {                       // Entdeckungsreise: ein neues Tier für „Mein Zoo“ (eigene Sammlung)
+    s = zooBelohnung() || "🏆";
   } else {
     s = pick(STICKERS);
     stickers.push(s);
     save("stickers", stickers);
   }
+  const zooNeu = S.mode === "reise" && id !== "p_raetsel" && zooStand().neu.length > 0;
   $("#rewardSticker").textContent = s;
   const rst = id === "p_raetsel" ? pRaetselStand(lvl) : null;
   $("#rewardMsg").textContent = rst ? `${rst.n} von ${rst.m} Rätseln gelöst` : unlocked
     ? `Neue Stufe freigeschaltet! ${stars(lvl + 1)}`
+    : S.mode === "reise" ? (zooNeu ? R_ZOO_MSG.belohnung : R_ZOO_MSG.alle)
     : "Super gemacht! Ein neuer Sticker für dich!";
   const canNext = LV[id] && lvl < maxLevel(id) && (!rst || rst.n >= rst.m);
   $("#rewNext").classList.toggle("show", !!canNext);
-  $("#rewRaetsel").classList.toggle("show", !!rst && !canNext);       // Sticker-Rätsel: zurück zu den Rätsel-Stufen
+  $("#rewRaetsel").classList.toggle("show", !!rst && !canNext);
+  $("#rewZoo").classList.toggle("show", zooNeu);       // Sticker-Rätsel: zurück zu den Rätsel-Stufen
   const weiter = rst && rst.n < rst.m;                    // Sticker-Rätsel: alle gelöst -> „Nochmal“ statt „Weiter“
   $("#rewAgain").innerHTML = weiter ? `<span class="ico">➡️</span>Weiter` : `<span class="ico">🔁</span>Nochmal`;
   $("#rewAgain").dataset.say = weiter ? P_MSG.rae2.weiter : "Nochmal spielen";
@@ -2702,6 +2707,7 @@ async function finishRound(t) {
   if (t !== G.token) return;
   say(rst ? (rst.n < rst.m ? P_MSG.raetsel.fertig : lvl >= 3 ? P_MSG.raetsel.alleAlle : canNext ? P_MSG.raetsel.naechste : P_MSG.raetsel.sticker) : unlocked
     ? "Wow! Du hast einen Sticker bekommen und eine neue Stufe freigeschaltet!"
+    : S.mode === "reise" ? (zooNeu ? R_ZOO_MSG.belohnungSag : R_ZOO_MSG.vollSag)
     : "Super gemacht! Du hast einen neuen Sticker bekommen! Möchtest du nochmal spielen?");
 }
 
@@ -3299,7 +3305,7 @@ function renderProfiles() {
   });
 }
 // alle gespeicherten Daten eines Profils entfernen ("default" nutzt die Speicherplätze ohne Vorsilbe)
-const PROFILE_KEYS = ["settings", "stats", "statsProfi", "stickers", "stickersProfi", "raetsel", "levels", "recent", "talklearn", "lautStand"];
+const PROFILE_KEYS = ["settings", "stats", "statsProfi", "stickers", "stickersProfi", "zoo", "raetsel", "levels", "recent", "talklearn", "lautStand"];
 function removeProfileData(id) {
   PROFILE_KEYS.forEach(k => { try { localStorage.removeItem("abc_" + (id === "default" ? k : "p_" + id + "_" + k)); } catch (e) { storageProblem(e, k); } });
 }
@@ -3425,7 +3431,7 @@ function renderStats() {
   }).join("");
   $("#stats").innerHTML = rows
     ? `<table><tr><th>Buchstabe</th><th>auf Anhieb richtig</th><th>mit Fehler</th><th>Quote</th></tr>${rows}</table>
-       <div class="note">Buchstaben mit niedriger Quote werden in den Spielen automatisch etwas häufiger geübt. Gesammelte Sticker: ${stickers.length} (ABC-Abenteuer und Entdeckungsreise), ${stickersProfi.length} (Lese-Profi)</div>`
+       <div class="note">Buchstaben mit niedriger Quote werden in den Spielen automatisch etwas häufiger geübt. Gesammelte Sticker: ${stickers.length} (ABC-Abenteuer), ${stickersProfi.length} (Lese-Profi), Tiere im Zoo: ${zooStand().tiere.length} von ${ZOO_TIERE.length} (Entdeckungsreise)</div>`
     : `<div class="note">Noch keine Daten.</div>`;
   $("#levelInfo").innerHTML = `<table><tr><th>Spiel</th><th>freigeschaltet</th></tr>` +
     GAMES.concat(EXTRA_GAMES, REISE_GAMES).filter(g => LV[g.id]).map(g => `<tr><td>${g.ico} ${g.name}</td><td>${stars(maxLevel(g.id))}</td></tr>`).join("") + `</table>`;
@@ -3574,7 +3580,7 @@ function bindSettings() {
     if (pr) { statsProfi = {}; save("statsProfi", statsProfi); raetselGeloest = {}; save("raetsel", raetselGeloest); } else { stats = {}; save("stats", stats); }
     Object.keys(levels).forEach(k => { if (k.startsWith("p_") === pr) delete levels[k]; });
     save("levels", levels); renderStats(); if (typeof buildMenu === "function") buildMenu(); };
-  $("#btnResetStickers").onclick = () => { if (confirm("Alle Sticker löschen (ABC-Abenteuer und Lese-Profi)?")) { stickers = []; stickersProfi = []; save("stickers", stickers); save("stickersProfi", stickersProfi); renderStats(); } };
+  $("#btnResetStickers").onclick = () => { if (confirm("Alle Sticker löschen (ABC-Abenteuer und Lese-Profi) und alle Tiere im Zoo der Entdeckungsreise?")) { stickers = []; stickersProfi = []; save("stickers", stickers); save("stickersProfi", stickersProfi); zooReset(); renderStats(); } };
   $("#btnSettings").onclick = () => {
     renderStats(); fillVoiceSelect();
     $("#setMuted").checked = !!S.muted; ta.value = S.talk;
@@ -3744,6 +3750,9 @@ function init() {
   onSelect($("#rewNext"), () => startGame(G.game, Math.min(3, G.level + 1)));
   onSelect($("#rewRaetsel"), () => showLevelSelect("p_raetsel"));
   onSelect($("#rewMenu"), () => goMenu());
+  onSelect($("#rewZoo"), () => { hideOverlays(); openZoo(); });
+  onSelect($("#btnZooHome"), () => goMenu());
+  onSelect($("#btnZooSay"), () => { if (G.repeat) G.repeat(); });
   onSelect($("#exAgain"), exSag);
   onSelect($("#exMerk"), exMerk);
   onSelect($("#exNext"), () => { EX.i++; showExplore(); });

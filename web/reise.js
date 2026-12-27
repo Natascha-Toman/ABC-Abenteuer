@@ -95,7 +95,7 @@ const R_ICON_KOMPO = `<svg viewBox="-2 -2 104 104" width="1em" height="1em">
   <path d="M17 28 Q25 13 41 10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/></svg>`;
 const R_ICON_JN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><text x="30" y="70" font-size="58" text-anchor="middle">👍</text><text x="90" y="70" font-size="58" text-anchor="middle">👎</text></svg>`;
 
-// Spiele der Entdeckungsreise (dazu kommen in app.js „Färb es ein“, „Ballon-Jagd“ und „Meine Sticker“)
+// Spiele der Entdeckungsreise (dazu kommen in app.js „Färb es ein“, „Ballon-Jagd“ und „Mein Zoo“ – siehe unten)
 const R_SPIELE = [
   { id: "r_farbe",  ico: R_ICON_FARBE, name: "Farben zuordnen" },
   { id: "r_form",   ico: R_ICON_FORM,  name: "Formen zuordnen" },
@@ -448,6 +448,7 @@ function reiseTexte() {
     kw.push(k.w, ...k.t.map(x => x.w), ...k.f.map(x => x.w));
   });
   s.push("Silben", "Zusammengesetzte Wörter", "Wörter-Puzzle", "Möchtest du ein Wort aus Silben legen oder aus zwei Wörtern?");
+  s.push(...zooTexte());
   return { saetze: s, woerter: [...new Set(R_LAUT.map(x => x.w).concat(kw))], laute: R_GRAPH_IPA };
 }
 
@@ -1683,3 +1684,238 @@ function taskKompo(t, used) {
 
 const R_TASKS = { r_farbe: taskRFarbe, r_form: taskRForm, r_gleich: taskRGleich, r_angeln: taskRAngeln, r_finden: taskRFinden, laut: taskLaut, jn: taskJN, r_renn: taskRRenn, kompo: taskKompo };
 const R_RUN = { r_malen: runRMalen };
+
+// =====================================================================
+//  Mein Zoo (Entdeckungsreise, seit 27.12.2026) – ersetzt dort das Sticker-Album.
+//  Eigene Sammlung (Speicher „zoo“), zählt NICHT beim ABC-Abenteuer mit; keine Stufen, Sterne oder Wertung.
+//  Nach jeder Runde gibt es ein neues Tier. Spiel 1 „Wo wohnt …?“: das Kind bringt es in das passende Gehege.
+//  Spiel 2 „Wo ist …?“ (Lupe): Emil nennt ein Tier, das Kind sucht es im eigenen Zoo.
+// =====================================================================
+const ZOO_ORTE = [
+  { k: "dschungel", n: "der Dschungel", im: "im Dschungel", wort: "Dschungel" },
+  { k: "savanne",   n: "die Savanne",   im: "in der Savanne", wort: "Savanne" },
+  { k: "wald",      n: "der Wald",      im: "im Wald", wort: "Wald" },
+  { k: "wasser",    n: "das Wasser",    im: "im Wasser", wort: "Wasser" },
+  { k: "hof",       n: "der Bauernhof", im: "auf dem Bauernhof", wort: "Bauernhof" },
+];
+const ZOO_TIERE = [
+  ["dschungel", "🐒", "der", "Affe"], ["dschungel", "🦜", "der", "Papagei"], ["dschungel", "🐅", "der", "Tiger"],
+  ["dschungel", "🐍", "die", "Schlange"], ["dschungel", "🦥", "das", "Faultier"], ["dschungel", "🦍", "der", "Gorilla"],
+  ["savanne", "🦁", "der", "Löwe"], ["savanne", "🦒", "die", "Giraffe"], ["savanne", "🦓", "das", "Zebra"],
+  ["savanne", "🐘", "der", "Elefant"], ["savanne", "🦏", "das", "Nashorn"], ["savanne", "🐆", "der", "Gepard"],
+  ["wald", "🦔", "der", "Igel"], ["wald", "🐿️", "das", "Eichhörnchen"], ["wald", "🦉", "die", "Eule"],
+  ["wald", "🦌", "der", "Hirsch"], ["wald", "🐗", "das", "Wildschwein"], ["wald", "🦡", "der", "Dachs"],
+  ["wasser", "🐟", "der", "Fisch"], ["wasser", "🐧", "der", "Pinguin"], ["wasser", "🦭", "die", "Robbe"],
+  ["wasser", "🐢", "die", "Schildkröte"], ["wasser", "🐙", "der", "Krake"], ["wasser", "🦩", "der", "Flamingo"],
+  ["hof", "🐄", "die", "Kuh"], ["hof", "🐖", "das", "Schwein"], ["hof", "🐑", "das", "Schaf"],
+  ["hof", "🐐", "die", "Ziege"], ["hof", "🐔", "das", "Huhn"], ["hof", "🐎", "das", "Pferd"],
+].map(([o, e, g, w]) => ({ o, e, g, w, a: `${g} ${w}` }));
+const zooTier = e => ZOO_TIERE.find(t => t.e === e);
+const zooOrt = k => ZOO_ORTE.find(o => o.k === k);
+const zooCap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const R_ZOO_MSG = {
+  titel: "Mein Zoo",
+  leer: "Dein Zoo ist noch leer. Spiel eine Runde, dann bekommst du dein erstes Tier!",
+  neu: "Du hast ein neues Tier!",
+  fertig: "Schau dir deinen Zoo an!",
+  suchenTipp: "Möchtest du ein Tier suchen? Schau auf die Lupe.",
+  suchen: "Tiere suchen", mehr: "Sammle erst noch mehr Tiere.",
+  alle: "Alle Tiere sind in deinem Zoo!",
+  belohnung: "Ein neues Tier für deinen Zoo!",
+  belohnungSag: "Super gemacht! Du hast ein neues Tier für deinen Zoo bekommen! Möchtest du nochmal spielen?",
+  vollSag: "Super gemacht! Alle Tiere sind schon in deinem Zoo! Möchtest du nochmal spielen?",
+  zumZoo: "Zum Zoo",
+};
+// alle Sätze des Zoos (für stimmen/sammeln.js über reiseTexte)
+function zooTexte() {
+  const s = Object.values(R_ZOO_MSG).slice();
+  ZOO_ORTE.forEach(o => s.push(zooCap(o.n), `Das ist ${o.n}.`));
+  ZOO_TIERE.forEach(t => { const o = zooOrt(t.o); s.push(`Wo wohnt ${t.a}?`, `${zooCap(t.a)} wohnt ${o.im}.`, `Wo ist ${t.a}?`, `Da ist ${t.a}!`, `Das ist ${t.a}.`, zooCap(t.a)); });
+  s.push("Du hast schon ein Tier in deinem Zoo!");
+  for (let n = 2; n <= ZOO_TIERE.length; n++) s.push(`Du hast schon ${n} Tiere in deinem Zoo!`);
+  return s;
+}
+// Speicher: tiere = schon im Gehege, neu = noch zu verteilen
+let ZOO = null;
+function zooStand() {
+  if (ZOO) return ZOO;
+  const d = load("zoo", {}) || {}, ok = a => [...new Set((Array.isArray(a) ? a : []).filter(e => zooTier(e)))];
+  ZOO = { tiere: ok(d.tiere), neu: ok(d.neu).filter(e => !ok(d.tiere).includes(e)) };
+  return ZOO;
+}
+const zooSave = () => save("zoo", zooStand());
+function zooReset() { ZOO = { tiere: [], neu: [] }; zooSave(); }
+// Belohnung nach einer Runde der Entdeckungsreise: ein Tier, das noch fehlt (null = alle schon da)
+function zooBelohnung() {
+  const z = zooStand(), fehlt = ZOO_TIERE.filter(t => !z.tiere.includes(t.e) && !z.neu.includes(t.e));
+  if (!fehlt.length) return null;
+  const t = pick(fehlt); z.neu.push(t.e); zooSave();
+  return t.e;
+}
+// Landschaften der Gehege (Noto-Stil, flach)
+const ZOO_BILD = {
+  dschungel: `<rect width="400" height="300" fill="#66BB6A"/><rect y="200" width="400" height="100" fill="#388E3C"/>
+    <path d="M0 0 H400 V40 Q340 70 300 30 Q250 80 200 30 Q150 75 110 30 Q60 80 0 40 Z" fill="#2E7D32"/>
+    <path d="M60 300 V120" stroke="#795548" stroke-width="16"/><path d="M340 300 V110" stroke="#795548" stroke-width="16"/>
+    <g fill="#43A047"><path d="M60 120 Q10 90 -10 130 Q30 110 60 120 Z M60 120 Q110 80 140 120 Q100 105 60 120 Z M60 120 Q40 70 70 50 Q60 90 60 120 Z"/>
+    <path d="M340 110 Q290 80 270 120 Q310 100 340 110 Z M340 110 Q390 70 420 110 Q380 95 340 110 Z M340 110 Q320 60 350 40 Q340 80 340 110 Z"/></g>
+    <path d="M150 0 Q160 70 140 130 M250 0 Q240 60 262 110" fill="none" stroke="#8BC34A" stroke-width="6" stroke-linecap="round"/>
+    <g fill="#EC407A"><circle cx="140" cy="130" r="9"/><circle cx="262" cy="110" r="9"/><circle cx="30" cy="260" r="8"/><circle cx="380" cy="250" r="8"/></g>
+    <g fill="#2E7D32"><path d="M0 300 Q20 230 50 300 Z M90 300 Q120 240 140 300 Z M260 300 Q290 235 310 300 Z M360 300 Q385 240 400 300 Z"/></g>`,
+  savanne: `<rect width="400" height="300" fill="#FFE0B2"/><circle cx="310" cy="50" r="28" fill="#FFB74D"/>
+    <path d="M0 150 Q100 130 200 150 T400 145 V300 H0 Z" fill="#E6C36A"/><path d="M0 220 Q120 205 240 222 T400 215 V300 H0 Z" fill="#D9B456"/>
+    <g transform="translate(40 0)"><path d="M90 160 V90 M90 105 L60 80 M90 100 L125 75" stroke="#6D4C41" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="90" cy="72" rx="62" ry="16" fill="#7CB342"/><ellipse cx="96" cy="64" rx="42" ry="11" fill="#8BC34A"/></g>
+    <g stroke="#B08A2E" stroke-width="3" stroke-linecap="round"><path d="M30 250 L26 236 M36 250 L36 234 M42 250 L46 237 M300 270 L296 256 M306 270 L306 254 M312 270 L316 257 M200 190 L197 180 M205 190 L205 178 M210 190 L213 180"/></g>`,
+  wald: `<rect width="400" height="300" fill="#C8E6C9"/><path d="M0 140 Q200 120 400 140 V300 H0 Z" fill="#9CCC65"/>
+    <g fill="#2E7D32"><path d="M40 150 L80 40 L120 150 Z"/><path d="M290 140 L335 20 L380 140 Z"/><path d="M160 120 L190 50 L220 120 Z" fill="#388E3C"/></g>
+    <g fill="#6D4C41"><rect x="74" y="150" width="12" height="25"/><rect x="329" y="140" width="12" height="25"/><rect x="185" y="120" width="10" height="16"/></g>
+    <g><path d="M240 250 Q250 232 262 250 Z" fill="#E53935"/><rect x="248" y="250" width="6" height="10" fill="#FFF8E1"/><circle cx="248" cy="244" r="2" fill="#fff"/><circle cx="256" cy="246" r="2" fill="#fff"/>
+    <path d="M30 270 Q38 256 48 270 Z" fill="#E53935"/><rect x="36" y="270" width="5" height="8" fill="#FFF8E1"/></g>
+    <g fill="#7CB342"><circle cx="140" cy="280" r="14"/><circle cx="156" cy="284" r="11"/><circle cx="370" cy="260" r="14"/></g>`,
+  wasser: `<rect width="400" height="300" fill="#B3E5FC"/><path d="M0 110 Q100 100 200 110 T400 108 V300 H0 Z" fill="#4FC3F7"/>
+    <path d="M0 190 Q100 180 200 192 T400 186 V300 H0 Z" fill="#29B6F6"/>
+    <g fill="none" stroke="#E1F5FE" stroke-width="3" stroke-linecap="round"><path d="M120 205 q8 -6 16 0 t16 0"/><path d="M270 215 q8 -6 16 0 t16 0"/></g>
+    <path d="M300 110 L320 80 L370 82 L392 110 Z" fill="#FFFFFF"/><path d="M300 110 L392 110 L380 120 L312 120 Z" fill="#E1F5FE"/>
+    <ellipse cx="60" cy="112" rx="50" ry="12" fill="#BDBDBD"/><ellipse cx="50" cy="106" rx="30" ry="9" fill="#E0E0E0"/>
+    <g fill="#26A69A"><path d="M20 300 Q14 260 26 230 Q24 265 32 300 Z M380 300 Q388 262 376 236 Q384 268 372 300 Z"/></g>`,
+  hof: `<rect width="400" height="300" fill="#B3E5FC"/><g fill="#FFFFFF"><circle cx="190" cy="80" r="14"/><circle cx="206" cy="74" r="18"/><circle cx="224" cy="82" r="12"/></g>
+    <path d="M0 130 Q200 110 400 130 V300 H0 Z" fill="#8BC34A"/>
+    <g transform="translate(-28 0)"><path d="M260 130 V70 L310 40 L360 70 V130 Z" fill="#E53935"/><path d="M252 74 L310 36 L368 74" fill="none" stroke="#B71C1C" stroke-width="8" stroke-linejoin="round"/>
+    <rect x="292" y="90" width="36" height="40" fill="#FFF3E0"/><path d="M292 90 L328 130 M328 90 L292 130" stroke="#E53935" stroke-width="4"/></g>
+    <g fill="#FFFFFF"><rect x="0" y="150" width="240" height="7"/><rect x="0" y="170" width="240" height="7"/>
+    <rect x="10" y="140" width="8" height="45"/><rect x="70" y="140" width="8" height="45"/><rect x="130" y="140" width="8" height="45"/><rect x="190" y="140" width="8" height="45"/></g>
+    <g transform="translate(-60 0)"><ellipse cx="370" cy="150" rx="22" ry="15" fill="#FBC02D"/><path d="M352 147 H388 M354 156 H386" stroke="#F9A825" stroke-width="3"/></g>`,
+};
+// feste Plätze je Gehege (Mitte in %), Platz i = i-tes Tier dieses Geheges
+const ZOO_PLATZ = [[20, 50], [48, 44], [78, 50], [30, 80], [58, 78], [84, 82]];
+const R_ICON_ZOO = `<svg viewBox="0 0 100 100" width="1em" height="1em" style="vertical-align:-0.12em">
+  <path d="M0 78 Q50 66 100 78 V100 H0 Z" fill="#8BC34A"/>
+  <rect x="8" y="30" width="12" height="62" rx="3" fill="#8D6E63"/><rect x="80" y="30" width="12" height="62" rx="3" fill="#8D6E63"/>
+  <path d="M4 34 Q50 4 96 34" fill="none" stroke="#6D4C41" stroke-width="9" stroke-linecap="round"/>
+  <rect x="30" y="12" width="40" height="18" rx="5" fill="#FFCA28"/><text x="50" y="26.5" font-size="14" font-weight="700" text-anchor="middle" fill="#6D4C41" font-family="Andika, sans-serif">ZOO</text>
+  <image href="emoji/1f992.svg" x="54" y="34" width="34" height="56"/><image href="emoji/1f981.svg" x="16" y="52" width="40" height="40"/></svg>`;
+
+// ---- Bildschirm „Mein Zoo“ ----
+const ZV = { modus: "frei", ziel: null, fehler: 0, token: 0, letztes: null };
+function zooSay(t, ...rest) { return say(t, "talk", 1, { noName: true, ...(rest[0] || {}) }); }
+function openZoo() {
+  G.token++; G.game = null; stopSpeech();
+  ZV.modus = "frei"; ZV.ziel = null; ZV.token++;
+  show("zoo");
+  zooZeichnen();
+  const z = zooStand();
+  if (z.neu.length) zooNeuesTier(); else zooBegruessen();
+}
+function zooBegruessen() {
+  const n = zooStand().tiere.length;
+  G.repeat = zooBegruessen;
+  zooSay(n === 0 ? R_ZOO_MSG.leer : n === 1 ? "Du hast schon ein Tier in deinem Zoo!" : `Du hast schon ${n} Tiere in deinem Zoo!`);
+}
+function zooZeichnen() {
+  const z = zooStand(), park = $("#zooPark");
+  park.innerHTML = ZOO_ORTE.map(o => {
+    const tiere = ZOO_TIERE.filter(t => t.o === o.k);
+    const drin = tiere.map((t, i) => z.tiere.includes(t.e)
+      ? `<div class="ztier" data-e="${t.e}" style="left:${ZOO_PLATZ[i][0]}%;top:${ZOO_PLATZ[i][1]}%">${t.e}</div>` : "").join("");
+    return `<div class="zgehege z-${o.k}" data-o="${o.k}"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">${ZOO_BILD[o.k]}</svg>
+      <div class="zschild">${esc(o.wort)}</div>${drin}</div>`;
+  }).join("");
+  zooModusSetzen();
+  zooSeite();
+}
+// je nach Spiel: Gehege oder Tiere sind anschaubar
+function zooModusSetzen() {
+  const park = $("#zooPark");
+  park.querySelectorAll(".zgehege").forEach(g => {
+    const o = zooOrt(g.dataset.o), an = ZV.modus !== "suchen";
+    g.classList.toggle("gaze", an);
+    if (an) { g.dataset.say = zooCap(o.n); onSelect(g, () => zooGehegeGewaehlt(g)); } else { delete g.dataset.say; g._onSelect = null; }
+    g.classList.remove("hint");
+  });
+  park.querySelectorAll(".ztier").forEach(d => {
+    const t = zooTier(d.dataset.e), an = ZV.modus !== "neu";
+    d.classList.toggle("gaze", an);
+    if (an) { d.dataset.say = zooCap(t.a); onSelect(d, () => zooTierGewaehlt(d)); } else { delete d.dataset.say; d._onSelect = null; }
+    d.classList.remove("hint");
+  });
+}
+// linke Spalte: neues Tier, Lupe oder Hinweis
+function zooSeite() {
+  const z = zooStand(), side = $("#zooSide");
+  const zahl = `<div class="zzahl">${z.tiere.length} / ${ZOO_TIERE.length} <span>🐾</span></div>`;
+  if (ZV.modus === "neu") {
+    side.innerHTML = `<div class="zneu"><div class="zneubild">${ZV.ziel.e}</div></div>${zahl}`;
+  } else if (ZV.modus === "suchen") {
+    side.innerHTML = `<div class="zneu zfrage"><div class="zneubild">❓</div></div>
+      <div class="gaze zknopf" id="zooFertig" data-say="Fertig"><span>✅</span>Fertig</div>${zahl}`;
+    onSelect($("#zooFertig"), () => zooSuchenEnde());
+  } else {
+    side.innerHTML = `<div class="gaze zknopf zlupe${z.tiere.length < 2 ? " zaus" : ""}" id="zooSuchen" data-say="${R_ZOO_MSG.suchen}"><span>🔍</span>${R_ZOO_MSG.suchen}</div>${zahl}`;
+    onSelect($("#zooSuchen"), () => z.tiere.length < 2 ? zooSay(R_ZOO_MSG.mehr) : zooSuchenStart());
+  }
+}
+// Spiel 1: Wo wohnt das neue Tier?
+function zooNeuesTier() {
+  const z = zooStand();
+  if (!z.neu.length) { ZV.modus = "frei"; zooZeichnen(); return; }
+  ZV.modus = "neu"; ZV.ziel = zooTier(z.neu[0]); ZV.fehler = 0;
+  zooModusSetzen(); zooSeite();
+  const frage = () => zooSay(`${R_ZOO_MSG.neu} Wo wohnt ${ZV.ziel.a}?`);
+  G.repeat = () => zooSay(`Wo wohnt ${ZV.ziel.a}?`);
+  frage();
+}
+let zooBusy = false;
+async function zooGehegeGewaehlt(g) {
+  const o = zooOrt(g.dataset.o);
+  if (ZV.modus !== "neu") { zooSay(`Das ist ${o.n}.`); return; }
+  if (zooBusy) return;
+  const t = ZV.ziel, my = ZV.token;
+  if (t.o === o.k) {
+    zooBusy = true;
+    SFX.success();
+    const z = zooStand(); z.neu = z.neu.filter(e => e !== t.e); if (!z.tiere.includes(t.e)) z.tiere.push(t.e); zooSave();
+    ZV.modus = "frei"; zooZeichnen();
+    const d = $(`#zooPark .ztier[data-e="${t.e}"]`); if (d) d.classList.add("zhopp");
+    await zooSay(`${pick(PRAISE)} ${zooCap(t.a)} wohnt ${zooOrt(t.o).im}.`);
+    zooBusy = false;
+    if (my !== ZV.token || !$("#zoo").classList.contains("active")) return;
+    if (z.neu.length) { zooNeuesTier(); return; }
+    G.repeat = zooBegruessen;
+    if (z.tiere.length === ZOO_TIERE.length) await zooSay(R_ZOO_MSG.alle);
+    else await zooSay(z.tiere.length >= 2 ? R_ZOO_MSG.suchenTipp : R_ZOO_MSG.fertig);
+  } else {
+    ZV.fehler++; SFX.wrong();
+    g.classList.add("zfalsch"); setTimeout(() => g.classList.remove("zfalsch"), 500);
+    if (ZV.fehler >= 2) { const r = $(`#zooPark .zgehege[data-o="${t.o}"]`); if (r) r.classList.add("hint"); }
+    zooSay(ZV.fehler >= 2 ? `${zooCap(t.a)} wohnt ${zooOrt(t.o).im}.` : `Das ist ${o.n}. Wo wohnt ${t.a}?`);
+  }
+}
+// Spiel 2: Wo ist …?
+function zooSuchenStart() { ZV.modus = "suchen"; zooModusSetzen(); zooSeite(); zooFrage(); }
+function zooFrage() {
+  const z = zooStand();
+  const pool = z.tiere.filter(e => e !== ZV.letztes);
+  ZV.ziel = zooTier(pick(pool.length ? pool : z.tiere)); ZV.letztes = ZV.ziel.e; ZV.fehler = 0;
+  $("#zooPark").querySelectorAll(".ztier.hint").forEach(d => d.classList.remove("hint"));
+  G.repeat = () => zooSay(`Wo ist ${ZV.ziel.a}?`);
+  zooSay(`Wo ist ${ZV.ziel.a}?`);
+}
+function zooSuchenEnde() { ZV.modus = "frei"; ZV.token++; zooModusSetzen(); zooSeite(); G.repeat = zooBegruessen; zooSay(R_ZOO_MSG.fertig); }
+async function zooTierGewaehlt(d) {
+  const t = zooTier(d.dataset.e);
+  d.classList.remove("zhopp"); void d.offsetWidth; d.classList.add("zhopp");
+  if (ZV.modus !== "suchen") { zooSay(zooCap(t.a)); return; }
+  if (zooBusy) return;
+  const my = ZV.token;
+  if (t.e === ZV.ziel.e) {
+    zooBusy = true; SFX.success();
+    await zooSay(`${pick(PRAISE)} Da ist ${t.a}!`);
+    zooBusy = false;
+    if (my === ZV.token && ZV.modus === "suchen" && $("#zoo").classList.contains("active")) zooFrage();
+  } else {
+    ZV.fehler++; SFX.wrong();
+    if (ZV.fehler >= 2) { const r = $(`#zooPark .ztier[data-e="${ZV.ziel.e}"]`); if (r) r.classList.add("hint"); }
+    zooSay(`Das ist ${t.a}. Wo ist ${ZV.ziel.a}?`);
+  }
+}
