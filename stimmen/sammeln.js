@@ -106,7 +106,7 @@
     "Nächste Stufe", "Silben", "Tastatur umschalten", "Ton", "Ton ausschalten", "Wort", "Zum Menü", "Zurück zum Menü",
     "Zurück zum Album", "nach oben", "nach unten", "Sticker",
     "Buchstaben entdecken", "Anfang und Ende", "Wörter lesen", "Sätze lesen", "Wörter schreiben", "Silben klatschen",
-    "Silben-Puzzle", "Memory", "Ballon-Jagd", "Färb es ein", "Meine Sticker",
+    "Wörter-Puzzle", "Memory", "Ballon-Jagd", "Färb es ein", "Meine Sticker",
     "Stufe 1, leicht", "Stufe 2, mittel", "Stufe 3, schwer", "Stufe 2 ist noch gesperrt", "Stufe 3 ist noch gesperrt",
   ].forEach(t => add(1, t));
   for (let n = 2; n <= 500; n++) add(1, `Du hast schon ${n} Sticker gesammelt!`);

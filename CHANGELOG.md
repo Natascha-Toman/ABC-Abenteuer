@@ -11,7 +11,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   i (Insekt mit Grashalm und Pusteblume), x (Hexe mit Windmühle), ß (Strauß als Künstler), ä (Mädchen mit
   Luftballon), ö (kleiner König mit Knopf), T (Tiger stemmt das Brett).
 - Wörter-Puzzle (zusammengesetzte Wörter): Emil spricht die Steine so, wie sie dastehen (Erd, Sonnen, Tannen) –
-  „Erd und Nuss zusammen ergibt Erdnuss.“ In Stufe 1 liegen die zwei Steine nicht mehr ständig gleich.
+  „Erd und Nuss zusammen ergibt Erdnuss.“ – danach nur noch das Lob, ohne das Wort ein drittes Mal. In Stufe 1 liegen
+  die zwei Steine nicht mehr ständig gleich. Das Spiel heißt jetzt „Wörter-Puzzle“ (Silben oder zusammengesetzte Wörter).
 - Versteckte Wörter: neues Bild im Menü (Lupe mit zweiteiligem Wort), Felder in Blau und Grün; Buchstaben, die
   dazukommen oder wegfallen, nennt Emil immer beim Namen („Dazwischen kommt noch ein Enn.“).
 - K: Das Känguru macht jetzt Morgengymnastik statt zu tanzen; s mit kurzer Nudel, v mit zwei kurzen Pommes.

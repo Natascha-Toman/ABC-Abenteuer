@@ -1231,7 +1231,7 @@ const GAMES = [
   { id: "read",    ico: "📖", name: "Wörter lesen" },
   { id: "sent",    ico: "📜", name: "Sätze lesen" },
   { id: "syll",    ico: "👏", name: "Silben klatschen" },
-  { id: "puzzle",  ico: "🧩", name: "Silben-Puzzle" },
+  { id: "puzzle",  ico: "🧩", name: "Wörter-Puzzle" },
   R_ABC_SPIELE.kompo,
   R_ABC_SPIELE.laut,
   { id: "write",   ico: "✏️", name: "Wörter schreiben" },
@@ -1309,7 +1309,7 @@ function showPuzzleWahl() {
   updateSpielEinst();
   show("game");
   updateSylHelpBtn();
-  setTitle("Silben-Puzzle");
+  setTitle("Wörter-Puzzle");
   $("#stage").innerHTML = `<div class="levels pzwahl" id="lv"></div>`;
   const stein = (txt, i) => `<span class="pzbstein" style="background:${PIECE_COLORS[i % PIECE_COLORS.length]}">${esc(txt)}</span>`;
   [["puzzle", ["To", "ma", "te"], "Silben"], ["puzzlek", ["Schnee", "mann"], "Zusammengesetzte Wörter"]].forEach(([id, teile, name]) => {
@@ -2001,7 +2001,7 @@ function taskPuzzle(t, used) {
           await sleep(300);
           if (kompo) await say(rKompoGelegt(w.k), "talk", 1, { noName: true }); else await saySyllables(w);
           if (t !== G.token) return;
-          await say(`${pick(PRAISE)} Das ist ${art(w)}!`);
+          await say(kompo ? pick(PRAISE) : `${pick(PRAISE)} Das ist ${art(w)}!`);   // zusammengesetzte Wörter: das Wort kam gerade schon
           if (t === G.token) resolve(true);
           return;
         }
