@@ -18,6 +18,7 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   „Bei Erde fällt das e am Ende weg.“ klingt jetzt flüssig (eine Aufnahme statt drei Stücke). Neues, klares Bild
   für die Nuss (Walnuss statt Kastanie).
 - Formen zuordnen: Das Menü-Bild zeigt jetzt das hungrige Monster aus dem Spiel.
+- Buchstaben finden: neues Menü-Bild – links das gesuchte A, rechts ein Feld, in dem die gefundenen A grün sind.
 - Buchstaben ausmalen: Das kleine ä ist jetzt einstöckig wie das kleine a (runder Bauch, rechts ein gerader Strich).
 - K: Das Känguru macht jetzt Morgengymnastik statt zu tanzen; s mit kurzer Nudel, v mit zwei kurzen Pommes.
 - Neue Geschichte zum kleinen l: Der Löwe isst Suppe mit einem langen Löffel (statt Rutsche).

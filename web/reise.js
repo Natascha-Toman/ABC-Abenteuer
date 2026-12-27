@@ -79,6 +79,14 @@ const R_ICON_PAARE = `<svg viewBox="0 0 120 100" width="1.2em" height="1em"><pat
   <text x="97" y="63" font-size="36" font-weight="700" text-anchor="middle" fill="#ef6f6c" font-family="Andika, sans-serif">A</text></svg>`;
 // Rennbahn: das Noto-🏎️ sitzt im Bild ganz unten – hier auf die Mitte geschoben (Inhalt reicht von y 67 bis 124)
 const R_ICON_RENN = `<svg viewBox="0 31 128 128" width="1em" height="1em"><image href="emoji/1f3ce.svg" x="0" y="0" width="128" height="128"/></svg>`;
+// Buchstaben finden: links das gesuchte A, rechts ein Feld mit Buchstaben – die gefundenen A sind grün
+const R_ICON_FINDEN = `<svg viewBox="0 0 120 100" width="1.2em" height="1em">
+  <rect x="3" y="27" width="38" height="46" rx="8" fill="#fff" stroke="#ff9f43" stroke-width="5"/>
+  <text x="22" y="62" font-size="34" font-weight="700" text-anchor="middle" fill="#1b1b2f" font-family="Andika, sans-serif">A</text>
+  <path d="M46 50 L56 50 M52 44 L58 50 L52 56" stroke="#9aa3b5" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` +
+  [["A", 62, 8, 1], ["M", 91, 8, 0], ["B", 62, 52, 0], ["A", 91, 52, 1]].map(([b, x, y, ok]) =>
+    `<rect x="${x}" y="${y}" width="26" height="40" rx="6" fill="${ok ? "#d9f5df" : "#fff"}" stroke="${ok ? "#2e9e44" : "#4d96ff"}" stroke-width="3.5"/>` +
+    `<text x="${x + 13}" y="${y + 29}" font-size="24" font-weight="700" text-anchor="middle" fill="#1b1b2f" font-family="Andika, sans-serif">${b}</text>`).join("") + `</svg>`;
 // Versteckte Wörter: eine große Lupe vor einer Hand und einem Schuh (Hand + Schuh = Handschuh)
 const R_ICON_KOMPO = `<svg viewBox="0 0 100 100" width="1em" height="1em">
   <image href="emoji/270b.svg" x="13" y="23" width="36" height="36"/><image href="emoji/1f45f.svg" x="47" y="24" width="38" height="38"/>
@@ -93,7 +101,7 @@ const R_SPIELE = [
   { id: "r_form",   ico: R_ICON_FORM,  name: "Formen zuordnen" },
   { id: "r_gleich", ico: R_ICON_PAARE, name: "Finde Paare" },
   { id: "r_angeln", ico: R_ICON_ANGEL, name: "Fische angeln" },
-  { id: "r_finden", ico: "🔤", name: "Buchstaben finden" },
+  { id: "r_finden", ico: R_ICON_FINDEN, name: "Buchstaben finden" },
   { id: "r_malen",  ico: "🖍️", name: "Buchstaben ausmalen" },
   { id: "r_renn",   ico: R_ICON_RENN, name: "Rennbahn bauen" },
 ];
