@@ -42303,5 +42303,185 @@
 "text": "wie Schlange.",
 "text_orig": "wie Schlange.",
 "modell": "eleven_v4"
+},
+"wort/kraeuter": {
+"text": "Kräuter.",
+"text_orig": "Kräuter.",
+"modell": "eleven_v4"
+},
+"wort/spielzeug": {
+"text": "Spielzeug.",
+"text_orig": "Spielzeug.",
+"modell": "eleven_v4"
+},
+"wort/tropfen": {
+"text": "Tropfen.",
+"text_orig": "Tropfen.",
+"modell": "eleven_v4"
+},
+"wort/pfeil": {
+"text": "Pfeil.",
+"text_orig": "Pfeil.",
+"modell": "eleven_v4"
+},
+"wort/quietscheente": {
+"text": "Quietscheente.",
+"text_orig": "Quietscheente.",
+"modell": "eleven_v4"
+},
+"wort/aquarium": {
+"text": "Aquarium.",
+"text_orig": "Aquarium.",
+"modell": "eleven_v4"
+},
+"wort/spatz": {
+"text": "Spatz.",
+"text_orig": "Spatz.",
+"modell": "eleven_v4"
+},
+"wort/spielwuerfel": {
+"text": "Spielwürfel.",
+"text_orig": "Spielwürfel.",
+"modell": "eleven_v4"
+},
+"wort/springbrunnen": {
+"text": "Springbrunnen.",
+"text_orig": "Springbrunnen.",
+"modell": "eleven_v4"
+},
+"wort/springseil": {
+"text": "Springseil.",
+"text_orig": "Springseil.",
+"modell": "eleven_v4"
+},
+"wort/spruehflasche": {
+"text": "Sprühflasche.",
+"text_orig": "Sprühflasche.",
+"modell": "eleven_v4"
+},
+"wort/angel": {
+"text": "Angel.",
+"text_orig": "Angel.",
+"modell": "eleven_v4"
+},
+"satz/29d5495320": {
+"text": "Laute",
+"text_orig": "Laute",
+"modell": "eleven_v4"
+},
+"satz/bc0bea44e4": {
+"text": "Buchstaben",
+"text_orig": "Buchstaben",
+"modell": "eleven_v4"
+},
+"satz/6dc6587cb1": {
+"text": "Welcher Laut fehlt?",
+"text_orig": "Welcher Laut fehlt?",
+"modell": "eleven_v4"
+},
+"satz/2141d29314": {
+"text": "Wo hörst du diesen Laut?",
+"text_orig": "Wo hörst du diesen Laut?",
+"modell": "eleven_v4"
+},
+"satz/3736fff1e0": {
+"text": "Wo ist der Laut?",
+"text_orig": "Wo ist der Laut?",
+"modell": "eleven_v4"
+},
+"satz/cafdbeb105": {
+"text": "Das ist der Laut",
+"text_orig": "Das ist der Laut",
+"modell": "eleven_v4"
+},
+"satz/c194135af0": {
+"text": "Wir suchen den Laut",
+"text_orig": "Wir suchen den Laut",
+"modell": "eleven_v4"
+},
+"satz/03364144c2": {
+"text": "wie Kräuter.",
+"text_orig": "wie Kräuter.",
+"modell": "eleven_v4"
+},
+"satz/8e57f75225": {
+"text": "wie Läufer.",
+"text_orig": "wie Läufer.",
+"modell": "eleven_v4"
+},
+"satz/e9fd91d2c7": {
+"text": "wie Feuerwehr.",
+"text_orig": "wie Feuerwehr.",
+"modell": "eleven_v4"
+},
+"satz/90155d7bd5": {
+"text": "wie Spielzeug.",
+"text_orig": "wie Spielzeug.",
+"modell": "eleven_v4"
+},
+"satz/c7f1f26160": {
+"text": "wie Tropfen.",
+"text_orig": "wie Tropfen.",
+"modell": "eleven_v4"
+},
+"satz/13c2a868e9": {
+"text": "wie Pfeil.",
+"text_orig": "wie Pfeil.",
+"modell": "eleven_v4"
+},
+"satz/4b706e8269": {
+"text": "wie Quietscheente.",
+"text_orig": "wie Quietscheente.",
+"modell": "eleven_v4"
+},
+"satz/86d8ae8566": {
+"text": "wie Aquarium.",
+"text_orig": "wie Aquarium.",
+"modell": "eleven_v4"
+},
+"satz/9ea389292b": {
+"text": "wie <phoneme alphabet=\"ipa\" ph=\"kvaʁk\">Quark</phoneme>.",
+"text_orig": "wie Quark.",
+"modell": "eleven_v4"
+},
+"satz/40af96d269": {
+"text": "wie Spatz.",
+"text_orig": "wie Spatz.",
+"modell": "eleven_v4"
+},
+"satz/e62c51fbfa": {
+"text": "wie Spielplatz.",
+"text_orig": "wie Spielplatz.",
+"modell": "eleven_v4"
+},
+"satz/5a581d33cf": {
+"text": "wie Spielwürfel.",
+"text_orig": "wie Spielwürfel.",
+"modell": "eleven_v4"
+},
+"satz/ff41f89750": {
+"text": "wie Springbrunnen.",
+"text_orig": "wie Springbrunnen.",
+"modell": "eleven_v4"
+},
+"satz/825fa931d0": {
+"text": "wie Springseil.",
+"text_orig": "wie Springseil.",
+"modell": "eleven_v4"
+},
+"satz/a80df195e5": {
+"text": "wie Sprühflasche.",
+"text_orig": "wie Sprühflasche.",
+"modell": "eleven_v4"
+},
+"satz/a44dd32b58": {
+"text": "wie Stift.",
+"text_orig": "wie Stift.",
+"modell": "eleven_v4"
+},
+"satz/146af7eabb": {
+"text": "wie Angel.",
+"text_orig": "wie Angel.",
+"modell": "eleven_v4"
 }
 }

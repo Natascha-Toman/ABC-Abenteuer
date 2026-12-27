@@ -249,10 +249,11 @@ body:not(.unten) #game.miteinst .gaze.okbtn, body:not(.unten) #game.miteinst .ga
 .lettergrid { flex: 1; display: grid; gap: calc(1.5 * var(--u)) calc(1.2 * var(--w)); width: 100%; min-height: 0; }
 .lettergrid .opt { width: 100%; height: 100%; font-size: calc(8 * var(--u)); }
 /* Besondere Laute: Kachel „Au / Sch“ auf der Buchstaben-Seite, eigene Seite mit den Lauten */
-.lettergrid .opt.lautwahl { font-size: calc(4.6 * var(--u)); line-height: 1.05; background: #e6f0ff; border-color: #4d96ff; color: #1f5fbf; }
+.lettergrid .opt.lautwahl { flex-direction: column; gap: calc(.3 * var(--u)); line-height: 1; background: #e6f0ff; border-color: #4d96ff; color: #1f5fbf; padding: calc(.6 * var(--u)); }
+.lautwahl .kkbild { width: 78%; height: auto; max-height: 68%; }
+.lautwahl .kktext { font-size: calc(3.2 * var(--u)); font-weight: 700; }
 .lautgrid .opt.laut { font-size: calc(10 * var(--u)); white-space: nowrap; }
 .lautgrid.zwei .opt.laut { font-size: calc(7.5 * var(--u)); }
-.lautgrid .opt.lautwahl { font-size: calc(7 * var(--u)); }
 .bigletter.laut { font-size: calc(18 * var(--u)); white-space: nowrap; }
 body.dark .lettergrid .opt.lautwahl { background: #24365a; color: #cfe0ff; }
 #explore { position: absolute; inset: 0; background: rgba(253,246,227,.97); display: none; align-items: center; justify-content: center; flex-direction: column; gap: calc(3 * var(--u)); z-index: 200; }

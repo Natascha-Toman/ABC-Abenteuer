@@ -9,7 +9,11 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Buchstaben entdecken: **Besondere Laute** – eine blaue Kachel am Ende der Buchstaben öffnet eine zweite Seite mit
   Au, Äu, Ch, Ei, Eu, Pf, Qu, Sch, Sp, Spr, St und ng (wie die graue Reihe der Anlauttabelle). Emil spricht den Laut
   und ein Beispielwort („au wie Auto“), der Laut ist im Wort orange markiert, wo immer er steht (Buch, Apfel, Ring).
-  Neue Aufnahmen für sp, spr, st, pf und ng sowie für die neuen Beispielwörter.
+  Zu jedem Laut mindestens fünf Beispiele (neu gezeichnet: Quietscheente, Aquarium, Quark, Spritze, Springbrunnen,
+  Springseil, Sprühflasche). Neue Aufnahmen für sp, spr, st, pf und ng sowie für die neuen Beispielwörter.
+  Eigene Kacheln „Laute“ (Kärtchen mit Sch, Bogen und Schallwellen) und „Buchstaben“ (A B C).
+- Besondere Laute in den Übungen: neue Einstellung „Besondere Laute, die geübt werden“ (Standard: keine). Angekreuzte
+  Laute kommen in Anfang und Ende („Welcher Laut fehlt?“, „Wo hörst du diesen Laut?“), Hör genau! und Memory vor.
 
 **Verbessert**
 - Neue Bilder zu den Buchstaben-Geschichten: jetzt haben alle 59 Buchstaben die neuen Bilder.

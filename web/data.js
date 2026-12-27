@@ -539,19 +539,50 @@ const LAUT_SPRITZE = svg(`<g transform="rotate(-35 50 50)"><rect x="30" y="34" w
     <rect x="32" y="37" width="26" height="16" fill="#8fd3ff"/><path d="M40 34 V42 M48 34 V42 M56 34 V42 M64 34 V42" stroke="#5c6f7e" stroke-width="2"/>
     <rect x="76" y="40" width="8" height="10" fill="#5c6f7e"/><path d="M84 45 H96" stroke="#9aa3b5" stroke-width="3" stroke-linecap="round"/>
     <path d="M30 45 H14 M14 34 V56" stroke="#5c6f7e" stroke-width="5" stroke-linecap="round"/></g>`);
+const LAUT_BILD = {
+  ente: svg(`<path d="M14 58 Q14 86 50 86 Q84 86 88 60 Q90 48 76 50 L62 54 Q64 40 56 30" fill="#ffd23f" stroke="#c99a00" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="44" cy="34" r="20" fill="#ffd23f" stroke="#c99a00" stroke-width="3"/><path d="M20 38 Q8 40 10 46 Q18 48 26 44 Z" fill="#ff8c1a" stroke="#c65f00" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="38" cy="29" r="4" fill="#1b1b2f"/><circle cx="39.4" cy="27.6" r="1.3" fill="#fff"/>
+    <path d="M40 66 Q54 76 70 64" fill="none" stroke="#e0a800" stroke-width="4" stroke-linecap="round"/>
+    <path d="M6 90 Q20 84 34 90 T62 90 T94 90" fill="none" stroke="#6fc3e8" stroke-width="4" stroke-linecap="round"/>`),
+  aquarium: svg(`<rect x="8" y="22" width="84" height="64" rx="6" fill="#bfe8ff" stroke="#5c6f7e" stroke-width="4"/>
+    <rect x="10" y="30" width="80" height="54" fill="#6fc3e8"/><rect x="10" y="76" width="80" height="8" fill="#e8c98a"/>
+    <path d="M22 76 Q16 62 24 52 Q20 64 28 76 M76 76 Q84 60 74 48 Q82 62 72 76" fill="#3bb54a"/>
+    <path d="M44 52 Q54 40 66 52 Q54 64 44 52 Z M44 52 L36 45 L36 59 Z" fill="#ff8c42"/><circle cx="60" cy="50" r="2" fill="#1b1b2f"/>
+    <circle cx="70" cy="40" r="3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="76" cy="33" r="2" fill="none" stroke="#fff" stroke-width="2"/>`),
+  quark: svg(`<path d="M18 40 L26 88 Q50 94 74 88 L82 40 Z" fill="#fff" stroke="#8a93a6" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M21 58 L79 58 L76 74 L24 74 Z" fill="#4d96ff"/>
+    <ellipse cx="50" cy="40" rx="32" ry="9" fill="#fffdf5" stroke="#8a93a6" stroke-width="3"/>
+    <path d="M30 38 Q40 30 50 36 Q60 28 70 38" fill="#fff" stroke="#e3e3e3" stroke-width="2"/>
+    <path d="M58 36 L84 8" stroke="#9aa3b5" stroke-width="5" stroke-linecap="round"/><ellipse cx="55" cy="38" rx="7" ry="4" fill="#c5ccd8" transform="rotate(-48 55 38)"/>`),
+  brunnen: svg(`<path d="M50 60 V30 M50 30 Q36 14 22 44 M50 30 Q64 14 78 44 M50 30 Q44 6 50 4 Q56 6 50 30" fill="none" stroke="#4d96ff" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="20" cy="50" r="2.5" fill="#4d96ff"/><circle cx="80" cy="50" r="2.5" fill="#4d96ff"/><circle cx="28" cy="56" r="2" fill="#4d96ff"/><circle cx="72" cy="56" r="2" fill="#4d96ff"/>
+    <rect x="42" y="56" width="16" height="14" fill="#b8bfcc" stroke="#7d8597" stroke-width="2.5"/>
+    <path d="M8 70 H92 L86 92 H14 Z" fill="#c9ced8" stroke="#7d8597" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M12 72 H88" stroke="#6fc3e8" stroke-width="5"/>`),
+  springseil: svg(`<path d="M20 40 Q14 96 50 92 Q86 96 80 40" fill="none" stroke="#ef6f6c" stroke-width="4" stroke-linecap="round"/>
+    <rect x="13" y="12" width="14" height="30" rx="7" fill="#4d96ff" stroke="#2b6cc4" stroke-width="2.5"/>
+    <rect x="73" y="12" width="14" height="30" rx="7" fill="#3bb54a" stroke="#2a8a37" stroke-width="2.5"/>`),
+  spruehflasche: svg(`<path d="M34 46 Q34 38 42 38 H58 Q66 38 66 46 V88 Q66 94 60 94 H40 Q34 94 34 88 Z" fill="#6fc3e8" stroke="#3b8fb8" stroke-width="3"/>
+    <rect x="40" y="56" width="20" height="22" rx="3" fill="#fff" opacity=".8"/>
+    <rect x="43" y="26" width="14" height="12" fill="#ef6f6c" stroke="#b84b49" stroke-width="2.5"/>
+    <path d="M42 18 H62 Q66 18 66 22 V28 H38 Q38 18 42 18 Z" fill="#ef6f6c" stroke="#b84b49" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M44 28 L36 40" stroke="#b84b49" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#6fc3e8"><circle cx="76" cy="16" r="2.5"/><circle cx="84" cy="22" r="2.5"/><circle cx="80" cy="30" r="2.5"/><circle cx="90" cy="14" r="2"/><circle cx="92" cy="28" r="2"/><circle cx="72" cy="24" r="2"/></g>`),
+};
 const LAUTE = [
   { k: "au",  ipa: "aʊ̯", re: /au/i, w: [["Auto", "🚗"], ["Maus", "🐭"], ["Baum", "🌳"], ["Auge", "👁️"], ["Raupe", "🐛"]] },
-  { k: "äu",  ipa: "ɔʏ̯", re: /äu/i, w: [["Mäuse", "🐭🐭"], ["Häuser", "🏠🏠"], ["Bäume", "🌳🌲"]] },
+  { k: "äu",  ipa: "ɔʏ̯", re: /äu/i, w: [["Mäuse", "🐭🐭"], ["Häuser", "🏠🏠"], ["Bäume", "🌳🌲"], ["Kräuter", "🌿"], ["Läufer", "🏃"]] },
   { k: "ch",  ipa: "çː", re: /(?<!s)ch/i, w: [["Milch", PICS.milch], ["Licht", "💡"], ["Buch", "📖"], ["Drache", "🐉"], ["Kuchen", "🍰"], ["Dach", PICS.dach]] },
   { k: "ei",  ipa: "aɪ̯", re: /ei/i, w: [["Eis", "🍦"], ["Ei", "🥚"], ["Eimer", "🪣"], ["Geist", "👻"], ["Seife", "🧼"]] },
-  { k: "eu",  ipa: "ɔʏ̯", re: /eu/i, w: [["Eule", "🦉"], ["Feuer", "🔥"], ["Flugzeug", "✈️"]] },
-  { k: "pf",  ipa: "pfə", re: /pf/i, w: [["Pferd", "🐎"], ["Pfanne", "🍳"], ["Apfel", "🍎"], ["Topf", "🍲"]] },
-  { k: "qu",  ipa: "kv", re: /qu/i, w: [["Qualle", PICS.qualle], ["Quadrat", PICS.quadrat]] },
+  { k: "eu",  ipa: "ɔʏ̯", re: /eu/i, w: [["Eule", "🦉"], ["Feuer", "🔥"], ["Flugzeug", "✈️"], ["Feuerwehr", "🚒"], ["Spielzeug", "🧸"]] },
+  { k: "pf",  ipa: "pfə", re: /pf/i, w: [["Pferd", "🐎"], ["Pfanne", "🍳"], ["Apfel", "🍎"], ["Topf", "🍲"], ["Tropfen", "💧"], ["Pfeil", "➡️"]] },
+  { k: "qu",  ipa: "kv", re: /qu/i, w: [["Qualle", PICS.qualle], ["Quadrat", PICS.quadrat], ["Quietscheente", LAUT_BILD.ente], ["Aquarium", LAUT_BILD.aquarium], ["Quark", LAUT_BILD.quark]] },
   { k: "sch", ipa: "ʃː", re: /sch/i, w: [["Schere", "✂️"], ["Schaf", "🐑"], ["Schuh", "👟"], ["Schaukel", PICS.schaukel], ["Fisch", "🐟"], ["Frosch", "🐸"], ["Schnecke", "🐌"]] },
-  { k: "sp",  ipa: "ʃpə", re: /^sp/i, w: [["Spinne", "🕷️"], ["Spiegel", "🪞"], ["Spaghetti", "🍝"]] },
-  { k: "spr", ipa: "ʃpʁə", re: /^spr/i, w: [["Spritze", LAUT_SPRITZE], ["Sprechblase", "💬"]] },
-  { k: "st",  ipa: "ʃtə", re: /^st/i, w: [["Stiefel", "👢"], ["Stern", "⭐"], ["Stuhl", "🪑"], ["Steckdose", "🔌"]] },
-  { k: "ng",  ipa: "ŋː", re: /ng/i, w: [["Ring", "💍"], ["Schlange", "🐍"], ["Engel", PICS.engel], ["Junge", PICS.junge]], klein: true },
+  { k: "sp",  ipa: "ʃpə", re: /^sp/i, w: [["Spinne", "🕷️"], ["Spiegel", "🪞"], ["Spaghetti", "🍝"], ["Spatz", "🐦"], ["Spielplatz", "🛝"], ["Spielwürfel", "🎲"]] },
+  { k: "spr", ipa: "ʃpʁə", re: /^spr/i, w: [["Spritze", LAUT_SPRITZE], ["Sprechblase", "💬"], ["Springbrunnen", LAUT_BILD.brunnen], ["Springseil", LAUT_BILD.springseil], ["Sprühflasche", LAUT_BILD.spruehflasche]] },
+  { k: "st",  ipa: "ʃtə", re: /^st/i, w: [["Stiefel", "👢"], ["Stern", "⭐"], ["Stuhl", "🪑"], ["Steckdose", "🔌"], ["Stift", "✏️"]] },
+  { k: "ng",  ipa: "ŋː", re: /ng/i, w: [["Ring", "💍"], ["Schlange", "🐍"], ["Engel", PICS.engel], ["Junge", PICS.junge], ["Angel", "🎣"], ["Schmetterling", "🦋"]], klein: true },
 ];
 
 // Alle Buchstaben, die im Programm geübt werden können

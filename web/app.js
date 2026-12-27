@@ -109,7 +109,7 @@ const DEFAULTS = {
   round: 5, letterCase: "mixed", sylColor: true, sylHelp: true, dark: false, lookColor: "blau", mode: "abc", diktatMax: 0, allLevels: false,
   manualNext: false, balloonSpeed: 1, balloonMove: "steigen", balloonGoal: 0, malArt: "pinsel", malFarben: true, malSeite: "links", autoFull: true, eyeClickLock: "td", speechPause: true, lens: true,
   volume: 100, unlockRounds: 3, confirm: true, lautStufe: 1, lautLaenge: "auto",
-  letters: DEFAULT_LETTERS.slice(), talk: DEFAULT_TALK, talkKb: "abc", talkKbOpen: false, kbSpeak: "both", letterVoice: "laut",
+  letters: DEFAULT_LETTERS.slice(), laute: [], talk: DEFAULT_TALK, talkKb: "abc", talkKbOpen: false, kbSpeak: "both", letterVoice: "laut",
 };
 // Gerätweite Werte (Profil-Liste, aktuelles Profil)
 // Meldung ins Fehlerprotokoll des Programms (protokoll.txt) – im Browser nur in die Konsole
@@ -245,6 +245,8 @@ function sanitizeSettings(o) {
   o.voice = typeof o.voice === "string" ? o.voice.slice(0, 200) : "";
   const L = Array.isArray(o.letters) ? [...new Set(o.letters.filter(x => typeof x === "string" && ALPHABET.includes(x)))] : [];
   o.letters = L.length >= 2 ? L : DEFAULT_LETTERS.slice();
+  // besondere Laute (au, sch, sp …), die in Anfang und Ende, Hör genau! und Memory mit vorkommen – Standard: keine
+  o.laute = Array.isArray(o.laute) ? [...new Set(o.laute.filter(k => typeof k === "string" && LAUTE.some(l => l.k === k)))] : [];
   o.talk = typeof o.talk === "string" && o.talk.length <= 5000 && o.talk.trim() ? o.talk : DEFAULT_TALK;
   return o;
 }
@@ -1509,6 +1511,7 @@ function choiceTask(t, cfg) {
       d.className = "gaze opt " + (o.cls || "");
       d.innerHTML = o.html;
       if (o.say && !cfg.nosay) d.dataset.say = o.say; else d.dataset.nosay = "1";
+      if (o.laut && !cfg.nosay) d.dataset.laut = o.laut;
       d._opt = o;
       box.appendChild(d);
       return d;
@@ -1553,6 +1556,8 @@ function choiceTask(t, cfg) {
 function taskAnlaut(t, used) {
   const c = G.cfg;
   const mode = nextMode(c.modes);
+  const l = nextLaut(used);
+  if (l) return mode === "letter2pic" ? laut2Pic(t, used, l, c) : lautFehlt(t, used, l, c);
   if (mode === "letter2pic") return anlautLetter2Pic(t, used, c);
   if (mode === "endlaut") { const r = anlautEnd(t, used, c); if (r) return r; }
   return anlautPic2Letter(t, used, c);
@@ -1623,9 +1628,93 @@ function anlautEnd(t, used, c) {
   });
 }
 
+// ---- Besondere Laute in den Übungen (Einstellung „Besondere Laute, die geübt werden“, S.laute) ----
+const lautObj = k => LAUTE.find(l => l.k === k);
+const lauteAktiv = () => (S.laute || []).map(lautObj).filter(Boolean);
+// Anteil der Laut-Aufgaben: so viele, wie es dem Verhältnis Laute : Buchstaben entspricht, aber mind. 1/4 und höchstens die Hälfte
+function lautAnteil() {
+  const n = lauteAktiv().length;
+  return n ? Math.min(0.5, Math.max(0.25, n / (n + lettersWithWords().length))) : 0;
+}
+function nextLaut(used) {
+  const ls = lauteAktiv();
+  if (!ls.length || Math.random() >= lautAnteil()) return null;
+  let pool = ls.filter(l => !used.has("LL:" + l.k) && l.k !== G.lastLaut);
+  if (!pool.length) pool = ls.filter(l => l.k !== G.lastLaut);
+  if (!pool.length) pool = ls;
+  const l = pick(pool);
+  used.add("LL:" + l.k); G.lastLaut = l.k;
+  return l;
+}
+const lautBsp = l => l.w.map(([w, e]) => ({ w, e }));
+// Schreibweise auf Kärtchen: bei „Groß und klein“ am Wortanfang groß (Au), sonst klein (au); ng immer klein
+const lautKurz = (l, start = true) => S.letterCase === "upper" ? l.k.toUpperCase() : S.letterCase === "lower" || l.klein || !start ? l.k : l.k[0].toUpperCase() + l.k.slice(1);
+// Ablenker: Stufe 3 ähnliche Laute, sonst gut unterscheidbare. eu/äu klingen gleich, sp/spr stecken ineinander – nie zusammen
+const LAUT_GRUPPEN = [["au", "äu", "eu", "ei"], ["sch", "ch", "sp", "st", "spr"], ["pf", "qu", "ng"]];
+const LAUT_NIE = [["eu", "äu"], ["sp", "spr"]];
+function distractLaute(l, n, similar) {
+  const gr = LAUT_GRUPPEN.find(g => g.includes(l.k)) || [];
+  const ok = x => x !== l && !LAUT_NIE.some(p => p.includes(x.k) && p.includes(l.k));
+  const sim = shuffle(LAUTE.filter(x => ok(x) && gr.includes(x.k))), rest = shuffle(LAUTE.filter(x => ok(x) && !gr.includes(x.k)));
+  return (similar ? sim.concat(rest) : rest.concat(sim)).slice(0, n);
+}
+const lautSatz = (...teile) => teile.flatMap(x => typeof x === "string" ? speechParts(x, true) : [{ pause: 150 }, ...lautParts(x.k), { pause: 150 }]);
+const sagLaut = (text, ...teile) => say(text, "talk", 1, { noName: true, parts: lautSatz(...teile) });
+const lautLob = (l, w) => { const p = pick(PRAISE); return say(`${p} ${l.k} wie ${w.w}.`, "talk", 1, { noName: true, parts: [...speechParts(p), { pause: 200 }, ...lautWieParts(l.k, w.w)] }); };
+// Anfang und Ende: Bild + Wort, der Laut fehlt (wo immer er steht: ?uto, Bu?, Ri?)
+function lautFehlt(t, used, l, c) {
+  const w = pickFresh(lautBsp(l), used);
+  const m = l.re.exec(w.w), a = m ? m.index : 0, n = m ? m[0].length : l.k.length;
+  const word = fw(w.w);
+  const opts = shuffle([l, ...distractLaute(l, c.n - 1, c.similar)]);
+  return choiceTask(t, {
+    content: `<div style="display:flex;flex-direction:column;align-items:center;gap:${u(1)}">
+        <div class="bigpic">${w.e}</div>
+        <div class="bigword" style="font-size:${u(9)}">${esc(word.slice(0, a))}<span id="aq" style="color:var(--orange)">?</span>${esc(word.slice(a + n))}</div></div>`,
+    bubble: "Welcher Laut fehlt?", letter: l.k,
+    options: opts.map(x => ({ html: cgHTML(lautKurz(x, a === 0)), cls: "laut", say: x.k, laut: x.k, correct: x === l })),
+    speak: () => say(`Welcher Laut fehlt? Hör genau: ${w.w}.`),
+    onWrong: () => `${ermutigHoer()} Hör genau: ${w.w}.`,
+    onRight: async () => { $("#aq").textContent = word.slice(a, a + n); await lautLob(l, w); },
+  });
+}
+// Anfang und Ende: Laut -> Bild, in dem man ihn hört
+function laut2Pic(t, used, l, c) {
+  const w = pickFresh(lautBsp(l), used);
+  const nah = LAUT_NIE.find(p => p.includes(l.k)) || [l.k];
+  const passt = x => !nah.some(k => x.w.toLowerCase().includes(k)) && !x.w.toLowerCase().includes(l.k);
+  const others = [];
+  for (const x of shuffle(WORDS.filter(x => passt(x) && x.e !== w.e))) { if (others.length >= c.n - 1) break; if (!others.some(o => o.e === x.e)) others.push(x); }
+  const opts = shuffle([w, ...others]);
+  return choiceTask(t, {
+    content: `<div class="bigletter laut">${cgHTML(lautKurz(l))}</div>`,
+    bubble: "Wo hörst du diesen Laut?", letter: l.k,
+    options: opts.map(o => ({ html: o.e, cls: "pic", say: o.g ? art(o) : o.w, correct: o === w, w: o })),
+    speak: () => sagLaut(`Wo hörst du diesen Laut? ${l.k}`, "Wo hörst du diesen Laut?", l),
+    onWrong: () => () => sagLaut(`Hör genau: ${l.k}`, "Hör genau:", l),
+    onRight: () => lautLob(l, w),
+  });
+}
+// Hör genau!: Emil sagt den Laut, das Kind findet ihn
+function lautHear(t, used, l, c) {
+  const w = pickFresh(lautBsp(l), used);
+  const opts = shuffle([l, ...distractLaute(l, c.n - 1, c.similar)]);
+  return choiceTask(t, {
+    content: c.pic ? `<div class="bigpic">${w.e}</div>` : "",
+    bubble: "Wo ist der Laut? Hör genau!", letter: l.k, nosay: true,
+    options: opts.map(x => ({ html: cgHTML(lautKurz(x)), cls: "laut", correct: x === l, l: x })),
+    speak: () => c.pic ? say(`Wo ist der Laut? ${l.k} wie ${w.w}.`, "talk", 1, { noName: true, parts: [...speechParts("Wo ist der Laut?"), { pause: 200 }, ...lautWieParts(l.k, w.w)] })
+                       : sagLaut(`Wo ist der Laut? ${l.k}`, "Wo ist der Laut?", l),
+    onWrong: o => () => sagLaut(`Das ist der Laut ${o.l.k}. Wir suchen den Laut ${l.k}.`, "Das ist der Laut", o.l, "Wir suchen den Laut", l),
+    onRight: () => { const p = pick(PRAISE); return say(`${p} Das ist der Laut ${l.k}.`, "talk", 1, { noName: true, parts: lautSatz(p, "Das ist der Laut", l) }); },
+  });
+}
+
 // ---- Spiel: Hör genau! ----
 function taskHear(t, used) {
   const c = G.cfg;
+  const l = nextLaut(used);
+  if (l) return lautHear(t, used, l, c);
   const L = nextLetter(used);
   const w = pickFresh(anlautWords(L), used);
   const opts = safeOrder([L, ...distractLetters(L, c.n - 1, { similar: c.similar })]);
@@ -2110,6 +2199,23 @@ const exSag = () => {
   if (EX.laut) say(`${EX.laut.k} wie ${w.w}.`, "talk", 1, { noName: true, parts: lautWieParts(EX.laut.k, w.w) });
   else say(`${LN(EX.L)} wie ${w.w}.`, "talk", 1, { noName: true });
 };
+// Kacheln zum Wechseln: „Laute“ (ein Kärtchen mit sch, Bogen darunter = zusammen gesprochen, Schallwellen)
+// und „Buchstaben“ (drei einzelne Kärtchen A B C)
+const lautKachel = () => {
+  const t = fw("Sch");
+  return `<svg viewBox="0 0 120 74" class="kkbild"><rect x="8" y="6" width="84" height="50" rx="10" fill="#fff" stroke="#4d96ff" stroke-width="4"/>
+    <text x="50" y="44" font-size="34" font-weight="700" text-anchor="middle" fill="#ff8c42" font-family="Andika, sans-serif">${esc(t)}</text>
+    <path d="M24 62 Q50 76 76 62" fill="none" stroke="#3bb54a" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M100 22 Q106 31 100 40 M108 15 Q118 31 108 47" fill="none" stroke="#4d96ff" stroke-width="4" stroke-linecap="round"/></svg>
+    <div class="kktext">Laute</div>`;
+};
+const abcKachel = () => {
+  const farbe = ["#ef6f6c", "#4d96ff", "#3bb54a"];
+  return `<svg viewBox="0 0 120 74" class="kkbild">` + [...fw("ABC")].map((b, i) =>
+    `<rect x="${6 + i * 38}" y="${12 + (i % 2) * 6}" width="32" height="44" rx="7" fill="#fff" stroke="${farbe[i]}" stroke-width="4"/>
+     <text x="${22 + i * 38}" y="${46 + (i % 2) * 6}" font-size="28" font-weight="700" text-anchor="middle" fill="${farbe[i]}" font-family="Andika, sans-serif">${esc(b)}</text>`).join("") +
+    `</svg><div class="kktext">Buchstaben</div>`;
+};
 function runExplore(t) {
   setTitle("Buchstaben entdecken");
   const list = ALPHABET.filter(L => anlautWords(L).length);
@@ -2130,7 +2236,7 @@ function runExplore(t) {
   const b = document.createElement("div");
   b.className = "gaze opt lautwahl";
   b.dataset.say = "Besondere Laute";
-  b.innerHTML = `<span>${esc(lautText(LAUTE[0]))}<br>${esc(lautText(LAUTE[7]))}</span>`;
+  b.innerHTML = lautKachel();
   onSelect(b, () => runExploreLaute(t));
   $("#lg").appendChild(b);
   G.repeat = () => say("Schau einen Buchstaben an. Ich zeige dir ein Bild dazu.");
@@ -2151,7 +2257,7 @@ function runExploreLaute(t) {
   const b = document.createElement("div");
   b.className = "gaze opt lautwahl";
   b.dataset.say = "Zu den Buchstaben";
-  b.innerHTML = `<span>${esc(fw("A B C"))}</span>`;
+  b.innerHTML = abcKachel();
   onSelect(b, () => { stopSpeech(); runExplore(t); });
   $("#lg").appendChild(b);
   G.repeat = () => say("Schau einen Laut an. Ich zeige dir ein Bild dazu.");
@@ -2242,6 +2348,17 @@ function runMemory(t) {
       cards.push({ key: L, L, w, html: flStart(L), say: LN(L) });
       cards.push({ key: L, L, w, html: w.e, say: art(w) });
     });
+    // besondere Laute: einige Paare sind Laut + Bild (au – Auto)
+    const ls = shuffle(lauteAktiv());
+    let nLaut = 0;
+    for (let i = 0; i < pairs && nLaut < ls.length; i++) if (Math.random() < lautAnteil()) nLaut++;
+    for (let i = 0; i < nLaut; i++) {
+      const l = ls[i], w = pick(lautBsp(l));
+      const alt = cards.findIndex(cd => cd.L);                 // ein Buchstaben-Paar dafür herausnehmen
+      if (alt >= 0) { const k = cards[alt].key; for (let j = cards.length - 1; j >= 0; j--) if (cards[j].key === k) cards.splice(j, 1); }
+      cards.push({ key: "LL:" + l.k, laut: l, w, html: cgHTML(lautKurz(l)), say: l.k, parts: lautParts(l.k) });
+      cards.push({ key: "LL:" + l.k, laut: l, w, html: w.e, say: w.w });
+    }
   }
   // Reihenfolge prüfen: Buchstaben-/Wortkarten nebeneinander dürfen nichts Unpassendes ergeben
   const deck = safeOrder(cards, cd => cd.L ? cd.L : (cd.cls ? cd.w.w : " "));
@@ -2273,10 +2390,11 @@ function runMemory(t) {
       d.innerHTML = cd.html;
       SFX.flip();
       open.push(d);
-      if (open.length < 2) { say(cd.say); return; }
+      const sagKarte = () => say(cd.say, "talk", 1, cd.parts ? { parts: cd.parts } : {});
+      if (open.length < 2) { sagKarte(); return; }
       lock = true;
       const [a, b] = open;
-      await say(cd.say);
+      await sagKarte();
       if (t !== G.token) return;
       if (a._c.key === b._c.key) {
         a.classList.add("matched"); b.classList.add("matched");
@@ -2284,7 +2402,8 @@ function runMemory(t) {
         if (cd.L) stat(cd.L, true);
         matched++;
         setProgress(matched, pairs);
-        await say(cd.L ? `${pick(PRAISE)} ${LN(cd.L)} wie ${cd.w.w}.` : `${pick(PRAISE)} Da steht ${cd.w.w}.`, "talk", 1, { noName: true });
+        if (cd.laut) await lautLob(cd.laut, cd.w);
+        else await say(cd.L ? `${pick(PRAISE)} ${LN(cd.L)} wie ${cd.w.w}.` : `${pick(PRAISE)} Da steht ${cd.w.w}.`, "talk", 1, { noName: true });
         if (t !== G.token) return;
         if (matched === pairs) { await sleep(400); finishRound(t); return; }
       } else {
@@ -3368,6 +3487,24 @@ function bindSettings() {
     };
   });
   applyLetters();
+  // besondere Laute zum Üben (zusätzlich zu den Buchstaben)
+  const lautBox = $("#setLaute");
+  if (lautBox) {
+    const lautNote = $("#lauteNote");
+    const zeigeLaute = () => { lautNote.textContent = S.laute.length ? `${S.laute.length} Laute kommen in Anfang und Ende, Hör genau! und Memory mit vor: ${S.laute.join(" ")}` : "Keine Laute ausgewählt – geübt werden nur Buchstaben."; };
+    lautBox.innerHTML = "";
+    LAUTE.forEach(l => {
+      const lab = document.createElement("label");
+      const cb = document.createElement("input");
+      cb.type = "checkbox"; cb.value = l.k; cb.checked = S.laute.includes(l.k);
+      cb.onchange = () => { const s = new Set(S.laute); if (cb.checked) s.add(l.k); else s.delete(l.k); S.laute = LAUTE.map(x => x.k).filter(k => s.has(k)); saveS(); zeigeLaute(); };
+      lab.appendChild(cb); lab.appendChild(document.createTextNode(" " + l.k));
+      lautBox.appendChild(lab);
+    });
+    $("#btnLauteAlle").onclick = () => { S.laute = LAUTE.map(l => l.k); saveS(); lautBox.querySelectorAll("input").forEach(cb => { cb.checked = true; }); zeigeLaute(); };
+    $("#btnLauteKeine").onclick = () => { S.laute = []; saveS(); lautBox.querySelectorAll("input").forEach(cb => { cb.checked = false; }); zeigeLaute(); };
+    zeigeLaute();
+  }
 
   const ta = $("#setTalk");
   ta.value = S.talk;

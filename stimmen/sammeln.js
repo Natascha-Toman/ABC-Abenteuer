@@ -248,7 +248,7 @@
 
   // ---- Besondere Laute (Buchstaben entdecken, zweite Seite; LAUTE in data.js) ----
   if (typeof LAUTE !== "undefined") {
-    ["Besondere Laute", "Zu den Buchstaben", "Schau einen Laut an."].forEach(t => add(1, t));
+    ["Besondere Laute", "Zu den Buchstaben", "Schau einen Laut an.", "Laute", "Buchstaben", "Welcher Laut fehlt?", "Wo hörst du diesen Laut?", "Wo ist der Laut?", "Das ist der Laut", "Wir suchen den Laut", "Hör genau:"].forEach(t => add(1, t));
     LAUTE.forEach(l => {
       if (!out.laut[slug(l.k)]) out.laut[slug(l.k)] = ph(l.ipa, l.k);
       l.w.forEach(([w]) => { if (!out.wort[slug(w)]) out.wort[slug(w)] = w + "."; add(2, `wie ${w}.`); });
