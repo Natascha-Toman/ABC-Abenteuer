@@ -32,6 +32,9 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   Gehege bringen (Hilfe nach dem zweiten Fehler). Spiel „Wo ist …?“ (🔍): Emil nennt ein Tier, das Kind sucht es im Zoo.
   Eigene Sammlung (zählt nicht beim ABC-Abenteuer), ohne Stufen und Wertung; Knopf „Zum Zoo“ bei der Belohnung;
   „Alle Sticker löschen“ leert auch den Zoo; im Profil und in der Sicherung enthalten.
+  Im Wasser jetzt Delfin und Hai statt Schildkröte und Flamingo (leben nicht nur im Wasser). Wartende Tiere stehen
+  klein unter dem neuen Tier; eine rote Zahl auf der Kachel „Mein Zoo“ zeigt, wie viele noch ihren Platz suchen.
+- Buchstaben finden, Stufe 3: „Mm“ (großer und kleiner Buchstabe) passt jetzt in die Karte.
 - Besondere Laute in den Übungen: neue Einstellung „Besondere Laute, die geübt werden“ (Standard: keine). Angekreuzte
   Laute kommen in Anfang und Ende („Welcher Laut fehlt?“, „Wo hörst du diesen Laut?“), Hör genau! und Memory vor.
 

@@ -43450,26 +43450,6 @@
 "text_orig": "Die Robbe",
 "modell": "eleven_v4"
 },
-"satz/e7f0a05903": {
-"text": "Wo wohnt die Schildkröte?",
-"text_orig": "Wo wohnt die Schildkröte?",
-"modell": "eleven_v4"
-},
-"satz/7ed2b5f03e": {
-"text": "Die Schildkröte wohnt im Wasser.",
-"text_orig": "Die Schildkröte wohnt im Wasser.",
-"modell": "eleven_v4"
-},
-"satz/d4f37a9303": {
-"text": "Wo ist die Schildkröte?",
-"text_orig": "Wo ist die Schildkröte?",
-"modell": "eleven_v4"
-},
-"satz/f283107290": {
-"text": "Da ist die Schildkröte!",
-"text_orig": "Da ist die Schildkröte!",
-"modell": "eleven_v4"
-},
 "satz/f91a0fc564": {
 "text": "Wo wohnt der Krake?",
 "text_orig": "Wo wohnt der Krake?",
@@ -43498,36 +43478,6 @@
 "satz/6b7f2a9a8d": {
 "text": "Der Krake",
 "text_orig": "Der Krake",
-"modell": "eleven_v4"
-},
-"satz/1937fcd6ce": {
-"text": "Wo wohnt der Flamingo?",
-"text_orig": "Wo wohnt der Flamingo?",
-"modell": "eleven_v4"
-},
-"satz/08d8d51b58": {
-"text": "Der Flamingo wohnt im Wasser.",
-"text_orig": "Der Flamingo wohnt im Wasser.",
-"modell": "eleven_v4"
-},
-"satz/9735df6e12": {
-"text": "Wo ist der Flamingo?",
-"text_orig": "Wo ist der Flamingo?",
-"modell": "eleven_v4"
-},
-"satz/1486f6e1fb": {
-"text": "Da ist der Flamingo!",
-"text_orig": "Da ist der Flamingo!",
-"modell": "eleven_v4"
-},
-"satz/6e6f8bda93": {
-"text": "Das ist der Flamingo.",
-"text_orig": "Das ist der Flamingo.",
-"modell": "eleven_v4"
-},
-"satz/8535024641": {
-"text": "Der Flamingo",
-"text_orig": "Der Flamingo",
 "modell": "eleven_v4"
 },
 "satz/69bbb81358": {
@@ -43828,6 +43778,46 @@
 "satz/c69da77523": {
 "text": "Du hast schon 30 Tiere in deinem Zoo!",
 "text_orig": "Du hast schon 30 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/f2e91cb33d": {
+"text": "Wo wohnt der Delfin?",
+"text_orig": "Wo wohnt der Delfin?",
+"modell": "eleven_v4"
+},
+"satz/2dd0e3a625": {
+"text": "Der Delfin wohnt im Wasser.",
+"text_orig": "Der Delfin wohnt im Wasser.",
+"modell": "eleven_v4"
+},
+"satz/411edaef4c": {
+"text": "Wo ist der Delfin?",
+"text_orig": "Wo ist der Delfin?",
+"modell": "eleven_v4"
+},
+"satz/d3f6a865df": {
+"text": "Da ist der Delfin!",
+"text_orig": "Da ist der Delfin!",
+"modell": "eleven_v4"
+},
+"satz/ed2072282f": {
+"text": "Wo wohnt der Hai?",
+"text_orig": "Wo wohnt der Hai?",
+"modell": "eleven_v4"
+},
+"satz/fcedd87a5c": {
+"text": "Der Hai wohnt im Wasser.",
+"text_orig": "Der Hai wohnt im Wasser.",
+"modell": "eleven_v4"
+},
+"satz/5748ac4297": {
+"text": "Wo ist der Hai?",
+"text_orig": "Wo ist der Hai?",
+"modell": "eleven_v4"
+},
+"satz/647399bd35": {
+"text": "Da ist der Hai!",
+"text_orig": "Da ist der Hai!",
 "modell": "eleven_v4"
 }
 }

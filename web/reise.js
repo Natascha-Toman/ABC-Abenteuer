@@ -1706,7 +1706,7 @@ const ZOO_TIERE = [
   ["wald", "🦔", "der", "Igel"], ["wald", "🐿️", "das", "Eichhörnchen"], ["wald", "🦉", "die", "Eule"],
   ["wald", "🦌", "der", "Hirsch"], ["wald", "🐗", "das", "Wildschwein"], ["wald", "🦡", "der", "Dachs"],
   ["wasser", "🐟", "der", "Fisch"], ["wasser", "🐧", "der", "Pinguin"], ["wasser", "🦭", "die", "Robbe"],
-  ["wasser", "🐢", "die", "Schildkröte"], ["wasser", "🐙", "der", "Krake"], ["wasser", "🦩", "der", "Flamingo"],
+  ["wasser", "🐬", "der", "Delfin"], ["wasser", "🐙", "der", "Krake"], ["wasser", "🦈", "der", "Hai"],
   ["hof", "🐄", "die", "Kuh"], ["hof", "🐖", "das", "Schwein"], ["hof", "🐑", "das", "Schaf"],
   ["hof", "🐐", "die", "Ziege"], ["hof", "🐔", "das", "Huhn"], ["hof", "🐎", "das", "Pferd"],
 ].map(([o, e, g, w]) => ({ o, e, g, w, a: `${g} ${w}` }));
@@ -1845,7 +1845,10 @@ function zooSeite() {
   const z = zooStand(), side = $("#zooSide");
   const zahl = `<div class="zzahl">${z.tiere.length} / ${ZOO_TIERE.length} <span>🐾</span></div>`;
   if (ZV.modus === "neu") {
-    side.innerHTML = `<div class="zneu"><div class="zneubild">${ZV.ziel.e}</div></div>${zahl}`;
+    // die anderen Tiere, die noch ihren Platz suchen (klein darunter)
+    const warten = z.neu.slice(1), zeig = warten.slice(0, 5).join("") + (warten.length > 5 ? `<b>+${warten.length - 5}</b>` : "");
+    side.innerHTML = `<div class="zneu"><div class="zneubild">${ZV.ziel.e}</div></div>
+      ${warten.length ? `<div class="zwarten"><div class="zwtext">warten noch:</div><div class="zwtiere">${zeig}</div></div>` : ""}${zahl}`;
   } else if (ZV.modus === "suchen") {
     side.innerHTML = `<div class="zneu zfrage"><div class="zneubild">❓</div></div>
       <div class="gaze zknopf" id="zooFertig" data-say="Fertig"><span>✅</span>Fertig</div>${zahl}`;

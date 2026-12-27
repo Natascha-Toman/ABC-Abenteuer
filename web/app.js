@@ -1265,6 +1265,7 @@ function buildMenu() {
     d.className = "gaze tile";
     d.dataset.say = g.name;
     d.innerHTML = `<div class="ico">${g.ico}</div><div>${g.zeige || g.name}</div><div class="stars">${LV[g.id] ? stars(maxLevel(g.id)) : ""}</div>`;
+    if (g.id === "zoo") { const n = zooStand().neu.length; if (n) d.insertAdjacentHTML("beforeend", `<div class="zoobadge" title="Tiere, die noch ihren Platz suchen">${n}</div>`); }
     onSelect(d, () => g.id === "album" ? openAlbum() : g.id === "zoo" ? openZoo() : g.id === "puzzle" ? showPuzzleWahl() : openGame(g.id));
     grid.appendChild(d);
   });

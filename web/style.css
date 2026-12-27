@@ -980,6 +980,7 @@ body.modus-reise #settings .nurabc, body.modus-profi #settings .nurabc, body:not
 .rkarte.done.correct { opacity: 1; }
 .prompt > .rkarte.rbuch { width: calc(18 * var(--u)); height: calc(18 * var(--u)); font-size: calc(13 * var(--u)); opacity: 1; }
 .rlinks .rkarte.zwei { width: calc(34 * var(--u)); font-size: calc(15 * var(--u)); }
+.rlinks:has(.rkarte:only-child) .rkarte.zwei { width: calc(40 * var(--u)); font-size: calc(16 * var(--u)); }   /* „Mm“ passt in die Karte (Buchstaben finden, Stufe 3) */
 .rfeld { display: grid; gap: calc(2 * var(--u)) calc(2.5 * var(--w)); align-content: center; }
 .rfeld .rkarte { width: calc(17 * var(--u)); height: calc(15 * var(--u)); font-size: calc(10 * var(--u)); }
 .rfeld .rkarte.done { opacity: 1; }
@@ -1267,3 +1268,11 @@ body.dark .rkplus { color: #ffb15c; }
 #zoo .zfrage .zneubild { font-size: calc(14 * var(--u)); }
 #zoo .zknopf.gaze { background: #fff; }
 #zoo .zfrage + .zknopf span { font-size: calc(10 * var(--u)); }
+#zoo .zwarten { background: rgba(255, 255, 255, .7); border-radius: calc(2 * var(--u)); padding: calc(1.2 * var(--u)) calc(.8 * var(--w)); text-align: center; }
+#zoo .zwtext { font-size: calc(3.4 * var(--u)); font-weight: 700; color: #5d4037; }
+#zoo .zwtiere { font-size: calc(6.5 * var(--u)); line-height: 1.1; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: calc(.4 * var(--w)); }
+#zoo .zwtiere .emo { width: 1em; height: 1em; }
+#zoo .zwtiere b { font-size: .6em; color: #5d4037; }
+.tile .zoobadge { position: absolute; top: calc(1.5 * var(--u)); right: calc(1.5 * var(--u)); min-width: calc(7 * var(--u)); height: calc(7 * var(--u)); padding: 0 calc(1 * var(--u));
+  border-radius: calc(3.5 * var(--u)); background: #e53935; color: #fff; font-size: calc(4.5 * var(--u)); font-weight: 700; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 0 0 calc(.5 * var(--u)) #fff; }
