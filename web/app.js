@@ -2238,6 +2238,7 @@ function runExplore(t) {
   b.className = "gaze opt lautwahl";
   b.dataset.say = "Besondere Laute";
   b.innerHTML = lautKachel();
+  if (!(S.laute || []).length) b.classList.add("faded");     // keine Laute zum Üben ausgewählt: ausgegraut wie die Buchstaben
   onSelect(b, () => runExploreLaute(t));
   $("#lg").appendChild(b);
   G.repeat = () => say("Schau einen Buchstaben an. Ich zeige dir ein Bild dazu.");
@@ -2252,6 +2253,8 @@ function runExploreLaute(t) {
     d.className = "gaze opt laut";
     d.innerHTML = esc(lautText(l));
     d.dataset.say = l.k; d.dataset.laut = l.k;
+    // wie bei den Buchstaben: zum Üben ausgewählte Laute gelb, die anderen blasser
+    if ((S.laute || []).includes(l.k)) d.classList.add("known"); else d.classList.add("faded");
     onSelect(d, () => openExplore(null, l));
     $("#lg").appendChild(d);
   });

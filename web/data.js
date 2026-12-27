@@ -594,12 +594,12 @@ const LAUT_GESCHICHTEN = {
   ch:  { bild: "🐉", text: ["Der Drache backt einen Kuchen.", "Er lacht und ruft: Hach, ist der lecker!", "Ich möchte auch ein Stück – und Milch dazu."] },
   ei:  { bild: "🥚", text: ["Das Huhn legt ein Ei.", "Ei, ei, ei – ist das fein!", "Das Ei ist klein und weiß."] },
   eu:  { bild: "🦉", text: ["Die Eule sitzt am Feuer.", "Heute ist sie voller Freude.", "Ihre neuen Freunde kommen auch."] },
-  pf:  { bild: "🐎", text: ["Das Pferd hat großen Durst.", "Es trinkt aus einem Topf.", "Die Tropfen hüpfen auf seinen Kopf.", "Pfui, wie nass!"] },
+  pf:  { bild: "🐎", text: ["Das Pferd hat Hunger.", "Am Baum hängt ein dicker Apfel.", "Das Pferd pflückt ihn mit dem Maul.", "Mampf – lecker!"] },
   qu:  { bild: "ente", text: ["Die Quietscheente schwimmt in der Wanne.", "Drückt man sie, quietscht sie.", "Und der Frosch quakt: Quak, quak!"] },
-  sch: { bild: "🐑", text: ["Pst! Das Schaf schläft.", "Es träumt von einem Schuh voller Schokolade.", "Schön leise sein!"] },
+  sch: { bild: "🐑", text: ["Das Schaf hat schmutzige Schuhe.", "Es schrubbt sie mit Schaum.", "Jetzt sind sie wieder schön sauber!"] },
   sp:  { bild: "🕷️", text: ["Die Spinne spielt im Garten.", "Sie spinnt ein großes Netz.", "Spannend! Wer spaziert da hinein?"] },
   spr: { bild: "brunnen", text: ["Der Frosch springt in den Springbrunnen.", "Es spritzt und sprudelt.", "Spritz, spratz – alle sind nass!"] },
-  st:  { bild: "👢", text: ["Paul stellt seine Stiefel an die Tür.", "Stolz steht er da.", "Dann stapft er los: stampf, stampf, stampf!"] },
+  st:  { bild: "⭐", text: ["Am Abend stehen viele Sterne am Himmel.", "Ein Stern ist besonders hell.", "Stella staunt und strahlt."] },
   ng:  { bild: "🔔", text: ["Die Glocke läutet: ding, dong, ding, dong!", "Der Junge singt ein langes Lied.", "Die Schlange schwingt im Takt."] },
 };
 const lautGeschBild = g => LAUT_BILD[g.bild] || g.bild;

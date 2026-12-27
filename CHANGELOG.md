@@ -15,6 +15,9 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
   -ch und -ng mit Strich (kommen nur in der Mitte oder am Ende vor); dann sagt Emil „ng wie in Ring“.
   Merk-Geschichten zum Klang: Knopf 📖 bei jedem Laut, kurze Geschichte mit Bild, Laut orange, warm vorgelesen.
   „wie Stift“ neu aufgenommen, „Angel“ wird nicht mehr englisch gesprochen.
+  Neue Aufnahmen für die Laute ei und eu/äu (aus „Ei“ und „Eule“ herausgeschnitten, gilt auch in der Buchstabensuppe).
+  Merk-Geschichten sch, st, pf neu (Schaf schrubbt seine Schuhe, Sterne am Himmel, Pferd pflückt einen Apfel).
+  Nicht zum Üben ausgewählte Laute sind ausgegraut wie die Buchstaben; ohne ausgewählte Laute auch die Kachel „Laute“.
 - Besondere Laute in den Übungen: neue Einstellung „Besondere Laute, die geübt werden“ (Standard: keine). Angekreuzte
   Laute kommen in Anfang und Ende („Welcher Laut fehlt?“, „Wo hörst du diesen Laut?“), Hör genau! und Memory vor.
 

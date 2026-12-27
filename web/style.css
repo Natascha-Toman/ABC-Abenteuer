@@ -267,6 +267,9 @@ body:not(.unten) #game.miteinst .gaze.okbtn, body:not(.unten) #game.miteinst .ga
 .lmtext p.jetzt { background: #fff1c9; }
 .lmlaut { color: var(--orange); }
 body.dark .lettergrid .opt.lautwahl { background: #24365a; color: #cfe0ff; }
+.lettergrid .opt.lautwahl.faded { background: rgba(255,255,255,.55); border-color: rgba(0,0,0,.06); color: #aeb2c4; box-shadow: none; }
+.lettergrid .opt.lautwahl.faded .kkbild { filter: grayscale(1); opacity: .5; }
+body.dark .lettergrid .opt.lautwahl.faded { background: rgba(255,255,255,.16); color: #9aa4c4; }
 #explore { position: absolute; inset: 0; background: rgba(253,246,227,.97); display: none; align-items: center; justify-content: center; flex-direction: column; gap: calc(3 * var(--u)); z-index: 200; }
 #explore.show { display: flex; }
 /* dezent: Bild 2 von 5 */

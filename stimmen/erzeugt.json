@@ -42665,30 +42665,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/60110575a3": {
-"text": "Das Pferd hat großen Durst.",
-"text_orig": "Das Pferd hat großen Durst.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/41c63a05a4": {
-"text": "Es trinkt aus einem Topf.",
-"text_orig": "Es trinkt aus einem Topf.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/615b230458": {
-"text": "Die Tropfen hüpfen auf seinen Kopf.",
-"text_orig": "Die Tropfen hüpfen auf seinen Kopf.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/07e6897be6": {
-"text": "Pfui, wie nass!",
-"text_orig": "Pfui, wie nass!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/5937b5af15": {
 "text": "Die Quietscheente schwimmt in der Wanne.",
 "text_orig": "Die Quietscheente schwimmt in der Wanne.",
@@ -42710,30 +42686,6 @@
 "satz/9567881f3a": {
 "text": "Quak, quak!",
 "text_orig": "Quak, quak!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/34a4efdb2a": {
-"text": "Pst!",
-"text_orig": "Pst!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/289fff3dff": {
-"text": "Das Schaf schläft.",
-"text_orig": "Das Schaf schläft.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/c6fe01f1b4": {
-"text": "Es träumt von einem Schuh voller Schokolade.",
-"text_orig": "Es träumt von einem Schuh voller Schokolade.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/ec6e8a0018": {
-"text": "Schön leise sein!",
-"text_orig": "Schön leise sein!",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
@@ -42779,30 +42731,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/4b6ca85685": {
-"text": "Paul stellt seine Stiefel an die Tür.",
-"text_orig": "Paul stellt seine Stiefel an die Tür.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/6ac8e46cbc": {
-"text": "Stolz steht er da.",
-"text_orig": "Stolz steht er da.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/1c2926bb83": {
-"text": "Dann stapft er los:",
-"text_orig": "Dann stapft er los:",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
-"satz/a4f5dc73a2": {
-"text": "stampf, stampf, stampf!",
-"text_orig": "stampf, stampf, stampf!",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/d6e45db67c": {
 "text": "Die Glocke läutet:",
 "text_orig": "Die Glocke läutet:",
@@ -42824,6 +42752,66 @@
 "satz/85a195ca42": {
 "text": "Die Schlange schwingt im Takt.",
 "text_orig": "Die Schlange schwingt im Takt.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/ab69405911": {
+"text": "Das Pferd hat Hunger.",
+"text_orig": "Das Pferd hat Hunger.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/e4c6d7d5bc": {
+"text": "Am Baum hängt ein dicker Apfel.",
+"text_orig": "Am Baum hängt ein dicker Apfel.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/6266f75ad4": {
+"text": "Das Pferd pflückt ihn mit dem Maul.",
+"text_orig": "Das Pferd pflückt ihn mit dem Maul.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/cbfaa326b4": {
+"text": "Mampf – lecker!",
+"text_orig": "Mampf – lecker!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/f5fb83752e": {
+"text": "Das Schaf hat schmutzige Schuhe.",
+"text_orig": "Das Schaf hat schmutzige Schuhe.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/8dfce1aa7f": {
+"text": "Es schrubbt sie mit Schaum.",
+"text_orig": "Es schrubbt sie mit Schaum.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/1bbbac1832": {
+"text": "Jetzt sind sie wieder schön sauber!",
+"text_orig": "Jetzt sind sie wieder schön sauber!",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/b70f844f06": {
+"text": "Am Abend stehen viele Sterne am Himmel.",
+"text_orig": "Am Abend stehen viele Sterne am Himmel.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/4f4095704d": {
+"text": "Ein Stern ist besonders hell.",
+"text_orig": "Ein Stern ist besonders hell.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
+},
+"satz/7d2d92ecfc": {
+"text": "Stella staunt und strahlt.",
+"text_orig": "Stella staunt und strahlt.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 }
