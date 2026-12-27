@@ -43415,11 +43415,6 @@
 "text_orig": "Da ist der Hai!",
 "modell": "eleven_v4"
 },
-"satz/0f63827069": {
-"text": "Wo lebt dieses Tier?",
-"text_orig": "Wo lebt dieses Tier?",
-"modell": "eleven_v4"
-},
 "satz/7abf57b561": {
 "text": "Das Meer",
 "text_orig": "Das Meer",
@@ -44063,6 +44058,256 @@
 "satz/b5f70b9e57": {
 "text": "Du hast schon 50 Tiere in deinem Zoo!",
 "text_orig": "Du hast schon 50 Tiere in deinem Zoo!",
+"modell": "eleven_v4"
+},
+"satz/5ab21a3bba": {
+"text": "Wo lebt der Affe?",
+"text_orig": "Wo lebt der Affe?",
+"modell": "eleven_v4"
+},
+"satz/c8747b88dc": {
+"text": "Wo lebt der Papagei?",
+"text_orig": "Wo lebt der Papagei?",
+"modell": "eleven_v4"
+},
+"satz/6677083886": {
+"text": "Wo lebt der Tiger?",
+"text_orig": "Wo lebt der Tiger?",
+"modell": "eleven_v4"
+},
+"satz/66c24190ab": {
+"text": "Wo lebt die Schlange?",
+"text_orig": "Wo lebt die Schlange?",
+"modell": "eleven_v4"
+},
+"satz/eb4a127760": {
+"text": "Wo lebt das Faultier?",
+"text_orig": "Wo lebt das Faultier?",
+"modell": "eleven_v4"
+},
+"satz/96c916706b": {
+"text": "Wo lebt der Gorilla?",
+"text_orig": "Wo lebt der Gorilla?",
+"modell": "eleven_v4"
+},
+"satz/f4cc292642": {
+"text": "Wo lebt der Orang-Utan?",
+"text_orig": "Wo lebt der Orang-Utan?",
+"modell": "eleven_v4"
+},
+"satz/9450bbcfc3": {
+"text": "Wo lebt das Chamäleon?",
+"text_orig": "Wo lebt das Chamäleon?",
+"modell": "eleven_v4"
+},
+"satz/7157868309": {
+"text": "Wo lebt der Löwe?",
+"text_orig": "Wo lebt der Löwe?",
+"modell": "eleven_v4"
+},
+"satz/5533db58f5": {
+"text": "Wo lebt die Giraffe?",
+"text_orig": "Wo lebt die Giraffe?",
+"modell": "eleven_v4"
+},
+"satz/b6d4e65f3d": {
+"text": "Wo lebt das Zebra?",
+"text_orig": "Wo lebt das Zebra?",
+"modell": "eleven_v4"
+},
+"satz/0745b1b1dd": {
+"text": "Wo lebt der Elefant?",
+"text_orig": "Wo lebt der Elefant?",
+"modell": "eleven_v4"
+},
+"satz/1464dd1765": {
+"text": "Wo lebt das Nashorn?",
+"text_orig": "Wo lebt das Nashorn?",
+"modell": "eleven_v4"
+},
+"satz/0b8670bcae": {
+"text": "Wo lebt der Gepard?",
+"text_orig": "Wo lebt der Gepard?",
+"modell": "eleven_v4"
+},
+"satz/4052289cbf": {
+"text": "Wo lebt der Igel?",
+"text_orig": "Wo lebt der Igel?",
+"modell": "eleven_v4"
+},
+"satz/9074d960ba": {
+"text": "Wo lebt das Eichhörnchen?",
+"text_orig": "Wo lebt das Eichhörnchen?",
+"modell": "eleven_v4"
+},
+"satz/f4abe1551b": {
+"text": "Wo lebt die Eule?",
+"text_orig": "Wo lebt die Eule?",
+"modell": "eleven_v4"
+},
+"satz/8762f3c09d": {
+"text": "Wo lebt der Hirsch?",
+"text_orig": "Wo lebt der Hirsch?",
+"modell": "eleven_v4"
+},
+"satz/74aa273173": {
+"text": "Wo lebt das Wildschwein?",
+"text_orig": "Wo lebt das Wildschwein?",
+"modell": "eleven_v4"
+},
+"satz/a3ec8c9865": {
+"text": "Wo lebt der Dachs?",
+"text_orig": "Wo lebt der Dachs?",
+"modell": "eleven_v4"
+},
+"satz/5039d9745c": {
+"text": "Wo lebt der Fuchs?",
+"text_orig": "Wo lebt der Fuchs?",
+"modell": "eleven_v4"
+},
+"satz/ca8f6db6b1": {
+"text": "Wo lebt der Bär?",
+"text_orig": "Wo lebt der Bär?",
+"modell": "eleven_v4"
+},
+"satz/c44859a138": {
+"text": "Wo lebt der Wolf?",
+"text_orig": "Wo lebt der Wolf?",
+"modell": "eleven_v4"
+},
+"satz/f5b7d506b6": {
+"text": "Wo lebt der Fisch?",
+"text_orig": "Wo lebt der Fisch?",
+"modell": "eleven_v4"
+},
+"satz/59738cbe72": {
+"text": "Wo lebt der Krake?",
+"text_orig": "Wo lebt der Krake?",
+"modell": "eleven_v4"
+},
+"satz/d7f5cf9f34": {
+"text": "Wo lebt der Delfin?",
+"text_orig": "Wo lebt der Delfin?",
+"modell": "eleven_v4"
+},
+"satz/753db5de0f": {
+"text": "Wo lebt der Hai?",
+"text_orig": "Wo lebt der Hai?",
+"modell": "eleven_v4"
+},
+"satz/41d7ae16c8": {
+"text": "Wo lebt der Wal?",
+"text_orig": "Wo lebt der Wal?",
+"modell": "eleven_v4"
+},
+"satz/ed1c00e2d1": {
+"text": "Wo lebt die Qualle?",
+"text_orig": "Wo lebt die Qualle?",
+"modell": "eleven_v4"
+},
+"satz/8f4dc64925": {
+"text": "Wo lebt der Kugelfisch?",
+"text_orig": "Wo lebt der Kugelfisch?",
+"modell": "eleven_v4"
+},
+"satz/713c8c7a88": {
+"text": "Wo lebt der Tintenfisch?",
+"text_orig": "Wo lebt der Tintenfisch?",
+"modell": "eleven_v4"
+},
+"satz/367bdc3e37": {
+"text": "Wo lebt der Hummer?",
+"text_orig": "Wo lebt der Hummer?",
+"modell": "eleven_v4"
+},
+"satz/8c0a69cc42": {
+"text": "Wo lebt die Kuh?",
+"text_orig": "Wo lebt die Kuh?",
+"modell": "eleven_v4"
+},
+"satz/a0abf1475f": {
+"text": "Wo lebt das Schwein?",
+"text_orig": "Wo lebt das Schwein?",
+"modell": "eleven_v4"
+},
+"satz/aeb13b275d": {
+"text": "Wo lebt das Schaf?",
+"text_orig": "Wo lebt das Schaf?",
+"modell": "eleven_v4"
+},
+"satz/cf31e1725b": {
+"text": "Wo lebt die Ziege?",
+"text_orig": "Wo lebt die Ziege?",
+"modell": "eleven_v4"
+},
+"satz/e906d67596": {
+"text": "Wo lebt das Huhn?",
+"text_orig": "Wo lebt das Huhn?",
+"modell": "eleven_v4"
+},
+"satz/8c171e1393": {
+"text": "Wo lebt das Pferd?",
+"text_orig": "Wo lebt das Pferd?",
+"modell": "eleven_v4"
+},
+"satz/4b97b5e767": {
+"text": "Wo lebt der Esel?",
+"text_orig": "Wo lebt der Esel?",
+"modell": "eleven_v4"
+},
+"satz/e260fb2693": {
+"text": "Wo lebt die Gans?",
+"text_orig": "Wo lebt die Gans?",
+"modell": "eleven_v4"
+},
+"satz/202704234f": {
+"text": "Wo lebt der Truthahn?",
+"text_orig": "Wo lebt der Truthahn?",
+"modell": "eleven_v4"
+},
+"satz/52a93d3e4a": {
+"text": "Wo lebt die Biene?",
+"text_orig": "Wo lebt die Biene?",
+"modell": "eleven_v4"
+},
+"satz/de6c74ed9a": {
+"text": "Wo lebt der Schmetterling?",
+"text_orig": "Wo lebt der Schmetterling?",
+"modell": "eleven_v4"
+},
+"satz/11675475ec": {
+"text": "Wo lebt der Marienkäfer?",
+"text_orig": "Wo lebt der Marienkäfer?",
+"modell": "eleven_v4"
+},
+"satz/7d178671da": {
+"text": "Wo lebt die Raupe?",
+"text_orig": "Wo lebt die Raupe?",
+"modell": "eleven_v4"
+},
+"satz/f3fe188123": {
+"text": "Wo lebt die Schnecke?",
+"text_orig": "Wo lebt die Schnecke?",
+"modell": "eleven_v4"
+},
+"satz/d3748a353b": {
+"text": "Wo lebt die Ameise?",
+"text_orig": "Wo lebt die Ameise?",
+"modell": "eleven_v4"
+},
+"satz/7f645aee2e": {
+"text": "Wo lebt die Heuschrecke?",
+"text_orig": "Wo lebt die Heuschrecke?",
+"modell": "eleven_v4"
+},
+"satz/0ecc028f31": {
+"text": "Wo lebt der Hase?",
+"text_orig": "Wo lebt der Hase?",
+"modell": "eleven_v4"
+},
+"satz/0ce16963e0": {
+"text": "Wo lebt die Maus?",
+"text_orig": "Wo lebt die Maus?",
 "modell": "eleven_v4"
 }
 }

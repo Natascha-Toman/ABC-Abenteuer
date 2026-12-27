@@ -9,7 +9,7 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Entdeckungsreise, Mein Zoo: jetzt **50 Tiere in 6 Gehegen** (Dschungel, Savanne, Wald, Meer, Bauernhof und neu die Wiese
   mit Biene, Schmetterling, Marienkäfer, Raupe, Schnecke, Ameise, Heuschrecke, Hase und Maus). Nur Tiere, die eindeutig an
   einem Ort leben; „Wasser“ heißt jetzt „Meer“ (mit Wal, Qualle, Kugelfisch, Tintenfisch, Hummer).
-- Emil fragt beim neuen Tier „Wo lebt dieses Tier?“ (statt „Wo wohnt …?“) und lobt mit „… lebt in/auf …“.
+- Emil fragt beim neuen Tier „Wo lebt die Giraffe?“ (statt „Wo wohnt …?“) und lobt mit „… lebt in/auf …“.
 - Die Tiere im Zoo werden beim Anschauen oder Überfahren mit der Maus nicht mehr vorgelesen – sie hüpfen nur.
 
 

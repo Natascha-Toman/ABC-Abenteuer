@@ -1725,7 +1725,7 @@ const zooCap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const R_ZOO_MSG = {
   titel: "Mein Zoo",
   leer: "Dein Zoo ist noch leer. Spiel eine Runde, dann bekommst du dein erstes Tier!",
-  neu: "Du hast ein neues Tier!", frage: "Wo lebt dieses Tier?",
+  neu: "Du hast ein neues Tier!",
   fertig: "Schau dir deinen Zoo an!",
   suchenTipp: "Möchtest du ein Tier suchen? Schau auf die Lupe.",
   suchen: "Tiere suchen", mehr: "Sammle erst noch mehr Tiere.",
@@ -1739,7 +1739,7 @@ const R_ZOO_MSG = {
 function zooTexte() {
   const s = Object.values(R_ZOO_MSG).slice();
   ZOO_ORTE.forEach(o => s.push(zooCap(o.n), `Das ist ${o.n}.`));
-  ZOO_TIERE.forEach(t => { const o = zooOrt(t.o); s.push(`${zooCap(t.a)} lebt ${o.im}.`, `Wo ist ${t.a}?`, `Da ist ${t.a}!`, `Das ist ${t.a}.`); });
+  ZOO_TIERE.forEach(t => { const o = zooOrt(t.o); s.push(`Wo lebt ${t.a}?`, `${zooCap(t.a)} lebt ${o.im}.`, `Wo ist ${t.a}?`, `Da ist ${t.a}!`, `Das ist ${t.a}.`); });
   s.push("Du hast schon ein Tier in deinem Zoo!");
   for (let n = 2; n <= ZOO_TIERE.length; n++) s.push(`Du hast schon ${n} Tiere in deinem Zoo!`);
   return s;
@@ -1880,8 +1880,8 @@ function zooNeuesTier() {
   if (!z.neu.length) { ZV.modus = "frei"; zooZeichnen(); return; }
   ZV.modus = "neu"; ZV.ziel = zooTier(z.neu[0]); ZV.fehler = 0;
   zooModusSetzen(); zooSeite();
-  const frage = () => zooSay(`${R_ZOO_MSG.neu} ${R_ZOO_MSG.frage}`);
-  G.repeat = () => zooSay(R_ZOO_MSG.frage);
+  const frage = () => zooSay(`${R_ZOO_MSG.neu} Wo lebt ${ZV.ziel.a}?`);   // mit Namen (Wunsch 28.12.2026)
+  G.repeat = () => zooSay(`Wo lebt ${ZV.ziel.a}?`);
   frage();
 }
 let zooBusy = false;
@@ -1907,7 +1907,7 @@ async function zooGehegeGewaehlt(g) {
     ZV.fehler++; SFX.wrong();
     g.classList.add("zfalsch"); setTimeout(() => g.classList.remove("zfalsch"), 500);
     if (ZV.fehler >= 2) { const r = $(`#zooPark .zgehege[data-o="${t.o}"]`); if (r) r.classList.add("hint"); }
-    zooSay(ZV.fehler >= 2 ? `${zooCap(t.a)} lebt ${zooOrt(t.o).im}.` : `Das ist ${o.n}. ${R_ZOO_MSG.frage}`);
+    zooSay(ZV.fehler >= 2 ? `${zooCap(t.a)} lebt ${zooOrt(t.o).im}.` : `Das ist ${o.n}. Wo lebt ${t.a}?`);
   }
 }
 // Spiel 2: Wo ist …?
