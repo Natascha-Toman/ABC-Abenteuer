@@ -19,12 +19,16 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Buchstaben ausmalen: Das Lob am Ende ist nie mehr „Richtig!“ oder „Genau!“ (passt nicht zum Malen).
 - Strich-Reihenfolge: Bei b, d, p, T und t kommt immer zuerst der senkrechte Strich (jetzt auch bei T und d,
   im Aufbau beim Ausmalen und in der Rennbahn); beim kleinen a zuerst die Rundung.
+- Lese-Profi: „Ja oder Nein?“ steht jetzt direkt vor dem Sticker-Rätsel (vorher ganz am Anfang).
+- Anleitung: alle Neuerungen eingetragen (Zoo mit Foto, Laute-Seite mit Fotos, Qu, Strich-Reihenfolge,
+  Reihenfolge im Lese-Profi), alle Bildschirmfotos neu.
 - Mein Zoo: Neue Geschichte zum Esel: „Der Esel kann sehr stur sein. Wenn er nicht will, bleibt er einfach stehen.“
 - Löwe, Fuchs, Bär, Wolf, Wildschwein und Huhn haben im Zoo jetzt einen ganzen Körper (vorher nur den Kopf): Löwe, Fuchs,
   Bär und Wolf sitzend von vorne, Wildschwein und Huhn von der Seite – passend zur Blickrichtung des Kopfes.
 - Mein Zoo: Hintergrund wie im übrigen Programm (auch dunkelblau), die Überschrift ist wieder gut lesbar.
 
 
+## 5.4 – 27.12.2026
 
 **Neu**
 - Buchstaben entdecken: **Besondere Laute** – eine blaue Kachel am Ende der Buchstaben öffnet eine zweite Seite mit

@@ -32,10 +32,18 @@
     "r-farbe": () => spiel("r_farbe"), "r-form": () => spiel("r_form", 2), "r-malen": () => spiel("r_malen", 1, 9000),
     "r-malen-story": async () => { startGame("r_malen", 1); await w(3000); const f = q("#rmfertig"); f.classList.add("zeig"); f._onSelect(f); await w(14000); },
     "r-renn": () => spiel("r_renn", 1), "r-gleich": () => spiel("r_gleich", 2), "r-finden": () => spiel("r_finden", 1),
+    "r-zoo": async () => {
+      const alle = ZOO_TIERE.map(t => t.e), z = zooStand();
+      z.tiere = alle.filter((e, i) => i % 3 !== 2).slice(0, 30); z.neu = [alle[2], alle[11], alle[26]]; zooSave();
+      goMenu(false); await w(500); openZoo(); await w(4000);
+    },
+    "r-zoo-menu": async () => { const z = zooStand(); z.neu = ZOO_TIERE.slice(0, 3).map(t => t.e); zooSave(); goMenu(false); },
     "r-angeln": () => spiel("r_angeln", 2, 8000), "r-balloon": async () => { set({ balloonMove: "kreis" }); await spiel("balloon", 1, 9000); }, "r-color": () => spiel("color", 1),
     // ABC-Abenteuer
     "explore": () => spiel("explore", 1, 3000), "explore2": async () => { startGame("explore"); await w(800); openExplore("M"); },
     "explore-story": async () => { startGame("explore"); await w(800); openExplore("D"); await w(500); exMal(true, "D"); await w(16000); },
+    "explore-laute": async () => { set({ laute: ["au", "ei", "sch", "st"] }); startGame("explore"); await w(800); runExploreLaute(G.token); await w(800); },
+    "explore-laut": async () => { startGame("explore"); await w(800); openExplore(null, LAUTE.find(l => l.k === "sch")); await w(3000); },
     "anlaut": () => spiel("anlaut", 1), "hear": () => spiel("hear", 1), "read1": () => spiel("read", 1), "sent2": () => spiel("sent", 2),
     "syll": () => spiel("syll", 1), "puzzle-wahl": async () => { goMenu(false); showPuzzleWahl(); }, "puzzle1": () => spiel("puzzle", 1),
     "kompo": () => spiel("kompo", 1), "laut": () => spiel("laut", 2, 9000), "write": () => spiel("write", 1), "memory": async () => { await spiel("memory", 1); const k = document.querySelector("#stage .gaze"); if (k && k._onSelect) k._onSelect(k); },

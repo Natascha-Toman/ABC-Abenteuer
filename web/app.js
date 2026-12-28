@@ -1252,8 +1252,11 @@ const REISE_GAMES = [
 // Drei Modi: ABC-Abenteuer (GAMES), Lese-Profi (PROFI_GAMES aus profi.js), Entdeckungsreise (REISE_GAMES) – gleicher Aufbau, andere Spiele
 const MODES = { reise: "Entdeckungsreise", abc: "ABC-Abenteuer", profi: "Lese-Profi" };
 const currentGames = () => S.mode === "profi" && typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : S.mode === "reise" ? REISE_GAMES : GAMES;
-// „Ja oder Nein?“ ist seit 5.2 das erste Spiel im Lese-Profi (vorher ABC-Abenteuer)
-if (typeof PROFI_GAMES !== "undefined" && !PROFI_GAMES.some(g => g.id === "jn")) PROFI_GAMES.unshift(R_ABC_SPIELE.jn);
+// „Ja oder Nein?“ steht seit 5.5 im Lese-Profi direkt vor dem Sticker-Rätsel (vorher erstes Spiel, davor ABC-Abenteuer)
+if (typeof PROFI_GAMES !== "undefined" && !PROFI_GAMES.some(g => g.id === "jn")) {
+  const ri = PROFI_GAMES.findIndex(g => g.id === "p_raetsel");
+  PROFI_GAMES.splice(ri < 0 ? PROFI_GAMES.length : ri, 0, R_ABC_SPIELE.jn);
+}
 // Spiele ohne eigene Kachel: Wörter-Puzzle (zusammengesetzte Wörter) wird über das Silben-Puzzle gewählt
 const EXTRA_GAMES = [{ id: "puzzlek", ico: "🧩", name: "Wörter-Puzzle" }];
 const gameName = id => (GAMES.concat(REISE_GAMES, EXTRA_GAMES, typeof PROFI_GAMES !== "undefined" ? PROFI_GAMES : []).find(g => g.id === id) || {}).name || "";
