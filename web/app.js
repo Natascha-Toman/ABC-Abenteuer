@@ -2687,7 +2687,7 @@ async function finishRound(t) {
     save("stickers", stickers);
   }
   const zooNeu = S.mode === "reise" && id !== "p_raetsel" && zooStand().neu.length > 0;
-  $("#rewardSticker").textContent = s;
+  $("#rewardSticker").innerHTML = S.mode === "reise" && zooTier(s) ? zooPic(zooTier(s)) : esc(s);   // Zoo: Löwe, Fuchs … mit Körper
   const rst = id === "p_raetsel" ? pRaetselStand(lvl) : null;
   $("#rewardMsg").textContent = rst ? `${rst.n} von ${rst.m} Rätseln gelöst` : unlocked
     ? `Neue Stufe freigeschaltet! ${stars(lvl + 1)}`

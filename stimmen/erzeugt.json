@@ -44309,5 +44309,510 @@
 "text": "Wo lebt die Maus?",
 "text_orig": "Wo lebt die Maus?",
 "modell": "eleven_v4"
+},
+"satz/57d0aaf0ce": {
+"text": "Der Affe klettert flink von Ast zu Ast.",
+"text_orig": "Der Affe klettert flink von Ast zu Ast.",
+"modell": "eleven_v4"
+},
+"satz/a17cc7171a": {
+"text": "Am liebsten frisst er Früchte.",
+"text_orig": "Am liebsten frisst er Früchte.",
+"modell": "eleven_v4"
+},
+"satz/240437485b": {
+"text": "Der Papagei hat bunte Federn.",
+"text_orig": "Der Papagei hat bunte Federn.",
+"modell": "eleven_v4"
+},
+"satz/ec799ed4df": {
+"text": "Manche Papageien können sogar Wörter nachsprechen.",
+"text_orig": "Manche Papageien können sogar Wörter nachsprechen.",
+"modell": "eleven_v4"
+},
+"satz/2d3d7cbc4f": {
+"text": "Der Tiger hat ein gestreiftes Fell.",
+"text_orig": "Der Tiger hat ein gestreiftes Fell.",
+"modell": "eleven_v4"
+},
+"satz/d57ecf5fd3": {
+"text": "So kann er sich im Dschungel gut verstecken.",
+"text_orig": "So kann er sich im Dschungel gut verstecken.",
+"modell": "eleven_v4"
+},
+"satz/5206d9db3a": {
+"text": "Die Schlange hat keine Beine.",
+"text_orig": "Die Schlange hat keine Beine.",
+"modell": "eleven_v4"
+},
+"satz/64a3bc9b3a": {
+"text": "Sie schlängelt sich über den Boden und durch die Bäume.",
+"text_orig": "Sie schlängelt sich über den Boden und durch die Bäume.",
+"modell": "eleven_v4"
+},
+"satz/56acdc5ccf": {
+"text": "Das Faultier hängt kopfüber am Ast.",
+"text_orig": "Das Faultier hängt kopfüber am Ast.",
+"modell": "eleven_v4"
+},
+"satz/317c3905dc": {
+"text": "Es bewegt sich ganz langsam und schläft sehr viel.",
+"text_orig": "Es bewegt sich ganz langsam und schläft sehr viel.",
+"modell": "eleven_v4"
+},
+"satz/5cfe103513": {
+"text": "Der Gorilla ist der größte Affe.",
+"text_orig": "Der Gorilla ist der größte Affe.",
+"modell": "eleven_v4"
+},
+"satz/e4cf244a44": {
+"text": "Er frisst Blätter und Früchte.",
+"text_orig": "Er frisst Blätter und Früchte.",
+"modell": "eleven_v4"
+},
+"satz/9e2852733c": {
+"text": "Der Orang-Utan hat ein rotbraunes Fell und sehr lange Arme.",
+"text_orig": "Der Orang-Utan hat ein rotbraunes Fell und sehr lange Arme.",
+"modell": "eleven_v4"
+},
+"satz/09d500dbfd": {
+"text": "Jeden Abend baut er sich ein Nest aus Blättern.",
+"text_orig": "Jeden Abend baut er sich ein Nest aus Blättern.",
+"modell": "eleven_v4"
+},
+"satz/50d6a1b3e1": {
+"text": "Das Chamäleon kann seine Farbe wechseln.",
+"text_orig": "Das Chamäleon kann seine Farbe wechseln.",
+"modell": "eleven_v4"
+},
+"satz/74efb6a9f3": {
+"text": "Mit seiner langen Zunge fängt es Insekten.",
+"text_orig": "Mit seiner langen Zunge fängt es Insekten.",
+"modell": "eleven_v4"
+},
+"satz/82211f65f2": {
+"text": "Der Löwe ist der König der Tiere.",
+"text_orig": "Der Löwe ist der König der Tiere.",
+"modell": "eleven_v4"
+},
+"satz/3e43bc38f5": {
+"text": "Sein lautes Brüllen hört man von weit her.",
+"text_orig": "Sein lautes Brüllen hört man von weit her.",
+"modell": "eleven_v4"
+},
+"satz/1c709bbef8": {
+"text": "Die Giraffe hat einen sehr langen Hals.",
+"text_orig": "Die Giraffe hat einen sehr langen Hals.",
+"modell": "eleven_v4"
+},
+"satz/2446dc9256": {
+"text": "Damit frisst sie Blätter ganz oben in den Bäumen.",
+"text_orig": "Damit frisst sie Blätter ganz oben in den Bäumen.",
+"modell": "eleven_v4"
+},
+"satz/eff83b7507": {
+"text": "Das Zebra hat schwarze und weiße Streifen.",
+"text_orig": "Das Zebra hat schwarze und weiße Streifen.",
+"modell": "eleven_v4"
+},
+"satz/3148c7aa40": {
+"text": "Kein Zebra hat genau die gleichen Streifen wie ein anderes.",
+"text_orig": "Kein Zebra hat genau die gleichen Streifen wie ein anderes.",
+"modell": "eleven_v4"
+},
+"satz/358420161d": {
+"text": "Der Elefant ist das größte Tier an Land.",
+"text_orig": "Der Elefant ist das größte Tier an Land.",
+"modell": "eleven_v4"
+},
+"satz/0198ad66ef": {
+"text": "Mit seinem Rüssel kann er trinken und greifen.",
+"text_orig": "Mit seinem Rüssel kann er trinken und greifen.",
+"modell": "eleven_v4"
+},
+"satz/a47414bcbd": {
+"text": "Das Nashorn hat ein großes Horn auf der Nase.",
+"text_orig": "Das Nashorn hat ein großes Horn auf der Nase.",
+"modell": "eleven_v4"
+},
+"satz/296585b188": {
+"text": "Seine Haut ist dick wie ein Panzer.",
+"text_orig": "Seine Haut ist dick wie ein Panzer.",
+"modell": "eleven_v4"
+},
+"satz/550df3d9da": {
+"text": "Der Gepard ist das schnellste Tier an Land.",
+"text_orig": "Der Gepard ist das schnellste Tier an Land.",
+"modell": "eleven_v4"
+},
+"satz/3ad84f86cb": {
+"text": "Er rennt so schnell wie ein Auto.",
+"text_orig": "Er rennt so schnell wie ein Auto.",
+"modell": "eleven_v4"
+},
+"satz/7ca03d9b71": {
+"text": "Der Igel hat viele Stacheln auf dem Rücken.",
+"text_orig": "Der Igel hat viele Stacheln auf dem Rücken.",
+"modell": "eleven_v4"
+},
+"satz/8ad65a9b43": {
+"text": "Wenn er Angst hat, rollt er sich zu einer Kugel.",
+"text_orig": "Wenn er Angst hat, rollt er sich zu einer Kugel.",
+"modell": "eleven_v4"
+},
+"satz/779d1c3b8c": {
+"text": "Das Eichhörnchen hat einen buschigen Schwanz.",
+"text_orig": "Das Eichhörnchen hat einen buschigen Schwanz.",
+"modell": "eleven_v4"
+},
+"satz/1f6bf12ad1": {
+"text": "Im Herbst versteckt es Nüsse für den Winter.",
+"text_orig": "Im Herbst versteckt es Nüsse für den Winter.",
+"modell": "eleven_v4"
+},
+"satz/5f9da8241d": {
+"text": "Die Eule schläft am Tag.",
+"text_orig": "Die Eule schläft am Tag.",
+"modell": "eleven_v4"
+},
+"satz/d1feb18b1a": {
+"text": "In der Nacht fliegt sie ganz leise und jagt Mäuse.",
+"text_orig": "In der Nacht fliegt sie ganz leise und jagt Mäuse.",
+"modell": "eleven_v4"
+},
+"satz/4909369edc": {
+"text": "Der Hirsch hat ein großes Geweih auf dem Kopf.",
+"text_orig": "Der Hirsch hat ein großes Geweih auf dem Kopf.",
+"modell": "eleven_v4"
+},
+"satz/caa2b502a2": {
+"text": "Er lebt mit seiner Familie im Wald.",
+"text_orig": "Er lebt mit seiner Familie im Wald.",
+"modell": "eleven_v4"
+},
+"satz/83690c59dc": {
+"text": "Das Wildschwein wühlt mit seiner Schnauze im Waldboden.",
+"text_orig": "Das Wildschwein wühlt mit seiner Schnauze im Waldboden.",
+"modell": "eleven_v4"
+},
+"satz/f728505b5f": {
+"text": "Dort findet es Wurzeln und Eicheln.",
+"text_orig": "Dort findet es Wurzeln und Eicheln.",
+"modell": "eleven_v4"
+},
+"satz/bb6ee9bf70": {
+"text": "Der Dachs hat ein schwarz-weißes Gesicht.",
+"text_orig": "Der Dachs hat ein schwarz-weißes Gesicht.",
+"modell": "eleven_v4"
+},
+"satz/867201861f": {
+"text": "Er gräbt sich tiefe Höhlen unter der Erde.",
+"text_orig": "Er gräbt sich tiefe Höhlen unter der Erde.",
+"modell": "eleven_v4"
+},
+"satz/d0dd5fdb3d": {
+"text": "Der Fuchs hat ein rotes Fell und einen buschigen Schwanz.",
+"text_orig": "Der Fuchs hat ein rotes Fell und einen buschigen Schwanz.",
+"modell": "eleven_v4"
+},
+"satz/aeec622f50": {
+"text": "Er wohnt in einer Höhle, dem Fuchsbau.",
+"text_orig": "Er wohnt in einer Höhle, dem Fuchsbau.",
+"modell": "eleven_v4"
+},
+"satz/7fc1bc80f7": {
+"text": "Der Bär ist groß und stark.",
+"text_orig": "Der Bär ist groß und stark.",
+"modell": "eleven_v4"
+},
+"satz/480a4e9e4f": {
+"text": "Im Winter hält er in seiner Höhle einen langen Winterschlaf.",
+"text_orig": "Im Winter hält er in seiner Höhle einen langen Winterschlaf.",
+"modell": "eleven_v4"
+},
+"satz/26b91d4f88": {
+"text": "Der Wolf lebt mit seiner Familie in einem Rudel.",
+"text_orig": "Der Wolf lebt mit seiner Familie in einem Rudel.",
+"modell": "eleven_v4"
+},
+"satz/482483fb15": {
+"text": "Nachts heult er manchmal laut.",
+"text_orig": "Nachts heult er manchmal laut.",
+"modell": "eleven_v4"
+},
+"satz/59300970fa": {
+"text": "Der Fisch atmet unter Wasser mit seinen Kiemen.",
+"text_orig": "Der Fisch atmet unter Wasser mit seinen Kiemen.",
+"modell": "eleven_v4"
+},
+"satz/39c3975cff": {
+"text": "Mit den Flossen schwimmt er schnell.",
+"text_orig": "Mit den Flossen schwimmt er schnell.",
+"modell": "eleven_v4"
+},
+"satz/3626c2c2a1": {
+"text": "Der Krake hat acht lange Arme.",
+"text_orig": "Der Krake hat acht lange Arme.",
+"modell": "eleven_v4"
+},
+"satz/486838e97d": {
+"text": "Er kann sich in ganz kleinen Spalten verstecken.",
+"text_orig": "Er kann sich in ganz kleinen Spalten verstecken.",
+"modell": "eleven_v4"
+},
+"satz/19b54edf32": {
+"text": "Der Delfin ist sehr klug und verspielt.",
+"text_orig": "Der Delfin ist sehr klug und verspielt.",
+"modell": "eleven_v4"
+},
+"satz/903aa6871a": {
+"text": "Er springt gern hoch aus dem Wasser.",
+"text_orig": "Er springt gern hoch aus dem Wasser.",
+"modell": "eleven_v4"
+},
+"satz/daa6c09f62": {
+"text": "Der Hai hat viele scharfe Zähne.",
+"text_orig": "Der Hai hat viele scharfe Zähne.",
+"modell": "eleven_v4"
+},
+"satz/c10bf4b6ce": {
+"text": "Er schwimmt sehr schnell durch das Meer.",
+"text_orig": "Er schwimmt sehr schnell durch das Meer.",
+"modell": "eleven_v4"
+},
+"satz/4b6dba982a": {
+"text": "Der Wal ist das größte Tier der Welt.",
+"text_orig": "Der Wal ist das größte Tier der Welt.",
+"modell": "eleven_v4"
+},
+"satz/b13b7ca0e3": {
+"text": "Zum Atmen kommt er nach oben an die Wasseroberfläche.",
+"text_orig": "Zum Atmen kommt er nach oben an die Wasseroberfläche.",
+"modell": "eleven_v4"
+},
+"satz/0f63bd64f5": {
+"text": "Die Qualle ist fast durchsichtig.",
+"text_orig": "Die Qualle ist fast durchsichtig.",
+"modell": "eleven_v4"
+},
+"satz/a72975ec7a": {
+"text": "Sie schwebt langsam durch das Meer.",
+"text_orig": "Sie schwebt langsam durch das Meer.",
+"modell": "eleven_v4"
+},
+"satz/0867351cdc": {
+"text": "Der Kugelfisch kann sich aufblasen wie ein Ballon.",
+"text_orig": "Der Kugelfisch kann sich aufblasen wie ein Ballon.",
+"modell": "eleven_v4"
+},
+"satz/00ce65cbd7": {
+"text": "So erschreckt er seine Feinde.",
+"text_orig": "So erschreckt er seine Feinde.",
+"modell": "eleven_v4"
+},
+"satz/79c081893d": {
+"text": "Der Tintenfisch kann eine dunkle Wolke aus Tinte spritzen.",
+"text_orig": "Der Tintenfisch kann eine dunkle Wolke aus Tinte spritzen.",
+"modell": "eleven_v4"
+},
+"satz/42cc376cd7": {
+"text": "Dann schwimmt er schnell davon.",
+"text_orig": "Dann schwimmt er schnell davon.",
+"modell": "eleven_v4"
+},
+"satz/186371aaef": {
+"text": "Der Hummer hat zwei große Scheren.",
+"text_orig": "Der Hummer hat zwei große Scheren.",
+"modell": "eleven_v4"
+},
+"satz/88312dbae6": {
+"text": "Er krabbelt über den Meeresboden.",
+"text_orig": "Er krabbelt über den Meeresboden.",
+"modell": "eleven_v4"
+},
+"satz/9c0d24e721": {
+"text": "Die Kuh frisst Gras und gibt uns Milch.",
+"text_orig": "Die Kuh frisst Gras und gibt uns Milch.",
+"modell": "eleven_v4"
+},
+"satz/6e13b52e72": {
+"text": "Sie macht Muh.",
+"text_orig": "Sie macht Muh.",
+"modell": "eleven_v4"
+},
+"satz/93fd614e3c": {
+"text": "Das Schwein suhlt sich gern im Schlamm.",
+"text_orig": "Das Schwein suhlt sich gern im Schlamm.",
+"modell": "eleven_v4"
+},
+"satz/d7239669c6": {
+"text": "Es hat eine rosa Schnauze.",
+"text_orig": "Es hat eine rosa Schnauze.",
+"modell": "eleven_v4"
+},
+"satz/b5f025e4ec": {
+"text": "Das Schaf hat ein dickes, weiches Fell aus Wolle.",
+"text_orig": "Das Schaf hat ein dickes, weiches Fell aus Wolle.",
+"modell": "eleven_v4"
+},
+"satz/1e1359afe6": {
+"text": "Daraus macht man warme Pullover.",
+"text_orig": "Daraus macht man warme Pullover.",
+"modell": "eleven_v4"
+},
+"satz/31e01c9238": {
+"text": "Die Ziege klettert gern auf Steine und Felsen.",
+"text_orig": "Die Ziege klettert gern auf Steine und Felsen.",
+"modell": "eleven_v4"
+},
+"satz/c540d35b93": {
+"text": "Sie meckert laut.",
+"text_orig": "Sie meckert laut.",
+"modell": "eleven_v4"
+},
+"satz/7f1e5ca970": {
+"text": "Das Huhn legt Eier.",
+"text_orig": "Das Huhn legt Eier.",
+"modell": "eleven_v4"
+},
+"satz/108e9db57b": {
+"text": "Mit den Füßen scharrt es im Boden nach Körnern.",
+"text_orig": "Mit den Füßen scharrt es im Boden nach Körnern.",
+"modell": "eleven_v4"
+},
+"satz/b07ef145a8": {
+"text": "Das Pferd kann schnell galoppieren.",
+"text_orig": "Das Pferd kann schnell galoppieren.",
+"modell": "eleven_v4"
+},
+"satz/daa675398c": {
+"text": "Es frisst gern Heu und Möhren.",
+"text_orig": "Es frisst gern Heu und Möhren.",
+"modell": "eleven_v4"
+},
+"satz/9c0650829b": {
+"text": "Der Esel hat lange Ohren.",
+"text_orig": "Der Esel hat lange Ohren.",
+"modell": "eleven_v4"
+},
+"satz/7d25583586": {
+"text": "Er ruft:",
+"text_orig": "Er ruft:",
+"modell": "eleven_v4"
+},
+"satz/36e01aab49": {
+"text": "I-ah!",
+"text_orig": "I-ah!",
+"modell": "eleven_v4"
+},
+"satz/1b524e46ce": {
+"text": "Die Gans hat weiße Federn und schnattert laut.",
+"text_orig": "Die Gans hat weiße Federn und schnattert laut.",
+"modell": "eleven_v4"
+},
+"satz/6f4bf1853f": {
+"text": "Sie kann auch gut schwimmen.",
+"text_orig": "Sie kann auch gut schwimmen.",
+"modell": "eleven_v4"
+},
+"satz/a14d5a95c2": {
+"text": "Der Truthahn ist ein großer Vogel.",
+"text_orig": "Der Truthahn ist ein großer Vogel.",
+"modell": "eleven_v4"
+},
+"satz/65339ffd79": {
+"text": "Er kann seine Schwanzfedern wie ein Rad aufstellen.",
+"text_orig": "Er kann seine Schwanzfedern wie ein Rad aufstellen.",
+"modell": "eleven_v4"
+},
+"satz/5554985cb7": {
+"text": "Die Biene fliegt von Blume zu Blume.",
+"text_orig": "Die Biene fliegt von Blume zu Blume.",
+"modell": "eleven_v4"
+},
+"satz/5f65d0955f": {
+"text": "Sie sammelt Nektar und macht daraus Honig.",
+"text_orig": "Sie sammelt Nektar und macht daraus Honig.",
+"modell": "eleven_v4"
+},
+"satz/f166c1dc7c": {
+"text": "Der Schmetterling hat bunte Flügel.",
+"text_orig": "Der Schmetterling hat bunte Flügel.",
+"modell": "eleven_v4"
+},
+"satz/fe0344324a": {
+"text": "Früher war er eine kleine Raupe.",
+"text_orig": "Früher war er eine kleine Raupe.",
+"modell": "eleven_v4"
+},
+"satz/4f49e46e86": {
+"text": "Der Marienkäfer ist rot mit schwarzen Punkten.",
+"text_orig": "Der Marienkäfer ist rot mit schwarzen Punkten.",
+"modell": "eleven_v4"
+},
+"satz/13bd021683": {
+"text": "Er frisst kleine Blattläuse.",
+"text_orig": "Er frisst kleine Blattläuse.",
+"modell": "eleven_v4"
+},
+"satz/dd52a64afd": {
+"text": "Die Raupe frisst ganz viele Blätter.",
+"text_orig": "Die Raupe frisst ganz viele Blätter.",
+"modell": "eleven_v4"
+},
+"satz/ad101e5214": {
+"text": "Später wird aus ihr ein Schmetterling.",
+"text_orig": "Später wird aus ihr ein Schmetterling.",
+"modell": "eleven_v4"
+},
+"satz/1bc5b6a0a2": {
+"text": "Die Schnecke trägt ihr Haus auf dem Rücken.",
+"text_orig": "Die Schnecke trägt ihr Haus auf dem Rücken.",
+"modell": "eleven_v4"
+},
+"satz/6fbf30d453": {
+"text": "Sie kriecht ganz langsam.",
+"text_orig": "Sie kriecht ganz langsam.",
+"modell": "eleven_v4"
+},
+"satz/cfe12201c9": {
+"text": "Die Ameise ist klein, aber sehr stark.",
+"text_orig": "Die Ameise ist klein, aber sehr stark.",
+"modell": "eleven_v4"
+},
+"satz/192c6e7c0d": {
+"text": "Sie lebt mit vielen anderen Ameisen in einem Ameisenhaufen.",
+"text_orig": "Sie lebt mit vielen anderen Ameisen in einem Ameisenhaufen.",
+"modell": "eleven_v4"
+},
+"satz/c0bb29fe5f": {
+"text": "Die Heuschrecke kann sehr weit springen.",
+"text_orig": "Die Heuschrecke kann sehr weit springen.",
+"modell": "eleven_v4"
+},
+"satz/7026b2ef28": {
+"text": "Sie zirpt im hohen Gras.",
+"text_orig": "Sie zirpt im hohen Gras.",
+"modell": "eleven_v4"
+},
+"satz/29ac173119": {
+"text": "Der Hase hat lange Ohren und hoppelt schnell.",
+"text_orig": "Der Hase hat lange Ohren und hoppelt schnell.",
+"modell": "eleven_v4"
+},
+"satz/b1f926be28": {
+"text": "Er frisst gern Gras und Kräuter.",
+"text_orig": "Er frisst gern Gras und Kräuter.",
+"modell": "eleven_v4"
+},
+"satz/78ccd72f60": {
+"text": "Die Maus ist klein und flink.",
+"text_orig": "Die Maus ist klein und flink.",
+"modell": "eleven_v4"
+},
+"satz/706bf3cea4": {
+"text": "Sie piepst leise und knabbert gern an Körnern.",
+"text_orig": "Sie piepst leise und knabbert gern an Körnern.",
+"modell": "eleven_v4"
 }
 }

@@ -1700,6 +1700,74 @@ const ZOO_ORTE = [
   { k: "hof",       n: "der Bauernhof", im: "auf dem Bauernhof", wort: "Bauernhof" },
   { k: "wiese",     n: "die Wiese",     im: "auf der Wiese", wort: "Wiese" },
 ];
+// 1–2 Sätze zu jedem Tier: Emil sagt sie beim Tiere-Suchen nach „Da ist …“ (Wunsch 28.12.2026)
+const ZOO_INFO = {
+  "Affe": "Der Affe klettert flink von Ast zu Ast. Am liebsten frisst er Früchte.",
+  "Papagei": "Der Papagei hat bunte Federn. Manche Papageien können sogar Wörter nachsprechen.",
+  "Tiger": "Der Tiger hat ein gestreiftes Fell. So kann er sich im Dschungel gut verstecken.",
+  "Schlange": "Die Schlange hat keine Beine. Sie schlängelt sich über den Boden und durch die Bäume.",
+  "Faultier": "Das Faultier hängt kopfüber am Ast. Es bewegt sich ganz langsam und schläft sehr viel.",
+  "Gorilla": "Der Gorilla ist der größte Affe. Er frisst Blätter und Früchte.",
+  "Orang-Utan": "Der Orang-Utan hat ein rotbraunes Fell und sehr lange Arme. Jeden Abend baut er sich ein Nest aus Blättern.",
+  "Chamäleon": "Das Chamäleon kann seine Farbe wechseln. Mit seiner langen Zunge fängt es Insekten.",
+  "Löwe": "Der Löwe ist der König der Tiere. Sein lautes Brüllen hört man von weit her.",
+  "Giraffe": "Die Giraffe hat einen sehr langen Hals. Damit frisst sie Blätter ganz oben in den Bäumen.",
+  "Zebra": "Das Zebra hat schwarze und weiße Streifen. Kein Zebra hat genau die gleichen Streifen wie ein anderes.",
+  "Elefant": "Der Elefant ist das größte Tier an Land. Mit seinem Rüssel kann er trinken und greifen.",
+  "Nashorn": "Das Nashorn hat ein großes Horn auf der Nase. Seine Haut ist dick wie ein Panzer.",
+  "Gepard": "Der Gepard ist das schnellste Tier an Land. Er rennt so schnell wie ein Auto.",
+  "Igel": "Der Igel hat viele Stacheln auf dem Rücken. Wenn er Angst hat, rollt er sich zu einer Kugel.",
+  "Eichhörnchen": "Das Eichhörnchen hat einen buschigen Schwanz. Im Herbst versteckt es Nüsse für den Winter.",
+  "Eule": "Die Eule schläft am Tag. In der Nacht fliegt sie ganz leise und jagt Mäuse.",
+  "Hirsch": "Der Hirsch hat ein großes Geweih auf dem Kopf. Er lebt mit seiner Familie im Wald.",
+  "Wildschwein": "Das Wildschwein wühlt mit seiner Schnauze im Waldboden. Dort findet es Wurzeln und Eicheln.",
+  "Dachs": "Der Dachs hat ein schwarz-weißes Gesicht. Er gräbt sich tiefe Höhlen unter der Erde.",
+  "Fuchs": "Der Fuchs hat ein rotes Fell und einen buschigen Schwanz. Er wohnt in einer Höhle, dem Fuchsbau.",
+  "Bär": "Der Bär ist groß und stark. Im Winter hält er in seiner Höhle einen langen Winterschlaf.",
+  "Wolf": "Der Wolf lebt mit seiner Familie in einem Rudel. Nachts heult er manchmal laut.",
+  "Fisch": "Der Fisch atmet unter Wasser mit seinen Kiemen. Mit den Flossen schwimmt er schnell.",
+  "Krake": "Der Krake hat acht lange Arme. Er kann sich in ganz kleinen Spalten verstecken.",
+  "Delfin": "Der Delfin ist sehr klug und verspielt. Er springt gern hoch aus dem Wasser.",
+  "Hai": "Der Hai hat viele scharfe Zähne. Er schwimmt sehr schnell durch das Meer.",
+  "Wal": "Der Wal ist das größte Tier der Welt. Zum Atmen kommt er nach oben an die Wasseroberfläche.",
+  "Qualle": "Die Qualle ist fast durchsichtig. Sie schwebt langsam durch das Meer.",
+  "Kugelfisch": "Der Kugelfisch kann sich aufblasen wie ein Ballon. So erschreckt er seine Feinde.",
+  "Tintenfisch": "Der Tintenfisch kann eine dunkle Wolke aus Tinte spritzen. Dann schwimmt er schnell davon.",
+  "Hummer": "Der Hummer hat zwei große Scheren. Er krabbelt über den Meeresboden.",
+  "Kuh": "Die Kuh frisst Gras und gibt uns Milch. Sie macht Muh.",
+  "Schwein": "Das Schwein suhlt sich gern im Schlamm. Es hat eine rosa Schnauze.",
+  "Schaf": "Das Schaf hat ein dickes, weiches Fell aus Wolle. Daraus macht man warme Pullover.",
+  "Ziege": "Die Ziege klettert gern auf Steine und Felsen. Sie meckert laut.",
+  "Huhn": "Das Huhn legt Eier. Mit den Füßen scharrt es im Boden nach Körnern.",
+  "Pferd": "Das Pferd kann schnell galoppieren. Es frisst gern Heu und Möhren.",
+  "Esel": "Der Esel hat lange Ohren. Er ruft: I-ah!",
+  "Gans": "Die Gans hat weiße Federn und schnattert laut. Sie kann auch gut schwimmen.",
+  "Truthahn": "Der Truthahn ist ein großer Vogel. Er kann seine Schwanzfedern wie ein Rad aufstellen.",
+  "Biene": "Die Biene fliegt von Blume zu Blume. Sie sammelt Nektar und macht daraus Honig.",
+  "Schmetterling": "Der Schmetterling hat bunte Flügel. Früher war er eine kleine Raupe.",
+  "Marienkäfer": "Der Marienkäfer ist rot mit schwarzen Punkten. Er frisst kleine Blattläuse.",
+  "Raupe": "Die Raupe frisst ganz viele Blätter. Später wird aus ihr ein Schmetterling.",
+  "Schnecke": "Die Schnecke trägt ihr Haus auf dem Rücken. Sie kriecht ganz langsam.",
+  "Ameise": "Die Ameise ist klein, aber sehr stark. Sie lebt mit vielen anderen Ameisen in einem Ameisenhaufen.",
+  "Heuschrecke": "Die Heuschrecke kann sehr weit springen. Sie zirpt im hohen Gras.",
+  "Hase": "Der Hase hat lange Ohren und hoppelt schnell. Er frisst gern Gras und Kräuter.",
+  "Maus": "Die Maus ist klein und flink. Sie piepst leise und knabbert gern an Körnern.",
+};
+// Tiere, die es als Noto-Bild nur als Kopf gibt: Kopf (Noto) + gezeichneter Körper im gleichen Stil
+function zooKoerper(kopf, fell, bein, schwanz, extra = "") {
+  return `<svg viewBox="-3 -2 110 104" width="1em" height="1em" style="vertical-align:-0.12em">${schwanz}
+    <rect x="70" y="62" width="9" height="28" rx="4" fill="${bein}"/><rect x="83" y="60" width="9" height="28" rx="4" fill="${bein}"/>
+    <ellipse cx="64" cy="58" rx="31" ry="18" fill="${fell}"/>${extra}
+    <rect x="38" y="62" width="9" height="28" rx="4" fill="${bein}"/><rect x="51" y="64" width="9" height="28" rx="4" fill="${bein}"/>
+    <image href="emoji/${kopf}.svg" x="-2" y="0" width="58" height="58"/></svg>`;
+}
+const ZOO_KOERPER = {
+  "🦁": zooKoerper("1f981", "#FEC000", "#F2B000", `<path d="M92 56 Q102 44 98 30" fill="none" stroke="#FEC000" stroke-width="4" stroke-linecap="round"/><circle cx="97" cy="28" r="5.5" fill="#FF8E06"/>`),
+  "🦊": zooKoerper("1f98a", "#FF9411", "#575A5B", `<path d="M86 60 Q104 56 99 28 Q90 36 82 52 Z" fill="#FF9411"/><path d="M99 28 Q94 30 92 38 Q98 36 99 28 Z" fill="#FFFFFF"/>`,
+    `<path d="M48 68 Q62 76 78 70" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>`),
+  "🐻": zooKoerper("1f43b", "#855B52", "#6F4A43", `<circle cx="95" cy="52" r="5" fill="#855B52"/>`),
+  "🐺": zooKoerper("1f43a", "#B0B0B0", "#9A9A9A", `<path d="M86 58 Q104 58 100 34 Q92 40 82 52 Z" fill="#B0B0B0"/>`, `<path d="M48 68 Q62 76 78 70" fill="none" stroke="#E0E0E0" stroke-width="5" stroke-linecap="round"/>`),
+};
 const ZOO_TIERE = [
   ["dschungel", "🐒", "der", "Affe"], ["dschungel", "🦜", "der", "Papagei"], ["dschungel", "🐅", "der", "Tiger"],
   ["dschungel", "🐍", "die", "Schlange"], ["dschungel", "🦥", "das", "Faultier"], ["dschungel", "🦍", "der", "Gorilla"],
@@ -1718,7 +1786,8 @@ const ZOO_TIERE = [
   ["wiese", "🐝", "die", "Biene"], ["wiese", "🦋", "der", "Schmetterling"], ["wiese", "🐞", "der", "Marienkäfer"],
   ["wiese", "🐛", "die", "Raupe"], ["wiese", "🐌", "die", "Schnecke"], ["wiese", "🐜", "die", "Ameise"],
   ["wiese", "🦗", "die", "Heuschrecke"], ["wiese", "🐇", "der", "Hase"], ["wiese", "🐁", "die", "Maus"],
-].map(([o, e, g, w]) => ({ o, e, g, w, a: `${g} ${w}` }));
+].map(([o, e, g, w]) => ({ o, e, g, w, a: `${g} ${w}`, info: ZOO_INFO[w] || "", bild: ZOO_KOERPER[e] || null }));
+const zooPic = t => (t && (t.bild || t.e)) || "";
 const zooTier = e => ZOO_TIERE.find(t => t.e === e);
 const zooOrt = k => ZOO_ORTE.find(o => o.k === k);
 const zooCap = s => s.charAt(0).toUpperCase() + s.slice(1);
@@ -1739,7 +1808,7 @@ const R_ZOO_MSG = {
 function zooTexte() {
   const s = Object.values(R_ZOO_MSG).slice();
   ZOO_ORTE.forEach(o => s.push(zooCap(o.n), `Das ist ${o.n}.`));
-  ZOO_TIERE.forEach(t => { const o = zooOrt(t.o); s.push(`Wo lebt ${t.a}?`, `${zooCap(t.a)} lebt ${o.im}.`, `Wo ist ${t.a}?`, `Da ist ${t.a}.`, `Das ist ${t.a}.`); });
+  ZOO_TIERE.forEach(t => { const o = zooOrt(t.o); s.push(`Wo lebt ${t.a}?`, `${zooCap(t.a)} lebt ${o.im}.`, `Wo ist ${t.a}?`, `Da ist ${t.a}.`, `Das ist ${t.a}.`, t.info); });
   s.push("Du hast schon ein Tier in deinem Zoo!");
   for (let n = 2; n <= ZOO_TIERE.length; n++) s.push(`Du hast schon ${n} Tiere in deinem Zoo!`);
   return s;
@@ -1832,7 +1901,7 @@ function zooZeichnen() {
   park.innerHTML = ZOO_ORTE.map(o => {
     const tiere = ZOO_TIERE.filter(t => t.o === o.k);
     const drin = tiere.map((t, i) => z.tiere.includes(t.e)
-      ? `<div class="ztier" data-e="${t.e}" style="left:${ZOO_PLATZ[i][0]}%;top:${ZOO_PLATZ[i][1]}%">${t.e}</div>` : "").join("");
+      ? `<div class="ztier" data-e="${t.e}" style="left:${ZOO_PLATZ[i][0]}%;top:${ZOO_PLATZ[i][1]}%">${zooPic(t)}</div>` : "").join("");
     return `<div class="zgehege z-${o.k}" data-o="${o.k}"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">${ZOO_BILD[o.k]}</svg>
       <div class="zschild">${esc(o.wort)}</div>${drin}</div>`;
   }).join("");
@@ -1863,10 +1932,10 @@ function zooSeite() {
   const zahl = `<div class="zzahl">${z.tiere.length} / ${ZOO_TIERE.length} <span>🐾</span></div>`;
   if (ZV.modus === "neu") {
     // die anderen Tiere, die noch ihren Platz suchen (klein darunter)
-    const warten = z.neu.slice(1), zeig = warten.slice(0, 5).join("") + (warten.length > 5 ? `<b>+${warten.length - 5}</b>` : "");
+    const warten = z.neu.slice(1), zeig = warten.slice(0, 5).map(e => zooPic(zooTier(e))).join("") + (warten.length > 5 ? `<b>+${warten.length - 5}</b>` : "");
     // Tiere suchen geht auch, solange noch Tiere warten (Wunsch 28.12.2026)
     const such = z.tiere.length >= 2 ? `<div class="gaze zknopf zklein" id="zooSuchen" data-say="${R_ZOO_MSG.suchen}"><span>🔍</span>${R_ZOO_MSG.suchen}</div>` : "";
-    side.innerHTML = `<div class="zneu"><div class="zneubild">${ZV.ziel.e}</div></div>
+    side.innerHTML = `<div class="zneu"><div class="zneubild">${zooPic(ZV.ziel)}</div></div>
       ${warten.length ? `<div class="zwarten"><div class="zwtext">warten noch:</div><div class="zwtiere">${zeig}</div></div>` : ""}${such}${zahl}`;
     if (such) onSelect($("#zooSuchen"), () => zooSuchenStart());
   } else if (ZV.modus === "suchen") {
@@ -1943,7 +2012,7 @@ async function zooTierGewaehlt(d) {
   const my = ZV.token;
   if (t.e === ZV.ziel.e) {
     zooBusy = true; SFX.success();
-    await zooSay(`${pick(PRAISE)} Da ist ${t.a}.`);   // ruhig gesprochen (Punkt statt Ausrufezeichen, 28.12.2026)
+    await zooSay(`${pick(PRAISE)} Da ist ${t.a}. ${t.info}`);   // ruhig gesprochen (Punkt statt Ausrufezeichen, 28.12.2026)
     zooBusy = false;
     if (my === ZV.token && ZV.modus === "suchen" && $("#zoo").classList.contains("active")) zooFrage();
   } else {
