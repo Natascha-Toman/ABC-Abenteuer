@@ -1,12 +1,13 @@
 # Datenschutzerklärung – ABC-Abenteuer
 
-Stand: 25.11.2026
+Stand: 28.12.2026  
+Programmversion: 5.5.0
 
-Das ABC-Abenteuer ist ein privat entwickeltes, kostenloses Lernprogramm von Natascha Toman.
+Das ABC-Abenteuer ist ein privat entwickeltes, kostenloses Lernprogramm von Natascha Toman. Diese Datenschutzerklärung gilt für alle drei Spielbereiche: Entdeckungsreise, ABC-Abenteuer und Lese-Profi.
 
 ## Kurz gesagt
 
-ABC-Abenteuer übermittelt keine Nutzungsdaten an die Entwicklerin oder an externe Dienste. Das Programm enthält keine Werbung, keine Analyse- oder Tracking-Dienste und erfordert keine Registrierung oder Anmeldung.
+ABC-Abenteuer ist für die lokale Nutzung ausgelegt. Das Lernprogramm selbst übermittelt keine Nutzungsdaten an die Entwicklerin oder an externe Dienste. Es enthält keine Werbung, keine eigenen Analyse- oder Tracking-Dienste und erfordert keine Registrierung oder Anmeldung. Eingebundene technische Komponenten können unabhängig davon eigene technische Daten verarbeiten (siehe „Internetverbindung und externe Komponenten“).
 
 Alle persönlichen Daten und Lernfortschritte werden lokal auf dem verwendeten Computer gespeichert.
 
@@ -14,16 +15,18 @@ Alle persönlichen Daten und Lernfortschritte werden lokal auf dem verwendeten C
 
 Die folgenden Daten werden ausschließlich lokal im Benutzerordner unter `%LOCALAPPDATA%\ABC-Abenteuer` gespeichert:
 
-- Einstellungen, beispielsweise Verweilzeit, Stimme, Lautstärke und Darstellung.
+- Einstellungen, beispielsweise Verweilzeit, Stimme, Lautstärke, Darstellung sowie individuelle Einstellungen der einzelnen Spielbereiche.
 - Kinderprofile mit selbst gewähltem Namen und Profilbild.
 - Individuelle Lernfortschritte, gelöste Aufgaben, erreichte Schwierigkeitsstufen und gesammelte Sticker.
+- Spielfortschritte in der Entdeckungsreise, einschließlich der im persönlichen Zoo gesammelten Tiere.
+- Kreativ gestaltete Buchstaben und Bilder, sofern diese über eine Speicherfunktion dauerhaft abgelegt werden.
 - Eigene Wörter und individuelle Einträge der Mitteil-Tafel.
 - Gelernte Wörter und Wortfolgen zur Verbesserung der individuellen Wortvorschläge in der Mitteil-Tafel.
 - Ein technisches Fehlerprotokoll (`protokoll.txt`).
 
 Diese Daten werden vom Lernprogramm nicht an externe Dienste übertragen.
 
-In den Einstellungen können sämtliche Kinderprofile und gespeicherten Daten vollständig gelöscht werden. Ebenso besteht die Möglichkeit, Profile, Lernstände und Einstellungen in einer Datei zu sichern und wiederherzustellen. Der Speicherort dieser Sicherungsdatei wird von der Nutzerin oder dem Nutzer selbst gewählt.
+In den Einstellungen stehen Funktionen zum Löschen von Kinderprofilen und gespeicherten Daten zur Verfügung. Ebenso besteht die Möglichkeit, Profile, Lernstände und Einstellungen in einer Datei zu sichern und wiederherzustellen. Der Speicherort dieser Sicherungsdatei wird von der Nutzerin oder dem Nutzer selbst gewählt. Sicherungsdateien können personenbezogene Daten und persönliche Kommunikationsinhalte enthalten. Sie sollten vor unbefugtem Zugriff geschützt werden. Bereits exportierte Sicherungsdateien müssen bei Bedarf separat gelöscht werden. Bei Speicherung in einem synchronisierten Ordner kann der jeweilige Cloud-Anbieter die Datei verarbeiten.
 
 ## Augensteuerung
 
@@ -78,6 +81,8 @@ Das Programm verwendet unter anderem folgende technische Komponenten:
 - Microsoft Edge WebView2
 - Tobii-Software bei Verwendung einer kompatiblen Augensteuerung
 
+Die Tobii-Komponenten können laut der Lizenzvereinbarung des Tobii Core SDK technische Nutzungsinformationen an Tobii übermitteln. Laut dieser Vereinbarung umfassen diese Informationen keine tatsächlichen Blickdaten oder personenbezogenen Informationen. Ob eine solche Übermittlung stattfindet, kann von der verwendeten Komponente und ihrer Konfiguration abhängen.
+
 Diese Komponenten unterliegen den jeweiligen Datenschutzbestimmungen ihrer Hersteller. Auf deren eigenständige Datenverarbeitung hat die Entwicklerin von ABC-Abenteuer keinen unmittelbaren Einfluss.
 
 Beim Besuch der Projektseite, beim Herunterladen des Programms oder bei der Nutzung der Kommentarfunktion und Issues auf GitHub gelten zusätzlich die Datenschutzbestimmungen von GitHub.
@@ -86,4 +91,4 @@ Beim Besuch der Projektseite, beim Herunterladen des Programms oder bei der Nutz
 
 Bei Fragen zum Datenschutz, zur Datenverarbeitung oder zum Lernprogramm kann die Entwicklerin Natascha Toman über die Projektseite auf GitHub kontaktiert werden.
 
-Bitte veröffentlichen Sie in öffentlichen GitHub-Issues keine personenbezogenen Daten, Kinderprofile, persönlichen Kommunikationsinhalte oder andere vertrauliche Informationen.
+Bitte veröffentlichen Sie in öffentlichen GitHub-Issues keine personenbezogenen Daten, Kinderprofile, persönlichen Kommunikationsinhalte, Sicherungsdateien, unbereinigten Fehlerprotokolle oder andere vertrauliche Informationen.
