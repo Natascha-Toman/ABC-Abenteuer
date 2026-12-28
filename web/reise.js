@@ -1859,12 +1859,16 @@ function zooModusSetzen() {
 // linke Spalte: neues Tier, Lupe oder Hinweis
 function zooSeite() {
   const z = zooStand(), side = $("#zooSide");
+  side.classList.toggle("voll", ZV.modus === "neu" && z.tiere.length >= 2);
   const zahl = `<div class="zzahl">${z.tiere.length} / ${ZOO_TIERE.length} <span>🐾</span></div>`;
   if (ZV.modus === "neu") {
     // die anderen Tiere, die noch ihren Platz suchen (klein darunter)
     const warten = z.neu.slice(1), zeig = warten.slice(0, 5).join("") + (warten.length > 5 ? `<b>+${warten.length - 5}</b>` : "");
+    // Tiere suchen geht auch, solange noch Tiere warten (Wunsch 28.12.2026)
+    const such = z.tiere.length >= 2 ? `<div class="gaze zknopf zklein" id="zooSuchen" data-say="${R_ZOO_MSG.suchen}"><span>🔍</span>${R_ZOO_MSG.suchen}</div>` : "";
     side.innerHTML = `<div class="zneu"><div class="zneubild">${ZV.ziel.e}</div></div>
-      ${warten.length ? `<div class="zwarten"><div class="zwtext">warten noch:</div><div class="zwtiere">${zeig}</div></div>` : ""}${zahl}`;
+      ${warten.length ? `<div class="zwarten"><div class="zwtext">warten noch:</div><div class="zwtiere">${zeig}</div></div>` : ""}${such}${zahl}`;
+    if (such) onSelect($("#zooSuchen"), () => zooSuchenStart());
   } else if (ZV.modus === "suchen") {
     side.innerHTML = `<div class="zneu zfrage"><div class="zneubild">❓</div></div>
       <div class="gaze zknopf" id="zooFertig" data-say="Fertig"><span>✅</span>Fertig</div>${zahl}`;
@@ -1920,7 +1924,11 @@ function zooFrage() {
   G.repeat = () => zooSay(`Wo ist ${ZV.ziel.a}?`);
   zooSay(`Wo ist ${ZV.ziel.a}?`);
 }
-function zooSuchenEnde() { ZV.modus = "frei"; ZV.token++; zooModusSetzen(); zooSeite(); G.repeat = zooBegruessen; zooSay(R_ZOO_MSG.fertig); }
+function zooSuchenEnde() {
+  ZV.token++;
+  if (zooStand().neu.length) { zooNeuesTier(); return; }   // warten noch Tiere: weiter mit „Wo lebt …?“
+  ZV.modus = "frei"; zooModusSetzen(); zooSeite(); G.repeat = zooBegruessen; zooSay(R_ZOO_MSG.fertig);
+}
 async function zooTierGewaehlt(d) {
   const t = zooTier(d.dataset.e);
   d.classList.remove("zhopp"); void d.offsetWidth; d.classList.add("zhopp");

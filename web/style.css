@@ -1231,7 +1231,7 @@ body.dark .rkplus { color: #ffb15c; }
 /* ---- Entdeckungsreise: Mein Zoo ---- */
 #rewZoo { display: none !important; }
 #rewZoo.show { display: flex !important; background: #e6f6dc; }
-#zoo { background: #d7ecc4; }
+/* Hintergrund wie im übrigen Programm (hell oder dunkelblau), damit die Überschrift gut lesbar ist */
 #zoo .zoowrap { flex: 1; min-height: 0; display: flex; gap: calc(2 * var(--w)); padding: 0 calc(2 * var(--w)) calc(3 * var(--u)) calc(2 * var(--w)); }
 #zoo .zooside { width: calc(20 * var(--w)); flex-shrink: 0; display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: calc(4 * var(--u)); }
 #zoo .zoopark { flex: 1; display: grid; gap: calc(2.2 * var(--u)); grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 1fr 1fr;
@@ -1276,3 +1276,9 @@ body.dark .rkplus { color: #ffb15c; }
 .tile .zoobadge { position: absolute; top: calc(1.5 * var(--u)); right: calc(1.5 * var(--u)); min-width: calc(7 * var(--u)); height: calc(7 * var(--u)); padding: 0 calc(1 * var(--u));
   border-radius: calc(3.5 * var(--u)); background: #e53935; color: #fff; font-size: calc(4.5 * var(--u)); font-weight: 700; display: flex; align-items: center; justify-content: center;
   box-shadow: 0 0 0 calc(.5 * var(--u)) #fff; }
+body.dark #zoo .zzahl { color: #f3f5ff; }
+#zoo .zknopf.zklein { flex-direction: row; justify-content: center; padding: calc(1.6 * var(--u)) calc(1 * var(--w)); font-size: calc(4.2 * var(--u)); gap: calc(.8 * var(--w)); }
+#zoo .zknopf.zklein span { font-size: calc(8 * var(--u)); }
+#zoo .zooside.voll .zneu { padding: calc(2 * var(--u)); }
+#zoo .zooside.voll .zneubild { font-size: calc(17 * var(--u)); }
+#zoo .zooside.voll { gap: calc(2.5 * var(--u)); }
