@@ -44684,16 +44684,6 @@
 "text_orig": "Es frisst gern Heu und Möhren.",
 "modell": "eleven_v4"
 },
-"satz/9c0650829b": {
-"text": "Der Esel hat lange Ohren.",
-"text_orig": "Der Esel hat lange Ohren.",
-"modell": "eleven_v4"
-},
-"satz/7d25583586": {
-"text": "Er ruft:",
-"text_orig": "Er ruft:",
-"modell": "eleven_v4"
-},
 "satz/1b524e46ce": {
 "text": "Die Gans hat weiße Federn und schnattert laut.",
 "text_orig": "Die Gans hat weiße Federn und schnattert laut.",
@@ -44804,15 +44794,20 @@
 "text_orig": "Sie piepst leise und knabbert gern an Körnern.",
 "modell": "eleven_v4"
 },
-"satz/c67fedb3d1": {
-"text": "Ih-ah!",
-"text_orig": "Ih-ah!",
-"modell": "eleven_v4"
-},
 "satz/10b537ab5d": {
 "text": "Der Pinguin feiert eine Party.",
 "text_orig": "Der Pinguin feiert eine Party.",
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
+},
+"satz/7b45e455bb": {
+"text": "Der Esel kann sehr stur sein.",
+"text_orig": "Der Esel kann sehr stur sein.",
+"modell": "eleven_v4"
+},
+"satz/fbd6a3b4e4": {
+"text": "Wenn er nicht will, bleibt er einfach stehen.",
+"text_orig": "Wenn er nicht will, bleibt er einfach stehen.",
+"modell": "eleven_v4"
 }
 }

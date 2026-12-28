@@ -1032,7 +1032,7 @@ function rMalBuchstabe(t, k, opts = {}) {
       const basis = [...$("#rmebase").children];
       basis.forEach(p => { const l = p.getTotalLength() + 1; p.style.strokeDasharray = `${l} ${l}`; p.style.strokeDashoffset = l; });
       const bub = stage.querySelector(".bubble");
-      if (!nurErkl) await say(pick(PRAISE));
+      if (!nurErkl) await say(pick(PRAISE.filter(p => !/^(Richtig|Genau)!$/.test(p))));   // beim Ausmalen gibt es kein „richtig“
       if (aus()) return;
       // 1) Aufbau: die Striche entstehen nacheinander, mit Nummer am Anfang
       if (bub) bub.textContent = rMalAufbau(k, false);
@@ -1311,7 +1311,7 @@ function rRennTeile(k) {
     gr.forEach(g => out.push({ strich, d: `M${g.segs[0].a.join(" ")} ` + g.segs.map(s => s.t === "L" ? `L${s.b.join(" ")}` : `Q${s.c.join(" ")} ${s.b.join(" ")}`).join(" "), art: rRennArt(g), pts: rRennPunkte(g.segs) }));
   });
   // kleine Buchstaben mit senkrechtem Stamm (a, d, q …): der Stamm (längster senkrechter Strich) kommt immer zuerst
-  // (große wie T und Y bleiben in Schreibreihenfolge; beim kleinen a kommt zuerst die Rundung – Wunsch der Nutzerin)
+  // (große in der Reihenfolge von BUCHSTABEN_STRICHE – beim T der senkrechte Strich zuerst; beim kleinen a zuerst die Rundung – Wunsch der Nutzerin)
   if (out.length > 1 && out[0].art !== "senk" && k !== k.toUpperCase() && !R_RENN_RUND_ZUERST.includes(k)) {
     const lg = p => Math.hypot(p.pts[p.pts.length - 1][0] - p.pts[0][0], p.pts[p.pts.length - 1][1] - p.pts[0][1]);
     const st = out.filter(p => p.art === "senk").sort((x, y) => lg(y) - lg(x))[0];
@@ -1740,7 +1740,7 @@ const ZOO_INFO = {
   "Ziege": "Die Ziege klettert gern auf Steine und Felsen. Sie meckert laut.",
   "Huhn": "Das Huhn legt Eier. Mit den Füßen scharrt es im Boden nach Körnern.",
   "Pferd": "Das Pferd kann schnell galoppieren. Es frisst gern Heu und Möhren.",
-  "Esel": "Der Esel hat lange Ohren. Er ruft: Ih-ah!",
+  "Esel": "Der Esel kann sehr stur sein. Wenn er nicht will, bleibt er einfach stehen.",
   "Gans": "Die Gans hat weiße Federn und schnattert laut. Sie kann auch gut schwimmen.",
   "Truthahn": "Der Truthahn ist ein großer Vogel. Er kann seine Schwanzfedern wie ein Rad aufstellen.",
   "Biene": "Die Biene fliegt von Blume zu Blume. Sie sammelt Nektar und macht daraus Honig.",

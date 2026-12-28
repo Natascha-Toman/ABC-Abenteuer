@@ -148,8 +148,8 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Ssssss!", "alles", "zischen"],
   ] },
   T: { bild: "gross-T.webp", text: [   // leuchten kann: Striche 1–2
-    ["Der Tiger stemmt ein langes Brett hoch über seinen Kopf.", "1"],
-    ["Er macht sich ganz groß und gerade.", "2"],
+    ["Der Tiger stemmt ein langes Brett hoch über seinen Kopf.", "2"],
+    ["Er macht sich ganz groß und gerade.", "1"],
     ["Bloß nicht wackeln!", "alles"],
   ] },
   U: { bild: "gross-U.webp", text: [   // leuchten kann: Strich 1, Teile: unten, gestrichelt: offen
@@ -221,8 +221,8 @@ const BUCHSTABEN_GESCHICHTEN = {
   ] },
   d: { bild: "klein-d.webp", text: [   // leuchten kann: Striche 1–2
     ["Der Dachs macht Musik.", "nichts"],
-    ["Links steht seine runde Trommel,", "1"],
-    ["rechts ein langer Stock, der hoch hinauf ragt.", "2"],
+    ["Links steht seine runde Trommel,", "2"],
+    ["rechts ein langer Stock, der hoch hinauf ragt.", "1"],
     ["Bumm, bumm! Bumm, bumm!", "alles", "trommel"],
   ] },
   e: { bild: "klein-e.webp", text: [   // leuchten kann: Strich 1, Teile: innen
@@ -426,7 +426,7 @@ const BUCHSTABEN_STRICHE = {
   Q: {"st": ["M50 10 Q14 10 14 60 Q14 110 50 110 Q86 110 86 60 Q86 10 50 10", "M62 86 L90 114"]},
   R: {"st": ["M26 110 L26 10", "M26 10 L52 10 Q78 10 78 35 Q78 60 52 60 L26 60", "M48 60 L80 110"]},
   S: {"st": ["M80 24 Q70 10 50 10 Q20 10 20 35 Q20 56 50 60 Q80 64 80 86 Q80 110 50 110 Q28 110 18 94"], "h": {"kopf": "M80 24 Q70 10 50 10", "schwanz": "M50 110 Q28 110 18 94", "obenbogen": "M80 24 Q70 10 50 10 Q20 10 20 35 Q20 56 50 60", "untenbogen": "M50 60 Q80 64 80 86 Q80 110 50 110 Q28 110 18 94"}},
-  T: {"st": ["M14 10 L86 10", "M50 10 L50 110"]},
+  T: {"st": ["M50 10 L50 110", "M14 10 L86 10"]},   // senkrechter Strich zuerst (Wunsch der Nutzerin)
   U: {"st": ["M22 10 L22 72 Q22 110 50 110 Q78 110 78 72 L78 10"], "h": {"unten": "M22 72 Q22 110 50 110 Q78 110 78 72"}, "g": {"offen": "M34 10 L66 10"}},
   V: {"st": ["M14 10 L50 110 L86 10"], "h": {"spitze": "M39 80 L50 110 L61 80"}, "g": {"oben": "M28 10 L72 10"}},
   W: {"st": ["M8 10 L28 110 L50 30 L72 110 L92 10"], "h": {"tief": "M20 70 L28 110 L36 80 M64 80 L72 110 L80 70", "hoch": "M41 62 L50 30 L59 62"}},
@@ -440,7 +440,7 @@ const BUCHSTABEN_STRICHE = {
   a: {"st": ["M74 80 Q74 50 48 50 Q22 50 22 80 Q22 110 48 110 Q74 110 74 80", "M74 50 L74 110"]},
   b: {"st": ["M28 10 L28 110", "M28 80 Q28 50 54 50 Q78 50 78 80 Q78 110 54 110 Q28 110 28 80"]},
   c: {"st": ["M76 60 Q66 50 52 50 Q24 50 24 80 Q24 110 52 110 Q66 110 76 100"], "g": {"offen": "M80 66 L80 94"}},
-  d: {"st": ["M74 80 Q74 50 48 50 Q22 50 22 80 Q22 110 48 110 Q74 110 74 80", "M74 10 L74 110"]},
+  d: {"st": ["M74 10 L74 110", "M74 80 Q74 50 48 50 Q22 50 22 80 Q22 110 48 110 Q74 110 74 80"]},   // senkrechter Strich zuerst
   e: {"st": ["M24 80 L76 80 Q76 50 50 50 Q24 50 24 80 Q24 110 52 110 Q68 110 76 100"], "h": {"innen": "M24 80 L76 80"}},
   f: {"st": ["M74 18 Q66 10 56 10 Q40 10 40 30 L40 110", "M24 52 L64 52"], "h": {"bogen": "M40 30 Q40 10 56 10 Q66 10 74 18"}},
   g: {"st": ["M74 80 Q74 50 48 50 Q22 50 22 80 Q22 110 48 110 Q74 110 74 80", "M74 50 L74 124 Q74 148 48 148 Q32 148 24 138"], "h": {"schwanz": "M74 50 L74 124", "kringel": "M74 124 Q74 148 48 148 Q32 148 24 138"}},
