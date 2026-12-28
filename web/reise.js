@@ -1740,7 +1740,7 @@ const ZOO_INFO = {
   "Ziege": "Die Ziege klettert gern auf Steine und Felsen. Sie meckert laut.",
   "Huhn": "Das Huhn legt Eier. Mit den Füßen scharrt es im Boden nach Körnern.",
   "Pferd": "Das Pferd kann schnell galoppieren. Es frisst gern Heu und Möhren.",
-  "Esel": "Der Esel hat lange Ohren. Er ruft: I-ah!",
+  "Esel": "Der Esel hat lange Ohren. Er ruft: Ih-ah!",
   "Gans": "Die Gans hat weiße Federn und schnattert laut. Sie kann auch gut schwimmen.",
   "Truthahn": "Der Truthahn ist ein großer Vogel. Er kann seine Schwanzfedern wie ein Rad aufstellen.",
   "Biene": "Die Biene fliegt von Blume zu Blume. Sie sammelt Nektar und macht daraus Honig.",
@@ -2032,6 +2032,7 @@ async function zooTierGewaehlt(d) {
   if (t.e === ZV.ziel.e) {
     zooBusy = true; SFX.success();
     await zooSay(`${pick(PRAISE)} Da ist ${t.a}. ${t.info}`);   // ruhig gesprochen (Punkt statt Ausrufezeichen, 28.12.2026)
+    await sleep(1500);                                           // kurze Pause vor der nächsten Frage
     zooBusy = false;
     if (my === ZV.token && ZV.modus === "suchen" && $("#zoo").classList.contains("active")) zooFrage();
   } else {

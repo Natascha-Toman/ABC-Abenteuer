@@ -44700,11 +44700,6 @@
 "text_orig": "Er ruft:",
 "modell": "eleven_v4"
 },
-"satz/36e01aab49": {
-"text": "I-ah!",
-"text_orig": "I-ah!",
-"modell": "eleven_v4"
-},
 "satz/1b524e46ce": {
 "text": "Die Gans hat weiße Federn und schnattert laut.",
 "text_orig": "Die Gans hat weiße Federn und schnattert laut.",
@@ -44813,6 +44808,11 @@
 "satz/706bf3cea4": {
 "text": "Sie piepst leise und knabbert gern an Körnern.",
 "text_orig": "Sie piepst leise und knabbert gern an Körnern.",
+"modell": "eleven_v4"
+},
+"satz/c67fedb3d1": {
+"text": "Ih-ah!",
+"text_orig": "Ih-ah!",
 "modell": "eleven_v4"
 }
 }
