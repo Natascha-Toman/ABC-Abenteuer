@@ -1753,20 +1753,39 @@ const ZOO_INFO = {
   "Hase": "Der Hase hat lange Ohren und hoppelt schnell. Er frisst gern Gras und Kräuter.",
   "Maus": "Die Maus ist klein und flink. Sie piepst leise und knabbert gern an Körnern.",
 };
-// Tiere, die es als Noto-Bild nur als Kopf gibt: Kopf (Noto) + gezeichneter Körper im gleichen Stil
-function zooKoerper(kopf, fell, bein, schwanz, extra = "") {
-  return `<svg viewBox="-3 -2 110 104" width="1em" height="1em" style="vertical-align:-0.12em">${schwanz}
-    <rect x="70" y="62" width="9" height="28" rx="4" fill="${bein}"/><rect x="83" y="60" width="9" height="28" rx="4" fill="${bein}"/>
-    <ellipse cx="64" cy="58" rx="31" ry="18" fill="${fell}"/>${extra}
-    <rect x="38" y="62" width="9" height="28" rx="4" fill="${bein}"/><rect x="51" y="64" width="9" height="28" rx="4" fill="${bein}"/>
-    <image href="emoji/${kopf}.svg" x="-2" y="0" width="58" height="58"/></svg>`;
+// Tiere, die es als Noto-Bild nur als Kopf gibt: Noto-Kopf + gezeichneter Körper – sitzend und von vorne,
+// passend zu den Köpfen, die nach vorne schauen (28.12.2026; vorher stehend von der Seite, sah komisch aus)
+function zooKoerper(kopf, fell, dunkel, hell, schwanz = "", kopfGr = 58) {
+  const kx = 50 - kopfGr / 2;
+  return `<svg viewBox="0 0 100 100" width="1em" height="1em" style="vertical-align:-0.12em">${schwanz}
+    <ellipse cx="29" cy="83" rx="14" ry="12" fill="${dunkel}"/><ellipse cx="71" cy="83" rx="14" ry="12" fill="${dunkel}"/>
+    <path d="M33 46 Q22 66 27 90 Q50 99 73 90 Q78 66 67 46 Z" fill="${fell}"/>
+    <ellipse cx="50" cy="72" rx="11" ry="15" fill="${hell}"/>
+    <path d="M40 66 V92 M60 66 V92" stroke="${fell}" stroke-width="9" stroke-linecap="round"/>
+    <path d="M40 72 V92 M60 72 V92" stroke="${dunkel}" stroke-width="1.5" stroke-linecap="round" opacity=".35"/>
+    <ellipse cx="39.5" cy="94" rx="6.5" ry="3.5" fill="${hell}"/><ellipse cx="60.5" cy="94" rx="6.5" ry="3.5" fill="${hell}"/>
+    <image href="emoji/${kopf}.svg" x="${kx}" y="0" width="${kopfGr}" height="${kopfGr}"/></svg>`;
 }
 const ZOO_KOERPER = {
-  "🦁": zooKoerper("1f981", "#FEC000", "#F2B000", `<path d="M92 56 Q102 44 98 30" fill="none" stroke="#FEC000" stroke-width="4" stroke-linecap="round"/><circle cx="97" cy="28" r="5.5" fill="#FF8E06"/>`),
-  "🦊": zooKoerper("1f98a", "#FF9411", "#575A5B", `<path d="M86 60 Q104 56 99 28 Q90 36 82 52 Z" fill="#FF9411"/><path d="M99 28 Q94 30 92 38 Q98 36 99 28 Z" fill="#FFFFFF"/>`,
-    `<path d="M48 68 Q62 76 78 70" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>`),
-  "🐻": zooKoerper("1f43b", "#855B52", "#6F4A43", `<circle cx="95" cy="52" r="5" fill="#855B52"/>`),
-  "🐺": zooKoerper("1f43a", "#B0B0B0", "#9A9A9A", `<path d="M86 58 Q104 58 100 34 Q92 40 82 52 Z" fill="#B0B0B0"/>`, `<path d="M48 68 Q62 76 78 70" fill="none" stroke="#E0E0E0" stroke-width="5" stroke-linecap="round"/>`),
+  "🦁": zooKoerper("1f981", "#FEC000", "#F2A900", "#FFE08A", `<path d="M76 90 Q96 92 94 72" fill="none" stroke="#FEC000" stroke-width="5" stroke-linecap="round"/><circle cx="94" cy="69" r="6" fill="#865C50"/>`, 62),
+  "🦊": zooKoerper("1f98a", "#FF9411", "#F07C00", "#FFFFFF", `<path d="M70 92 Q100 96 96 64 Q92 56 86 60 Q92 80 70 84 Z" fill="#FF9411"/><path d="M96 64 Q92 56 86 60 Q90 64 91 70 Z" fill="#FFFFFF"/>`),
+  "🐻": zooKoerper("1f43b", "#855B52", "#6F4A43", "#B99277"),
+  "🐺": zooKoerper("1f43a", "#B0B0B0", "#9A9A9A", "#E0E0E0", `<path d="M70 92 Q100 96 95 66 Q90 60 85 64 Q90 82 70 84 Z" fill="#A0A0A0"/>`),
+  // Wildschwein und Huhn: Kopf schaut zur Seite – Körper von der Seite, kräftig und mit kurzen Beinen
+  "🐗": `<svg viewBox="0 0 100 100" width="1em" height="1em" style="vertical-align:-0.12em">
+    <path d="M90 52 Q99 50 96 60" fill="none" stroke="#543731" stroke-width="3" stroke-linecap="round"/>
+    <path d="M74 70 L76 88 M86 68 L87 86" stroke="#47302D" stroke-width="9" stroke-linecap="round"/>
+    <path d="M26 46 Q40 30 64 32 Q92 34 94 56 Q94 76 70 78 L40 78 Q24 76 24 60 Z" fill="#543731"/>
+    <path d="M36 36 L40 28 L44 35 L49 27 L53 34 L58 26 L62 33 L67 27 L70 35" fill="#47302D"/>
+    <path d="M42 70 L42 88 M56 72 L57 88" stroke="#543731" stroke-width="9" stroke-linecap="round"/>
+    <g fill="#2E1F1C"><rect x="37.5" y="86" width="9" height="5" rx="2"/><rect x="52.5" y="86" width="9" height="5" rx="2"/><rect x="71.5" y="86" width="9" height="5" rx="2"/><rect x="82.5" y="84" width="9" height="5" rx="2"/></g>
+    <image href="emoji/1f417.svg" x="-2" y="18" width="54" height="54"/></svg>`,
+  "🐔": `<svg viewBox="0 0 100 100" width="1em" height="1em" style="vertical-align:-0.12em">
+    <path d="M70 58 Q80 30 96 34 Q90 44 94 52 Q88 54 92 64 Q84 70 74 70 Z" fill="#E0E0E0" stroke="#C8C8C8" stroke-width="1.5"/>
+    <ellipse cx="58" cy="66" rx="32" ry="22" fill="#FFFFFF" stroke="#D5D5D5" stroke-width="1.5"/>
+    <path d="M46 62 Q62 54 78 64 Q68 78 50 74 Z" fill="#EEEEEE" stroke="#D5D5D5" stroke-width="1.2"/>
+    <path d="M50 86 V96 M45 96 H55 M66 86 V96 M61 96 H71" stroke="#FBBB02" stroke-width="3.5" stroke-linecap="round"/>
+    <image href="emoji/1f414.svg" x="0" y="4" width="54" height="54"/></svg>`,
 };
 const ZOO_TIERE = [
   ["dschungel", "🐒", "der", "Affe"], ["dschungel", "🦜", "der", "Papagei"], ["dschungel", "🐅", "der", "Tiger"],
