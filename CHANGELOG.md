@@ -12,6 +12,7 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Emil fragt beim neuen Tier „Wo lebt die Giraffe?“ (statt „Wo wohnt …?“) und lobt mit „… lebt in/auf …“.
 - Die Tiere im Zoo werden beim Anschauen oder Überfahren mit der Maus nicht mehr vorgelesen – sie hüpfen nur.
 - „Tiere suchen“ (🔍) geht auch, solange noch neue Tiere auf ihren Platz warten.
+- „Tiere suchen“: Jedes Tier im Zoo wird einmal gesucht, bevor eines wiederkommt (gemischte Reihenfolge); „Da ist …“ ruhiger neu aufgenommen.
 - Mein Zoo: Hintergrund wie im übrigen Programm (auch dunkelblau), die Überschrift ist wieder gut lesbar.
 
 

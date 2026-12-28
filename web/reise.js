@@ -1739,7 +1739,7 @@ const R_ZOO_MSG = {
 function zooTexte() {
   const s = Object.values(R_ZOO_MSG).slice();
   ZOO_ORTE.forEach(o => s.push(zooCap(o.n), `Das ist ${o.n}.`));
-  ZOO_TIERE.forEach(t => { const o = zooOrt(t.o); s.push(`Wo lebt ${t.a}?`, `${zooCap(t.a)} lebt ${o.im}.`, `Wo ist ${t.a}?`, `Da ist ${t.a}!`, `Das ist ${t.a}.`); });
+  ZOO_TIERE.forEach(t => { const o = zooOrt(t.o); s.push(`Wo lebt ${t.a}?`, `${zooCap(t.a)} lebt ${o.im}.`, `Wo ist ${t.a}?`, `Da ist ${t.a}.`, `Das ist ${t.a}.`); });
   s.push("Du hast schon ein Tier in deinem Zoo!");
   for (let n = 2; n <= ZOO_TIERE.length; n++) s.push(`Du hast schon ${n} Tiere in deinem Zoo!`);
   return s;
@@ -1915,11 +1915,17 @@ async function zooGehegeGewaehlt(g) {
   }
 }
 // Spiel 2: Wo ist …?
-function zooSuchenStart() { ZV.modus = "suchen"; zooModusSetzen(); zooSeite(); zooFrage(); }
+function zooSuchenStart() { ZV.modus = "suchen"; ZV.reihe = []; zooModusSetzen(); zooSeite(); zooFrage(); }
+// Reihenfolge: alle Tiere im Zoo gemischt der Reihe nach – erst wenn jedes einmal gesucht wurde, wird neu gemischt
+// (und das zuletzt gesuchte Tier kommt nicht gleich wieder als erstes)
 function zooFrage() {
   const z = zooStand();
-  const pool = z.tiere.filter(e => e !== ZV.letztes);
-  ZV.ziel = zooTier(pick(pool.length ? pool : z.tiere)); ZV.letztes = ZV.ziel.e; ZV.fehler = 0;
+  ZV.reihe = (ZV.reihe || []).filter(e => z.tiere.includes(e));
+  if (!ZV.reihe.length) {
+    ZV.reihe = shuffle(z.tiere.slice());
+    if (ZV.reihe.length > 1 && ZV.reihe[0] === ZV.letztes) ZV.reihe.push(ZV.reihe.shift());
+  }
+  ZV.ziel = zooTier(ZV.reihe.shift()); ZV.letztes = ZV.ziel.e; ZV.fehler = 0;
   $("#zooPark").querySelectorAll(".ztier.hint").forEach(d => d.classList.remove("hint"));
   G.repeat = () => zooSay(`Wo ist ${ZV.ziel.a}?`);
   zooSay(`Wo ist ${ZV.ziel.a}?`);
@@ -1937,7 +1943,7 @@ async function zooTierGewaehlt(d) {
   const my = ZV.token;
   if (t.e === ZV.ziel.e) {
     zooBusy = true; SFX.success();
-    await zooSay(`${pick(PRAISE)} Da ist ${t.a}!`);
+    await zooSay(`${pick(PRAISE)} Da ist ${t.a}.`);   // ruhig gesprochen (Punkt statt Ausrufezeichen, 28.12.2026)
     zooBusy = false;
     if (my === ZV.token && ZV.modus === "suchen" && $("#zoo").classList.contains("active")) zooFrage();
   } else {
