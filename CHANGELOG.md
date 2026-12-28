@@ -13,7 +13,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - Die Tiere im Zoo werden beim Anschauen oder Überfahren mit der Maus nicht mehr vorgelesen – sie hüpfen nur.
 - „Tiere suchen“ (🔍) geht auch, solange noch neue Tiere auf ihren Platz warten.
 - „Tiere suchen“: Jedes Tier im Zoo wird einmal gesucht, bevor eines wiederkommt (gemischte Reihenfolge); „Da ist …“ ruhiger neu aufgenommen.
-- „Tiere suchen“: Nach „Da ist …“ erzählt Emil 1–2 Sätze zum Tier (z. B. „Der Tintenfisch kann eine dunkle Wolke aus Tinte spritzen.“). Danach kommt eine kurze Pause vor der nächsten Frage „Wo ist …?“.- Buchstaben-Geschichte P: „Der Pinguin feiert eine Party.“ (statt „ein Fest“, neu aufgenommen, auch im PDF).
+- „Tiere suchen“: Nach „Da ist …“ erzählt Emil 1–2 Sätze zum Tier (z. B. „Der Tintenfisch kann eine dunkle Wolke aus Tinte spritzen.“). Danach kommt eine kurze Pause vor der nächsten Frage „Wo ist …?“.
+- Buchstaben-Geschichte P: „Der Pinguin feiert eine Party.“ (statt „ein Fest“, neu aufgenommen, auch im PDF).
 - Neues Bild für das kleine ü (Fisch springt in die Badewanne).
 - Buchstaben ausmalen: Das Lob am Ende ist nie mehr „Richtig!“ oder „Genau!“ (passt nicht zum Malen).
 - Strich-Reihenfolge: Bei b, d, p, T und t kommt immer zuerst der senkrechte Strich (jetzt auch bei T und d,
