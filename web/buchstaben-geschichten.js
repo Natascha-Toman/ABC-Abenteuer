@@ -128,7 +128,7 @@ const BUCHSTABEN_GESCHICHTEN = {
     ["Kuckuck!", "alles"],
   ] },
   P: { bild: "gross-P.webp", text: [   // leuchten kann: Striche 1–2
-    ["Der Pinguin feiert ein Fest.", "nichts"],
+    ["Der Pinguin feiert eine Party.", "nichts"],
     ["Er bastelt eine runde Fahne", "2"],
     ["und hängt sie ganz oben rechts an eine lange Stange.", "1"],
   ] },

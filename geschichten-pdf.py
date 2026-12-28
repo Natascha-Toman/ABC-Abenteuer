@@ -18,7 +18,7 @@ D = [
 ("M","Zwei Mäuse falten aus Papier zwei spitze Berge. Zwischen den Bergen ist ein tiefes Tal. Da verstecken sie ihren Käse. Pssst!","Zwei Mäuse vor zwei Schneebergen, der Käse liegt im Tal"),
 ("N","Das Nashorn baut eine Rutsche zwischen zwei Türmen. Es klettert auf den linken Turm und rutscht schräg hinunter bis ganz unten an den rechten Turm. Wuuusch!","Nashorn auf einer Rutsche"),
 ("O","Der Otter findet einen großen, runden Schwimmreifen. Er steckt den Kopf durch das Loch in der Mitte. Kuckuck!","Otter im Schwimmreifen"),
-("P","Der Pinguin feiert ein Fest. Er bastelt eine runde Fahne und hängt sie ganz oben rechts an eine lange Stange. Party!","Einfarbige Fahne ohne Stern oder Muster"),
+("P","Der Pinguin feiert eine Party. Er bastelt eine runde Fahne und hängt sie ganz oben rechts an eine lange Stange.","Einfarbige Fahne ohne Stern oder Muster"),
 ("Q","Die Qualle pustet eine riesige runde Seifenblase. Unten rechts guckt ein kleiner Arm aus der Blase heraus. Kitzel, kitzel!","Qualle in Seifenblase mit Fangarm unten rechts"),
 ("R","Der Roboter hat einen langen, geraden Rücken und oben einen runden Bauch. Jetzt streckt er ein Bein schräg nach rechts unten. Piep, piep, los geht's!","Marschierender Roboter"),
 ("S","Die Schlange tanzt zu ihrer Lieblingsmusik. Oben biegt sie sich nach links, unten nach rechts. Ssssss!","Tanzende Schlange"),

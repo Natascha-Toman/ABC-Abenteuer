@@ -14,6 +14,8 @@ Alle wichtigen Änderungen, die neueste Version steht oben.
 - „Tiere suchen“ (🔍) geht auch, solange noch neue Tiere auf ihren Platz warten.
 - „Tiere suchen“: Jedes Tier im Zoo wird einmal gesucht, bevor eines wiederkommt (gemischte Reihenfolge); „Da ist …“ ruhiger neu aufgenommen.
 - „Tiere suchen“: Nach „Da ist …“ erzählt Emil 1–2 Sätze zum Tier (z. B. „Der Tintenfisch kann eine dunkle Wolke aus Tinte spritzen.“). Danach kommt eine kurze Pause vor der nächsten Frage „Wo ist …?“. Der Esel ruft jetzt „Ih-ah!“ (neu aufgenommen).
+- Buchstaben-Geschichte P: „Der Pinguin feiert eine Party.“ (statt „ein Fest“, neu aufgenommen, auch im PDF).
+- Neues Bild für das kleine ü (Fisch springt in die Badewanne).
 - Löwe, Fuchs, Bär, Wolf, Wildschwein und Huhn haben im Zoo jetzt einen ganzen Körper (vorher nur den Kopf): Löwe, Fuchs,
   Bär und Wolf sitzend von vorne, Wildschwein und Huhn von der Seite – passend zur Blickrichtung des Kopfes.
 - Mein Zoo: Hintergrund wie im übrigen Programm (auch dunkelblau), die Überschrift ist wieder gut lesbar.

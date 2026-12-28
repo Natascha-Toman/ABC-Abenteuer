@@ -41123,12 +41123,6 @@
 "modell": "eleven_v4",
 "lebhaft": "[warmly] "
 },
-"satz/45f2d742e0": {
-"text": "Der Pinguin feiert ein Fest.",
-"text_orig": "Der Pinguin feiert ein Fest.",
-"modell": "eleven_v4",
-"lebhaft": "[warmly] "
-},
 "satz/df2319d524": {
 "text": "Er bastelt eine runde Fahne",
 "text_orig": "Er bastelt eine runde Fahne",
@@ -44814,5 +44808,11 @@
 "text": "Ih-ah!",
 "text_orig": "Ih-ah!",
 "modell": "eleven_v4"
+},
+"satz/10b537ab5d": {
+"text": "Der Pinguin feiert eine Party.",
+"text_orig": "Der Pinguin feiert eine Party.",
+"modell": "eleven_v4",
+"lebhaft": "[warmly] "
 }
 }
